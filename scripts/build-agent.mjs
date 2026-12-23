@@ -10,6 +10,8 @@ const topics = ['history-early', 'history-late', 'principles', 'patterns', 'now'
 const d = Object.fromEntries(topics.map((t) => [t, load(t)]));
 const pick = (t, ...g) => d[t].items.filter((i) => g.includes(i.group));
 const links = (i) => [...new Map(i.claims.map((c) => [c.url, c])).values()].map((c) => `[${(c.publisher || c.sourceTitle || new URL(c.url).hostname).replace(/[[\]]/g, '')}](${c.url})`).join(', ');
+// bare HTML tags would vanish when the Markdown is rendered
+const tags = (s) => s.replace(/`[^`]*`|<\/?[a-z][a-z0-9]*>/g, (m) => (m[0] === '`' ? m : '`' + m + '`'));
 const rule = (i) => [
   `## ${i.title.en}`, '', i.summary.en, '',
   ...(i.why?.en ? [`- Why: ${i.why.en}`] : []),
@@ -17,7 +19,7 @@ const rule = (i) => [
   ...(i.caveat?.en ? [`- But: ${i.caveat.en}`] : []),
   `- Sources: ${links(i)}`, '',
 ].join('\n');
-const doc = (title, intro, items, f = rule) => `<!-- Generated from research/*.json by scripts/build-agent.mjs. Edit the data, not this file. -->\n\n# ${title}\n\n${intro}\n\n${items.map(f).join('\n')}`.trimEnd() + '\n';
+const doc = (title, intro, items, f = rule) => `<!-- Generated from research/*.json by scripts/build-agent.mjs. Edit the data, not this file. -->\n\n# ${title}\n\n${intro}\n\n${tags(items.map(f).join('\n'))}`.trimEnd() + '\n';
 const asOf = d.now.asOf;
 const history = [...d['history-early'].items, ...d['history-late'].items];
 const era = (e) => { const i = history.find((n) => n.id === e.id); return [`## ${e.year}: ${i.title.en}`, '', i.summary.en, '', `- Rebuild it: ${i.visual.en}`, `- Why it looked so: ${i.why.en}`, ...(i.caveat?.en ? [`- But: ${i.caveat.en}`] : []), `- Working CSS: [eras.css](https://github.com/kanywst/sutnar/blob/main/src/styles/eras.css), \`data-era="${e.key}"\``, `- Sources: ${links(i)}`, ''].join('\n'); };

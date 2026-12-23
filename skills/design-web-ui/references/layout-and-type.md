@@ -119,8 +119,8 @@ Horizontal Japanese text should stay within about 40 characters per line, and ne
 Japanese can break almost anywhere, so short headings and buttons split in the middle of a phrase. Keep phrases whole in headings and keep line-start punctuation rules everywhere.
 
 - Why: There are no spaces to mark words. Browsers therefore need the language and an instruction before they keep phrases together.
-- Should: Set lang="ja", use word-break: auto-phrase on headings and labels with <wbr> as a fallback, and use line-break: strict for prose.
-- Avoid: word-break: break-all on Japanese text, or <br> placed for one screen width.
+- Should: Set lang="ja", use word-break: auto-phrase on headings and labels with `<wbr>` as a fallback, and use line-break: strict for prose.
+- Avoid: word-break: break-all on Japanese text, or `<br>` placed for one screen width.
 - Check: document.documentElement.lang starts with 'ja'. No Japanese text node has computed word-break: break-all or line-break: anywhere. At 320, 768 and 1280px use Range.getClientRects() to find line starts: none may be 、。」）ーっゃゅょ.
 - But: CSS Text 4 is a Working Draft, and support outside Chromium was not checked here. The value may leave ragged gaps in narrow columns, so limit it to headings, buttons and short labels.
 - Sources: [W3C](https://www.w3.org/TR/css-text-4/), [Chrome for Developers](https://developer.chrome.com/blog/css-i18n-features), [人工知能学会全国大会 (JSAI 2016)](https://www.jstage.jst.go.jp/article/pjsai/JSAI2016/0/JSAI2016_1E22in2/_pdf)

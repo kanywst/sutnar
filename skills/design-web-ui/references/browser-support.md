@@ -20,7 +20,7 @@ All three are widely available, so components can respond to their container and
 Menus, tooltips and modals can be built without a positioning library. Anchor positioning reached all major browsers on 8 December 2026.
 
 - Why: The browser handles stacking, dismissal and overflow, which libraries used to compute in JavaScript.
-- Should: Use <dialog> with showModal() for modals, popover for menus and tips, and CSS anchors for placement with a centred fallback.
+- Should: Use `<dialog>` with showModal() for modals, popover for menus and tips, and CSS anchors for placement with a centred fallback.
 - Avoid: Relying on anchors alone for controls people must reach.
 - Check: With @supports not (anchor-name: --a), the popover is still visible and operable.
 - But: Anchor positioning is two weeks into Baseline, so many visitors still run browsers without it. Articles from before December 2026 that call it unsupported in Firefox are out of date.
@@ -66,7 +66,7 @@ text-wrap: balance is widely available and text-box newly available, but text-wr
 - Why: Line breaks and the extra space above and below glyphs used to need manual br tags and negative margins.
 - Should: Put text-wrap: balance on headings and pretty on paragraphs.
 - Avoid: Manual line breaks in headings.
-- Check: No <br> inside h1-h3; no single-word last line in headings at 390px in a supporting browser.
+- Check: No `<br>` inside h1-h3; no single-word last line in headings at 390px in a supporting browser.
 - But: balance is meant for short text such as headings. All three fail safely: unsupported browsers keep normal wrapping. text-box metrics depend on the font, so check Japanese fonts separately.
 - Sources: [Web Platform Status (Google / WebDX)](https://api.webstatus.dev/v1/features/text-wrap-balance), [Web Platform Status (Google / WebDX)](https://api.webstatus.dev/v1/features/text-wrap-pretty), [Web Platform Status (Google / WebDX)](https://api.webstatus.dev/v1/features/text-box)
 
@@ -76,7 +76,7 @@ text-wrap: balance is widely available and text-box newly available, but text-wr
 
 - Why: Animating from display: none, growing a textarea and styling a select all used to need JavaScript.
 - Should: Use the native element first and layer the new styling on top.
-- Avoid: Replacing <select> with a div-based widget only for looks.
+- Avoid: Replacing `<select>` with a div-based widget only for looks.
 - Check: In Firefox the select still opens, is keyboard operable and submits its value.
 - But: Customizable select lacks Firefox and interpolate-size is Chromium only. Both degrade well: a normal select, and an instant height change.
 - Sources: [Web Platform Status (Google / WebDX)](https://api.webstatus.dev/v1/features/starting-style), [Web Platform Status (Google / WebDX)](https://api.webstatus.dev/v1/features/field-sizing), [Web Platform Status (Google / WebDX)](https://api.webstatus.dev/v1/features/customizable-select), [Web Platform Status (Google / WebDX)](https://api.webstatus.dev/v1/features/interpolate-size)

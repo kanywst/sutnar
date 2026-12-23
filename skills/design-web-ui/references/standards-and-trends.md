@@ -190,10 +190,10 @@ Among surveyed developers :has() is the most-used listed feature at 83.7%, and T
 
 ## State of HTML 2026
 
-Native interactive elements are replacing libraries: 67.8% of respondents have used <dialog> and 39.8% the Popover API.
+Native interactive elements are replacing libraries: 67.8% of respondents have used `<dialog>` and 39.8% the Popover API.
 
 - Why: They bring focus handling, Escape to close and top-layer stacking without extra JavaScript.
-- Should: Reach for <dialog>, popover and <details> before a component library.
+- Should: Reach for `<dialog>`, popover and `<details>` before a component library.
 - Avoid: Rebuilding modals and menus from div elements.
 - Check: Modal opens with showModal(), closes with Escape, returns focus to the trigger.
 - But: About 1,700 answers per question, down from roughly 4,400-5,200 in 2025, so part of the change may be a different audience. Self-selected sample.
