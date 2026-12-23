@@ -4,3 +4,6 @@ dist/
 .claude/
 .DS_Store
 research/.cache/
+public/data/
+public/md/
+public/llms.txt

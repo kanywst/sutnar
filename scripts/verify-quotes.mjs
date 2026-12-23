@@ -1,5 +1,6 @@
 // Opens every cited page and looks for the quoted words on it.
 //   node scripts/verify-quotes.mjs [topic ...]     results go to research/.cache/quotes.json
+// Wayback Machine pages are skipped unless cached: it refuses bursts, so --archive fetches them slowly (about 10 minutes).
 // Pages are cached, so a second run only fetches what is new. --fresh ignores the cache.
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
@@ -25,14 +26,16 @@ const strip = (h) => decode(decode(h.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/
 // letters and digits only, so markup, curly quotes and line breaks do not matter
 const norm = (s) => s.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
 
-// the Wayback Machine refuses bursts, so its pages go one at a time, 4 seconds apart
+// the Wayback Machine refuses bursts, so its pages go one at a time, 15 seconds apart
 let last = Promise.resolve();
-const turn = () => (last = last.then(() => new Promise((r) => setTimeout(r, 4000))));
+const turn = () => (last = last.then(() => new Promise((r) => setTimeout(r, 15000))));
 async function page(url) {
   const key = new URL(createHash('sha1').update(url).digest('hex') + '.txt', cache);
   if (!fresh && existsSync(key)) return readFileSync(key, 'utf8');
-  if (url.includes('//web.archive.org/')) await turn();
-  const r = await fetch(url, { signal: AbortSignal.timeout(60000), headers: { 'user-agent': 'Mozilla/5.0 (compatible; quote-check)', 'accept-language': 'en,ja;q=0.8', accept: 'text/html,application/pdf,*/*' } });
+  if (url.startsWith(ARCHIVE)) { if (!args.includes('--archive')) throw new Error('archive'); await turn(); }
+  // Apple's docs are drawn by script; the text is in a JSON file next to them
+  const real = url.replace(/^https:\/\/developer\.apple\.com\/(documentation|design)\/([^#?]+?)\/?$/, 'https://developer.apple.com/tutorials/data/$1/$2.json');
+  const r = await fetch(real, { signal: AbortSignal.timeout(60000), headers: { 'user-agent': 'Mozilla/5.0 (compatible; quote-check)', 'accept-language': 'en,ja;q=0.8', accept: 'text/html,application/pdf,*/*' } });
   if (!r.ok) throw new Error('HTTP ' + r.status);
   const buf = Buffer.from(await r.arrayBuffer());
   let text;
@@ -55,6 +58,7 @@ async function page(url) {
 // API answers that change by the hour (star counts): a mismatch means time passed, not a wrong quote
 const LIVE = /^https:\/\/api\.github\.com\/repos\/[^/]+\/[^/]+$/;
 const byUrl = Map.groupBy(claims, (c) => c.url);
+const ARCHIVE = 'https://web.archive.org/';
 const queue = [...byUrl];
 const out = [];
 await Promise.all(Array.from({ length: 16 }, async () => {
@@ -62,12 +66,12 @@ await Promise.all(Array.from({ length: 16 }, async () => {
     const [url, cs] = e;
     let text = null, err = null;
     try { text = norm(await page(url)); } catch (x) { err = x.message; }
-    for (const c of cs) out.push({ ...c, status: text === null ? 'unreachable' : text.includes(norm(c.quote)) ? 'found' : LIVE.test(url) ? 'live' : 'missing', err });
+    for (const c of cs) out.push({ ...c, status: text === null ? (err === 'archive' ? 'skipped' : 'unreachable') : text.includes(norm(c.quote)) ? 'found' : LIVE.test(url) ? 'live' : 'missing', err });
   }
 }));
 out.sort((a, b) => (a.topic + a.id + a.n).localeCompare(b.topic + b.id + b.n));
 writeFileSync(new URL('quotes.json', cache), JSON.stringify(out, null, 1));
 const n = (s) => out.filter((o) => o.status === s).length;
-for (const o of out) if (!['found', 'live'].includes(o.status)) console.log(`${o.status}  ${o.topic}/${o.id}#${o.n}  ${o.url}  ${o.err ?? JSON.stringify(o.quote)}`);
-console.log(`${out.length} claims, ${byUrl.size} pages: ${n('found')} found, ${n('live')} changed since, ${n('missing')} missing, ${n('unreachable')} unreachable`);
+for (const o of out) if (!['found', 'live', 'skipped'].includes(o.status)) console.log(`${o.status}  ${o.topic}/${o.id}#${o.n}  ${o.url}  ${o.err ?? JSON.stringify(o.quote)}`);
+console.log(`${out.length} claims, ${byUrl.size} pages: ${n('found')} found, ${n('live')} changed since, ${n('missing')} missing, ${n('unreachable')} unreachable, ${n('skipped')} on the Wayback Machine not checked (--archive)`);
 process.exitCode = n('missing') ? 1 : 0;
