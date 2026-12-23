@@ -48,11 +48,11 @@ async function page(url) {
     // no declared charset: UTF-8 if it is valid UTF-8, otherwise Shift_JIS (old Japanese government text files)
     if (cs) try { raw = new TextDecoder(cs).decode(buf); } catch { /* unknown label */ }
     if (raw === undefined) try { raw = new TextDecoder('utf-8', { fatal: true }).decode(buf); } catch { raw = new TextDecoder('shift_jis').decode(buf); }
+    // some sites answer 200 with a "prove you are human" page, more so to cloud machines; that says nothing about the quote
+    if (/recaptcha\/challengepage|\/cdn-cgi\/challenge-platform\/h\/|_cf_chl_opt|<title>(Just a moment|Checking your browser|Attention Required)/i.test(raw.slice(0, 20000))) throw new Error('bot check');
     // the raw source is kept too: some sites ship the article as JSON inside a script tag
     text = strip(raw) + '\n' + decode(raw.replace(/\\u([0-9a-f]{4})/gi, (_, h) => String.fromCharCode(parseInt(h, 16))).replace(/\\n/g, ' ').replace(/<[^>]+>/g, ''));
   }
-  // some sites answer 200 with a "prove you are human" page, more so to cloud machines; that says nothing about the quote
-  if (norm(text).length < 6000 && /recaptcha|captcha|checking your browser|just a moment|verify you are (a )?human|enable javascript and cookies/i.test(text)) throw new Error('bot check');
   writeFileSync(key, text);
   return text;
 }
