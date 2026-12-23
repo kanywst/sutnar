@@ -35,7 +35,7 @@ const app = appHtml(lang);
     </div>
     <div class="ruler" role="group" aria-label={ja ? '年を選ぶ' : 'Pick a year'}>
       {list.map((e, i) => (
-        <button type="button" data-i={i} data-era-key={e.key} data-year={e.year} aria-pressed={String(i === first)} title={e.note.title[lang]}>
+        <button type="button" data-i={i} data-era-key={e.key} data-year={e.year} aria-pressed={i === first ? 'true' : 'false'} title={e.note.title[lang]}>
           <span class="cut" aria-hidden="true"><span class="app" data-era={e.key} style={`--x:${e.x};--y:${e.y ?? 0}`} set:html={app} /></span>
           <span class="y">{e.year}</span>
         </button>

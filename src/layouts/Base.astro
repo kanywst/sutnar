@@ -68,7 +68,7 @@ const abs = (p: string) => new URL(p, Astro.site).href;
         }
       });
       document.querySelectorAll<HTMLInputElement>('[data-measure]').forEach((i) => i.addEventListener('input', () => {
-        i.closest('label')!.querySelector('output')!.textContent = i.value;
+        i.closest('label')!.querySelector('[data-out]')!.textContent = i.value;
         i.closest<HTMLElement>('.view')!.querySelector<HTMLElement>('.long')!.style.setProperty('--ch', i.value);
       }));
     </script>

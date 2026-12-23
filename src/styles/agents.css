@@ -1,0 +1,6 @@
+.cmd { margin: 1.4rem 0 0; background: var(--on-sec); color: var(--sec); font: 600 1.15rem/1.6 ui-monospace, Menlo, monospace; padding: 1rem 1.2rem; width: max-content; max-width: 100%; overflow-x: auto; } .cmd code { font: inherit; } .cmd.dark { background: var(--field); color: var(--ink); font-size: 1rem; font-weight: 400; white-space: pre-wrap; } .band .alt { font-size: 1rem; }
+.run { margin: 1.4rem 0; } .run button { border: 0; background: var(--sec); color: var(--on-sec); font-weight: 800; font-size: 1.15rem; padding: .9rem 1.5rem; }
+#out .sum { font-weight: 800; } #out ul { list-style: none; padding: 0; } #out li { padding: .8rem 0; border-top: 1px solid var(--rule); }
+.files { border-collapse: collapse; margin-top: 1.2rem; max-width: 64rem; } .files :is(th, td) { text-align: left; vertical-align: top; padding: .9rem 1.5rem .9rem 0; border-top: 1px solid var(--rule); } .files th { white-space: nowrap; }
+.sub { font-size: 1.5rem; margin: 2.5rem 0 .5rem; }
+@media (max-width: 860px) { .files :is(tr, th, td) { display: block; } .files td { border: 0; padding-top: 0; } }

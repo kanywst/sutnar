@@ -6,7 +6,7 @@ export const sections = [
   { key: 'principles', path: 'principles/', en: 'Principles', ja: '原則' },
   { key: 'patterns', path: 'patterns/', en: 'Patterns', ja: 'パターン' },
   { key: 'now', path: 'now/', en: '2026', ja: '2026年' },
-  { key: 'agents', path: 'agents/', en: 'For agents', ja: 'Agent向け' },
+  { key: 'agents', path: 'agents/', en: 'Agents', ja: 'Agent用' },
 ];
 const ui = {
   en: {

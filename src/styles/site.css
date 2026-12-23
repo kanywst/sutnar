@@ -15,9 +15,9 @@
 html { scroll-padding-top: 1.5rem; -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.6 var(--font); text-wrap: pretty; }
 :lang(ja) body, body:lang(ja) { line-height: 1.8; line-break: strict; }
-h1, h2, h3, h4 { margin: 0; line-height: 1.08; font-weight: 900; letter-spacing: -.025em; text-wrap: balance; }
-:is(h1, h2, h3, h4):lang(ja) { line-height: 1.3; letter-spacing: 0; font-weight: 800; word-break: auto-phrase; }
-p { margin: 0; } a { color: inherit; text-underline-offset: .18em; }
+h1, h2, h3, .h4 { margin: 0; line-height: 1.08; font-weight: 900; letter-spacing: -.025em; text-wrap: balance; }
+:is(h1, h2, h3, .h4):lang(ja) { line-height: 1.3; letter-spacing: 0; font-weight: 800; word-break: auto-phrase; }
+p { margin: 0; } p:lang(ja) { max-width: 37em; } a { color: inherit; text-underline-offset: .18em; }
 button { font: inherit; color: inherit; cursor: pointer; }
 :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; box-shadow: 0 0 0 3px var(--paper); }
 .skip { position: absolute; left: -999px; } .skip:focus { left: 1rem; top: 1rem; z-index: 9; background: var(--paper); padding: .5rem 1rem; }
@@ -38,8 +38,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .group { padding: 0 1.5rem; } .group > h2 { font-size: clamp(1.7rem, 3.2vw, 2.6rem); padding: 4rem 0 .5rem; }
 .group > .lead { max-width: 40rem; }
 
-.item { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 1.5rem 3rem; padding: 2.5rem 0; border-bottom: 1px solid var(--rule); }
-.item.plain { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+.item { display: grid; grid-template: "demo title" auto "demo text" 1fr / minmax(0, 7fr) minmax(0, 5fr); gap: 0 3rem; padding: 2.5rem 0; border-bottom: 1px solid var(--rule); }
+.item > h3 { grid-area: title; } .item > .demo { grid-area: demo; } .item > .txt { grid-area: text; }
+.item.plain { grid-template: "title text" auto / minmax(0, 5fr) minmax(0, 7fr); } .item.plain .txt { max-width: 40em; }
 .item h3 { font-size: 1.6rem; margin-bottom: .7rem; } .item p + p { margin-top: .8rem; }
 .but b { color: var(--sec-ink); }
 .rule { margin: 1.2rem 0 0; display: grid; grid-template-columns: max-content 1fr; gap: .5rem 1.2rem; } .rule dt { font-weight: 800; } .rule dd { margin: 0; }
@@ -53,7 +54,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .demo .view { padding: 2rem; min-height: 15rem; display: grid; place-content: center stretch; color-scheme: light; color: #111; overflow: hidden; }
 
 @media (max-width: 860px) {
-  .head { flex-wrap: wrap; } .head nav { order: 3; width: 100%; overflow-x: auto; } .head nav a { padding: 0 .85rem; min-height: 44px; white-space: nowrap; } .mark, .lang { min-height: 3.25rem; } .mark { padding-left: 1rem; } .lang { padding-right: 1rem; }
-  .band, .group { padding-inline: 1rem; } .item, .item.plain { grid-template-columns: minmax(0, 1fr); } .demo { position: static; } .demo .view { padding: 1.25rem; } .foot { padding-inline: 1rem; }
+  .head { flex-wrap: wrap; } .head nav { order: 3; width: 100%; overflow-x: auto; } .head nav a { flex: 1 0 auto; justify-content: center; padding: 0 .4rem; min-height: 44px; white-space: nowrap; font-size: .95rem; } .mark, .lang { min-height: 3.25rem; } .mark { padding-left: 1rem; } .lang { padding-right: 1rem; }
+  .band, .group { padding-inline: 1rem; } .item, .item.plain { grid-template: "title" "demo" "text" / minmax(0, 1fr); } .item .demo { margin-bottom: 1.2rem; } .demo { position: static; } .demo .view { padding: 1.25rem; } .foot { padding-inline: 1rem; }
 }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }

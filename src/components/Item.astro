@@ -9,16 +9,15 @@ const showChart = item.data && chart;
 const strip = (s: string) => s.replace(/(（拡大中）|（定着）|（後退）|（衰退）)/g, '');
 ---
 <article class:list={['item', !demo && !showChart && 'plain']} id={item.id}>
+  <h3>{item.title[lang]}</h3>
   {(demo || showChart) && (
     <div class="demo" data-demo={item.id} data-state={demo?.s?.[0][0]} data-vt={demo?.vt ? '' : undefined}>
-      {demo?.s && <div class="set" role="group" aria-label={item.title[lang]}>{demo.s.map((s: string[], i: number) => <button type="button" data-set={s[0]} aria-pressed={String(i === 0)}>{lang === 'ja' ? s[2] : s[1]}</button>)}</div>}
-      {demo && <div class="view" set:html={demo.h(tr)} />}
+      {demo?.s && <div class="set" role="group" aria-label={item.title[lang]}>{demo.s.map((s: string[], i: number) => <button type="button" data-set={s[0]} aria-pressed={i === 0 ? 'true' : 'false'}>{lang === 'ja' ? s[2] : s[1]}</button>)}</div>}
+      {demo && <div class="view" data-audit-ignore set:html={demo.h(tr)} />}
       {showChart && <Chart data={item.data} lang={lang} id={item.id} />}
     </div>
   )}
-  {!demo && !showChart && <h3>{item.title[lang]}</h3>}
-  <div>
-    {(demo || showChart) && <h3>{item.title[lang]}</h3>}
+  <div class="txt">
     <p>{strip(item.summary[lang])}</p>
     {item.why?.[lang] && <p>{item.why[lang]}</p>}
     {item.caveat?.[lang] && <p class="but"><b>{L.caveat}{lang === 'ja' ? '、' : ': '}</b>{item.caveat[lang]}</p>}
