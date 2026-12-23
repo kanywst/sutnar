@@ -51,9 +51,26 @@ const abs = (p: string) => new URL(p, Astro.site).href;
         const b = (e.target as Element).closest<HTMLButtonElement>('[data-set]');
         const d = b?.closest<HTMLElement>('.demo');
         if (!b || !d) return;
-        d.dataset.state = b.dataset.set;
+        const flip = () => { d.dataset.state = b.dataset.set; };
         d.querySelectorAll('[data-set]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+        if ('vt' in d.dataset && document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(flip); else flip();
       });
+      document.addEventListener('click', (e) => {
+        const el = e.target as Element;
+        const f = el.closest('[data-flip]');
+        if (f) f.parentElement!.classList.toggle('on');
+        const w = el.closest<HTMLButtonElement>('[data-wait]');
+        if (w && !w.dataset.running) {
+          const good = w.closest<HTMLElement>('.demo')!.dataset.state === 'fixed';
+          w.dataset.running = '1';
+          if (good) setTimeout(() => { w.textContent = w.dataset.busy!; w.setAttribute('aria-busy', 'true'); }, 100);
+          setTimeout(() => { w.removeAttribute('aria-busy'); w.textContent = w.dataset.done!; setTimeout(() => { w.textContent = w.dataset.idle!; delete w.dataset.running; }, 1500); }, 2000);
+        }
+      });
+      document.querySelectorAll<HTMLInputElement>('[data-measure]').forEach((i) => i.addEventListener('input', () => {
+        i.closest('label')!.querySelector('output')!.textContent = i.value;
+        i.closest<HTMLElement>('.view')!.querySelector<HTMLElement>('.long')!.style.setProperty('--ch', i.value);
+      }));
     </script>
   </body>
 </html>

@@ -25,15 +25,19 @@ const strip = (h) => decode(decode(h.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/
 // letters and digits only, so markup, curly quotes and line breaks do not matter
 const norm = (s) => s.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
 
+// the Wayback Machine refuses bursts, so its pages go one at a time, 4 seconds apart
+let last = Promise.resolve();
+const turn = () => (last = last.then(() => new Promise((r) => setTimeout(r, 4000))));
 async function page(url) {
   const key = new URL(createHash('sha1').update(url).digest('hex') + '.txt', cache);
   if (!fresh && existsSync(key)) return readFileSync(key, 'utf8');
-  const r = await fetch(url, { signal: AbortSignal.timeout(25000), headers: { 'user-agent': 'Mozilla/5.0 (compatible; quote-check)', 'accept-language': 'en,ja;q=0.8', accept: 'text/html,application/pdf,*/*' } });
+  if (url.includes('//web.archive.org/')) await turn();
+  const r = await fetch(url, { signal: AbortSignal.timeout(60000), headers: { 'user-agent': 'Mozilla/5.0 (compatible; quote-check)', 'accept-language': 'en,ja;q=0.8', accept: 'text/html,application/pdf,*/*' } });
   if (!r.ok) throw new Error('HTTP ' + r.status);
   const buf = Buffer.from(await r.arrayBuffer());
   let text;
   if (buf.subarray(0, 4).toString() === '%PDF') {
-    text = execFileSync('pdftotext', ['-', '-'], { input: buf, maxBuffer: 1 << 28 }).toString();
+    text = execFileSync('pdftotext', ['-q', '-', '-'], { input: buf, maxBuffer: 1 << 28 }).toString();
   } else {
     const head = buf.subarray(0, 4000).toString('latin1');
     const cs = (r.headers.get('content-type')?.match(/charset=([\w-]+)/i) ?? head.match(/charset=["']?([\w-]+)/i))?.[1];

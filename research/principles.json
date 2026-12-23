@@ -999,7 +999,7 @@
           "sourceTitle": "The WebAIM Million: 2026 report",
           "publisher": "WebAIM",
           "date": "2026-02",
-          "quote": "Low contrast text 83.9%",
+          "quote": "Low contrast text 83.9% Missing alternative text for images 53.1%",
           "strength": "study"
         },
         {
@@ -1067,8 +1067,8 @@
         },
         {
           "text": {
-            "en": "In NN/g's click study the strong version kept its accent colour for interactive elements only.",
-            "ja": "NN/gのクリック実験で、手がかりが強い版は、強調色を操作できる要素だけに使っていました。"
+            "en": "In one page of NN/g's click study, the version with strong cues used its accent colour only on interactive elements.",
+            "ja": "NN/gのクリック実験のあるページでは、手がかりが強い版が、強調色を操作できる要素だけに使っていました。"
           },
           "url": "https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/",
           "sourceTitle": "Flat UI Elements Attract Less Attention and Cause Uncertainty",
@@ -1321,7 +1321,7 @@
         "ja": "押す対象は大きく、近く"
       },
       "summary": {
-        "en": "Time to hit a target grows with distance and shrinks with size. 24 by 24 CSS px is the legal-style floor; aim for about 44 for touch.",
+        "en": "Time to hit a target grows with distance and shrinks with size. 24 by 24 CSS px is the floor set by the standard; aim for about 44 for touch.",
         "ja": "対象を押すまでの時間は、距離が遠いほど延び、大きいほど縮みます。24×24 CSS pxは基準上の最低限です。タッチでは44前後を目指します。"
       },
       "why": {
@@ -2175,7 +2175,7 @@
           "sourceTitle": "A Predictive Model of Menu Performance",
           "publisher": "Cockburn, Gutwin & Greenberg / CHI 2007",
           "date": "2007",
-          "quote": "Hick and Hyman’s original experiments timed decision time in response to clear visual stimuli",
+          "quote": "to predict visual search time, which is not modelled by the law",
           "strength": "study"
         },
         {
@@ -2237,7 +2237,7 @@
           "url": "https://psychclassics.yorku.ca/Miller/",
           "sourceTitle": "The Magical Number Seven, Plus or Minus Two (1956)",
           "publisher": "George A. Miller / Classics in the History of Psychology",
-          "date": "1956-03",
+          "date": "1956",
           "quote": "I suspect that it is only a pernicious, Pythagorean coincidence",
           "strength": "primary"
         },

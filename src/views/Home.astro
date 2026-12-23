@@ -1,0 +1,92 @@
+---
+import Base from '../layouts/Base.astro';
+import Sources from '../components/Sources.astro';
+import Item from '../components/Item.astro';
+import '../styles/eras.css';
+import '../styles/home.css';
+import { appHtml } from '../lib/app.mjs';
+import { eras } from '../lib/eras.mjs';
+import { load } from '../lib/data.mjs';
+import { t } from '../lib/i18n.mjs';
+const { lang } = Astro.props as { lang: 'en' | 'ja' };
+const L = t(lang), ja = lang === 'ja';
+const notes = [...load('history-early').items, ...load('history-late').items];
+const list = eras.map((e) => ({ ...e, note: notes.find((n) => n.id === e.id) }));
+const rest = notes.filter((n) => !eras.some((e) => e.id === n.id)).sort((a, b) => a.period.start - b.period.start);
+const first = list.findIndex((e) => e.year === 2006);
+const span = (p: any) => (p.end === p.start ? p.start : `${p.start}${ja ? '〜' : '–'}${p.end ?? (ja ? '' : 'now')}`);
+const app = appHtml(lang);
+---
+<Base lang={lang} section="history" title={ja ? 'sutnar: ひとつの受信箱で見るWebデザインの33年' : 'sutnar: 33 years of web design in one inbox'} description={ja ? '同じHTMLに、時代ごとのCSSを着せて見比べるWebデザインの歴史。原則、パターン、2026年の事実も出典付き。' : 'One inbox, the same HTML, dressed in the CSS of every era since 1993. With sourced principles, patterns and the state of 2026.'}>
+  <section class="stage" aria-roledescription={ja ? '時代の切り替え' : 'era switcher'}>
+    <div class="lede">
+      <h1>{ja ? 'ひとつの受信箱で見る33年' : 'One inbox, 33 years'}</h1>
+      <p>{ja ? 'HTMLはどの年も同じです。変えているのはCSSだけです。' : 'The HTML is the same every year. Only the CSS changes.'}</p>
+    </div>
+    <div class="body">
+      {list.map((e, i) => (
+        <div class="cap" data-i={i} hidden={i !== first}>
+          <p class="yr">{e.year}</p>
+          <h2>{e.note.title[lang]}</h2>
+          <p>{e.note.summary[lang]}</p>
+        </div>
+      ))}
+      <div class="screen"><div class="app" data-era={list[first].key} role="img" aria-label={ja ? `${list[first].year}年の見た目の受信箱` : `The inbox as it would look in ${list[first].year}`} set:html={app} /></div>
+    </div>
+    <div class="ruler" role="group" aria-label={ja ? '年を選ぶ' : 'Pick a year'}>
+      {list.map((e, i) => (
+        <button type="button" data-i={i} data-era-key={e.key} data-year={e.year} aria-pressed={String(i === first)} title={e.note.title[lang]}>
+          <span class="cut" aria-hidden="true"><span class="app" data-era={e.key} style={`--x:${e.x};--y:${e.y ?? 0}`} set:html={app} /></span>
+          <span class="y">{e.year}</span>
+        </button>
+      ))}
+    </div>
+  </section>
+
+  <section class="about">
+    {list.map((e, i) => (
+      <div class="note" data-i={i} hidden={i !== first}>
+        <h2>{ja ? `なぜこうなったか (${span(e.note.period)})` : `Why it looked like this (${span(e.note.period)})`}</h2>
+        <div>
+          <p>{e.note.why[lang]}</p>
+          {e.note.caveat?.[lang] && <p class="but"><b>{L.caveat}{ja ? '、' : ': '}</b>{e.note.caveat[lang]}</p>}
+          <Sources claims={e.note.claims} lang={lang} />
+        </div>
+      </div>
+    ))}
+  </section>
+
+  <section class="group">
+    <h2>{ja ? '見た目の裏で変わったこと' : 'What changed underneath'}</h2>
+    <p class="lead">{ja ? '1枚の画面では見せにくいものの、上の時代を動かした出来事です。' : 'Events that do not fit in one screenshot, but moved the eras above.'}</p>
+    {rest.map((n) => <Item item={{ ...n, title: { [lang]: `${n.title[lang]}${ja ? ` (${span(n.period)})` : ` (${span(n.period)})`}` } }} lang={lang} />)}
+  </section>
+  <script>
+    const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
+    const buttons = [...document.querySelectorAll<HTMLButtonElement>('.ruler button')];
+    const app = $('.screen .app');
+    const fit = () => { const box = $('.screen'); const w = box.clientWidth; app.style.setProperty('--k', String(matchMedia('(max-width: 860px)').matches ? Math.max(w / 960, 0.62) : w / 960)); };
+    new ResizeObserver(fit).observe($('.screen')); fit();
+    const ja = document.documentElement.lang === 'ja';
+    let now = buttons.findIndex((b) => b.getAttribute('aria-pressed') === 'true');
+    const show = (i: number, push = true) => {
+      if (i < 0 || i >= buttons.length) return;
+      now = i;
+      const b = buttons[i];
+      buttons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      document.querySelectorAll<HTMLElement>('.cap, .note').forEach((e) => { e.hidden = e.dataset.i !== String(i); });
+      app.dataset.era = b.dataset.eraKey!;
+      app.setAttribute('aria-label', ja ? `${b.dataset.year}年の見た目の受信箱` : `The inbox as it would look in ${b.dataset.year}`);
+      const r = $('.ruler'); r.scrollTo({ left: b.offsetLeft - r.clientWidth / 2 + b.offsetWidth / 2 });
+      if (push) history.replaceState(null, '', '#' + b.dataset.year);
+    };
+    buttons.forEach((b, i) => b.addEventListener('click', () => show(i)));
+    $('.ruler').addEventListener('keydown', (e) => {
+      const to = { ArrowRight: now + 1, ArrowLeft: now - 1, Home: 0, End: buttons.length - 1 }[(e as KeyboardEvent).key];
+      if (to === undefined || !buttons[to]) return;
+      e.preventDefault(); show(to); buttons[to].focus({ preventScroll: true });
+    });
+    const fromHash = () => { const i = buttons.findIndex((b) => '#' + b.dataset.year === location.hash); if (i >= 0) show(i, false); };
+    addEventListener('hashchange', fromHash); fromHash();
+  </script>
+</Base>
