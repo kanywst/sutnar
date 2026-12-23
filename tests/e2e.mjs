@@ -36,6 +36,10 @@ const eras = async () => {
   await page.keyboard.press('Home'); s = await state(); ok('Home key goes to the first year', s.on === '1993', s);
   await page.keyboard.press('ArrowRight'); s = await state(); ok('arrow key moves one year', s.on === '1996', s);
   await page.locator('.lang').click(); await page.waitForURL(/\/ja\//); s = await state(); ok('changing language keeps the year', s.on === '1996' && s.hash === '#1996', s);
+  const co = await open('');
+  const boxes = new Set(), wrong = [], m = await co.locator('.co-row button').count();
+  for (let i = 0; i < m; i++) { await co.locator('.co-row button').nth(i).click(); boxes.add((await co.locator('.co-stage').screenshot()).toString('base64')); const v = await co.evaluate(() => ['.who', '.dg', '.co-notes > div'].map((q) => [...document.querySelectorAll(q)].filter((e) => !e.hidden).map((e) => e.dataset.i).join())); if (v.some((x) => x !== String(i))) wrong.push(v); }
+  ok(`${m} rulebooks, each dialog looks different`, m === 10 && boxes.size === m && !wrong.length, { size: boxes.size, wrong });
   const phone = await open('', 390);
   ok('the chosen year is in view on a phone', await phone.evaluate(() => { const r = document.querySelector('.ruler [aria-pressed=true]').getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth; }));
 };

@@ -21,6 +21,7 @@ const entities = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', 
 const decode = (s) => s
   .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
   .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(+d))
+  .replace(/&([a-z])(acute|grave|circ|uml|tilde|cedil|ring);/gi, (_, c, k) => (c + { acute: '\u0301', grave: '\u0300', circ: '\u0302', uml: '\u0308', tilde: '\u0303', cedil: '\u0327', ring: '\u030a' }[k.toLowerCase()]).normalize('NFC'))
   .replace(/&(\w+);/g, (m, n) => entities[n] ?? m);
 const strip = (h) => decode(decode(h.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ').replace(/<!--[\s\S]*?-->/g, ' ').replace(/<[^>]+>/g, '')));
 // letters and digits only, so markup, curly quotes and line breaks do not matter
@@ -37,10 +38,12 @@ async function page(url) {
   const real = url.replace(/^https:\/\/developer\.apple\.com\/(documentation|design)\/([^#?]+?)\/?$/, 'https://developer.apple.com/tutorials/data/$1/$2.json');
   const r = await fetch(real, { signal: AbortSignal.timeout(60000), headers: { 'user-agent': 'Mozilla/5.0 (compatible; quote-check)', 'accept-language': 'en,ja;q=0.8', accept: 'text/html,application/pdf,*/*' } });
   if (!r.ok) throw new Error('HTTP ' + r.status);
+  if (+r.headers.get('content-length') > 1e8) { await r.body?.cancel(); throw new Error('over 100 MB, check by hand'); }
   const buf = Buffer.from(await r.arrayBuffer());
   let text;
   if (buf.subarray(0, 4).toString() === '%PDF') {
-    text = execFileSync('pdftotext', ['-q', '-', '-'], { input: buf, maxBuffer: 1 << 28 }).toString();
+    // page order, content order and laid out as printed: a quote from a column survives in at least one of them
+    text = [[], ['-raw'], ['-layout']].map((o) => execFileSync('pdftotext', ['-q', ...o, '-', '-'], { input: buf, maxBuffer: 1 << 28 }).toString()).join('\n');
   } else {
     const head = buf.subarray(0, 4000).toString('latin1');
     const cs = (r.headers.get('content-type')?.match(/charset=([\w-]+)/i) ?? head.match(/charset=["']?([\w-]+)/i))?.[1];

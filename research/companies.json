@@ -1,0 +1,1386 @@
+{
+ "topic": "companies",
+ "asOf": "2026-12-24",
+ "items": [
+  {
+   "id": "co-xerox-star",
+   "group": "rulebook",
+   "title": {
+    "en": "Xerox Star: delete, then undo",
+    "ja": "Xerox Star：まず消して、必要なら戻す"
+   },
+   "period": {
+    "start": 1981,
+    "end": 1981
+   },
+   "summary": {
+    "en": "The Star specification does not ask before deleting a document. Delete happens at once, and the UNDO key is meant to bring the document back.",
+    "ja": "Star の仕様書では、文書を消す前に確認を出しません。削除はすぐに実行され、UNDO キーで元に戻せることになっていました。"
+   },
+   "why": {
+    "en": "Star had the user select an object first and press a command key second, so the command was already the last step. An extra \"accept\" step added nothing.",
+    "ja": "Star では、先に対象を選び、最後に命令のキーを押します。命令そのものが最後の一手なので、さらに「確定」を求める必要がないと考えました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "The 1981 specification says Delete can always be undone, even for a whole document.",
+      "ja": "1981 年の仕様書は、文書を丸ごと消した場合でも、削除は必ず取り消せると定めています。"
+     },
+     "url": "https://archive.org/stream/bitsavers_xeroxstarSoftwareFunctionalSpecificationVer5.31981_32605652/STAR_Release_1_Product_Software_Functional_Specification_Ver_5.3_198115_djvu.txt",
+     "sourceTitle": "Star Release 1 Product Software Functional Specification, version 5.3 (full text)",
+     "publisher": "Xerox (scan: bitsavers, Internet Archive)",
+     "date": "1981-04-15",
+     "quote": "The Delete command is always reversible with Undo, even when a document has been deleted.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "When the system does need a confirmation, Yes and No appear as commands after the message in a strip at the top of the screen.",
+      "ja": "確認が必要なときは、画面上端の帯にメッセージが出て、その後ろに Yes と No がコマンドとして並びます。"
+     },
+     "url": "https://archive.org/stream/bitsavers_xeroxstarSoftwareFunctionalSpecificationVer5.31981_32605652/STAR_Release_1_Product_Software_Functional_Specification_Ver_5.3_198115_djvu.txt",
+     "sourceTitle": "Star Release 1 Product Software Functional Specification, version 5.3 (full text)",
+     "publisher": "Xerox (scan: bitsavers, Internet Archive)",
+     "date": "1981-04-15",
+     "quote": "The words \"Yes\" and \"No\" appear as menu commands following the message.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "That strip, the Message Area, is 15 pixels high and 961 pixels wide.",
+      "ja": "この帯は「メッセージエリア」と呼ばれ、高さ 15 ピクセル、幅 961 ピクセルです。"
+     },
+     "url": "https://archive.org/stream/bitsavers_xeroxstarSoftwareFunctionalSpecificationVer5.31981_32605652/STAR_Release_1_Product_Software_Functional_Specification_Ver_5.3_198115_djvu.txt",
+     "sourceTitle": "Star Release 1 Product Software Functional Specification, version 5.3 (full text)",
+     "publisher": "Xerox (scan: bitsavers, Internet Archive)",
+     "date": "1981-04-15",
+     "quote": "It is 15 pixels high and 961 pixels wide, centered at the very top of the screen.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Deleting a printer or out-basket icon that still holds work is an exception and does ask.",
+      "ja": "例外もあります。処理待ちの中身が残っているプリンターや送信箱のアイコンを消すときは、確認を求めます。"
+     },
+     "url": "https://archive.org/stream/bitsavers_xeroxstarSoftwareFunctionalSpecificationVer5.31981_32605652/STAR_Release_1_Product_Software_Functional_Specification_Ver_5.3_198115_djvu.txt",
+     "sourceTitle": "Star Release 1 Product Software Functional Specification, version 5.3 (full text)",
+     "publisher": "Xerox (scan: bitsavers, Internet Archive)",
+     "date": "1981-04-15",
+     "quote": "Attempts to delete these icons from the Desktop when they are non-empty results in a warning message; confirmation is required",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Star designer Dave Smith later said that Undo was never built.",
+      "ja": "Star の設計者 Dave Smith は後年、Undo は結局実装されなかったと語っています。"
+     },
+     "url": "https://archive.computerhistory.org/resources/access/text/2015/09/102737965-05-01-acc.pdf",
+     "sourceTitle": "The Final Demonstration of the Xerox 'Star' Computer, 1981 (transcript)",
+     "publisher": "Computer History Museum",
+     "date": null,
+     "quote": "it was never implemented, and Star did not actually have Undo.",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "This is what the specification planned, not what shipped. Smith's account means the promise behind the missing dialog was not kept. The transcript is of spoken words.",
+    "ja": "ここに書いたのは仕様書の計画であり、出荷された製品の動作ではありません。Smith の話が正しければ、確認を省く前提だった Undo は用意されなかったことになります。出典は口頭発言の書き起こしです。"
+   },
+   "visual": {
+    "en": "Show two states. State 1, documented: no dialog for report.pdf; it disappears at once and UNDO is the way back. State 2, for icons that hold queued work, documented: no box in the middle of the screen; a one-line strip at the very top, 15px high, 961px wide, 1px black border, carrying the message, then the words Yes and No as menu commands after it; the strip flashes three times and a short sound plays; nothing else works until one is chosen. Order: Yes, then No (documented by the wording). Default button: none is described. Icon: none described. Corners: square (approximate). Typeface: the specification names 12 point Frutiger as the standard font; whether the strip uses it is approximate, so any plain sans at 12px will do. Colours: black on white, over a grey patterned desktop (the grey pattern is documented, its exact value is approximate)."
+   },
+   "rule": {
+    "do": {
+     "en": "Delete at once and offer an undo that works.",
+     "ja": "すぐに削除し、確実に動く「元に戻す」を用意します。"
+    },
+    "avoid": {
+     "en": "Skipping the confirmation before the undo has been built and tested.",
+     "ja": "「元に戻す」が完成していないのに、確認だけを省くこと。"
+    },
+    "check": {
+     "en": "Delete an item and trigger undo: it must return with its content, position and links. If undo is missing, a confirmation must exist."
+    },
+    "level": "should"
+   }
+  },
+  {
+   "id": "co-apple-macintosh",
+   "group": "rulebook",
+   "title": {
+    "en": "Apple Macintosh: the default sits lower right",
+    "ja": "Apple Macintosh：既定のボタンは右下"
+   },
+   "period": {
+    "start": 1987,
+    "end": 1992
+   },
+   "summary": {
+    "en": "The 1987 book puts the default button at the lower right, whatever it does. Its sample alert has Erase on the left and Don't Erase, double-outlined, on the right.",
+    "ja": "1987 年の本では、内容にかかわらず既定のボタンを右下に置きます。見本の警告では、左が Erase（消す）、右が二重枠の Don't Erase（消さない）です。"
+   },
+   "why": {
+    "en": "Apple reasoned that Western readers move from top left to bottom right, so a box should end at the button most likely to be clicked.",
+    "ja": "西洋の読み手は左上から右下へ目を動かすので、最後にたどり着く場所に、いちばん押されそうなボタンを置くという考えです。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "The 1987 rule fixes the default button at the lower right, with the icon at the left and the text to its right.",
+      "ja": "1987 年の規則では、既定のボタンは右下です。アイコンは左、文はその右に置きます。"
+     },
+     "url": "https://aresluna.org/ui-style-guides/Apple%20historic/Apple%20Human%20Interface%20Guidelines%20-%20The%20Apple%20Desktop%20Interface%20%284th%20printing%2C%201987%29.pdf",
+     "sourceTitle": "Apple Human Interface Guidelines: The Apple Desktop Interface",
+     "publisher": "Apple Computer (scan: aresluna.org)",
+     "date": "1987",
+     "quote": "The buttons are below the message, with the default button, boldly outlined, at the lower right.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "It already preferred labels that name the result over Yes, No or OK.",
+      "ja": "Yes・No・OK よりも、結果がわかるラベルのほうが明確だと、この時点で書いています。"
+     },
+     "url": "https://aresluna.org/ui-style-guides/Apple%20historic/Apple%20Human%20Interface%20Guidelines%20-%20The%20Apple%20Desktop%20Interface%20%284th%20printing%2C%201987%29.pdf",
+     "sourceTitle": "Apple Human Interface Guidelines: The Apple Desktop Interface",
+     "publisher": "Apple Computer (scan: aresluna.org)",
+     "date": "1987",
+     "quote": "Often, a label describing the result of pressing the button (Erase, Revert, or Don't Save, for example) is clearer than just Yes, No, or OK.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The 1992 edition changed the rule: the action stays at the lower right, Cancel stays to its left, and the default can be either one.",
+      "ja": "1992 年版で規則が変わりました。右下は常に実行ボタン、その左がキャンセルで、既定はどちらでもよくなりました。"
+     },
+     "url": "https://aresluna.org/ui-style-guides/Apple%20historic/Macintosh%20Human%20Interface%20Guidelines%20%281992%29.pdf",
+     "sourceTitle": "Macintosh Human Interface Guidelines",
+     "publisher": "Apple Computer (copy: aresluna.org)",
+     "date": "1992",
+     "quote": "in the lower-right corner with the Cancel button to its left. The default button is not necessarily the button in the lower-right corner",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "It also told makers to have no default, or a safe one such as Cancel, when the likely action is dangerous.",
+      "ja": "また、押されそうな操作が危険なときは、既定のボタンを置かないか、キャンセルのような安全なものを既定にするよう求めました。"
+     },
+     "url": "https://aresluna.org/ui-style-guides/Apple%20historic/Macintosh%20Human%20Interface%20Guidelines%20%281992%29.pdf",
+     "sourceTitle": "Macintosh Human Interface Guidelines",
+     "publisher": "Apple Computer (copy: aresluna.org)",
+     "date": "1992",
+     "quote": "Don’t use a default button if the most likely action is dangerous",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The default outline was three black pixels, set off by one white pixel.",
+      "ja": "既定のボタンの枠は、1 ピクセルの白をはさんだ 3 ピクセルの黒線でした。"
+     },
+     "url": "https://aresluna.org/ui-style-guides/Apple%20historic/Macintosh%20Human%20Interface%20Guidelines%20%281992%29.pdf",
+     "sourceTitle": "Macintosh Human Interface Guidelines",
+     "publisher": "Apple Computer (copy: aresluna.org)",
+     "date": "1992",
+     "quote": "draw an additional border of three black pixels, separated by a border of one white pixel",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "\"The Mac puts OK on the right\" is only half true. In 1987 the right side belonged to the default, so a destructive action could sit on the left. The 1992 sample for Revert shows Cancel outlined on the left and Revert on the right.",
+    "ja": "「Mac は OK が右」という説明は半分しか正しくありません。1987 年の右側は既定のボタンの場所だったので、消す操作が左に来ることもありました。1992 年の Revert の見本では、左の Cancel に太枠が付き、右に Revert が置かれています。"
+   },
+   "visual": {
+    "en": "1987 version (main). Documented in figure 3-15 and page 61: caution triangle at left; message to its right, left-aligned, as a question (\"Are you sure you want to delete report.pdf?\"); buttons below the message; Delete on the left, Don't Delete on the right as default. The words follow the sample's Erase / Don't Erase. No title bar in the figure; the box has a double black frame. Default button: a second heavy outline around it. 1992 version (toggle): Cancel left with the outline, Delete right without it (figure 7-6 pattern). Documented in 1992: button height 20px, OK and Cancel 59px wide, default ring 3px black after a 1px white gap, 12-point Chicago labels, 13px margins and gaps, 23px around the icon (figure 6-21), rounded-rectangle buttons. Colours: black on white. Approximate: button radius about 8px, box about 340px wide, message in Chicago 12px; a web page needs a free bitmap-style substitute for Chicago."
+   },
+   "rule": {
+    "do": {
+     "en": "Name the button after the result, such as Delete or Keep.",
+     "ja": "ボタンには「削除」「残す」のように、押した結果の名前を付けます。"
+    },
+    "avoid": {
+     "en": "Making a destructive action the one that Enter triggers.",
+     "ja": "消す操作を、Enter キーだけで実行できる既定のボタンにすること。"
+    },
+    "check": {
+     "en": "Open the dialog and press Enter without moving: no data may be lost. No button label is only OK, Yes or No."
+    },
+    "level": "should"
+   }
+  },
+  {
+   "id": "co-open-look",
+   "group": "rulebook",
+   "title": {
+    "en": "OPEN LOOK (Sun): the pointer jumps to the button",
+    "ja": "OPEN LOOK（Sun）：ポインターがボタンへ飛ぶ"
+   },
+   "period": {
+    "start": 1990,
+    "end": 1990
+   },
+   "summary": {
+    "en": "OPEN LOOK calls the box a Notice. It has a default button in every case, the default comes first from the left, and the mouse pointer jumps onto it.",
+    "ja": "OPEN LOOK では、この箱を Notice と呼びます。必ず既定のボタンがあり、それが左端に来て、マウスポインターが自動でその上へ移動します。"
+   },
+   "why": {
+    "en": "The aim was speed and a visible link to the cause: less mouse travel, and lines running from the box back to the button that opened it.",
+    "ja": "狙いは、手早さと、原因がひと目でわかることでした。マウスを動かす距離を減らし、箱を開いたボタンから箱まで線を伸ばして見せます。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "The pointer moves to the default button by itself.",
+      "ja": "ポインターは自動で既定のボタンへ移動します。"
+     },
+     "url": "https://aresluna.org/ui-style-guides/OPEN%20LOOK/Open%20Look%20Graphical%20User%20Interface%20Application%20Style%20Guidelines%20%281990%29.pdf",
+     "sourceTitle": "OPEN LOOK Graphical User Interface Application Style Guidelines",
+     "publisher": "Sun Microsystems (scan: aresluna.org)",
+     "date": "1990",
+     "quote": "The pointer jumps to the default button when the pop-up window is displayed.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Buttons should name the command, because Yes and No mean nothing until the text has been read.",
+      "ja": "ボタンには命令の名前を付けます。Yes と No では、本文をよく読まないと何が起きるかわからないためです。"
+     },
+     "url": "https://aresluna.org/ui-style-guides/OPEN%20LOOK/Open%20Look%20Graphical%20User%20Interface%20Application%20Style%20Guidelines%20%281990%29.pdf",
+     "sourceTitle": "OPEN LOOK Graphical User Interface Application Style Guidelines",
+     "publisher": "Sun Microsystems (scan: aresluna.org)",
+     "date": "1990",
+     "quote": "Without reading the text of the Notice carefully, users cannot know what action will be performed when they choose either Yes or No.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Lines spread from the button that caused the Notice, so its origin is visible.",
+      "ja": "原因になったボタンから線が広がり、どこから出た箱なのかがわかります。"
+     },
+     "url": "https://aresluna.org/ui-style-guides/OPEN%20LOOK/Open%20Look%20Graphical%20User%20Interface%20Application%20Style%20Guidelines%20%281990%29.pdf",
+     "sourceTitle": "OPEN LOOK Graphical User Interface Application Style Guidelines",
+     "publisher": "Sun Microsystems (scan: aresluna.org)",
+     "date": "1990",
+     "quote": "with diverging lines projecting from the button that originated the notice. This tells users at a glance the origin of the Notice.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Buttons are centred along the bottom.",
+      "ja": "ボタンは箱の下側に、中央揃えで並べます。"
+     },
+     "url": "https://aresluna.org/ui-style-guides/OPEN%20LOOK/Open%20Look%20Graphical%20User%20Interface%20Application%20Style%20Guidelines%20%281990%29.pdf",
+     "sourceTitle": "OPEN LOOK Graphical User Interface Application Style Guidelines",
+     "publisher": "Sun Microsystems (scan: aresluna.org)",
+     "date": "1990",
+     "quote": "Always center the execution buttons at the bottom of the pane",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "For command windows it says a lone action is the default even when it is dangerous, and gives Delete as the example.",
+      "ja": "コマンドウィンドウの節では、実行ボタンが 1 つなら危険な命令でも既定にすると書き、例に Delete を挙げています。"
+     },
+     "url": "https://aresluna.org/ui-style-guides/OPEN%20LOOK/Open%20Look%20Graphical%20User%20Interface%20Application%20Style%20Guidelines%20%281990%29.pdf",
+     "sourceTitle": "OPEN LOOK Graphical User Interface Application Style Guidelines",
+     "publisher": "Sun Microsystems (scan: aresluna.org)",
+     "date": "1990",
+     "quote": "When there is only one execution button, make it the default",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "The Delete example comes from the section on command windows, not Notices. A Notice must have a default, but the book does not state which one a delete Notice should use. It also says to use Notices sparingly.",
+    "ja": "Delete の例は Notice ではなく、コマンドウィンドウの節に出てきます。Notice には必ず既定のボタンが必要ですが、削除の確認でどれを既定にするかは明記されていません。なお、Notice は控えめに使うようにとも書かれています。"
+   },
+   "visual": {
+    "en": "Documented (figures 3-49, 4-40, 4-42 and pages 138-141): box with no title bar and no icon; short message at top, then a row of buttons centred at the bottom; default button first from the left with a double outline; Cancel last at the right; buttons are capsules with fully rounded ends; a shaded wedge of lines runs from the button that opened the Notice to the box; the arrow pointer rests on the default button. Text: \"You are about to delete report.pdf. You can:\" then Delete, Cancel (\"You can:\" is the book's own phrasing). Frame: square corners, double thin line. Approximate: making Delete the default, taken from the command-window rule; monospace-looking 12px screen face in the figures, on the web use a plain sans or mono; light grey wedge on white; black lines. A web page cannot move the real pointer, so draw a fake one."
+   },
+   "rule": {
+    "do": {
+     "en": "Show where a dialog came from by placing or animating it from the control that opened it.",
+     "ja": "開いたボタンのそばに出す、そこから広がる動きを付けるなどして、どこから出たダイアログかを示します。"
+    },
+    "avoid": {
+     "en": "Placing a destructive button where the pointer already rests.",
+     "ja": "ポインターがすでにある位置に、消すボタンを置くこと。"
+    },
+    "check": {
+     "en": "Double-click the control that opens the dialog: the second click must not land on the destructive button."
+    },
+    "level": "consider"
+   }
+  },
+  {
+   "id": "co-ibm-cua",
+   "group": "rulebook",
+   "title": {
+    "en": "IBM Common User Access: Enter must be harmless",
+    "ja": "IBM Common User Access：Enter では壊さない"
+   },
+   "period": {
+    "start": 1992,
+    "end": 1992
+   },
+   "summary": {
+    "en": "IBM's rules put the action first, then Cancel, then Help. In a warning, the Enter key must do something that destroys nothing.",
+    "ja": "IBM の規則では、実行、キャンセル、ヘルプの順に並べます。警告の画面では、Enter キーを押しても何も壊れないようにします。"
+   },
+   "why": {
+    "en": "CUA was meant to make many products behave alike, so it lists key results in tables instead of leaving them to each team.",
+    "ja": "CUA は多くの製品の操作をそろえるための規則です。そのため、キーを押した結果まで表で定め、チームごとの判断に任せませんでした。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "Cancel and Help go to the right of every other button, so the action is on the left.",
+      "ja": "キャンセルとヘルプは、ほかのすべてのボタンより右に置きます。つまり実行ボタンは左側です。"
+     },
+     "url": "https://aresluna.org/ui-style-guides/IBM/Object-Oriented%20Interface%20Design%20IBM%20Common%20User%20Access%20Guidelines%20%281993%29.pdf",
+     "sourceTitle": "Object-Oriented Interface Design: IBM Common User Access Guidelines",
+     "publisher": "IBM / Que (scan: aresluna.org)",
+     "date": "1992-12",
+     "quote": "If you provide the Cancel and Help push buttons, place them to the right of all other push buttons.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The table of default actions says Enter in a warning message performs a non-destructive action.",
+      "ja": "既定動作の表では、警告メッセージで Enter を押すと「壊さない操作」を行うとされています。"
+     },
+     "url": "https://aresluna.org/ui-style-guides/IBM/Object-Oriented%20Interface%20Design%20IBM%20Common%20User%20Access%20Guidelines%20%281993%29.pdf",
+     "sourceTitle": "Object-Oriented Interface Design: IBM Common User Access Guidelines",
+     "publisher": "IBM / Que (scan: aresluna.org)",
+     "date": "1992-12",
+     "quote": "Perform non-destructive action",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Messages should not be written as yes-or-no questions.",
+      "ja": "メッセージは「はい・いいえ」で答える形にしないよう求めています。"
+     },
+     "url": "https://aresluna.org/ui-style-guides/IBM/Object-Oriented%20Interface%20Design%20IBM%20Common%20User%20Access%20Guidelines%20%281993%29.pdf",
+     "sourceTitle": "Object-Oriented Interface Design: IBM Common User Access Guidelines",
+     "publisher": "IBM / Que (scan: aresluna.org)",
+     "date": "1992-12",
+     "quote": "Avoid phrasing messages in a way that requires a \"Yes\" or \"No\" response from the user.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The window title carries the object name and the action.",
+      "ja": "ウィンドウのタイトルには、対象の名前と操作の両方を入れます。"
+     },
+     "url": "https://aresluna.org/ui-style-guides/IBM/Object-Oriented%20Interface%20Design%20IBM%20Common%20User%20Access%20Guidelines%20%281993%29.pdf",
+     "sourceTitle": "Object-Oriented Interface Design: IBM Common User Access Guidelines",
+     "publisher": "IBM / Que (scan: aresluna.org)",
+     "date": "1992-12",
+     "quote": "Include in the window title the name of the object and the action or situation that caused the message to appear.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "A warning always shows an exclamation mark.",
+      "ja": "警告には必ず感嘆符の記号を付けます。"
+     },
+     "url": "https://aresluna.org/ui-style-guides/IBM/Object-Oriented%20Interface%20Design%20IBM%20Common%20User%20Access%20Guidelines%20%281993%29.pdf",
+     "sourceTitle": "Object-Oriented Interface Design: IBM Common User Access Guidelines",
+     "publisher": "IBM / Que (scan: aresluna.org)",
+     "date": "1992-12",
+     "quote": "Display an exclamation mark symbol in each warning message.",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "This is the December 1992 book, which replaced IBM's 1991 manuals. The 1987 and 1989 editions were not compared. In its sample figure Continue looks like the default, which fits only because continuing there destroys nothing.",
+    "ja": "引用したのは、1991 年の手引きを置き換えた 1992 年 12 月の版です。1987 年版と 1989 年版とは比べていません。図の見本では Continue が既定に見えますが、続けても何も壊れない場面なので規則とは矛盾しません。"
+   },
+   "visual": {
+    "en": "Documented: window with a title bar reading \"report.pdf - Delete\"; exclamation mark to the left of the text; message as a statement, not a question (\"report.pdf will be deleted. Select Delete to remove it or Cancel to keep it.\"); buttons along the bottom in the order Delete, Cancel, Help; Enter does the harmless thing, so Cancel has the dark border; a sound plays. Seen in figure on page 494 (documented): row starts at the left edge under the text, rectangular bevelled buttons, square window corners, underlined first letter as mnemonic. Approximate: colours, use #c0c0c0 face, #000 text, white window body, a muted blue or grey title bar; typeface, an OS/2-style bitmap sans at 13px."
+   },
+   "rule": {
+    "do": {
+     "en": "Make the Enter key harmless when a dialog warns about lost data.",
+     "ja": "データが失われる警告では、Enter キーを押しても何も失われないようにします。"
+    },
+    "avoid": {
+     "en": "Asking a yes-or-no question whose answer depends on reading a negative.",
+     "ja": "「〜しなくてよいですか」のように、否定を読み取らないと答えられない質問をすること。"
+    },
+    "check": {
+     "en": "With the warning open, press Enter: data must be unchanged. Search the copy for \"don't\" or \"not\" inside a question."
+    },
+    "level": "must"
+   }
+  },
+  {
+   "id": "co-nextstep",
+   "group": "rulebook",
+   "title": {
+    "en": "NeXTSTEP: Cancel is never the default",
+    "ja": "NeXTSTEP：キャンセルを既定にしない"
+   },
+   "period": {
+    "start": 1992,
+    "end": 1992
+   },
+   "summary": {
+    "en": "The button at the lower right carries out what the user asked for and must not be Cancel. If it is dangerous, the Return key may be switched off for it.",
+    "ja": "右下のボタンは利用者が頼んだことを実行するもので、キャンセルにしてはいけません。危険な操作なら、Return キーでは押せないようにできます。"
+   },
+   "why": {
+    "en": "NeXT argued that the default should not contradict what the user set out to do. It dealt with danger by asking for a mouse click, not by moving the default.",
+    "ja": "既定のボタンは利用者の意図に逆らうべきではない、という考えです。危険への備えは、既定を変えるのではなく、マウスで押してもらうことで行います。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "The default must continue the user's action and may not be Cancel.",
+      "ja": "既定のボタンは利用者の操作を先へ進めるもので、キャンセルにはできません。"
+     },
+     "url": "https://aresluna.org/ui-style-guides/NeXT/NeXTSTEP%203.0%20User%20Interface%20Guidelines%20%281992%29.pdf",
+     "sourceTitle": "NeXTSTEP 3.0 User Interface Guidelines",
+     "publisher": "NeXT Computer (rebuilt from the original files: aresluna.org)",
+     "date": "1992",
+     "quote": "It should not contradict what the user set out to do. Specifically, it should not be the Cancel button.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "A dangerous default may require a click instead of the Return key.",
+      "ja": "危険な結果を伴う場合は、Return キーではなくクリックを求めてもよいとしています。"
+     },
+     "url": "https://aresluna.org/ui-style-guides/NeXT/NeXTSTEP%203.0%20User%20Interface%20Guidelines%20%281992%29.pdf",
+     "sourceTitle": "NeXTSTEP 3.0 User Interface Guidelines",
+     "publisher": "NeXT Computer (rebuilt from the original files: aresluna.org)",
+     "date": "1992",
+     "quote": "if the button has dangerous side effects, it's acceptable to require that the user press the button.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The default sits in the lower right corner, and only it may respond to Return.",
+      "ja": "既定のボタンは右下に置き、Return キーで押せるのはそのボタンだけです。"
+     },
+     "url": "https://aresluna.org/ui-style-guides/NeXT/NeXTSTEP%203.0%20User%20Interface%20Guidelines%20%281992%29.pdf",
+     "sourceTitle": "NeXTSTEP 3.0 User Interface Guidelines",
+     "publisher": "NeXT Computer (rebuilt from the original files: aresluna.org)",
+     "date": "1992",
+     "quote": "with the default button in the lower right corner. No button except for the default button should be operable by the Return key.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Yes and No are rejected because they lead to mistakes.",
+      "ja": "Yes と No は間違いのもとになるとして退けています。"
+     },
+     "url": "https://aresluna.org/ui-style-guides/NeXT/NeXTSTEP%203.0%20User%20Interface%20Guidelines%20%281992%29.pdf",
+     "sourceTitle": "NeXTSTEP 3.0 User Interface Guidelines",
+     "publisher": "NeXT Computer (rebuilt from the original files: aresluna.org)",
+     "date": "1992",
+     "quote": "generic labels (like Yes and No) aren't appropriate, as they tend to cause user errors.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The interface is drawn in black, white and grey.",
+      "ja": "画面は黒・白・灰色を基調にしています。"
+     },
+     "url": "https://aresluna.org/ui-style-guides/NeXT/NeXTSTEP%203.0%20User%20Interface%20Guidelines%20%281992%29.pdf",
+     "sourceTitle": "NeXTSTEP 3.0 User Interface Guidelines",
+     "publisher": "NeXT Computer (rebuilt from the original files: aresluna.org)",
+     "date": "1992",
+     "quote": "A color scheme based on black, white, and gray",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "The text was read in a copy rebuilt from NeXT's original documentation files, not in a scan of the printed book. The same section also says the default should in general be the safest choice, which pulls against the ban on Cancel.",
+    "ja": "本文は、NeXT の元の文書ファイルから組み直された写しで確認しました。印刷本のスキャンではありません。同じ節に「既定は原則としてもっとも安全な選択肢に」ともあり、キャンセルを禁じる規則とはやや食い違います。"
+   },
+   "visual": {
+    "en": "Documented: empty black title bar; the panel name (\"Delete\") large at the top, just to the right of the application icon; the question below, centred; buttons in a row at the lower right in the order Cancel, Delete; Delete is in the corner. The sample panel in the same chapter shows Cancel, Don't Save, Save with a Return arrow on Save. For a delete, leave the Return arrow off, since the action is dangerous (documented as allowed). Panel centred in the upper part of the screen. Colours: black, white and grey only; the scan copy uses 2-bit greys, so build with #000, #555, #aaa, #fff. Corners: square. Edges: raised bevel, white on top and left, #555 on bottom and right. A thin horizontal groove separates the name from the question. Approximate: Helvetica 12px text, 18px panel name, panel about 360px wide."
+   },
+   "rule": {
+    "do": {
+     "en": "Label each button with a verb that makes sense without reading the message.",
+     "ja": "説明文を読まなくても意味がわかるように、ボタンには動詞を書きます。"
+    },
+    "avoid": {
+     "en": "Relying on Yes and No as the only labels.",
+     "ja": "「はい」と「いいえ」だけのボタンに頼ること。"
+    },
+    "check": {
+     "en": "Hide the message text: a tester must still be able to say what each button does."
+    },
+    "level": "should"
+   }
+  },
+  {
+   "id": "co-windows-95",
+   "group": "rulebook",
+   "title": {
+    "en": "Microsoft Windows 95: Yes, No, with No as default",
+    "ja": "Microsoft Windows 95：はい・いいえ、既定は「いいえ」"
+   },
+   "period": {
+    "start": 1995,
+    "end": 1995
+   },
+   "summary": {
+    "en": "Microsoft asked for a question with Yes and No where possible. The least destructive answer can be the default even when it is not the first button.",
+    "ja": "Microsoft は、できるだけ Yes と No で答えられる質問にするよう求めました。並び順が先でなくても、被害の少ない答えを既定にできます。"
+   },
+   "why": {
+    "en": "A question with a button for each answer was seen as the clearest way to present a choice. Specific verbs were the fallback for unclear cases.",
+    "ja": "質問を示し、答えごとにボタンを置くのがもっともわかりやすいと考えたためです。具体的な動詞は、Yes と No では紛らわしいときの代案でした。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "Yes and No are the preferred labels when the question allows them.",
+      "ja": "質問が許すかぎり、ラベルは Yes と No が推奨されています。"
+     },
+     "url": "https://aresluna.org/ui-style-guides/Windows/The%20Windows%20Interface%20Guidelines%20for%20Software%20Design%20%281995%29.pdf",
+     "sourceTitle": "The Windows Interface Guidelines for Software Design",
+     "publisher": "Microsoft (scan: aresluna.org)",
+     "date": "1995",
+     "quote": "When possible, phrase the question to permit Yes or No answers, represented by Yes and No command buttons.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The default should be the most frequent or the least destructive option.",
+      "ja": "既定は、もっともよく使う選択肢か、もっとも被害の少ない選択肢にします。"
+     },
+     "url": "https://aresluna.org/ui-style-guides/Windows/The%20Windows%20Interface%20Guidelines%20for%20Software%20Design%20%281995%29.pdf",
+     "sourceTitle": "The Windows Interface Guidelines for Software Design",
+     "publisher": "Microsoft (scan: aresluna.org)",
+     "date": "1995",
+     "quote": "Designate the most frequent or least destructive option as the default command button.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The title bar names the object, never the word \"warning\".",
+      "ja": "タイトルバーには対象の名前を入れ、「警告」のような言葉は使いません。"
+     },
+     "url": "https://aresluna.org/ui-style-guides/Windows/The%20Windows%20Interface%20Guidelines%20for%20Software%20Design%20%281995%29.pdf",
+     "sourceTitle": "The Windows Interface Guidelines for Software Design",
+     "publisher": "Microsoft (scan: aresluna.org)",
+     "date": "1995",
+     "quote": "Do not use descriptive text for message box title text such as \"warning\" or \"caution.\"",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "In general the default is the first button in the row, counting from the left.",
+      "ja": "一般には、既定のボタンは並びの先頭、つまり左端に置きます。"
+     },
+     "url": "https://aresluna.org/ui-style-guides/Windows/The%20Windows%20Interface%20Guidelines%20for%20Software%20Design%20%281995%29.pdf",
+     "sourceTitle": "The Windows Interface Guidelines for Software Design",
+     "publisher": "Microsoft (scan: aresluna.org)",
+     "date": "1995",
+     "quote": "If there is a default button, it is typically the first button in the set.",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "\"Windows puts OK on the left\" matches the general rule, but the warning sample in this book has Yes first and No, the second button, as the default. The same book also allows a vertical stack at the upper right.",
+    "ja": "「Windows は OK が左」という説明は一般の規則には合います。ただし、この本の警告の見本では Yes が先頭にあり、既定は 2 番目の No です。右上に縦に積む並べ方も認めています。"
+   },
+   "visual": {
+    "en": "Documented: title bar with the object name (\"report.pdf\") and a close box; yellow triangle with exclamation mark at the left; question to its right (\"Delete report.pdf?\"); buttons Yes, No in a row; No carries the bold outline as default. Seen in figure 8.19: buttons centred under the text, equal width, bevelled, square corners, Y and N underlined; title bar dark blue with white bold text; body grey. Typeface: MS Sans Serif 8 point, bold in the title bar (documented in chapter 13). The rows-along-the-bottom rule is documented; centring is only visible in the figure. Approximate: colours #c0c0c0 face, #000080 title bar, bevels #fff, #808080, #000; buttons 75x23px; web text at 11px Tahoma or a bitmap-style sans."
+   },
+   "rule": {
+    "do": {
+     "en": "Make the least destructive choice the default and keep the buttons in their usual order.",
+     "ja": "ボタンの並びはいつもどおりにし、被害がもっとも少ないものを既定にします。"
+    },
+    "avoid": {
+     "en": "Titling a dialog with a word like Warning instead of the thing it affects.",
+     "ja": "対象の名前ではなく「警告」のような言葉をタイトルにすること。"
+    },
+    "check": {
+     "en": "The dialog title or first line contains the object's name. The focused or default button is the non-destructive one."
+    },
+    "level": "should"
+   }
+  },
+  {
+   "id": "co-material-2014",
+   "group": "rulebook",
+   "title": {
+    "en": "Google Material Design: dismiss left, affirm right",
+    "ja": "Google マテリアルデザイン：やめるが左、進めるが右"
+   },
+   "period": {
+    "start": 2014,
+    "end": 2014
+   },
+   "summary": {
+    "en": "The 2014 preview sorts every action into two kinds. Dismissive ones go on the left and affirmative ones on the right, even when the affirmative one deletes something.",
+    "ja": "2014 年の公開初期の版は、操作を 2 種類に分けます。やめる操作は左、進める操作は右です。削除のような操作でも、進めるものなら右に置きます。"
+   },
+   "why": {
+    "en": "Google described buttons by their role in the flow, not by risk. Flat text buttons kept the dialog from gaining more layers of paper.",
+    "ja": "危険かどうかではなく、流れの中での役割でボタンを分けた規則です。平らな文字だけのボタンにしたのは、紙の層を重ねすぎないためでした。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "Affirmative actions go on the right, and Delete counts as affirmative.",
+      "ja": "進める操作は右に置きます。Delete も進める操作に含まれます。"
+     },
+     "url": "https://web.archive.org/web/20140719044647/http://www.google.com/design/spec/components/dialogs.html",
+     "sourceTitle": "Dialogs, Google design guidelines (preview)",
+     "publisher": "Google (Wayback Machine, 19 July 2014)",
+     "date": "2014-07-19",
+     "quote": "Affirmative actions are placed on the right side and continue the process. Affirmative actions may be destructive, like Delete or Remove.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Dismissive actions go on the left.",
+      "ja": "やめる操作は左に置きます。"
+     },
+     "url": "https://web.archive.org/web/20140719044647/http://www.google.com/design/spec/components/dialogs.html",
+     "sourceTitle": "Dialogs, Google design guidelines (preview)",
+     "publisher": "Google (Wayback Machine, 19 July 2014)",
+     "date": "2014-07-19",
+     "quote": "Dismissive actions are placed on the left side and return the user to the originating screen",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The title is optional.",
+      "ja": "タイトルは必須ではありません。"
+     },
+     "url": "https://web.archive.org/web/20140719044647/http://www.google.com/design/spec/components/dialogs.html",
+     "sourceTitle": "Dialogs, Google design guidelines (preview)",
+     "publisher": "Google (Wayback Machine, 19 July 2014)",
+     "date": "2014-07-19",
+     "quote": "The title is optional and should only be used when necessary.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Dialogs use flat buttons.",
+      "ja": "ダイアログでは平らなボタンを使います。"
+     },
+     "url": "https://web.archive.org/web/20140714105802/http://www.google.com/design/spec/components/buttons.html",
+     "sourceTitle": "Buttons, Google design guidelines (preview)",
+     "publisher": "Google (Wayback Machine, 14 July 2014)",
+     "date": "2014-07-14",
+     "quote": "Use flat buttons for contexts such as toolbars, dialogs, and popovers to avoid gratuitous layering of paper.",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "Both pages are July 2014 archive copies marked as a preview. Later versions of Material changed shapes and colours. The text gives Delete no warning colour or default treatment.",
+    "ja": "どちらも 2014 年 7 月に保存された写しで、「プレビュー」と明記されています。後の版では形や色が変わりました。Delete に警告色を付ける、既定にするといった指示は本文にありません。"
+   },
+   "visual": {
+    "en": "Documented: no title needed; the question as content (\"Delete report.pdf?\"); two flat text buttons side by side, Cancel at left and Delete at right; button at least 88dp wide and 36dp high; labels may be Cancel/OK or active verbs; touching outside closes the dialog; no icon is mentioned. Default button: none described. Approximate: button pair packed at the lower right of the box; white sheet, 2px corners, 24px padding, large soft shadow, dark scrim at about 50%; Roboto 16px in #000 at 54-87% opacity; button labels Roboto Medium 14px in capitals, in an accent such as #009688, both the same colour."
+   },
+   "rule": {
+    "do": {
+     "en": "Write button labels as the outcome, such as Cancel and Delete, and stack them when they are long.",
+     "ja": "ボタンには「キャンセル」「削除」のように結果を書き、長いときは縦に積みます。"
+    },
+    "avoid": {
+     "en": "Giving a destructive button the same look as every other button without any other safeguard.",
+     "ja": "ほかに備えがないのに、消すボタンを普通のボタンと同じ見た目にすること。"
+    },
+    "check": {
+     "en": "At 320px width no label is cut off. The destructive button differs in colour or weight, or the action can be undone."
+    },
+    "level": "should"
+   }
+  },
+  {
+   "id": "co-apple-hig-now",
+   "group": "rulebook",
+   "title": {
+    "en": "Apple today: maybe no alert at all",
+    "ja": "現在の Apple：そもそも確認を出さない"
+   },
+   "period": {
+    "start": 2024,
+    "end": null
+   },
+   "summary": {
+    "en": "Apple now tells makers not to show an alert for a common deletion that can be undone. When an alert is needed, Cancel is usually first and Delete is last.",
+    "ja": "現在の Apple は、よくある削除で、取り消せるものには警告を出さないよう求めています。必要な場合は、多くはキャンセルを先に、削除を後に置きます。"
+   },
+   "why": {
+    "en": "People mean to delete when they delete, so an alert mostly interrupts. Apple keeps alerts for uncommon actions that cannot be undone.",
+    "ja": "利用者は消すつもりで消しているので、警告はたいてい邪魔になります。めったに行わず、取り消せない操作のために残しておく考えです。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "Common actions that can be undone should not raise an alert.",
+      "ja": "よくある操作で、取り消せるものには警告を出さないようにします。"
+     },
+     "url": "https://developer.apple.com/design/human-interface-guidelines/alerts",
+     "sourceTitle": "Alerts, Human Interface Guidelines",
+     "publisher": "Apple",
+     "date": "2024-02-02",
+     "quote": "Avoid displaying alerts for common, undoable actions, even when they’re destructive.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The default goes on the trailing side; Cancel is typically on the leading side.",
+      "ja": "既定のボタンは行の末尾側、キャンセルはふつう先頭側に置きます。"
+     },
+     "url": "https://developer.apple.com/design/human-interface-guidelines/alerts",
+     "sourceTitle": "Alerts, Human Interface Guidelines",
+     "publisher": "Apple",
+     "date": "2024-02-02",
+     "quote": "trailing side of a row or at the top of a stack. Cancel buttons are typically on the leading side of a row",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Cancel should not be the default button.",
+      "ja": "キャンセルを既定のボタンにするのは望ましくないとしています。"
+     },
+     "url": "https://developer.apple.com/design/human-interface-guidelines/alerts",
+     "sourceTitle": "Alerts, Human Interface Guidelines",
+     "publisher": "Apple",
+     "date": "2024-02-02",
+     "quote": "Note that you don’t want to make a Cancel button the default button.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The destructive style is left off when the person already chose that action.",
+      "ja": "利用者が自分で選んだ破壊的な操作には、警告用の見た目を付けません。"
+     },
+     "url": "https://developer.apple.com/design/human-interface-guidelines/alerts",
+     "sourceTitle": "Alerts, Human Interface Guidelines",
+     "publisher": "Apple",
+     "date": "2024-02-02",
+     "quote": "when people deliberately choose a destructive action — such as Empty Trash — the resulting alert doesn’t apply the destructive style",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The buttons page says a destructive button should not have the primary role.",
+      "ja": "ボタンのページでは、破壊的なボタンを主ボタンにしないよう求めています。"
+     },
+     "url": "https://developer.apple.com/design/human-interface-guidelines/buttons",
+     "sourceTitle": "Buttons, Human Interface Guidelines",
+     "publisher": "Apple",
+     "date": null,
+     "quote": "Don’t assign the primary role to a button that performs a destructive action, even if that action is the most likely choice.",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "The two pages pull in different directions: the alerts page accepts Return for Empty Trash, while the buttons page bars the primary role for destructive actions. Having no default at all satisfies both. The year is that of the latest entry in the alerts change log.",
+    "ja": "2 つのページは少し食い違います。警告のページは「ゴミ箱を空にする」を Return で実行してよいとしますが、ボタンのページは破壊的な操作を主ボタンにしないよう求めます。既定のボタンを置かなければ、どちらにも反しません。年は警告のページの更新履歴にある最新の年です。"
+   },
+   "visual": {
+    "en": "Show the no-alert state first: report.pdf goes and an undo is offered (documented). Alert state, documented: title as a clear question or statement (\"Delete “report.pdf”?\"); optional short line under it; Cancel on the leading side, Delete on the trailing side; stacked version has Delete on top and Cancel at the bottom; macOS shows the app icon; caution symbol used sparingly. Default: none, so neither button is filled (documented as allowed). Delete in the ordinary style when the person chose Delete; in system red when they did not ask for it (documented). Approximate: box about 260px wide, corner radius 20-26px, centred app icon, left-aligned or centred text depending on version, capsule buttons of equal width with a light grey fill, San Francisco (system-ui) 13px, red #ff3b30, white or translucent sheet."
+   },
+   "rule": {
+    "do": {
+     "en": "Save confirmations for rare actions that cannot be undone.",
+     "ja": "確認は、めったに行わず、取り消せない操作のために取っておきます。"
+    },
+    "avoid": {
+     "en": "Interrupting a routine deletion that the user can take back.",
+     "ja": "取り消せる普段の削除を、確認で止めること。"
+    },
+    "check": {
+     "en": "List every confirmation in the app: each one must guard an action with no undo. Any that has an undo is removed."
+    },
+    "level": "should"
+   }
+  },
+  {
+   "id": "co-microsoft-fluent",
+   "group": "rulebook",
+   "title": {
+    "en": "Microsoft today: Delete left, Cancel right",
+    "ja": "現在の Microsoft：削除が左、キャンセルが右"
+   },
+   "period": {
+    "start": 2026,
+    "end": null
+   },
+   "summary": {
+    "en": "Current Windows guidance puts the \"do it\" button leftmost and the safe button rightmost. Its own sample asks \"Delete file permanently?\" with Delete and Cancel.",
+    "ja": "現在の Windows の指針では、実行ボタンを左端、安全なボタンを右端に置きます。見本そのものが「Delete file permanently?」と尋ね、Delete と Cancel を並べています。"
+   },
+   "why": {
+    "en": "Every dialog needs a safe way out, and the built-in control ties that button to Esc and the back button. The fixed order keeps apps alike.",
+    "ja": "どのダイアログにも安全な出口が必要だという考えです。標準部品では、そのボタンが Esc キーや戻るボタンと結び付き、並び順もアプリ間でそろいます。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "The action is on the left and the safe choice on the right.",
+      "ja": "実行が左、安全な選択が右です。"
+     },
+     "url": "https://learn.microsoft.com/en-us/windows/apps/develop/ui/controls/dialogs-and-flyouts/dialogs",
+     "sourceTitle": "Dialog controls",
+     "publisher": "Microsoft Learn",
+     "date": "2026-07-15",
+     "quote": "The \"do it\" action button(s) should appear as the leftmost buttons. The safe, nondestructive action should appear as the rightmost button.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The sample body text says the file cannot be recovered.",
+      "ja": "見本の本文は、ファイルを元に戻せないことを伝えています。"
+     },
+     "url": "https://learn.microsoft.com/en-us/windows/apps/develop/ui/controls/dialogs-and-flyouts/dialogs",
+     "sourceTitle": "Dialog controls",
+     "publisher": "Microsoft Learn",
+     "date": "2026-07-15",
+     "quote": "If you delete this file, you won't be able to recover it. Do you want to delete it?",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The control has no default button unless the maker sets one.",
+      "ja": "作り手が指定しないかぎり、既定のボタンはありません。"
+     },
+     "url": "https://learn.microsoft.com/en-us/windows/apps/develop/ui/controls/dialogs-and-flyouts/dialogs",
+     "sourceTitle": "Dialog controls",
+     "publisher": "Microsoft Learn",
+     "date": "2026-07-15",
+     "quote": "By default, no default button is set.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The older Win32 guide says a destructive answer should not be the default unless it is easy to undo.",
+      "ja": "以前からある Win32 の指針は、簡単に取り消せる場合を除き、破壊的な答えを既定にしないよう求めています。"
+     },
+     "url": "https://learn.microsoft.com/en-us/windows/win32/uxguide/win-dialog-box",
+     "sourceTitle": "Dialog Boxes (Design basics)",
+     "publisher": "Microsoft Learn",
+     "date": "2022-01-25",
+     "quote": "Don't make a destructive response the default unless there is an easy, obvious way to undo the command.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Dialogs have 8px corners.",
+      "ja": "ダイアログの角丸は 8px です。"
+     },
+     "url": "https://learn.microsoft.com/en-us/windows/apps/design/signature-experiences/geometry",
+     "sourceTitle": "Geometry in Windows 11",
+     "publisher": "Microsoft Learn",
+     "date": "2021-06-24",
+     "quote": "Top-level containers such as app windows, flyouts and dialogs are rounded using an 8px corner radius.",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "The current page covers the WinUI ContentDialog control. The Win32 guide is a separate, older document that right-aligns the buttons and still allows Yes and No.",
+    "ja": "現在のページは WinUI の ContentDialog という部品の説明です。Win32 の指針は別の古い文書で、ボタンを右揃えにし、Yes と No も認めています。"
+   },
+   "visual": {
+    "en": "Documented: title \"Delete file permanently?\" (for our file, \"Delete report.pdf permanently?\"); body \"If you delete this file, you won't be able to recover it. Do you want to delete it?\"; Delete leftmost, Cancel rightmost; no default by default, so both buttons are neutral; if one is set as default it gets the accent fill; Esc means Cancel; dialog radius 8px, buttons 4px. No icon is mentioned. Approximate: buttons share the full width equally in a footer band of slightly darker grey (#f3f3f3) under a white body; 24px padding; 1px #e5e5e5 border and soft shadow; Segoe UI Variable, title 20px semibold, body 14px; button height 32px; accent #005fb8; box 320-548px wide."
+   },
+   "rule": {
+    "do": {
+     "en": "Give every dialog a safe button, and make Esc do the same thing.",
+     "ja": "どのダイアログにも安全なボタンを置き、Esc キーでも同じ動作にします。"
+    },
+    "avoid": {
+     "en": "Leaving the only way out to a small close icon.",
+     "ja": "抜け出す手段を小さな閉じるアイコンだけにすること。"
+    },
+    "check": {
+     "en": "Press Esc and click the safe button in turn: both must close the dialog with no change to data."
+    },
+    "level": "must"
+   }
+  },
+  {
+   "id": "co-ibm-carbon",
+   "group": "rulebook",
+   "title": {
+    "en": "IBM Carbon: two halves, one red",
+    "ja": "IBM Carbon：左右半分ずつ、片方は赤"
+   },
+   "period": {
+    "start": 2026,
+    "end": null
+   },
+   "summary": {
+    "en": "Carbon splits the bottom edge into two full-width halves: Cancel on the left, a red danger button on the right. The keyboard starts on Cancel.",
+    "ja": "Carbon は、下端を左右半分ずつのボタンで埋めます。左がキャンセル、右が赤い危険ボタンで、キーボードの操作はキャンセルから始まります。"
+   },
+   "why": {
+    "en": "Colour carries the warning for the eye, and starting focus carries it for the keyboard. The order stays the same as in any other Carbon modal.",
+    "ja": "目には色で、キーボードには最初のフォーカス位置で、危険を伝えます。並び順は、ほかの Carbon のモーダルと変わりません。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "The two buttons each take half the modal and reach its edges.",
+      "ja": "2 つのボタンはそれぞれモーダルの半分の幅で、端まで届きます。"
+     },
+     "url": "https://www.carbondesignsystem.com/building-blocks/core/components/modal/guidelines",
+     "sourceTitle": "Modal: guidelines",
+     "publisher": "IBM Carbon Design System",
+     "date": "2026-02-09",
+     "quote": "the primary button is placed on the right. Each button spans 50% of the modal and are full bleed to the edge.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "For destructive actions, the primary button becomes a danger button.",
+      "ja": "破壊的な操作では、主ボタンが危険ボタンに替わります。"
+     },
+     "url": "https://www.carbondesignsystem.com/building-blocks/core/components/modal/guidelines",
+     "sourceTitle": "Modal: guidelines",
+     "publisher": "IBM Carbon Design System",
+     "date": "2026-02-09",
+     "quote": "In danger modal, the primary button is replaced by a danger button.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Focus starts on Cancel, not on the red button.",
+      "ja": "最初のフォーカスは赤いボタンではなく、キャンセルに置きます。"
+     },
+     "url": "https://www.carbondesignsystem.com/building-blocks/core/components/modal/accessibility",
+     "sourceTitle": "Modal: accessibility",
+     "publisher": "IBM Carbon Design System",
+     "date": null,
+     "quote": "For destructive interactions, the “cancel” button takes focus, not the red danger/delete button.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Title and button both name the action.",
+      "ja": "タイトルとボタンの両方で、これから起こる操作を示します。"
+     },
+     "url": "https://www.carbondesignsystem.com/building-blocks/core/components/modal/guidelines",
+     "sourceTitle": "Modal: guidelines",
+     "publisher": "IBM Carbon Design System",
+     "date": "2026-02-09",
+     "quote": "Both the title and the button should reflect the action that will occur.",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "Carbon's guidelines page says focus goes to the primary button when there is no input, without naming the danger exception. The accessibility page names it. IBM's 1992 rules had the action on the left; Carbon has it on the right.",
+    "ja": "ガイドラインのページは、入力欄がなければ主ボタンにフォーカスを置くとだけ書き、危険な操作の例外には触れていません。例外はアクセシビリティのページにあります。また、1992 年の IBM の規則では実行が左でしたが、Carbon では右です。"
+   },
+   "visual": {
+    "en": "Documented: title at top left (\"Delete report.pdf\"), 20px regular; body 14px regular (\"This cannot be undone.\"); close x at top right, 48x48px target with a 16px icon; 16px padding; 48px space under the body; two buttons, each 50% wide and flush to the edges, Cancel left (secondary), Delete right (danger, red); focus ring on Cancel; sentence case; a dimming overlay covers the page. No warning icon is mentioned. Approximate: square corners (0px); IBM Plex Sans; layer #f4f4f4, text #161616, secondary button #393939 with white label, danger #da1e28 with white label, focus ring 2px #0f62fe; button height 64px with the label at its top left; overlay #161616 at 50%."
+   },
+   "rule": {
+    "do": {
+     "en": "Put the starting focus on Cancel when the other button destroys something.",
+     "ja": "もう一方のボタンが何かを消す場合、最初のフォーカスはキャンセルに置きます。"
+    },
+    "avoid": {
+     "en": "Using red alone to signal danger, with the keyboard already on Delete.",
+     "ja": "キーボードのフォーカスが削除にあるまま、赤い色だけで危険を伝えること。"
+    },
+    "check": {
+     "en": "When the dialog opens, document.activeElement is the cancel button. The delete label still names the action in greyscale."
+    },
+    "level": "must"
+   }
+  },
+  {
+   "id": "co-olivetti",
+   "group": "before-screens",
+   "title": {
+    "en": "Olivetti: one standard for everything visible",
+    "ja": "Olivetti：目に触れるものすべてに一つの基準"
+   },
+   "period": {
+    "start": 1938,
+    "end": 1952
+   },
+   "summary": {
+    "en": "Olivetti treated machines, posters, shops, factories and housing as one design job. In 1952 the Museum of Modern Art showed it to American firms as a model.",
+    "ja": "Olivetti は、機械、ポスター、店舗、工場、社宅までを、ひとつのデザインの仕事として扱いました。1952 年にはニューヨーク近代美術館が、米国企業の手本として紹介しました。"
+   },
+   "why": {
+    "en": "Adriano Olivetti, president from 1938, brought in architects, artists and writers and gave appearance the same weight as technical decisions.",
+    "ja": "1938 年に社長となった Adriano Olivetti は、建築家、画家、作家を招きました。見た目の判断を、技術の判断と同じ重さで扱ったのです。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "MoMA said the lesson was not single products but the organisation of everything visible.",
+      "ja": "美術館は、学ぶべきは個々の製品よりも、目に触れるもの全体のまとめ方だと書きました。"
+     },
+     "url": "https://www.moma.org/documents/moma_catalogue_2741_300159054.pdf",
+     "sourceTitle": "Olivetti: design in industry (Museum of Modern Art Bulletin)",
+     "publisher": "The Museum of Modern Art",
+     "date": "1952",
+     "quote": "the organization of all the visual aspects of an industry, unified under a single high standard of taste.",
+     "strength": "expert"
+    },
+    {
+     "text": {
+      "en": "One soft putty-beige was used on all machines.",
+      "ja": "どの機械にも、同じ柔らかなパテ色（灰みのベージュ）が使われていました。"
+     },
+     "url": "https://www.moma.org/documents/moma_catalogue_2741_300159054.pdf",
+     "sourceTitle": "Olivetti: design in industry (Museum of Modern Art Bulletin)",
+     "publisher": "The Museum of Modern Art",
+     "date": "1952",
+     "quote": "putty-beige uniformly used for all machines, gives it a trademark of distinction.",
+     "strength": "expert"
+    },
+    {
+     "text": {
+      "en": "On the Lettera 22 portable, one red key breaks the beige.",
+      "ja": "携帯型の Lettera 22 では、赤いキー 1 つだけがベージュの中で目を引きます。"
+     },
+     "url": "https://www.moma.org/documents/moma_catalogue_2741_300159054.pdf",
+     "sourceTitle": "Olivetti: design in industry (Museum of Modern Art Bulletin)",
+     "publisher": "The Museum of Modern Art",
+     "date": "1952",
+     "quote": "single tabulator key of brightest red.",
+     "strength": "expert"
+    },
+    {
+     "text": {
+      "en": "The company archive says aesthetic choices counted as much as technical or management ones.",
+      "ja": "企業史の資料は、美的な選択が技術や経営の選択と同じくらい重視されたと説明しています。"
+     },
+     "url": "https://www.storiaolivetti.it/articolo/89-il-design-dei-prodotti-olivetti/",
+     "sourceTitle": "Design e qualità",
+     "publisher": "Associazione Archivio Storico Olivetti",
+     "date": null,
+     "quote": "sono considerate importanti quanto le scelte tecnologiche o gestionali.",
+     "strength": "secondary"
+    }
+   ],
+   "caveat": {
+    "en": "Both sources admire the company. MoMA's bulletin was written to promote integrated design, so it is praise, not a study of results. The end year is the year of the bulletin, not the end of the programme.",
+    "ja": "どちらの出典も Olivetti に好意的です。美術館の冊子は統合されたデザインを広めるために書かれたもので、効果を調べた研究ではありません。終わりの年は冊子の発行年で、取り組みが終わった年ではありません。"
+   },
+   "visual": {
+    "en": "Show one beige system with one red accent. Documented: the same soft putty-beige on every machine; on the Lettera 22, a single tabulator key in bright red; shallow bowl-shaped keys; posters that use one symbol and few words. Build: a row of three cards (machine, poster, shop sign) in the same beige with one red element in total. Approximate: beige #cfc8b4, red #d7261e, ink #222, 6-10px soft corners, geometric sans, wide empty margins."
+   },
+   "rule": {
+    "do": {
+     "en": "Use one neutral base colour everywhere and spend a single accent on the control that matters.",
+     "ja": "全体を一つの落ち着いた色でそろえ、差し色は重要な操作 1 か所だけに使います。"
+    },
+    "avoid": {
+     "en": "Designing the product, the emails and the marketing pages as if they came from different firms.",
+     "ja": "製品画面、メール、宣伝ページを別会社のもののようにばらばらに作ること。"
+    },
+    "check": {
+     "en": "Put the app, an email and the landing page side by side: base colour, typeface and accent must match. Count accent-coloured controls per screen: one."
+    },
+    "level": "consider"
+   }
+  },
+  {
+   "id": "co-braun",
+   "group": "before-screens",
+   "title": {
+    "en": "Braun: a grid, one typeface family, less of everything",
+    "ja": "Braun：グリッドと書体を決め、要素を減らす"
+   },
+   "period": {
+    "start": 1955,
+    "end": 1995
+   },
+   "summary": {
+    "en": "From 1955 Braun applied one set of principles to its radios, stands and printed matter. It later wrote them down in a manual of almost 100 pages.",
+    "ja": "Braun は 1955 年から、ラジオ、展示ブース、印刷物に同じ原則を使いました。のちにそれを、100 ページ近い手引きにまとめています。"
+   },
+   "why": {
+    "en": "The owners wanted products that suited modern homes, and brought in the Ulm School of Design. Communication was made to match the products.",
+    "ja": "経営者は現代の住まいに合う製品を求め、ウルム造形大学と組みました。広告や印刷物も、製品の姿に合わせて作り直しました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "Braun dates its consistent look to the 1955 Düsseldorf radio exhibition.",
+      "ja": "Braun は、一貫した見せ方の始まりを 1955 年のデュッセルドルフのラジオ展としています。"
+     },
+     "url": "https://assets.ctfassets.net/f2uoy79ix7lt/1bNfj9cMtDeUpWdwf6bYQb/6630653f5e584894cc6507926cc6d1b6/Braun-history.pdf",
+     "sourceTitle": "Braun history: Braun in depth",
+     "publisher": "Braun",
+     "date": null,
+     "quote": "For the first time, a consciously consistent communication look was presented.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The exhibition stand was built from reusable modules.",
+      "ja": "展示ブースは、何度も使える単純な部品の組み合わせでできていました。"
+     },
+     "url": "https://assets.ctfassets.net/f2uoy79ix7lt/1bNfj9cMtDeUpWdwf6bYQb/6630653f5e584894cc6507926cc6d1b6/Braun-history.pdf",
+     "sourceTitle": "Braun history: Braun in depth",
+     "publisher": "Braun",
+     "date": null,
+     "quote": "It consisted of simple modules that could be used again and again, and combined to make stands of different sizes.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The visual rules were collected in a manual of almost 100 pages.",
+      "ja": "見た目の規則は、100 ページ近い手引きにまとめられました。"
+     },
+     "url": "https://assets.ctfassets.net/f2uoy79ix7lt/1bNfj9cMtDeUpWdwf6bYQb/6630653f5e584894cc6507926cc6d1b6/Braun-history.pdf",
+     "sourceTitle": "Braun history: Braun in depth",
+     "publisher": "Braun",
+     "date": null,
+     "quote": "summarized in a manual that ran to almost 100 pages.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Co-owner Artur Braun credits Hans Gugelot and Otl Aicher with the breakthrough.",
+      "ja": "共同経営者の Artur Braun は、転機をもたらしたのは Hans Gugelot と Otl Aicher だと書いています。"
+     },
+     "url": "https://www.designundtext.com/en/design-und-design-zero/1.2_artur-braun-development-design-pbddzero.php",
+     "sourceTitle": "Braun design: Development by E. Braun, Eichler and Gugelot",
+     "publisher": "Artur Braun, designundtext.com",
+     "date": null,
+     "quote": "The cooperation with Ulm meant the decisive breakthrough for us. Hans Gugelot and Otl Aicher implemented an entirely new concept for our design work",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Dieter Rams's tenth principle is \"less, but better\".",
+      "ja": "Dieter Rams の 10 番目の原則は「より少なく、しかしより良く」です。"
+     },
+     "url": "https://web.archive.org/web/20250101051126/https://www.vitsoe.com/us/about/good-design",
+     "sourceTitle": "Good design",
+     "publisher": "Vitsoe (Wayback Machine)",
+     "date": null,
+     "quote": "Less, but better – because it concentrates on the essential aspects, and the products are not burdened with non-essentials.",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "Braun design is often credited to Rams alone. He joined in 1955 as an interior architect, and accounts from Braun's own family name Eichler, Gugelot and Aicher as founders of the approach. Rams's ten principles date from the late 1970s or after, not from the start.",
+    "ja": "Braun のデザインは Rams 一人の功績とされがちです。しかし彼は 1955 年に内装の担当として入社しており、創業家の証言は Eichler、Gugelot、Aicher を出発点に挙げています。10 か条は 1970 年代後半以降のもので、最初からあったわけではありません。"
+   },
+   "visual": {
+    "en": "Show a control panel drawn on a visible grid. Documented: sans-serif type prescribed as the corporate font; a grid system for all communication; modular exhibition stand; products and print following the same principles. Build: a flat front plate with a field of evenly spaced small holes or slots (speaker), two round dials and one label row, all on an 8px grid; no decoration. Approximate: off-white #f2f0ea, mid grey #8d8f8c, black #1c1c1c, one small green or orange dot, Akzidenz-Grotesk or a similar sans in one size and one weight, 2-4px corners."
+   },
+   "rule": {
+    "do": {
+     "en": "Write the spacing grid, typeface and colours down once, and build every screen from them.",
+     "ja": "余白のグリッド、書体、色を一度書き出し、すべての画面をそこから作ります。"
+    },
+    "avoid": {
+     "en": "Adding controls, labels or decoration that do not help the task.",
+     "ja": "作業の役に立たない部品、ラベル、飾りを足すこと。"
+    },
+    "check": {
+     "en": "Remove each element in turn: if the task still works and nothing is unclear, leave it out. All spacing values come from one scale."
+    },
+    "level": "should"
+   }
+  },
+  {
+   "id": "co-ibm-noyes-rand",
+   "group": "before-screens",
+   "title": {
+    "en": "IBM: one director, one mark, from stationery to buildings",
+    "ja": "IBM：便せんから建物まで、一人の責任者と一つの印"
+   },
+   "period": {
+    "start": 1956,
+    "end": 1972
+   },
+   "summary": {
+    "en": "In 1956 IBM hired Eliot Noyes to redesign everything the company showed the world. Paul Rand drew the logo, and his 1972 striped version is still in use.",
+    "ja": "IBM は 1956 年、会社が世の中に見せるものすべてを見直すために Eliot Noyes を雇いました。ロゴは Paul Rand が手がけ、1972 年の縞模様の版が今も使われています。"
+   },
+   "why": {
+    "en": "Thomas Watson Jr. was taking over from his father as the company moved into computers. Noyes stayed a consultant, so he could work across departments.",
+    "ja": "Thomas Watson Jr. が父から会社を継ぎ、事業がコンピューターへ移る時期でした。Noyes は社員ではなく顧問の立場を選んだので、部門をまたいで動けました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "Noyes's brief ran from stationery and curtains to typewriters, computers and buildings.",
+      "ja": "Noyes の担当は、便せんやカーテンから、タイプライター、コンピューター、建物にまで及びました。"
+     },
+     "url": "https://www.paulrand.design/life/books-articles/articles/print/2011-the-interface.html",
+     "sourceTitle": "The Interface: IBM and the Transformation of Corporate Design (excerpt)",
+     "publisher": "paulrand.design, from John Harwood's book",
+     "date": "2011",
+     "quote": "charging him with reinventing IBM’s corporate image, from stationery and curtains to products such as typewriters and computers",
+     "strength": "expert"
+    },
+    {
+     "text": {
+      "en": "Being a consultant let him work across departments.",
+      "ja": "顧問だったため、部門をまたいで関わることができました。"
+     },
+     "url": "https://www.neh.gov/article/complicated-legacy-eliot-noyes",
+     "sourceTitle": "The Complicated Legacy of Eliot Noyes",
+     "publisher": "National Endowment for the Humanities",
+     "date": null,
+     "quote": "As a consultant, Noyes was able to move between departments, getting involved in everything that the company did",
+     "strength": "secondary"
+    },
+    {
+     "text": {
+      "en": "IBM says the eight-bar logo has not changed since 1972.",
+      "ja": "IBM は、8 本線のロゴが 1972 年から変わっていないとしています。"
+     },
+     "url": "https://www.ibm.com/history/logo",
+     "sourceTitle": "The IBM logo",
+     "publisher": "IBM",
+     "date": null,
+     "quote": "The 8-bar has proven remarkably resilient over the decades, remaining unchanged since 1972.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The logo usually appears in black, grey, white or IBM Blue.",
+      "ja": "ロゴの色は、ふつう黒、灰色、白、または IBM ブルーです。"
+     },
+     "url": "https://www.ibm.com/history/logo",
+     "sourceTitle": "The IBM logo",
+     "publisher": "IBM",
+     "date": null,
+     "quote": "which usually appear in black, gray, white or “IBM Blue,”",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "\"Good design is good business\" has two owners in the sources: IBM's page credits Watson, and the NEH article presents it as Noyes's vision. No original design manual was opened. The end year is that of the last logo, not the end of the programme.",
+    "ja": "「良いデザインは良いビジネス」という言葉は、出典によって持ち主が違います。IBM のページは Watson の言葉とし、NEH の記事は Noyes の考えとして紹介しています。当時のデザイン手引きの原本は確認していません。終わりの年は最後のロゴの年で、取り組みが終わった年ではありません。"
+   },
+   "visual": {
+    "en": "Show one mark on very different things. Documented: logo in eight horizontal stripes (sometimes 13), three letters, used in black, grey, white or IBM Blue. Build: four tiles (letterhead, machine label, door sign, poster) sharing one striped block, the same margin and one typeface. Do not redraw the IBM logo itself; use a neutral striped rectangle or invented letters. Approximate: blue #0f62fe or the older #1f70c1, white, #161616, flat fills, square corners, stripes and gaps of nearly equal height."
+   },
+   "rule": {
+    "do": {
+     "en": "Name one person who can say yes or no to how every screen, email and document looks.",
+     "ja": "画面、メール、文書の見た目を最終的に決める人を一人決めます。"
+    },
+    "avoid": {
+     "en": "Letting each team restyle shared parts such as the header or buttons.",
+     "ja": "ヘッダーやボタンのような共通部品を、チームごとに作り替えること。"
+    },
+    "check": {
+     "en": "Collect the header and primary button from every product area: there must be one version of each."
+    },
+    "level": "consider"
+   }
+  },
+  {
+   "id": "co-sony",
+   "group": "before-screens",
+   "title": {
+    "en": "Sony: one design room, black and silver",
+    "ja": "Sony：デザイナーを一室に集め、黒と銀でそろえる"
+   },
+   "period": {
+    "start": 1961,
+    "end": 1997
+   },
+   "summary": {
+    "en": "In 1961 Sony moved its designers out of separate divisions into one design room. A black and silver style followed and stayed in use for years.",
+    "ja": "ソニーは 1961 年、各事業部に散らばっていたデザイナーを一つの部署に集めました。その後に生まれた黒と銀のデザインは、長く使われました。"
+   },
+   "why": {
+    "en": "Each division had been approving its own designs and adding the logo at the end. Norio Ohga argued that this could not give the company one image.",
+    "ja": "それまでは事業部ごとにデザインを決め、最後にロゴを付けて発売していました。大賀典雄は、これでは会社の印象をそろえられないと考えました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "Ohga told Akio Morita that Sony's design had to be unified and its designers put in one place.",
+      "ja": "大賀は盛田昭夫に、デザインを統一し、デザイナーを一か所に集めようと進言しました。"
+     },
+     "url": "https://web.archive.org/web/20240430165206/https://www.sony.com/ja/SonyInfo/CorporateInfo/History/capsule/25/",
+     "sourceTitle": "Vol.25: ソニーデザイン“ブラック＆シルバー”",
+     "publisher": "Sony Group (Wayback Machine)",
+     "date": null,
+     "quote": "ソニーのデザインは統一されていなければなりません。デザイナーをひとつの場所に集めましょう",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The design room opened in 1961 with Ohga as its first head.",
+      "ja": "1961 年にデザイン室ができ、大賀が初代の室長になりました。"
+     },
+     "url": "https://web.archive.org/web/20240430165206/https://www.sony.com/ja/SonyInfo/CorporateInfo/History/capsule/25/",
+     "sourceTitle": "Vol.25: ソニーデザイン“ブラック＆シルバー”",
+     "publisher": "Sony Group (Wayback Machine)",
+     "date": null,
+     "quote": "こうして1961年、デザイン室が新設され、大賀が初代デザイン室長となった。",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Black and silver became one of the basic styles of Sony products.",
+      "ja": "黒と銀は、ソニー製品の基本スタイルの一つになりました。"
+     },
+     "url": "https://web.archive.org/web/20240430165206/https://www.sony.com/ja/SonyInfo/CorporateInfo/History/capsule/25/",
+     "sourceTitle": "Vol.25: ソニーデザイン“ブラック＆シルバー”",
+     "publisher": "Sony Group (Wayback Machine)",
+     "date": null,
+     "quote": "“ブラック＆シルバー”はその後長く、ソニー製品の基本スタイルの一つとなった。",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "A 1977 television used metallic plastic when most sets had wood-grain cabinets.",
+      "ja": "木目調のテレビが主流だった 1977 年に、金属のような質感のプラスチックを使った機種を出しました。"
+     },
+     "url": "https://web.archive.org/web/20240430165206/https://www.sony.com/ja/SonyInfo/CorporateInfo/History/capsule/25/",
+     "sourceTitle": "Vol.25: ソニーデザイン“ブラック＆シルバー”",
+     "publisher": "Sony Group (Wayback Machine)",
+     "date": null,
+     "quote": "当時のテレビのキャビネットは木目調が主流だったが、本機はプラスチックを採用しメタリックなテクスチャア、硬質感を表現した。",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "This is Sony's own account, read in an archived copy. It gives no numbers for what the change achieved. The end year is when the design room became the Creative Center, not the end of the style.",
+    "ja": "ソニー自身による説明で、保存された写しで確認しました。効果を示す数字は載っていません。終わりの年は、デザイン室がクリエイティブセンターに改組された年で、この様式が終わった年ではありません。"
+   },
+   "visual": {
+    "en": "Show the same component before and after. Before: three radios or cards, each with its own colour, wood grain and type, sharing only a logo. After: the same three in black and silver with one label style. Documented: black and silver as the base; the near-square portable radio TFM-110 (1965); metallic texture on plastic (KV-1375, 1977). Approximate: silver as a flat #c9ccce panel or a very light vertical gradient to #aeb2b5, black #141414, small white condensed sans labels, 2-4px corners, thin 1px dividers, round knobs."
+   },
+   "rule": {
+    "do": {
+     "en": "Keep shared components in one place, owned by one group, and have every team use them.",
+     "ja": "共通の部品は一か所に置き、管理する担当を決めて、全チームで使います。"
+    },
+    "avoid": {
+     "en": "Relying on a logo to make unrelated screens look like one product.",
+     "ja": "見た目がばらばらな画面を、ロゴだけで一つの製品に見せようとすること。"
+    },
+    "check": {
+     "en": "Cover the logo on three screens from different teams: a new viewer should still say they belong together."
+    },
+    "level": "should"
+   }
+  }
+ ],
+ "openQuestions": [
+  "IBM Common User Access: the edition quoted is the December 1992 IBM/Que book, which replaced the 1991 manuals. The 1987 and 1989 texts were not compared, so the first year of each rule is unknown.",
+  "OPEN LOOK: no text was found that says which button is the default in a Notice that deletes something. The rule that names Delete covers command windows.",
+  "Xerox Star: whether the 1981 product asked before deleting a document is not settled. The specification relied on Undo, and a designer says Undo was never built.",
+  "Material Design 2014: the archived pages load without pictures, so capital labels, colours, corner radius and exact button position are approximations.",
+  "Apple alerts and buttons pages disagree in tone about Return confirming a deliberate deletion. Apple gives no single rule for a file delete dialog.",
+  "\"Good design is good business\": IBM credits Thomas Watson Jr., the NEH article presents it as Eliot Noyes's view. No dated original was found.",
+  "IBM before screens: the original graphics manuals were not opened, and no source for the end of the programme was checked.",
+  "Claims that a button order is faster or safer were not tested here. No study comparing OK-left with OK-right was opened."
+ ]
+}

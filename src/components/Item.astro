@@ -18,7 +18,7 @@ const strip = (s: string) => s.replace(/(（拡大中）|（定着）|（後退�
     </div>
   )}
   <div class="txt">
-    <p>{strip(item.summary[lang])}</p>
+    {item.summary[lang] && <p>{strip(item.summary[lang])}</p>}
     {item.why?.[lang] && <p>{item.why[lang]}</p>}
     {item.caveat?.[lang] && <p class="but"><b>{L.caveat}{lang === 'ja' ? '、' : ': '}</b>{item.caveat[lang]}</p>}
     {item.rule && (
