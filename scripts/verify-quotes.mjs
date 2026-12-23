@@ -1,0 +1,67 @@
+// Opens every cited page and looks for the quoted words on it.
+//   node scripts/verify-quotes.mjs [topic ...]     results go to research/.cache/quotes.json
+// Pages are cached, so a second run only fetches what is new. --fresh ignores the cache.
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { execFileSync } from 'node:child_process';
+
+const root = new URL('../research/', import.meta.url);
+const cache = new URL('.cache/', root);
+mkdirSync(cache, { recursive: true });
+const args = process.argv.slice(2);
+const fresh = args.includes('--fresh');
+const topics = args.filter((a) => !a.startsWith('--'));
+const files = readdirSync(root).filter((f) => f.endsWith('.json') && (!topics.length || topics.includes(f.slice(0, -5))));
+const claims = files.flatMap((f) =>
+  JSON.parse(readFileSync(new URL(f, root), 'utf8')).items.flatMap((i) => i.claims.map((c, n) => ({ topic: f.slice(0, -5), id: i.id, n, url: c.url, quote: c.quote }))),
+);
+
+const entities = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', mdash: '-', ndash: '-', rsquo: "'", lsquo: "'", rdquo: '"', ldquo: '"', hellip: '...' };
+const decode = (s) => s
+  .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+  .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(+d))
+  .replace(/&(\w+);/g, (m, n) => entities[n] ?? m);
+const strip = (h) => decode(decode(h.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ').replace(/<!--[\s\S]*?-->/g, ' ').replace(/<[^>]+>/g, '')));
+// letters and digits only, so markup, curly quotes and line breaks do not matter
+const norm = (s) => s.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
+
+async function page(url) {
+  const key = new URL(createHash('sha1').update(url).digest('hex') + '.txt', cache);
+  if (!fresh && existsSync(key)) return readFileSync(key, 'utf8');
+  const r = await fetch(url, { signal: AbortSignal.timeout(25000), headers: { 'user-agent': 'Mozilla/5.0 (compatible; quote-check)', accept: 'text/html,application/pdf,*/*' } });
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  const buf = Buffer.from(await r.arrayBuffer());
+  let text;
+  if (buf.subarray(0, 4).toString() === '%PDF') {
+    text = execFileSync('pdftotext', ['-', '-'], { input: buf, maxBuffer: 1 << 28 }).toString();
+  } else {
+    const head = buf.subarray(0, 4000).toString('latin1');
+    const cs = (r.headers.get('content-type')?.match(/charset=([\w-]+)/i) ?? head.match(/charset=["']?([\w-]+)/i))?.[1];
+    let raw;
+    // no declared charset: UTF-8 if it is valid UTF-8, otherwise Shift_JIS (old Japanese government text files)
+    if (cs) try { raw = new TextDecoder(cs).decode(buf); } catch { /* unknown label */ }
+    if (raw === undefined) try { raw = new TextDecoder('utf-8', { fatal: true }).decode(buf); } catch { raw = new TextDecoder('shift_jis').decode(buf); }
+    // the raw source is kept too: some sites ship the article as JSON inside a script tag
+    text = strip(raw) + '\n' + decode(raw.replace(/\\u([0-9a-f]{4})/gi, (_, h) => String.fromCharCode(parseInt(h, 16))).replace(/\\n/g, ' ').replace(/<[^>]+>/g, ''));
+  }
+  writeFileSync(key, text);
+  return text;
+}
+
+const byUrl = Map.groupBy(claims, (c) => c.url);
+const queue = [...byUrl];
+const out = [];
+await Promise.all(Array.from({ length: 16 }, async () => {
+  for (let e; (e = queue.shift()); ) {
+    const [url, cs] = e;
+    let text = null, err = null;
+    try { text = norm(await page(url)); } catch (x) { err = x.message; }
+    for (const c of cs) out.push({ ...c, status: text === null ? 'unreachable' : text.includes(norm(c.quote)) ? 'found' : 'missing', err });
+  }
+}));
+out.sort((a, b) => (a.topic + a.id + a.n).localeCompare(b.topic + b.id + b.n));
+writeFileSync(new URL('quotes.json', cache), JSON.stringify(out, null, 1));
+const n = (s) => out.filter((o) => o.status === s).length;
+for (const o of out) if (o.status !== 'found') console.log(`${o.status}  ${o.topic}/${o.id}#${o.n}  ${o.url}  ${o.err ?? JSON.stringify(o.quote)}`);
+console.log(`${out.length} claims, ${byUrl.size} pages: ${n('found')} found, ${n('missing')} missing, ${n('unreachable')} unreachable`);
+process.exitCode = n('missing') ? 1 : 0;
