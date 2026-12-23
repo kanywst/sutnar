@@ -69,6 +69,7 @@ const app = appHtml(lang);
     new ResizeObserver(fit).observe($('.screen')); fit();
     const ja = document.documentElement.lang === 'ja';
     let now = buttons.findIndex((b) => b.getAttribute('aria-pressed') === 'true');
+    const centre = (b: HTMLElement) => { const r = $('.ruler'); r.scrollLeft = b.offsetLeft - r.clientWidth / 2 + b.offsetWidth / 2; };
     const show = (i: number, push = true) => {
       if (i < 0 || i >= buttons.length) return;
       now = i;
@@ -77,7 +78,7 @@ const app = appHtml(lang);
       document.querySelectorAll<HTMLElement>('.cap, .note').forEach((e) => { e.hidden = e.dataset.i !== String(i); });
       app.dataset.era = b.dataset.eraKey!;
       app.setAttribute('aria-label', ja ? `${b.dataset.year}年の見た目の受信箱` : `The inbox as it would look in ${b.dataset.year}`);
-      const r = $('.ruler'); r.scrollTo({ left: b.offsetLeft - r.clientWidth / 2 + b.offsetWidth / 2 });
+      centre(b);
       if (push) history.replaceState(null, '', '#' + b.dataset.year);
     };
     buttons.forEach((b, i) => b.addEventListener('click', () => show(i)));
@@ -87,6 +88,6 @@ const app = appHtml(lang);
       e.preventDefault(); show(to); buttons[to].focus({ preventScroll: true });
     });
     const fromHash = () => { const i = buttons.findIndex((b) => '#' + b.dataset.year === location.hash); if (i >= 0) show(i, false); };
-    addEventListener('hashchange', fromHash); fromHash();
+    addEventListener('hashchange', fromHash); centre(buttons[now]); fromHash();
   </script>
 </Base>

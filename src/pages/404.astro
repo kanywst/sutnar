@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import { sections, href } from '../lib/i18n.mjs';
+---
+<Base lang="en" section="" title="Page not found | sutnar" description="There is no page at this address.">
+  <header class="band"><h1>No page at this address</h1>
+    <nav class="jump" aria-label="Pages">{sections.map((s) => <a href={href('en', s.path)}>{s.en}</a>)}</nav>
+    <p lang="ja">このアドレスにページはありません。<a href={href('ja')}>日本語のトップへ</a></p>
+  </header>
+</Base>
