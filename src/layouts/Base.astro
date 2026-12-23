@@ -1,0 +1,59 @@
+---
+import '@fontsource-variable/libre-franklin';
+import '@fontsource-variable/noto-sans-jp';
+import '../styles/site.css';
+import { sections, href, t, base } from '../lib/i18n.mjs';
+interface Props { lang: 'en' | 'ja'; section: string; title: string; description: string }
+const { lang, section, title, description } = Astro.props;
+const L = t(lang);
+const path = sections.find((s) => s.key === section)?.path ?? '';
+const other = lang === 'en' ? 'ja' : 'en';
+const abs = (p: string) => new URL(p, Astro.site).href;
+---
+<!doctype html>
+<html lang={lang} data-section={section}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={abs(href(lang, path))} />
+    <link rel="alternate" hreflang="en" href={abs(href('en', path))} />
+    <link rel="alternate" hreflang="ja" href={abs(href('ja', path))} />
+    <link rel="alternate" hreflang="x-default" href={abs(href('en', path))} />
+    <link rel="icon" href={base + 'icon.svg'} type="image/svg+xml" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={abs(base + 'og.png')} />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="color-scheme" content="light dark" />
+  </head>
+  <body>
+    <a class="skip" href="#content">{L.skip}</a>
+    <header class="head">
+      <a class="mark" href={href(lang)}>sutnar</a>
+      <nav aria-label={lang === 'ja' ? 'メイン' : 'Main'}>
+        {sections.map((s) => <a data-key={s.key} href={href(lang, s.path)} aria-current={s.key === section ? 'page' : undefined}>{s[lang]}</a>)}
+      </nav>
+      <a class="lang" href={href(other, path)} lang={other} hreflang={other} data-lang={other}>{other === 'ja' ? '日本語' : 'English'}</a>
+    </header>
+    <main id="content"><slot /></main>
+    <footer class="foot">
+      <p>{L.foot}</p>
+      <p><a href="https://github.com/kanywst/sutnar">{L.code}</a></p>
+    </footer>
+    <script>
+      // keep the place on the page when the language changes
+      document.querySelector<HTMLAnchorElement>('.lang')?.addEventListener('click', (e) => { (e.currentTarget as HTMLAnchorElement).hash = location.hash; });
+      // demos: a row of buttons sets data-state on the demo
+      document.addEventListener('click', (e) => {
+        const b = (e.target as Element).closest<HTMLButtonElement>('[data-set]');
+        const d = b?.closest<HTMLElement>('.demo');
+        if (!b || !d) return;
+        d.dataset.state = b.dataset.set;
+        d.querySelectorAll('[data-set]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      });
+    </script>
+  </body>
+</html>

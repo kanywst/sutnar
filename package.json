@@ -1,0 +1,28 @@
+{
+  "name": "sutnar",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "npm run agent && astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "validate": "node scripts/validate.mjs",
+    "quotes": "node scripts/verify-quotes.mjs",
+    "agent": "node scripts/build-agent.mjs",
+    "agent:check": "node scripts/build-agent.mjs --check",
+    "e2e": "node tests/e2e.mjs"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.8",
+    "@fontsource-variable/libre-franklin": "^5.3.1",
+    "@fontsource-variable/noto-sans-jp": "^5.3.2",
+    "astro": "^7.5.3"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "playwright": "^1.66.0",
+    "typescript": "^6.0.3"
+  }
+}

@@ -1,0 +1,19 @@
+---
+import { t } from '../lib/i18n.mjs';
+const { claims, lang } = Astro.props as { claims: any[]; lang: 'en' | 'ja' };
+const L = t(lang);
+---
+{claims.length > 0 && (
+  <details class="src">
+    <summary>{L.source(claims.length)}</summary>
+    <ul>
+      {claims.map((c) => (
+        <li>
+          <p>{c.text[lang]}</p>
+          <blockquote cite={c.url}>{c.quote}</blockquote>
+          <p class="where"><a href={c.url}>{c.sourceTitle || c.url}</a> ({[c.publisher, c.date, L.strength[c.strength]].filter(Boolean).join(', ')})</p>
+        </li>
+      ))}
+    </ul>
+  </details>
+)}

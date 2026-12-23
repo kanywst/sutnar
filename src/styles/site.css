@@ -1,0 +1,59 @@
+/* Colour has one job here: it says which section you are in. Everything else is ink on paper. */
+:root {
+  color-scheme: light dark;
+  --paper: light-dark(#fff, #151515); --ink: light-dark(#000, #f4f4f4); --quiet: light-dark(#505050, #b4b4b4);
+  --rule: light-dark(#cfcfcf, #3b3b3b); --field: light-dark(#f1f1f1, #232323);
+  --sec: #d9002b; --on-sec: #fff; --sec-ink: light-dark(#c40026, #ff7088);
+  --font: "Libre Franklin Variable", "Noto Sans JP Variable", "Hiragino Sans", sans-serif;
+}
+[data-section="principles"], [data-key="principles"] { --sec: #0050b5; --on-sec: #fff; --sec-ink: light-dark(#0050b5, #86b8ff); }
+[data-section="patterns"], [data-key="patterns"] { --sec: #ffcd00; --on-sec: #000; --sec-ink: light-dark(#6f5700, #ffcd00); }
+[data-section="now"], [data-key="now"] { --sec: #007a3d; --on-sec: #fff; --sec-ink: light-dark(#00703a, #5fd795); }
+[data-section="agents"], [data-key="agents"] { --sec: light-dark(#000, #fff); --on-sec: light-dark(#fff, #000); --sec-ink: light-dark(#000, #fff); }
+[data-key="history"] { --sec: #d9002b; --on-sec: #fff; }
+*, ::before, ::after { box-sizing: border-box; }
+html { scroll-padding-top: 1.5rem; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.6 var(--font); text-wrap: pretty; }
+:lang(ja) body, body:lang(ja) { line-height: 1.8; line-break: strict; }
+h1, h2, h3, h4 { margin: 0; line-height: 1.08; font-weight: 900; letter-spacing: -.025em; text-wrap: balance; }
+:is(h1, h2, h3, h4):lang(ja) { line-height: 1.3; letter-spacing: 0; font-weight: 800; word-break: auto-phrase; }
+p { margin: 0; } a { color: inherit; text-underline-offset: .18em; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; box-shadow: 0 0 0 3px var(--paper); }
+.skip { position: absolute; left: -999px; } .skip:focus { left: 1rem; top: 1rem; z-index: 9; background: var(--paper); padding: .5rem 1rem; }
+
+.head { display: flex; align-items: stretch; min-height: 3.5rem; font-weight: 700; }
+.head a { text-decoration: none; display: flex; align-items: center; }
+.mark { font-size: 1.6rem; font-weight: 900; letter-spacing: -.04em; padding: 0 1.75rem 0 1.5rem; }
+.head nav { display: flex; }
+.head nav a { padding: 0 1.25rem; } .head nav a:hover { box-shadow: inset 0 -5px var(--sec); }
+.head nav a[aria-current] { background: var(--sec); color: var(--on-sec); }
+.lang { margin-left: auto; padding: 0 1.5rem; }
+.foot { margin-top: 5rem; border-top: 1px solid var(--rule); padding: 2rem 1.5rem 3rem; display: flex; gap: 1rem 4rem; flex-wrap: wrap; justify-content: space-between; } .foot p:first-child { max-width: 36rem; }
+
+/* section opening */
+.band { background: var(--sec); color: var(--on-sec); padding: 2.5rem 1.5rem 2rem; }
+.band h1 { font-size: clamp(2.2rem, 5.5vw, 4.4rem); max-width: 20ch; } .band p { margin-top: 1rem; max-width: 40rem; font-size: 1.15rem; }
+.jump { display: flex; flex-wrap: wrap; gap: .4rem 1.6rem; margin-top: 1.6rem; font-weight: 700; } .jump a { min-height: 28px; }
+.group { padding: 0 1.5rem; } .group > h2 { font-size: clamp(1.7rem, 3.2vw, 2.6rem); padding: 4rem 0 .5rem; }
+.group > .lead { max-width: 40rem; }
+
+.item { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 1.5rem 3rem; padding: 2.5rem 0; border-bottom: 1px solid var(--rule); }
+.item.plain { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+.item h3 { font-size: 1.6rem; margin-bottom: .7rem; } .item p + p { margin-top: .8rem; }
+.but { border-left: 5px solid var(--sec); padding-left: 1rem; } .item .but { margin-top: 1rem; }
+.rule { margin: 1.2rem 0 0; display: grid; grid-template-columns: max-content 1fr; gap: .5rem 1.2rem; } .rule dt { font-weight: 800; } .rule dd { margin: 0; }
+.src { margin-top: 1.1rem; } .src summary { cursor: pointer; font-weight: 700; color: var(--sec-ink); width: max-content; min-height: 28px; }
+.src ul { list-style: none; padding: 0; margin: .6rem 0 0; } .src li { padding: .7rem 0; border-top: 1px solid var(--rule); font-size: .95rem; }
+.src blockquote { margin: .3rem 0; color: var(--quiet); overflow-wrap: anywhere; } .src .where { overflow-wrap: anywhere; }
+
+.demo { align-self: start; background: var(--field); position: sticky; top: 1rem; }
+.demo .set { display: flex; } .demo .set button { flex: 1; border: 0; background: none; min-height: 44px; font-weight: 700; } .demo .set button[aria-pressed="true"] { background: var(--sec); color: var(--on-sec); } .demo .set button:hover:not([aria-pressed="true"]) { text-decoration: underline; }
+.demo .set button:focus-visible { outline-offset: -5px; outline-color: currentColor; box-shadow: none; }
+.demo .view { padding: 2rem; min-height: 15rem; display: grid; place-content: center stretch; color-scheme: light; color: #111; overflow: hidden; }
+
+@media (max-width: 860px) {
+  .head { flex-wrap: wrap; } .head nav { order: 3; width: 100%; overflow-x: auto; } .head nav a { padding: 0 .85rem; min-height: 44px; white-space: nowrap; } .mark, .lang { min-height: 3.25rem; } .mark { padding-left: 1rem; } .lang { padding-right: 1rem; }
+  .band, .group { padding-inline: 1rem; } .item, .item.plain { grid-template-columns: minmax(0, 1fr); } .demo { position: static; } .demo .view { padding: 1.25rem; } .foot { padding-inline: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
