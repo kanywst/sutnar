@@ -41,7 +41,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .item { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 1.5rem 3rem; padding: 2.5rem 0; border-bottom: 1px solid var(--rule); }
 .item.plain { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
 .item h3 { font-size: 1.6rem; margin-bottom: .7rem; } .item p + p { margin-top: .8rem; }
-.but { border-left: 5px solid var(--sec); padding-left: 1rem; } .item .but { margin-top: 1rem; }
+.but b { color: var(--sec-ink); }
 .rule { margin: 1.2rem 0 0; display: grid; grid-template-columns: max-content 1fr; gap: .5rem 1.2rem; } .rule dt { font-weight: 800; } .rule dd { margin: 0; }
 .src { margin-top: 1.1rem; } .src summary { cursor: pointer; font-weight: 700; color: var(--sec-ink); width: max-content; min-height: 28px; }
 .src ul { list-style: none; padding: 0; margin: .6rem 0 0; } .src li { padding: .7rem 0; border-top: 1px solid var(--rule); font-size: .95rem; }

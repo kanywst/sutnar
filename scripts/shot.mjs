@@ -2,7 +2,7 @@
 import { chromium } from 'playwright';
 import { mkdirSync } from 'node:fs';
 const [out, ...paths] = process.argv.slice(2);
-const B = process.env.B ?? 'http://localhost:4417/sutnar/';
+const B = process.env.B ?? 'http://localhost:4331/sutnar/';
 mkdirSync(out, { recursive: true });
 const b = await chromium.launch();
 await Promise.all(paths.flatMap((p) => [1280, 390].map(async (w) => {

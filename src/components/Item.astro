@@ -5,7 +5,7 @@ import { t } from '../lib/i18n.mjs';
 const { item, lang, demo, chart = true } = Astro.props as { item: any; lang: 'en' | 'ja'; demo?: any; chart?: boolean };
 const L = t(lang);
 const tr = (en: string, ja: string) => (lang === 'ja' ? ja : en);
-const showChart = item.data && chart && (!demo || demo.chart);
+const showChart = item.data && chart;
 const strip = (s: string) => s.replace(/(（拡大中）|（定着）|（後退）|（衰退）)/g, '');
 ---
 <article class:list={['item', !demo && !showChart && 'plain']} id={item.id}>

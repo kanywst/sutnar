@@ -1,0 +1,2769 @@
+{
+  "topic": "principles",
+  "asOf": "2026-12-24",
+  "items": [
+    {
+      "id": "grouping-by-proximity",
+      "group": "perception",
+      "title": {
+        "en": "Grouping by distance and boundary",
+        "ja": "近さと囲みによるグループ化"
+      },
+      "summary": {
+        "en": "People read items that sit close together, or inside one boundary, as belonging together. Spacing inside a group should be clearly smaller than spacing between groups.",
+        "ja": "近くにあるもの、同じ枠の中にあるものは、ひとまとまりとして読まれます。グループ内の間隔は、グループ間の間隔よりはっきり小さくします。"
+      },
+      "why": {
+        "en": "The visual system groups dots, tones and shapes by relative distance before anyone reads a label, so spacing already states a structure whether you meant it or not.",
+        "ja": "人の知覚は、ラベルを読む前に相対的な距離で要素をまとめます。そのため、意図していなくても余白が構造を語ってしまいます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Wertheimer described grouping by the smallest interval as the first principle of perceptual organisation.",
+            "ja": "ヴェルトハイマーは、最小の間隔でまとまることを知覚の体制化の最初の原理として示しました。"
+          },
+          "url": "https://psychclassics.yorku.ca/Wertheimer/Forms/forms.htm",
+          "sourceTitle": "Laws of Organization in Perceptual Forms (1923; English translation 1938)",
+          "publisher": "Max Wertheimer / Classics in the History of Psychology",
+          "date": null,
+          "quote": "that form of grouping is most natural which involves the smallest interval",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Elements inside one boundary are perceived as related.",
+            "ja": "同じ境界の中にある要素は、関連しているものとして知覚されます。"
+          },
+          "url": "https://www.nngroup.com/articles/common-region/",
+          "sourceTitle": "The Principle of Common Region: Containers Create Groupings",
+          "publisher": "Nielsen Norman Group",
+          "date": "2020-07-12",
+          "quote": "elements within the same boundary are perceived as related",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Japan's Digital Agency design system tells teams to give more closely related content smaller spacing.",
+            "ja": "デジタル庁デザインシステムは、関連性の高い要素ほど余白を小さくするよう示しています。"
+          },
+          "url": "https://design.digital.go.jp/dads/foundations/spacing/",
+          "sourceTitle": "余白（概要）",
+          "publisher": "デジタル庁デザインシステムβ版",
+          "date": "2024-05-30",
+          "quote": "より関連性のあるコンテンツ要素には小さな余白を与え、関連性の低いコンテンツ要素には大きな余白を配置",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "The effect itself is robust, but no source gives a required ratio. The 2:1 ratio below is a working convention, not a finding.",
+        "ja": "効果そのものは確かですが、必要な比率を示した出典は見つかっていません。下の2対1は実務上の目安で、研究結果ではありません。"
+      },
+      "visual": {
+        "en": "A form 320px wide with three label+input pairs. Broken: every vertical gap is 16px (label to input 16px, input to next label 16px), so a label floats between two fields. Fixed: label to input 4px, pair to pair 24px. Only the two gap values change; font (16px/1.5), colours (#1f2937 on #ffffff) and borders (1px #6b7280) stay the same."
+      },
+      "rule": {
+        "do": {
+          "en": "Set the gap inside a group to at most half of the gap between groups.",
+          "ja": "グループ内の間隔を、グループ間の間隔の半分以下にします。"
+        },
+        "avoid": {
+          "en": "Giving every element the same margin, or adding a box where spacing alone would group.",
+          "ja": "すべての要素に同じ余白を付けること。余白だけで分けられる場所に枠を足すこと。"
+        },
+        "check": {
+          "en": "For each label/control pair read getBoundingClientRect(): gap(label.bottom, control.top) must be <= 0.5 * gap(control.bottom, nextLabel.top). Heading gap below must be smaller than the gap above. The 0.5 threshold is a convention."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "visual-hierarchy-pop-out",
+      "group": "perception",
+      "title": {
+        "en": "Hierarchy: one thing should pop out",
+        "ja": "階層：目に飛び込むものは一つにする"
+      },
+      "summary": {
+        "en": "A single difference in colour, size or shape is found at a glance. When many elements are emphasised, none of them is.",
+        "ja": "色、大きさ、形のどれか一つだけが違うものは、ひと目で見つかります。強調が多すぎると、どれも目立たなくなります。"
+      },
+      "why": {
+        "en": "A target with a unique visual feature is found quickly whatever the number of distractors. A target defined only by a combination of shared features has to be searched for.",
+        "ja": "固有の特徴を持つ対象は、周りの数に関係なくすぐ見つかります。共有された特徴の組み合わせでしか区別できない対象は、探す必要があります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Tasks done on large displays in under 200 to 250 ms are conventionally called preattentive.",
+            "ja": "要素の多い画面で200〜250ミリ秒未満でできる課題は、慣例的に前注意的と呼ばれます。"
+          },
+          "url": "https://www.csc2.ncsu.edu/faculty/healey/PP/index.html",
+          "sourceTitle": "Perception in Visualization",
+          "publisher": "Christopher G. Healey, NC State University",
+          "date": null,
+          "quote": "in less than 200 to 250 milliseconds (msec) are considered preattentive",
+          "strength": "secondary"
+        },
+        {
+          "text": {
+            "en": "A target that is only a combination of non-unique features normally does not pop out.",
+            "ja": "固有でない特徴の組み合わせだけで決まる対象は、通常は飛び込んで見えません。"
+          },
+          "url": "https://www.csc2.ncsu.edu/faculty/healey/PP/index.html",
+          "sourceTitle": "Perception in Visualization",
+          "publisher": "Christopher G. Healey, NC State University",
+          "date": null,
+          "quote": "a conjunction target) normally cannot be detected preattentively",
+          "strength": "secondary"
+        },
+        {
+          "text": {
+            "en": "NN/g advises at most three contrast variations in a complex design.",
+            "ja": "NN/gは、複雑なデザインでもコントラストの種類は3つまでにするよう勧めています。"
+          },
+          "url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
+          "sourceTitle": "Visual Hierarchy in UX: Definition",
+          "publisher": "Nielsen Norman Group",
+          "date": "2021-01-17",
+          "quote": "Use no more than 3 contrast variations for complex designs.",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "The lab results are about finding simple shapes, not about whole pages, and Healey notes that attention matters even at this early stage. The limit of three is expert advice, not a measured threshold.",
+        "ja": "実験は単純な図形の探索についてのもので、ページ全体で確かめたものではありません。Healeyも、この初期段階から注意が関わると述べています。3つまでという数は専門家の助言であり、測定された閾値ではありません。"
+      },
+      "visual": {
+        "en": "A 480px card with a title, two lines of text and three actions. Broken: title 18px/700, body 16px/700, all three buttons filled #1d4ed8 with white text. Fixed: title 24px/700, body 16px/400 #4b5563, one filled #1d4ed8 button, one outlined button (1px #6b7280), one text link. Changes: fill count 3 to 1, body weight 700 to 400, title size 18 to 24px."
+      },
+      "rule": {
+        "do": {
+          "en": "Give each view one primary action and let one property (fill, size or weight) mark it.",
+          "ja": "1画面の主要な操作は一つに絞り、塗り、大きさ、太さのどれか一つで示します。"
+        },
+        "avoid": {
+          "en": "Several filled buttons, or bold, colour and size applied to everything.",
+          "ja": "塗りのボタンを何個も並べること。太字、色、大きさをすべてに使うこと。"
+        },
+        "check": {
+          "en": "Within each section or dialog count visible buttons whose computed background-color equals the primary token: expect <= 1. Count distinct computed font-size values among headings and body in one component: flag > 3 for review."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "spacing-scale",
+      "group": "layout",
+      "title": {
+        "en": "Use a fixed spacing scale",
+        "ja": "余白は決めた段階から選ぶ"
+      },
+      "summary": {
+        "en": "Pick a base unit and a short list of multiples, and use only those for margin, padding and gap. The consistency matters more than the number.",
+        "ja": "基準の単位と少数の倍率を決め、margin、padding、gapはそこからだけ選びます。大切なのは数値そのものより一貫性です。"
+      },
+      "why": {
+        "en": "A closed list removes near-duplicate values such as 13px and 15px, so equal things look equal and different things look deliberately different.",
+        "ja": "選択肢を限ると、13pxと15pxのような紛らわしい値がなくなります。同じものは同じに見え、違うものは意図して違って見えます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Japan's Digital Agency says there are no absolute correct spacing values.",
+            "ja": "デジタル庁デザインシステムは、間隔値に絶対的な数値はないと述べています。"
+          },
+          "url": "https://design.digital.go.jp/dads/foundations/spacing/",
+          "sourceTitle": "余白（概要）",
+          "publisher": "デジタル庁デザインシステムβ版",
+          "date": "2024-05-30",
+          "quote": "間隔値の絶対的な数値はありませんが",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "It names 8 CSS px as the commonly used base unit.",
+            "ja": "一般的に使われる基準単位として8 CSS pxを挙げています。"
+          },
+          "url": "https://design.digital.go.jp/dads/foundations/spacing/",
+          "sourceTitle": "余白（概要）",
+          "publisher": "デジタル庁デザインシステムβ版",
+          "date": "2024-05-30",
+          "quote": "一般的に利用されることの多い基準単位は8 CSS pxです",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "IBM Carbon builds its scale from multiples of two, four and eight.",
+            "ja": "IBMのCarbonは2、4、8の倍数で段階を作っています。"
+          },
+          "url": "https://www.carbondesignsystem.com/building-blocks/foundations/spacing/overview",
+          "sourceTitle": "Spacing",
+          "publisher": "IBM Carbon Design System",
+          "date": null,
+          "quote": "using multiples of two, four, and eight",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "GOV.UK does without 8: its scale goes up in steps of 5px at the small end.",
+            "ja": "GOV.UKは8を使わず、小さい側では5px刻みの段階を使っています。"
+          },
+          "url": "https://design-system.service.gov.uk/styles/spacing/",
+          "sourceTitle": "Spacing",
+          "publisher": "GOV.UK Design System",
+          "date": null,
+          "quote": "1 5px 5px 2 10px 10px 3 15px 15px",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "No experiment was found showing that 8px beats 5px or 4px. The 8-point grid is a team convention that eases arithmetic and hand-off.",
+        "ja": "8pxが5pxや4pxより優れると示した実験は見つかりませんでした。8ポイントグリッドは、計算と受け渡しを楽にするためのチームの約束事です。"
+      },
+      "visual": {
+        "en": "Three stacked cards. Broken: paddings 13px, 18px, 15px and gaps 11px, 22px. Fixed: padding 16px on all, gap 24px on all. Overlay an 8px line grid (rgba(29,78,216,.12)) that the reader can toggle; only padding and gap change."
+      },
+      "rule": {
+        "do": {
+          "en": "Take every margin, padding and gap from the project's spacing tokens.",
+          "ja": "margin、padding、gapは、必ずプロジェクトの余白トークンから選びます。"
+        },
+        "avoid": {
+          "en": "One-off pixel values, or adding a new step to fix one screen.",
+          "ja": "その場限りのpx値。1画面を直すためだけに段階を増やすこと。"
+        },
+        "check": {
+          "en": "Collect computed margin/padding/gap in px for all elements; the set difference against the token list must be empty (allow 0, auto, 1px hairlines and centring). If the project has no scale, propose 4, 8, 12, 16, 24, 32, 48, 64."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "alignment-grid",
+      "group": "layout",
+      "title": {
+        "en": "Align to shared edges",
+        "ja": "端をそろえる"
+      },
+      "summary": {
+        "en": "Put elements on a small number of shared vertical lines. Columns and gutters are a way to agree on those lines.",
+        "ja": "要素を少数の共通の縦線にそろえます。カラムとガターは、その線を決めるための仕組みです。"
+      },
+      "why": {
+        "en": "A shared edge is a reference the eye can return to on each row, and it makes an exception look intentional.",
+        "ja": "共通の端があると、行ごとに視線を戻す基準になります。例外を置いたときも、意図したものに見えます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "NN/g credits grids' consistent reference point with better readability and scanning.",
+            "ja": "NN/gは、グリッドが一貫した基準点になるため読みやすく、走査しやすくなると述べています。"
+          },
+          "url": "https://www.nngroup.com/articles/using-grids-in-interface-designs/",
+          "sourceTitle": "Using Grids in Interface Designs",
+          "publisher": "Nielsen Norman Group",
+          "date": "2022-07-17",
+          "quote": "Because of their consistent reference point, grids improve page readability and scannability",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Carbon describes columns and rows as creating the key lines a layout hangs on.",
+            "ja": "Carbonは、列と行がレイアウトの基準線を作ると説明しています。"
+          },
+          "url": "https://www.carbondesignsystem.com/building-blocks/foundations/2x-grid/overview",
+          "sourceTitle": "2x Grid",
+          "publisher": "IBM Carbon Design System",
+          "date": null,
+          "quote": "Columns and rows create key lines that are essential for visual rhythm",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "This is expert guidance; no controlled study of grid alignment in web interfaces was found. The 12-column count is a convenience of division, not a rule.",
+        "ja": "これは専門家の指針です。Web画面のグリッド整列を統制して調べた研究は見つかりませんでした。12カラムは割り切りやすいという都合で、規則ではありません。"
+      },
+      "visual": {
+        "en": "A settings panel 560px wide with a heading, a paragraph, a field and a button. Broken: left offsets 24, 28, 20 and 32px with the heading centred. Fixed: all four start at 24px and the heading is left-aligned. Draw a 1px #b91c1c guide at each distinct left edge: 5 guides in the broken state, 1 in the fixed state."
+      },
+      "rule": {
+        "do": {
+          "en": "Align content in a container to one start edge, plus at most the grid's column lines.",
+          "ja": "コンテナ内の要素は一つの開始端にそろえ、ほかはグリッドの列線だけを使います。"
+        },
+        "avoid": {
+          "en": "Offsets that differ by a few pixels, or mixing centred and start-aligned text in one block.",
+          "ja": "数pxだけずれた配置。一つのブロックで中央ぞろえと開始端ぞろえを混ぜること。"
+        },
+        "check": {
+          "en": "Collect rounded getBoundingClientRect().left of direct content children per container. No two distinct values may differ by 1-7px. Report the number of distinct left edges."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "density-and-white-space",
+      "group": "layout",
+      "title": {
+        "en": "Match density to the task",
+        "ja": "密度は作業に合わせる"
+      },
+      "summary": {
+        "en": "Margins around reading text help comprehension a little and please readers. Work screens that compare many rows can be tighter. Neither more space nor less space is right by itself.",
+        "ja": "文章の周りの余白は、理解を少し助け、好まれます。一方、多数の行を見比べる業務画面は詰めても構いません。広いほど良い、狭いほど良いとは言えません。"
+      },
+      "why": {
+        "en": "Space separates, but it also pushes related data off the screen. The trade depends on whether people read one thing or compare many.",
+        "ja": "余白は区切りになりますが、関連するデータを画面の外へ押し出しもします。一つを読むのか、多くを比べるのかで判断が変わります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "With margins, readers in a 2004 test read slower but understood more.",
+            "ja": "2004年の実験では、余白があると読む速度は落ち、理解は上がりました。"
+          },
+          "url": "https://researchinuserexperience.wordpress.com/2004/07/",
+          "sourceTitle": "Reading Online Text: A Comparison of Four White Space Layouts",
+          "publisher": "Chaparro et al. / Usability News (RUX archive)",
+          "date": "2004-07",
+          "quote": "participants read the Margin text slower, but comprehended more than the No Margin text",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "A 2005 follow-up on headings, indentation and figure placement found no effect on speed or comprehension.",
+            "ja": "見出し、字下げ、図の配置を調べた2005年の続報では、速度にも理解にも差がありませんでした。"
+          },
+          "url": "https://researchinuserexperience.wordpress.com/2005/02/13/reading-online-text-with-a-poor-layout-is-performance-worse/",
+          "sourceTitle": "Reading Online Text with a Poor Layout: Is Performance Worse?",
+          "publisher": "Chaparro, Shaikh & Baker / Usability News",
+          "date": "2005-02-13",
+          "quote": "reading speed and comprehension were not affected by layout",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "The Digital Agency accepts much tighter leading on admin and business screens that must show more data.",
+            "ja": "デジタル庁は、管理画面や業務システムでは情報量を優先して行間をかなり狭めることがあるとしています。"
+          },
+          "url": "https://design.digital.go.jp/dads/foundations/typography/",
+          "sourceTitle": "タイポグラフィ（概要）",
+          "publisher": "デジタル庁デザインシステムβ版",
+          "date": "2026-12-23",
+          "quote": "限られた画面領域で表示する情報量を優先したい場合などは、行間をかなり狭めた表示にすることがあります",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "The studies are small, from one lab, and about passages of text on 2004-era monitors. The widely repeated claim that white space raises comprehension by 20% could not be traced to an original here, so do not use it.",
+        "ja": "どちらも同じ研究室の小規模な研究で、当時のモニターで文章を読む課題です。広く引用される「余白で理解が20%向上」は原典を確認できなかったため、使わないでください。"
+      },
+      "visual": {
+        "en": "Same data, two contexts with a density switch. Article: broken padding 2px and full-bleed text; fixed padding 32px. Table of 20 rows: broken row height 72px (6 rows visible in 440px); fixed row height 36px with 13-14px text and 1px #d1d5db row lines (12 rows visible). Values that change: container padding and row height."
+      },
+      "rule": {
+        "do": {
+          "en": "Choose density per task: generous margins for reading, compact rows for comparing, with one density per view.",
+          "ja": "密度は作業ごとに選びます。読む場面は余白を広く、比べる場面は行を詰め、一つの画面では一つの密度に統一します。"
+        },
+        "avoid": {
+          "en": "Marketing-page spacing in data tables, or edge-to-edge paragraphs.",
+          "ja": "データ表に宣伝ページ並みの余白を使うこと。端まで届く段落。"
+        },
+        "check": {
+          "en": "Reading blocks: inline padding >= 16px at 320px viewport. Data tables: count fully visible rows at 1280x800 and report it; targets inside compact rows must still pass the 24x24 CSS px target test."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "reflow-at-320",
+      "group": "layout",
+      "title": {
+        "en": "Reflow without two-way scrolling",
+        "ja": "横スクロールなしで折り返す"
+      },
+      "summary": {
+        "en": "Content must work in a 320 CSS px wide column. Let the layout respond to the space available instead of to named devices.",
+        "ja": "コンテンツは幅320 CSS pxの1カラムでも使えなければなりません。特定の端末名ではなく、使える幅に応じてレイアウトを変えます。"
+      },
+      "why": {
+        "en": "A 320px width is also what a 1280px window becomes at 400% zoom, so the same work serves phones and people who enlarge text.",
+        "ja": "320pxは、幅1280pxのウィンドウを400%に拡大したときの幅でもあります。スマートフォン対応が、そのまま拡大して読む人への対応になります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "WCAG 2.2 SC 1.4.10 (AA) forbids needing to scroll in two dimensions at this width.",
+            "ja": "WCAG 2.2の達成基準1.4.10（AA）は、この幅で2方向のスクロールを必要としないことを求めています。"
+          },
+          "url": "https://www.w3.org/TR/WCAG22/",
+          "sourceTitle": "Web Content Accessibility Guidelines (WCAG) 2.2",
+          "publisher": "W3C",
+          "date": "2024-12-12",
+          "quote": "without loss of information or functionality, and without requiring scrolling in two dimensions for",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The specified width is 320 CSS px for vertically scrolling content.",
+            "ja": "縦スクロールのコンテンツでは、幅320 CSS pxが基準です。"
+          },
+          "url": "https://www.w3.org/TR/WCAG22/",
+          "sourceTitle": "Web Content Accessibility Guidelines (WCAG) 2.2",
+          "publisher": "W3C",
+          "date": "2024-12-12",
+          "quote": "Vertical scrolling content at a width equivalent to 320 CSS pixels",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Responsive web design was defined in 2010 by three ingredients.",
+            "ja": "レスポンシブWebデザインは、2010年に三つの要素で定義されました。"
+          },
+          "url": "https://alistapart.com/article/responsive-web-design/",
+          "sourceTitle": "Responsive Web Design",
+          "publisher": "Ethan Marcotte / A List Apart",
+          "date": "2010-05-25",
+          "quote": "Fluid grids, flexible images, and media queries are the three technical ingredients for responsive web design",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "GOV.UK advises designing for screen sizes, not devices.",
+            "ja": "GOV.UKは、端末ではなく画面の大きさに合わせて設計するよう勧めています。"
+          },
+          "url": "https://design-system.service.gov.uk/styles/layout/",
+          "sourceTitle": "Layout",
+          "publisher": "GOV.UK Design System",
+          "date": null,
+          "quote": "Design for different screen sizes rather than specific devices.",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "The criterion exempts parts that need two-dimensional layout, such as data tables, maps and diagrams. It is a zoom requirement for all users, not a mobile rule.",
+        "ja": "データ表、地図、図のように2次元の配置が必要な部分は対象外です。これはモバイル用の規則ではなく、拡大表示のための要件です。"
+      },
+      "visual": {
+        "en": "A card row inside a resizable frame. Broken: .grid{width:960px; grid-template-columns:repeat(3,320px)}, so at 320px the frame shows a horizontal scrollbar. Fixed: grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)) and width auto. A drag handle takes the frame from 960px to 320px and prints scrollWidth / clientWidth."
+      },
+      "rule": {
+        "do": {
+          "en": "Use fluid tracks and max-width, and add a breakpoint where the content breaks.",
+          "ja": "可変幅のトラックとmax-widthを使い、内容が崩れる位置にブレークポイントを置きます。"
+        },
+        "avoid": {
+          "en": "Fixed pixel widths on containers, or hiding content on small screens.",
+          "ja": "コンテナの固定px幅。小さい画面で内容を隠すこと。"
+        },
+        "check": {
+          "en": "Set the viewport to 320x800: document.documentElement.scrollWidth must be <= 320 (scrollable tables, maps and code blocks inside their own overflow container are allowed). Compare visible text with the 1280px view: nothing may be missing."
+        },
+        "level": "must"
+      }
+    },
+    {
+      "id": "body-size-and-leading",
+      "group": "type",
+      "title": {
+        "en": "Body size and line height",
+        "ja": "本文の大きさと行の高さ"
+      },
+      "summary": {
+        "en": "Start body text at 16 CSS px with a line height of at least 1.5, and tighten the line height as type gets larger.",
+        "ja": "本文は16 CSS px、行の高さは1.5以上から始め、文字が大きくなるほど行の高さを詰めます。"
+      },
+      "why": {
+        "en": "Below a critical size reading slows sharply; above it, extra size gains little. Line height keeps the return sweep to the next line on track.",
+        "ja": "臨界サイズより小さいと読む速度は急に落ち、それより大きくしても伸びはわずかです。行の高さは、次の行頭へ視線を戻す助けになります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Reading speed is at its maximum over a tenfold range of angular x-height, starting near 0.2 degrees.",
+            "ja": "読む速度は、xハイトの視角が約0.2度から始まる10倍の範囲で最大になります。"
+          },
+          "url": "https://graphicdesign-research.com/images/LeggeBiglow-2011.pdf",
+          "sourceTitle": "Does print size matter for reading? A review of findings from vision science and typography",
+          "publisher": "Legge & Bigelow / Journal of Vision 11(5):8",
+          "date": "2011-08-09",
+          "quote": "The fluent range extends over a factor of 10 in angular print size (x-height)",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Japan's Digital Agency sets 16 CSS px or more as the baseline for body text and UI.",
+            "ja": "デジタル庁は、本文とUIの基準値を16 CSS px以上としています。"
+          },
+          "url": "https://design.digital.go.jp/dads/foundations/typography/",
+          "sourceTitle": "タイポグラフィ（概要）",
+          "publisher": "デジタル庁デザインシステムβ版",
+          "date": "2026-12-23",
+          "quote": "本文やUIにおいては16 CSS px以上が基準値となります",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "It recommends a body line height of at least 1.5 times the font size.",
+            "ja": "本文の行の高さは、フォントサイズの1.5倍以上を推奨しています。"
+          },
+          "url": "https://design.digital.go.jp/dads/foundations/typography/",
+          "sourceTitle": "タイポグラフィ（概要）",
+          "publisher": "デジタル庁デザインシステムβ版",
+          "date": "2026-12-23",
+          "quote": "行ボックスの高さ（行高）はフォントサイズに対して少なくとも1.5倍を維持することを推奨します",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "WCAG 2.2 SC 1.4.12 (AA) requires that nothing breaks when a user sets line height to 1.5.",
+            "ja": "WCAG 2.2の達成基準1.4.12（AA）は、利用者が行の高さを1.5にしても崩れないことを求めています。"
+          },
+          "url": "https://www.w3.org/TR/WCAG22/",
+          "sourceTitle": "Web Content Accessibility Guidelines (WCAG) 2.2",
+          "publisher": "W3C",
+          "date": "2024-12-12",
+          "quote": "Line height (line spacing) to at least 1.5 times the font size",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "WCAG sets no minimum font size, and SC 1.4.12 is about tolerating user overrides, not about your default. The reading research measures visual angle, so converting it to px depends on viewing distance and typeface.",
+        "ja": "WCAGに最小文字サイズの規定はありません。1.4.12が求めるのは利用者の上書きに耐えることで、既定値の指定ではありません。読みの研究は視角で測っているため、pxへの換算は視距離と書体で変わります。"
+      },
+      "visual": {
+        "en": "One paragraph of about 60 words in a 34em column. Broken: font-size 13px, line-height 1.2. Fixed: font-size 16px, line-height 1.5. A 32px heading above it goes from line-height 1.5 (broken, looks split) to 1.2 (fixed). Only size and line-height change."
+      },
+      "rule": {
+        "do": {
+          "en": "Use >= 1rem for body and line-height 1.5 or more; use about 1.2-1.3 for headings.",
+          "ja": "本文は1rem以上、行の高さは1.5以上にします。見出しは1.2〜1.3程度にします。"
+        },
+        "avoid": {
+          "en": "Body text under 14px, px-locked line heights, or fixed-height text boxes.",
+          "ja": "14px未満の本文、pxで固定した行の高さ、高さを固定したテキスト枠。"
+        },
+        "check": {
+          "en": "Computed font-size of paragraphs >= 16px and line-height/font-size >= 1.5. Then inject line-height:1.5; letter-spacing:.12em; word-spacing:.16em; p margin-bottom:2em (all !important) and assert no clipped text (scrollHeight <= clientHeight on text containers)."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "type-scale-and-pairing",
+      "group": "type",
+      "title": {
+        "en": "Few sizes, few families, clear roles",
+        "ja": "サイズも書体も少なく、役割をはっきり"
+      },
+      "summary": {
+        "en": "Define a short type scale and give each size a job. One family with two weights is enough for most applications; add a second family only for a distinct role.",
+        "ja": "短い文字サイズの段階を決め、それぞれに役割を与えます。多くのアプリでは1書体2ウエイトで足ります。2書体目は、別の役割があるときだけ加えます。"
+      },
+      "why": {
+        "en": "Each extra size or face is a signal the reader tries to decode. When a difference has no meaning it only adds noise.",
+        "ja": "サイズや書体の違いは、読み手が意味を読み取ろうとする信号です。意味のない違いは雑音になります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "GOV.UK says its type scale was tested on different devices.",
+            "ja": "GOV.UKは、文字サイズの段階をさまざまな端末でテストしたと述べています。"
+          },
+          "url": "https://design-system.service.gov.uk/styles/type-scale/",
+          "sourceTitle": "Type scale",
+          "publisher": "GOV.UK Design System",
+          "date": null,
+          "quote": "It has been tested and iterated for readability on different devices.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "NN/g advises generally no more than three sizes in a design.",
+            "ja": "NN/gは、一般にサイズは3種類までと助言しています。"
+          },
+          "url": "https://www.nngroup.com/articles/principles-visual-design/",
+          "sourceTitle": "5 Principles of Visual Design in UX",
+          "publisher": "Nielsen Norman Group",
+          "date": "2020-03-01",
+          "quote": "generally uses no more than 3 different sizes",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Each typeface in a pairing should have a clear role.",
+            "ja": "組み合わせる書体には、それぞれ明確な役割が必要です。"
+          },
+          "url": "https://www.nngroup.com/articles/pairing-typefaces/",
+          "sourceTitle": "The Dos and Don'ts of Pairing Typefaces",
+          "publisher": "Nielsen Norman Group",
+          "date": "2022-06-19",
+          "quote": "Each typeface or style should have a clear role and purpose.",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "This is craft advice. No experiment was found showing that a particular ratio (1.2, 1.25, 1.618) or a particular pairing improves performance.",
+        "ja": "これは実務上の助言です。特定の比率（1.2、1.25、1.618）や特定の書体の組み合わせが成績を上げると示した実験は見つかりませんでした。"
+      },
+      "visual": {
+        "en": "An article card. Broken: sizes 15, 16, 17, 19, 22px, three families (Georgia, system-ui, a monospace) and weights 300/500/600/700. Fixed: sizes 14, 16, 24px, one family (system-ui) and weights 400/700. A side list prints the distinct sizes, families and weights in use."
+      },
+      "rule": {
+        "do": {
+          "en": "Map every text style to a named token such as body, label, title or heading.",
+          "ja": "すべての文字スタイルを、本文、ラベル、見出しなどの名前付きトークンに対応させます。"
+        },
+        "avoid": {
+          "en": "Sizes 1-2px apart, or a second typeface with no separate role.",
+          "ja": "1〜2pxしか違わないサイズ。別の役割がない2書体目。"
+        },
+        "check": {
+          "en": "Collect distinct computed font-size, font-family (first available) and font-weight over visible text. Expect <= 6 sizes per app page, <= 2 families (monospace for code excluded), no two sizes less than 2px apart. Thresholds are conventions."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "tabular-numerals",
+      "group": "type",
+      "title": {
+        "en": "Tabular numerals in columns",
+        "ja": "縦に比べる数字は等幅に"
+      },
+      "summary": {
+        "en": "Numbers compared down a column need digits of equal width and a shared end edge. Proportional digits make the decimal places wander.",
+        "ja": "縦に見比べる数字は、字幅をそろえ、末尾もそろえます。プロポーショナル数字では桁の位置がずれます。"
+      },
+      "why": {
+        "en": "When every digit has the same width, place value lines up, and changing values do not make the layout jitter.",
+        "ja": "字幅が同じなら桁がそろい、値が更新されても表示がゆれません。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "CSS exposes the OpenType tnum feature through font-variant-numeric.",
+            "ja": "CSSでは、font-variant-numericでOpenTypeのtnum機能を使えます。"
+          },
+          "url": "https://www.w3.org/TR/css-fonts-4/",
+          "sourceTitle": "CSS Fonts Module Level 4 (Working Draft)",
+          "publisher": "W3C",
+          "date": "2026-12-03",
+          "quote": "Enables display of tabular numerals (OpenType feature: tnum).",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "The property does nothing if the font has no tnum feature, and some fonts have tabular digits by default. No study measuring the gain was found.",
+        "ja": "フォントにtnum機能がなければ効果はありません。初期状態で等幅数字のフォントもあります。効果を測った研究は見つかりませんでした。"
+      },
+      "visual": {
+        "en": "A four-row price column: 1,111.10 / 987.65 / 12,480.00 / 71.17 in a font whose default digits are proportional. Broken: text-align:left; font-variant-numeric:proportional-nums. Fixed: text-align:right; font-variant-numeric:tabular-nums. Add a play button that updates a counter 111 to 888 to show the width jitter."
+      },
+      "rule": {
+        "do": {
+          "en": "Use font-variant-numeric: tabular-nums and end alignment for numeric columns, timers and counters.",
+          "ja": "数値の列、タイマー、カウンターには font-variant-numeric: tabular-nums と末尾ぞろえを使います。"
+        },
+        "avoid": {
+          "en": "Centred or start-aligned amounts, or a monospace face for the whole table.",
+          "ja": "金額の中央ぞろえや先頭ぞろえ。表全体を等幅書体にすること。"
+        },
+        "check": {
+          "en": "In a numeric cell's font, render '1111111111' and '0000000000' in spans: widths must be equal (difference < 0.5px). Computed text-align must be right or end, with equal decimal places down the column."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "ja-measure-and-leading",
+      "group": "type",
+      "title": {
+        "en": "Japanese line length and line gap",
+        "ja": "日本語の行長と行間"
+      },
+      "summary": {
+        "en": "Horizontal Japanese text should stay within about 40 characters per line, and needs more space between lines than Latin text does. About 20 to 35 characters suits screens.",
+        "ja": "横組みの日本語は1行40字程度までに収め、欧文より行間を広く取ります。画面では20〜35字くらいが扱いやすい範囲です。"
+      },
+      "why": {
+        "en": "Kanji and kana fill a square body with no ascender or descender rhythm, so the gap between lines has to do the separating.",
+        "ja": "漢字と仮名は正方形の字面をほぼ埋めます。欧文のような上下の凹凸がないため、行間が行の区切りを担います。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The W3C note on Japanese layout gives 40 characters as the maximum for horizontal writing.",
+            "ja": "W3Cの日本語組版の文書は、横組みの上限を40字としています。"
+          },
+          "url": "https://www.w3.org/TR/jlreq/",
+          "sourceTitle": "Requirements for Japanese Text Layout (Working Group Note)",
+          "publisher": "W3C",
+          "date": "2020-08-11",
+          "quote": "and 40 characters, maximum, in horizontal writing mode",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "It describes line gaps between half an em and one em as common, which equals a line height of about 1.5 to 2.0.",
+            "ja": "行間は文字サイズの二分から全角の間が一般的とされます。行の高さに直すと約1.5〜2.0です。"
+          },
+          "url": "https://www.w3.org/TR/jlreq/",
+          "sourceTitle": "Requirements for Japanese Text Layout (Working Group Note)",
+          "publisher": "W3C",
+          "date": "2020-08-11",
+          "quote": "set to a value between half-em spacing and the one em spacing",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "A research review of Japanese on screens found 20 to 30 characters per line suitable.",
+            "ja": "画面で読む日本語の研究解説では、1行20〜30字程度が適するとされています。"
+          },
+          "url": "https://www.jstage.jst.go.jp/article/isj/59/2/59_219/_pdf",
+          "sourceTitle": "レイアウトデザインによる効率的な読みの支援",
+          "publisher": "小林潤平 / 日本画像学会誌 59(2)",
+          "date": "2020",
+          "quote": "読みに適した行長は，一行あたり 20〜30 字程度であることがわかった",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "WCAG 2.2 SC 1.4.8 (AAA) uses 40 for CJK where it uses 80 for other scripts.",
+            "ja": "WCAG 2.2の達成基準1.4.8（AAA）は、他の文字の80字に対し、CJKは40字としています。"
+          },
+          "url": "https://www.w3.org/TR/WCAG22/",
+          "sourceTitle": "Web Content Accessibility Guidelines (WCAG) 2.2",
+          "publisher": "W3C",
+          "date": "2024-12-12",
+          "quote": "Width is no more than 80 characters or glyphs (40 if CJK).",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "jlreq is an informative note based on book typesetting, not a web requirement. The 20-30 character result comes from one research group's e-reader experiments. The same review shows speed is roughly level from 20 to 40.",
+        "ja": "jlreqは書籍の組版に基づく参考文書で、Webの必須要件ではありません。20〜30字という結果は、同じ研究グループによる電子リーダーの実験です。同じ解説では、20〜40字の速度はおおむね同じとされています。"
+      },
+      "visual": {
+        "en": "A 200-character Japanese paragraph at 16px. Broken: width 960px (60 characters per line), line-height 1.2. Fixed: max-width 35em (35 characters), line-height 1.8. Print the live character count per line under the block."
+      },
+      "rule": {
+        "do": {
+          "en": "Set max-width: 35em-40em and line-height: 1.7-1.9 on Japanese body text.",
+          "ja": "日本語の本文には max-width: 35em〜40em と line-height: 1.7〜1.9 を指定します。"
+        },
+        "avoid": {
+          "en": "Reusing a 65-75ch measure or a 1.4 line height tuned for Latin text.",
+          "ja": "欧文向けの65〜75chや行の高さ1.4をそのまま使うこと。"
+        },
+        "check": {
+          "en": "For :lang(ja) paragraphs: contentWidth / fontSize <= 40, and lineHeight / fontSize between 1.5 and 2.0. The 1.7-1.9 default is a midpoint chosen from the 1.5-2.0 range."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "ja-line-breaking",
+      "group": "type",
+      "title": {
+        "en": "Japanese line breaking",
+        "ja": "日本語の改行位置"
+      },
+      "summary": {
+        "en": "Japanese can break almost anywhere, so short headings and buttons split in the middle of a phrase. Keep phrases whole in headings and keep line-start punctuation rules everywhere.",
+        "ja": "日本語はほぼどこでも改行できるため、短い見出しやボタンでは文節の途中で切れます。見出しでは文節を保ち、行頭禁則は全体で守ります。"
+      },
+      "why": {
+        "en": "There are no spaces to mark words. Browsers therefore need the language and an instruction before they keep phrases together.",
+        "ja": "単語の区切りとなる空白がありません。文節を保つには、ブラウザに言語と指示を伝える必要があります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "word-break: auto-phrase asks the browser to keep natural phrases together.",
+            "ja": "word-break: auto-phrase は、自然な句のまとまりを保つようブラウザに求めます。"
+          },
+          "url": "https://www.w3.org/TR/css-text-4/",
+          "sourceTitle": "CSS Text Module Level 4 (Working Draft)",
+          "publisher": "W3C",
+          "date": "2026-08-14",
+          "quote": "perform language-specific content analysis to prioritize keeping natural phrases (of multiple words) together",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "If the language is unknown it must behave as normal, so lang is required.",
+            "ja": "言語が不明な場合は通常どおりに動くため、lang属性が必要です。"
+          },
+          "url": "https://www.w3.org/TR/css-text-4/",
+          "sourceTitle": "CSS Text Module Level 4 (Working Draft)",
+          "publisher": "W3C",
+          "date": "2026-08-14",
+          "quote": "If the content language of the element is unknown",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Chrome shipped it in version 119 and warns that the detection can be wrong.",
+            "ja": "Chromeは119で対応し、判定が意図と異なる場合があると注意しています。"
+          },
+          "url": "https://developer.chrome.com/blog/css-i18n-features",
+          "sourceTitle": "Introducing four new international features in CSS",
+          "publisher": "Chrome for Developers",
+          "date": "2023-12-04",
+          "quote": "it may not result in what you intend",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "In a 2016 e-reader experiment, phrase-aware layouts improved reading efficiency at specific line lengths.",
+            "ja": "2016年の電子リーダーの実験では、文節を考慮したレイアウトが特定の行長で読み効率を上げました。"
+          },
+          "url": "https://www.jstage.jst.go.jp/article/pjsai/JSAI2016/0/JSAI2016_1E22in2/_pdf",
+          "sourceTitle": "文節単位の視点移動を促す日本語リーダーの読書アシスト効果",
+          "publisher": "人工知能学会全国大会 (JSAI 2016)",
+          "date": "2016",
+          "quote": "読み効率の向上が発現する行長は工夫毎に異なっており",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "CSS Text 4 is a Working Draft, and support outside Chromium was not checked here. The value may leave ragged gaps in narrow columns, so limit it to headings, buttons and short labels.",
+        "ja": "CSS Text 4は作業草案です。Chromium以外の対応状況は、ここでは確認していません。狭い幅では行末が大きく空くことがあるため、見出し、ボタン、短いラベルに限って使います。"
+      },
+      "visual": {
+        "en": "A 28px heading in a 260px box: 「新しい働き方を支えるための業務アプリを設計する」. Broken: no lang attribute, word-break: break-all, so it splits inside words. Fixed: lang=\"ja\"; word-break: auto-phrase; line-break: strict; with <wbr> fallbacks. Draw a thin #b91c1c mark where a phrase is split."
+      },
+      "rule": {
+        "do": {
+          "en": "Set lang=\"ja\", use word-break: auto-phrase on headings and labels with <wbr> as a fallback, and use line-break: strict for prose.",
+          "ja": "lang=\"ja\" を付け、見出しとラベルに word-break: auto-phrase を使い、代替として <wbr> を入れます。文章には line-break: strict を使います。"
+        },
+        "avoid": {
+          "en": "word-break: break-all on Japanese text, or <br> placed for one screen width.",
+          "ja": "日本語に word-break: break-all を使うこと。特定の画面幅に合わせた <br>。"
+        },
+        "check": {
+          "en": "document.documentElement.lang starts with 'ja'. No Japanese text node has computed word-break: break-all or line-break: anywhere. At 320, 768 and 1280px use Range.getClientRects() to find line starts: none may be 、。」）ーっゃゅょ."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "ja-font-stack-and-palt",
+      "group": "type",
+      "title": {
+        "en": "Japanese fonts: fallback, language and palt",
+        "ja": "和文フォントの代替、言語指定、palt"
+      },
+      "summary": {
+        "en": "Name a Japanese font and end the stack with a generic family, declare the language, and keep body text at its default full-width setting. Use palt for headings only.",
+        "ja": "和文フォントを指定して最後に総称ファミリーを置き、言語を宣言します。本文は字送りを詰めず、paltは見出しだけに使います。"
+      },
+      "why": {
+        "en": "Kana and kanji are drawn to sit solid in square bodies, so tightening body text works against the design. Without a language tag the browser cannot apply Japanese-specific glyphs and rules.",
+        "ja": "仮名と漢字は、正方形の枠を密着させて並べる前提で設計されています。本文を詰めると、その設計に逆らいます。言語指定がないと、日本語用の字形や規則が適用されません。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "palt re-spaces glyphs designed on full-em widths to be proportional.",
+            "ja": "paltは、全角幅で設計された字をプロポーショナルに詰める機能です。"
+          },
+          "url": "https://www.w3.org/TR/css-fonts-4/",
+          "sourceTitle": "CSS Fonts Module Level 4 (Working Draft)",
+          "publisher": "W3C",
+          "date": "2026-12-03",
+          "quote": "glyphs designed to be set on full-em widths are re-spaced to be proportional",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Kana and kanji were designed to read well when set solid.",
+            "ja": "仮名と漢字は、ベタ組で読みやすいように設計されてきました。"
+          },
+          "url": "https://www.w3.org/TR/jlreq/",
+          "sourceTitle": "Requirements for Japanese Text Layout (Working Group Note)",
+          "publisher": "W3C",
+          "date": "2020-08-11",
+          "quote": "were designed so that they were easy to read in solid setting",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Language-specific typography is applied only when the language is declared.",
+            "ja": "言語固有の組版処理は、言語が宣言されている場合にだけ適用されます。"
+          },
+          "url": "https://www.w3.org/TR/css-text-4/",
+          "sourceTitle": "CSS Text Module Level 4 (Working Draft)",
+          "publisher": "W3C",
+          "date": "2026-08-14",
+          "quote": "language-specific typographic tailorings are only applied when the content language is known (declared)",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The Digital Agency requires that information does not depend on which font is finally shown.",
+            "ja": "デジタル庁は、情報伝達が書体に依存しないことに留意するよう求めています。"
+          },
+          "url": "https://design.digital.go.jp/dads/foundations/typography/",
+          "sourceTitle": "タイポグラフィ（概要）",
+          "publisher": "デジタル庁デザインシステムβ版",
+          "date": "2026-12-23",
+          "quote": "情報伝達は書体に非依存で実施可能なことに留意します",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "Limiting palt to headings is an inference from the solid-setting convention, not a quoted rule. No reading study of palt was found. palt has no effect in fonts without the feature.",
+        "ja": "paltを見出しに限るのは、ベタ組の慣習からの推論で、出典にある規則ではありません。paltの読みやすさを調べた研究は見つかりませんでした。機能を持たないフォントでは効果がありません。"
+      },
+      "visual": {
+        "en": "Two blocks in 'Noto Sans JP': a 32px heading 「デザイン・システム」 and a 16px paragraph. Broken: heading font-feature-settings:normal with loose katakana, paragraph 'palt' with letter-spacing:-0.05em. Fixed: heading 'palt' 1, paragraph normal with letter-spacing:0. A lang toggle (ja / zh-Hans) shows 直 and 骨 changing shape where the platform font supports it."
+      },
+      "rule": {
+        "do": {
+          "en": "End every stack with a generic family (e.g. 'Noto Sans JP', sans-serif), set lang, and apply 'palt' to headings only.",
+          "ja": "フォント指定の最後に総称ファミリー（例：'Noto Sans JP', sans-serif）を置き、langを指定し、'palt' は見出しだけに使います。"
+        },
+        "avoid": {
+          "en": "A Latin-only stack on Japanese pages, or negative letter-spacing on body text.",
+          "ja": "日本語ページで欧文フォントだけを指定すること。本文の負の字間。"
+        },
+        "check": {
+          "en": "Computed font-family of body ends with a generic keyword and contains a Japanese family or relies on lang-aware sans-serif. For body text computed letter-spacing >= 0 and font-feature-settings lacks 'palt'. Every Japanese page has lang=ja."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "contrast-wcag-and-apca",
+      "group": "colour",
+      "title": {
+        "en": "Contrast: WCAG 2.2 now, APCA not yet",
+        "ja": "コントラスト：基準はWCAG 2.2、APCAは未採用"
+      },
+      "summary": {
+        "en": "Text needs 4.5:1 against its background, or 3:1 when large; controls and meaningful graphics need 3:1. APCA is a proposed alternative and is not part of any W3C standard.",
+        "ja": "文字と背景の比は4.5:1以上、大きな文字は3:1以上が必要です。部品や意味のある図形は3:1以上です。APCAは提案中の手法で、W3Cの標準には入っていません。"
+      },
+      "why": {
+        "en": "Low vision, colour deficiency and ageing all reduce contrast sensitivity. The 4.5:1 figure was chosen to make up for that loss.",
+        "ja": "弱視、色覚特性、加齢はコントラスト感度を下げます。4.5:1は、その低下を補う値として選ばれました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "WCAG 2.2 SC 1.4.3 (AA) sets 4.5:1 for normal text.",
+            "ja": "WCAG 2.2の達成基準1.4.3（AA）は、通常の文字に4.5:1を求めています。"
+          },
+          "url": "https://www.w3.org/TR/WCAG22/",
+          "sourceTitle": "Web Content Accessibility Guidelines (WCAG) 2.2",
+          "publisher": "W3C",
+          "date": "2024-12-12",
+          "quote": "The visual presentation of text and images of text has a contrast ratio of at least 4.5:1",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "SC 1.4.11 (AA) sets 3:1 for UI components and graphical objects against adjacent colours.",
+            "ja": "達成基準1.4.11（AA）は、UI部品と図形に、隣接する色との3:1を求めています。"
+          },
+          "url": "https://www.w3.org/TR/WCAG22/",
+          "sourceTitle": "Web Content Accessibility Guidelines (WCAG) 2.2",
+          "publisher": "W3C",
+          "date": "2024-12-12",
+          "quote": "have a contrast ratio of at least 3:1 against adjacent color(s)",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The September 2026 draft of WCAG 3 has not chosen an algorithm.",
+            "ja": "2026年9月のWCAG 3草案では、計算方法はまだ決まっていません。"
+          },
+          "url": "https://www.w3.org/TR/wcag-3.0/",
+          "sourceTitle": "W3C Accessibility Guidelines (WCAG) 3.0, Working Draft",
+          "publisher": "W3C",
+          "date": "2026-09-10",
+          "quote": "The contrast algorithm used in WCAG 3 is yet to be determined.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "In February 2026, 83.9% of the top million home pages had low-contrast text.",
+            "ja": "2026年2月の調査では、上位100万サイトのトップページの83.9%に低コントラストの文字がありました。"
+          },
+          "url": "https://webaim.org/projects/million/",
+          "sourceTitle": "The WebAIM Million: 2026 report",
+          "publisher": "WebAIM",
+          "date": "2026-02",
+          "quote": "Low contrast text 83.9%",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "APCA's authors argue that one ratio cannot suit every size and weight.",
+            "ja": "APCAの作者は、一つの比率ですべてのサイズや太さを扱うことはできないと主張しています。"
+          },
+          "url": "https://git.apcacontrast.com/documentation/WhyAPCA",
+          "sourceTitle": "Why APCA as a New Contrast Method?",
+          "publisher": "APCA project",
+          "date": null,
+          "quote": "No single figure such as 4.5:1 or 3:1 can be used as a blanket target",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "The WCAG 2 formula is criticised for misjudging some pairs, dark backgrounds in particular, but that criticism comes mainly from APCA's own authors. Use APCA only as an extra check, never as a substitute for conformance. The WCAG 3 draft text contains no mention of APCA.",
+        "ja": "WCAG 2の式は、暗い背景などで一部の組み合わせを誤って判定すると批判されています。ただし、批判の多くはAPCAの作者自身によるものです。APCAは追加の確認にとどめ、適合判定の代わりにはしません。WCAG 3草案の本文にAPCAの記載はありません。"
+      },
+      "visual": {
+        "en": "A card with helper text and an input border on #ffffff. Broken: text #9ca3af (2.54:1), input border #d1d5db (1.47:1). Fixed: text #4b5563 (7.56:1), border #6b7280 (4.83:1). Print the live ratio beside each. A third sample shows the edge: #777777 fails at 4.48:1 and #767676 passes at 4.54:1."
+      },
+      "rule": {
+        "do": {
+          "en": "Meet 4.5:1 for text, 3:1 for text of 24px (or 18.66px bold) and up, and 3:1 for control boundaries, icons and focus rings.",
+          "ja": "文字は4.5:1、24px以上（太字は18.66px以上）の文字は3:1、部品の境界、アイコン、フォーカス表示は3:1以上にします。"
+        },
+        "avoid": {
+          "en": "Light grey placeholder, helper or disabled-looking text that people must read; rounding 4.48 up to 4.5.",
+          "ja": "読む必要のある文字を薄いグレーにすること。4.48を4.5に切り上げること。"
+        },
+        "check": {
+          "en": "Run axe-core color-contrast in every theme and state, plus a computed ratio (L1+0.05)/(L2+0.05) for borders, icons and focus rings. Do not round. Text over images: sample the lightest and darkest pixels behind it."
+        },
+        "level": "must"
+      }
+    },
+    {
+      "id": "colour-roles",
+      "group": "colour",
+      "title": {
+        "en": "Assign colours by role",
+        "ja": "色は役割で決める"
+      },
+      "summary": {
+        "en": "Name colours by job (surface, text, border, primary, danger) and use the accent only where an action or state is meant.",
+        "ja": "色は「面、文字、境界、主要、危険」のような役割で名付けます。強調色は、操作や状態を示す場所だけに使います。"
+      },
+      "why": {
+        "en": "If the action colour also decorates headings and icons, it stops signalling that something can be clicked. Roles also make a dark theme a swap of values instead of a rewrite.",
+        "ja": "操作の色を見出しや飾りにも使うと、押せることを示す信号でなくなります。役割で定義しておくと、ダークテーマは値の差し替えで済みます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The Digital Agency requires its primary colour to reach at least 4.5:1 on the main backgrounds.",
+            "ja": "デジタル庁は、プライマリーカラーに主要な背景色との4.5:1以上の比を求めています。"
+          },
+          "url": "https://design.digital.go.jp/dads/foundations/color/",
+          "sourceTitle": "カラー（概要）",
+          "publisher": "デジタル庁デザインシステムβ版",
+          "date": null,
+          "quote": "主要な背景色とのコントラスト比が少なくとも4.5:1以上を維持できるカラーを選択する必要があります",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "In NN/g's click study the strong version kept its accent colour for interactive elements only.",
+            "ja": "NN/gのクリック実験で、手がかりが強い版は、強調色を操作できる要素だけに使っていました。"
+          },
+          "url": "https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/",
+          "sourceTitle": "Flat UI Elements Attract Less Attention and Cause Uncertainty",
+          "publisher": "Nielsen Norman Group",
+          "date": "2017-09-03",
+          "quote": "the light purple color was used only on interactive elements",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "The value of roles is mostly maintenance and consistency, argued by design systems. Universal colour meanings are weakly supported: NN/g itself says little real research proves them.",
+        "ja": "役割分けの利点は、主に保守と一貫性で、デザインシステムの経験に基づきます。色に普遍的な意味があるという説の裏付けは弱く、NN/gも確かな研究は少ないと述べています。"
+      },
+      "visual": {
+        "en": "A toolbar and card. Broken: #1d4ed8 on the heading, the divider, a decorative icon and the button. Fixed: heading #111827, divider #d1d5db, icon #6b7280, and #1d4ed8 on the button and link only. A legend counts uses of the action colour that are not actions: 3 to 0."
+      },
+      "rule": {
+        "do": {
+          "en": "Define semantic tokens and reserve the action colour for interactive elements.",
+          "ja": "意味で名付けたトークンを定義し、操作用の色は操作できる要素だけに使います。"
+        },
+        "avoid": {
+          "en": "Raw hex values in components, or the action colour on static text.",
+          "ja": "コンポーネントに直接書いた16進値。操作できない文字に操作用の色を使うこと。"
+        },
+        "check": {
+          "en": "Find elements whose computed color or background-color equals the primary token: each must be, or sit inside, a, button, input, [role=button|link|tab] or a selected-state element. Grep component CSS for raw hex/rgb: expect none outside the token file."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "oklch-lightness",
+      "group": "colour",
+      "title": {
+        "en": "Build ramps in OKLCH",
+        "ja": "色の階調はOKLCHで作る"
+      },
+      "summary": {
+        "en": "In HSL, 50% yellow and 50% blue have very different brightness. OKLCH separates perceived lightness from hue, so a ramp of hues at one lightness behaves predictably.",
+        "ja": "HSLでは、同じ明度50%でも黄と青の明るさが大きく違います。OKLCHは知覚的な明るさと色相を分けるため、同じ明るさで色相を変えても結果を予測しやすくなります。"
+      },
+      "why": {
+        "en": "OKLCH was fitted to data on how people judge lightness, chroma and hue. HSL is only a rearrangement of RGB numbers.",
+        "ja": "OKLCHは、明るさ、彩度、色相の見え方のデータに合わせて作られました。HSLはRGBの数値を並べ替えたものです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The CSS spec states that hue angle in HSL is not perceptually uniform.",
+            "ja": "CSSの仕様は、HSLの色相角が知覚的に均等ではないと述べています。"
+          },
+          "url": "https://www.w3.org/TR/css-color-4/",
+          "sourceTitle": "CSS Color Module Level 4 (Candidate Recommendation Draft)",
+          "publisher": "W3C",
+          "date": "2026-12-17",
+          "quote": "The hue angle in HSL is not perceptually uniform",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "It credits Oklab with better hue linearity than CIE LCH.",
+            "ja": "OklabはCIE LCHより色相の直線性が良いとされています。"
+          },
+          "url": "https://www.w3.org/TR/css-color-4/",
+          "sourceTitle": "CSS Color Module Level 4 (Candidate Recommendation Draft)",
+          "publisher": "W3C",
+          "date": "2026-12-17",
+          "quote": "has improved hue linearity, hue uniformity, and chroma uniformity compared to CIE LCH",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Its author designed it to be simple while predicting perceived lightness, chroma and hue well.",
+            "ja": "作者は、扱いやすさと、知覚される明るさ、彩度、色相の予測精度を目指して設計しました。"
+          },
+          "url": "https://bottosson.github.io/posts/oklab/",
+          "sourceTitle": "A perceptual color space for image processing",
+          "publisher": "Björn Ottosson",
+          "date": "2020-12-23",
+          "quote": "doing a good job at predicting perceived lightness, chroma and hue",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Equal OKLCH lightness is not equal WCAG contrast. The ratios come out close but still need measuring. High chroma values can fall outside sRGB and get gamut-mapped, which changes the colour you see.",
+        "ja": "OKLCHの明るさが同じでも、WCAGのコントラスト比は同じになりません。近い値にはなりますが、測定が必要です。彩度を上げすぎるとsRGBの範囲を超え、色が補正されます。"
+      },
+      "visual": {
+        "en": "Six chips with white 14px labels. Broken: hsl(H 60% 50%) at H = 0, 60, 120, 180, 240, 300; white-text contrast is 5.14, 1.71, 2.14, 1.97, 8.45, 4.27. Fixed: oklch(0.52 0.085 H) at H = 30, 100, 150, 200, 260, 320; contrast is 5.74, 5.47, 5.28, 5.31, 5.53, 5.76. Print the ratio in each chip. A greyscale toggle makes the difference plain."
+      },
+      "rule": {
+        "do": {
+          "en": "Generate tag, chart and status ramps in oklch() with fixed lightness steps, then verify contrast.",
+          "ja": "タグ、グラフ、状態表示の階調は oklch() で明るさの段階を固定して作り、最後にコントラストを確認します。"
+        },
+        "avoid": {
+          "en": "Rotating the hue in hsl(), or trusting equal lightness as proof of contrast.",
+          "ja": "hsl() で色相だけを回すこと。明るさが同じならコントラストも同じだと見なすこと。"
+        },
+        "check": {
+          "en": "For each categorical set, convert to OKLCH: spread of L <= 0.05. Compute the WCAG ratio of every label/background pair: >= 4.5. Confirm each colour is inside sRGB. The 0.05 tolerance is a convention."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "dark-mode",
+      "group": "colour",
+      "title": {
+        "en": "Dark mode is a second palette",
+        "ja": "ダークモードは別の配色として作る"
+      },
+      "summary": {
+        "en": "Offer dark mode and respect the system setting, but do not treat it as better for reading. Redefine surfaces, text and accents instead of inverting them.",
+        "ja": "ダークモードを用意し、システム設定に従います。ただし、読みやすさで優れるとは考えません。反転ではなく、面、文字、強調色をそれぞれ決め直します。"
+      },
+      "why": {
+        "en": "People with normal vision read dark-on-light text better, probably because the pupil is smaller in bright light. Some people with cloudy lenses do better the other way round.",
+        "ja": "通常の視力の人は、明るい背景に暗い文字のほうがよく読めます。明るいと瞳孔が小さくなるためと考えられます。水晶体に濁りがある人などでは逆の場合もあります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "In Piepenbrock and colleagues' tests, as reported by NN/g, light mode won for both young and older adults.",
+            "ja": "NN/gが紹介するPiepenbrockらの実験では、若年層でも高齢層でもライトモードが優れていました。"
+          },
+          "url": "https://www.nngroup.com/articles/dark-mode/",
+          "sourceTitle": "Dark Mode vs. Light Mode: Which Is Better?",
+          "publisher": "Nielsen Norman Group",
+          "date": "2020-02-02",
+          "quote": "light mode won across all dimensions",
+          "strength": "secondary"
+        },
+        {
+          "text": {
+            "en": "NN/g does not recommend dark mode as the default for a general audience.",
+            "ja": "NN/gは、一般向けの既定をダークモードにすることを勧めていません。"
+          },
+          "url": "https://www.nngroup.com/articles/dark-mode/",
+          "sourceTitle": "Dark Mode vs. Light Mode: Which Is Better?",
+          "publisher": "Nielsen Norman Group",
+          "date": "2020-02-02",
+          "quote": "we don’t recommend switching to dark mode by default",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "CSS lets a page read the user's preferred theme.",
+            "ja": "CSSでは、利用者が望むテーマを取得できます。"
+          },
+          "url": "https://www.w3.org/TR/mediaqueries-5/",
+          "sourceTitle": "Media Queries Level 5 (Working Draft)",
+          "publisher": "W3C",
+          "date": "2026-02-19",
+          "quote": "reflects the user’s desire that the page use a light or dark color theme",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "The original Piepenbrock papers were not opened here, so that claim is secondary. The tests used proofreading and acuity tasks, not whole applications. Claims about eye strain or battery life were not checked.",
+        "ja": "Piepenbrockらの原論文は未確認のため、二次情報として扱っています。実験は校正と視力の課題で、アプリ全体を試したものではありません。眼精疲労や電池の節約については確認していません。"
+      },
+      "visual": {
+        "en": "A card with body text and a link. Broken dark theme: surface #121212, link still #1d4ed8 (2.8:1), card and page the same colour. Fixed: link #8ab4f8 (8.89:1), text #e0e0e0 (14.19:1), card surface #1e1e1e on page #121212. Values that change: link colour, text colour, card surface."
+      },
+      "rule": {
+        "do": {
+          "en": "Define a separate value for each colour role in dark mode, follow prefers-color-scheme, and offer a manual switch.",
+          "ja": "役割ごとにダークモード用の値を決め、prefers-color-schemeに従い、手動の切り替えも用意します。"
+        },
+        "avoid": {
+          "en": "filter: invert(1), reusing light-theme accents, or a dark-only product with no choice.",
+          "ja": "filter: invert(1) の利用。ライト用の強調色の使い回し。選択肢のないダーク専用。"
+        },
+        "check": {
+          "en": "Emulate prefers-color-scheme: dark and light, and run the full contrast check in both. Computed color-scheme must match the theme so form controls and scrollbars follow. The user's manual choice must survive a reload."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "not-by-colour-alone",
+      "group": "colour",
+      "title": {
+        "en": "Never rely on colour alone",
+        "ja": "色だけで伝えない"
+      },
+      "summary": {
+        "en": "Pair every colour signal with text, an icon, a shape or a pattern.",
+        "ja": "色で示すものには、必ず文字、アイコン、形、模様のどれかを組み合わせます。"
+      },
+      "why": {
+        "en": "Red and green, the usual pair for bad and good, are the colours most often confused.",
+        "ja": "悪い・良いを示すのによく使う赤と緑は、最も混同されやすい組み合わせです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "WCAG 2.2 SC 1.4.1 (A) forbids colour as the only visual means of conveying information.",
+            "ja": "WCAG 2.2の達成基準1.4.1（A）は、色だけで情報を伝えることを禁じています。"
+          },
+          "url": "https://www.w3.org/TR/WCAG22/",
+          "sourceTitle": "Web Content Accessibility Guidelines (WCAG) 2.2",
+          "publisher": "W3C",
+          "date": "2024-12-12",
+          "quote": "Color is not used as the only visual means of conveying information",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "About 8% of Caucasian, 5% of Asian and 4% of African males have red-green colour blindness.",
+            "ja": "赤緑色覚特性のある男性は、白人で約8%、アジア人で約5%、アフリカ系で約4%です。"
+          },
+          "url": "https://jfly.uni-koeln.de/color/",
+          "sourceTitle": "Color Universal Design (CUD)",
+          "publisher": "Okabe & Ito",
+          "date": "2008-09-24",
+          "quote": "One in twelve Caucasian (8%), one in 20 Asian (5%), and one in 25 African (4%) males",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "Simulators show a rough idea of dichromatic vision, not what a given person sees. The population shares are for men; the share among women is much lower, and no figure for it was sourced here.",
+        "ja": "シミュレーターが示すのは2色覚のおおよその見え方で、個人の見え方そのものではありません。割合は男性のものです。女性はずっと少ないとされますが、ここでは出典を確認していません。"
+      },
+      "visual": {
+        "en": "A three-row status list. Broken: 10px dots #15803d and #b91c1c with no text. Fixed: a check icon plus 'Passed' and a cross icon plus 'Failed', same colours. A greyscale toggle (filter: grayscale(1)) makes the broken rows identical. What changes: an icon and a word per row."
+      },
+      "rule": {
+        "do": {
+          "en": "Add a word or a distinct icon to every status, chart series, required field and inline link.",
+          "ja": "状態、グラフの系列、必須項目、文中のリンクには、言葉か固有のアイコンを加えます。"
+        },
+        "avoid": {
+          "en": "Red/green dots, colour-only legends, links in text with no underline.",
+          "ja": "赤と緑の点だけの表示。色だけの凡例。下線のない文中リンク。"
+        },
+        "check": {
+          "en": "Apply filter: grayscale(1) (or emulate achromatopsia in DevTools), screenshot, and check that every state is still distinguishable. For links in paragraphs: text-decoration includes underline, or another non-colour cue exists."
+        },
+        "level": "must"
+      }
+    },
+    {
+      "id": "target-size",
+      "group": "interaction",
+      "title": {
+        "en": "Targets: big enough and close enough",
+        "ja": "押す対象は大きく、近く"
+      },
+      "summary": {
+        "en": "Time to hit a target grows with distance and shrinks with size. 24 by 24 CSS px is the legal-style floor; aim for about 44 for touch.",
+        "ja": "対象を押すまでの時間は、距離が遠いほど延び、大きいほど縮みます。24×24 CSS pxは基準上の最低限です。タッチでは44前後を目指します。"
+      },
+      "why": {
+        "en": "Fitts' law models pointing as a trade between distance and width, and fingers add their own imprecision on top.",
+        "ja": "フィッツの法則は、移動距離と対象の幅の関係で操作時間を表します。指で触る場合は、さらに誤差が加わります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "WCAG 2.2 SC 2.5.8 (AA) requires 24 by 24 CSS px, with exceptions for spacing and inline links among others.",
+            "ja": "WCAG 2.2の達成基準2.5.8（AA）は24×24 CSS pxを求めています。間隔や文中リンクなどの例外があります。"
+          },
+          "url": "https://www.w3.org/TR/WCAG22/",
+          "sourceTitle": "Web Content Accessibility Guidelines (WCAG) 2.2",
+          "publisher": "W3C",
+          "date": "2024-12-12",
+          "quote": "The size of the target for pointer inputs is at least 24 by 24 CSS pixels",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The enhanced criterion (AAA) uses 44 by 44.",
+            "ja": "強化版の基準（AAA）は44×44です。"
+          },
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
+          "sourceTitle": "Understanding SC 2.5.8: Target Size (Minimum)",
+          "publisher": "W3C WAI",
+          "date": null,
+          "quote": "uses the larger 44 by 44 CSS pixel measure as its threshold size",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "A thumb study found 9.2 mm targets sufficient for single taps.",
+            "ja": "親指操作の研究では、単発のタップには9.2mmの対象で十分とされました。"
+          },
+          "url": "https://www.microsoft.com/en-us/research/publication/target-size-study-for-one-handed-thumb-use-on-small-touchscreen-devices/",
+          "sourceTitle": "Target Size Study for One-Handed Thumb Use on Small Touchscreen Devices",
+          "publisher": "Parhi, Karlson & Bederson / Microsoft Research (MobileHCI 2006)",
+          "date": "2006",
+          "quote": "target size of 9.2 mm for discrete tasks",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Fitts' law is heavily used in HCI research.",
+            "ja": "フィッツの法則はHCI研究で広く使われています。"
+          },
+          "url": "https://grouplab.cpsc.ucalgary.ca/grouplab/uploads/Publications/Publications/2007-PredictiveModelMenus.CHI.pdf",
+          "sourceTitle": "A Predictive Model of Menu Performance",
+          "publisher": "Cockburn, Gutwin & Greenberg / CHI 2007",
+          "date": "2007",
+          "quote": "Fitts’ Law has been heavily used in HCI research",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "This is one of the best supported laws in the field, but it predicts pointing time, not whether people notice or understand a control. The 2006 thumb study used small devices of its time, and px-to-mm conversion varies by device.",
+        "ja": "この分野で特に裏付けの強い法則です。ただし、予測するのは指し示す時間で、気づくか、理解できるかは対象外です。2006年の親指の研究は当時の小型端末によるもので、pxとmmの換算は端末で変わります。"
+      },
+      "visual": {
+        "en": "A row of three icon buttons. Broken: 16x16px hit areas with 4px gaps. Fixed: the same 16px icons with padding 14px for 44x44px hit areas and 8px gaps. Overlay the hit boxes in rgba(29,78,216,.15) and a 24px circle on each centre. Only padding and gap change."
+      },
+      "rule": {
+        "do": {
+          "en": "Make pointer targets at least 24x24 CSS px everywhere and about 44x44 for touch-first controls; extend the hit area with padding.",
+          "ja": "対象はどこでも24×24 CSS px以上、タッチ中心の操作は44×44程度にします。押せる範囲はpaddingで広げます。"
+        },
+        "avoid": {
+          "en": "Icon-only hit areas the size of the glyph, or a destructive action next to a common one.",
+          "ja": "アイコンと同じ大きさしかない押下範囲。よく使う操作の隣に破壊的な操作を置くこと。"
+        },
+        "check": {
+          "en": "For every a, button, input and [role=button] not inside a sentence: getBoundingClientRect() width and height >= 24, or a 24px circle on its centre intersects no other target or its circle. With pointer: coarse emulated, report targets under 44."
+        },
+        "level": "must"
+      }
+    },
+    {
+      "id": "response-time-and-feedback",
+      "group": "interaction",
+      "title": {
+        "en": "Answer within 0.1, 1 and 10 seconds",
+        "ja": "0.1秒、1秒、10秒を目安に応答する"
+      },
+      "summary": {
+        "en": "Acknowledge input within about 0.1 s, show progress after about 1 s, and show remaining work and a way out near 10 s.",
+        "ja": "操作への反応は約0.1秒以内に返し、1秒を超えるなら進行中と示します。10秒に近づくなら、残りの量と中止の手段を示します。"
+      },
+      "why": {
+        "en": "Without a visible reaction people cannot tell whether the click registered, so they click again or leave.",
+        "ja": "目に見える反応がないと、押せたかどうか分かりません。もう一度押すか、離れてしまいます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "0.1 s is about the limit for a reaction to feel instantaneous.",
+            "ja": "0.1秒は、即座に反応したと感じられる限界の目安です。"
+          },
+          "url": "https://www.nngroup.com/articles/response-times-3-important-limits/",
+          "sourceTitle": "Response Times: The 3 Important Limits",
+          "publisher": "Nielsen Norman Group",
+          "date": "1993-01-01",
+          "quote": "0.1 second is about the limit for having the user feel that the system is reacting instantaneously",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "1 s is about the limit for an unbroken flow of thought.",
+            "ja": "1秒は、思考の流れが途切れない限界の目安です。"
+          },
+          "url": "https://www.nngroup.com/articles/response-times-3-important-limits/",
+          "sourceTitle": "Response Times: The 3 Important Limits",
+          "publisher": "Nielsen Norman Group",
+          "date": "1993-01-01",
+          "quote": "1.0 second is about the limit for the user's flow of thought to stay uninterrupted",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "10 s is about the limit for keeping attention.",
+            "ja": "10秒は、注意を保てる限界の目安です。"
+          },
+          "url": "https://www.nngroup.com/articles/response-times-3-important-limits/",
+          "sourceTitle": "Response Times: The 3 Important Limits",
+          "publisher": "Nielsen Norman Group",
+          "date": "1993-01-01",
+          "quote": "10 seconds is about the limit for keeping the user's attention focused on the dialogue",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "These are order-of-magnitude guides going back to a 1968 paper by Robert Miller, not sharp thresholds. Nielsen's wording is 'about' each time.",
+        "ja": "1968年のRobert Millerの論文にさかのぼる桁の目安で、厳密な境界ではありません。Nielsenも毎回「約」と書いています。"
+      },
+      "visual": {
+        "en": "A Save button with a simulated 2 s request. Broken: no change for 2000ms, then 'Saved'. Fixed: pressed state within 100ms, label 'Saving…' with a spinner after 300ms and aria-busy=true, then 'Saved'. Add a slider for latency (0.05-12 s) and mark 0.1, 1 and 10 s on a time axis."
+      },
+      "rule": {
+        "do": {
+          "en": "Change something visible within 100 ms of every action; add an indicator past 1 s and progress plus cancel towards 10 s.",
+          "ja": "どの操作でも100ミリ秒以内に見た目を変えます。1秒を超えるなら進行表示を、10秒に近づくなら進捗と中止を出します。"
+        },
+        "avoid": {
+          "en": "Silent waits, or a spinner that flashes for a fast response.",
+          "ja": "無反応の待ち時間。速い応答で一瞬だけ光るスピナー。"
+        },
+        "check": {
+          "en": "Throttle the network to Slow 4G. After click(), a MutationObserver or screenshot diff must show a change within 100ms. If the request lasts > 1s, assert [aria-busy=true], role=status or role=progressbar is present. If > 10s, assert a determinate indicator or a cancel control."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "signifiers",
+      "group": "interaction",
+      "title": {
+        "en": "Make actions look like actions",
+        "ja": "操作できるものは、そう見せる"
+      },
+      "summary": {
+        "en": "A control needs a visible cue that it can be operated: an underline, a border, a fill, a familiar shape. The possibility of acting is useless if nobody sees it.",
+        "ja": "操作できるものには、下線、枠、塗り、見慣れた形など、目に見える手がかりが必要です。操作できても、気づかれなければ役に立ちません。"
+      },
+      "why": {
+        "en": "People decide where to click from what they perceive. Norman calls such a perceivable cue a signifier and says providing it is the designer's job.",
+        "ja": "人は見えるものからどこを押すかを決めます。Normanは、知覚できる手がかりをシグニファイアと呼び、それを用意するのがデザイナーの仕事だとしました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Norman: what design must provide are signifiers.",
+            "ja": "Normanは、デザインが用意すべきなのはシグニファイアだと述べています。"
+          },
+          "url": "https://jnd.org/signifiers-not-affordances/",
+          "sourceTitle": "Signifiers, not affordances",
+          "publisher": "Don Norman",
+          "date": "2008-11-17",
+          "quote": "what people need, and what design must provide, are signifiers",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "In a 71-person eyetracking test, pages with weak signifiers took 22% longer to look over before finding the target.",
+            "ja": "71人の視線計測実験では、手がかりの弱いページで、対象を見つけるまでの時間が22%長くなりました。"
+          },
+          "url": "https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/",
+          "sourceTitle": "Flat UI Elements Attract Less Attention and Cause Uncertainty",
+          "publisher": "Nielsen Norman Group",
+          "date": "2017-09-03",
+          "quote": "participants spent 22% more time (i.e., slower task performance) looking at the pages with weak signifiers",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "The 22% applies to finding one target on one page. NN/g says the slowdown for a full task would often be smaller. Flat style as such is not the fault; missing cues are.",
+        "ja": "22%は、1ページで一つの対象を探す時間についての値です。NN/gも、作業全体での遅れはもっと小さいことが多いと述べています。問題はフラットな見た目ではなく、手がかりがないことです。"
+      },
+      "visual": {
+        "en": "A card with body text, a link and a button. Broken: link is #1f2937 with no underline, button is plain bold text. Fixed: link #1d4ed8 with underline, button with #1d4ed8 fill, 8px 16px padding and 6px radius. Values that change: text-decoration, colour, background, padding."
+      },
+      "rule": {
+        "do": {
+          "en": "Underline links in text, give buttons a visible boundary or fill, and style static text differently from both.",
+          "ja": "文中のリンクには下線を付け、ボタンには境界か塗りを付け、操作できない文字とは見た目を分けます。"
+        },
+        "avoid": {
+          "en": "Hover-only cues, ghost text buttons for main actions, static text styled like a link.",
+          "ja": "マウスを重ねたときだけ出る手がかり。主要な操作を枠のない文字で置くこと。リンクに見える普通の文字。"
+        },
+        "check": {
+          "en": "For every interactive element, compare computed color, text-decoration, border and background with the surrounding text in the resting state: at least one must differ (not cursor alone). Conversely, no non-interactive element shares the link or button style."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "undo-over-confirm",
+      "group": "interaction",
+      "title": {
+        "en": "Prefer undo to 'Are you sure?'",
+        "ja": "確認より取り消し"
+      },
+      "summary": {
+        "en": "Do the action at once and offer undo. Keep confirmation for things that cannot be reversed, and name exactly what will be lost.",
+        "ja": "操作はすぐ実行し、取り消しを用意します。確認ダイアログは元に戻せない操作だけに使い、何が失われるかを具体的に書きます。"
+      },
+      "why": {
+        "en": "A dialog seen many times is answered by habit, so it stops protecting anyone. Undo still works after the mistake has been made.",
+        "ja": "何度も出るダイアログには習慣で答えてしまい、歯止めになりません。取り消しなら、間違えた後でも効きます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Raskin's rule from 2007.",
+            "ja": "Raskinが2007年に示した原則です。"
+          },
+          "url": "https://alistapart.com/article/neveruseawarning/",
+          "sourceTitle": "Never Use a Warning When you Mean Undo",
+          "publisher": "Aza Raskin / A List Apart",
+          "date": "2007-07-21",
+          "quote": "Never use a warning when you mean undo",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "NN/g says not to confirm routine actions.",
+            "ja": "NN/gは、日常的な操作に確認を出さないよう述べています。"
+          },
+          "url": "https://www.nngroup.com/articles/confirmation-dialog/",
+          "sourceTitle": "Confirmation Dialogs Can Prevent User Errors",
+          "publisher": "Nielsen Norman Group",
+          "date": "2018-02-18",
+          "quote": "Do not use confirmation dialogs for routine actions.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "WCAG 2.2 SC 3.3.4 (AA) covers pages that modify or delete stored user data. They must offer reversal, checking or confirmation.",
+            "ja": "WCAG 2.2の達成基準3.3.4（AA）は、保存済みの利用者データを変更・削除するページに、取り消し、確認、見直しのどれかを求めています。"
+          },
+          "url": "https://www.w3.org/TR/WCAG22/",
+          "sourceTitle": "Web Content Accessibility Guidelines (WCAG) 2.2",
+          "publisher": "W3C",
+          "date": "2024-12-12",
+          "quote": "that modify or delete user-controllable data in data storage systems",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "The case for undo is expert argument; no controlled comparison was found. WCAG accepts either undo or confirmation. A short-lived toast is a weak undo: people who read slowly or use a screen reader can miss it.",
+        "ja": "取り消しを優先する根拠は専門家の主張で、統制された比較は見つかりませんでした。WCAGはどちらでも認めています。すぐ消えるトーストだけでは不十分です。読むのに時間がかかる人やスクリーンリーダー利用者が見逃します。"
+      },
+      "visual": {
+        "en": "A list of four files with a delete icon. Broken: click opens a modal 'Are you sure? Yes / No'. Fixed: the row collapses at once and a bar reads 'Deleted report.pdf. Undo', staying until dismissed. For the irreversible case show a dialog 'Delete workspace Acme? 42 projects will be erased. Delete workspace / Keep'."
+      },
+      "rule": {
+        "do": {
+          "en": "Make deletion reversible, with undo in place or a recoverable trash. If it cannot be reversed, confirm with the object's name and a verb button.",
+          "ja": "削除は、その場の取り消しやごみ箱で元に戻せるようにします。戻せない場合は、対象の名前と動詞のボタンで確認します。"
+        },
+        "avoid": {
+          "en": "'Are you sure?' with Yes/No, or confirming every routine action.",
+          "ja": "「よろしいですか？」と「はい／いいえ」。日常の操作に毎回確認を出すこと。"
+        },
+        "check": {
+          "en": "Trigger each destructive action: either an Undo control appears and restores the item (compare DOM/API before and after), or a dialog appears whose text contains the item name and whose confirm button is not 'OK' or 'Yes'. Undo must be keyboard reachable."
+        },
+        "level": "must"
+      }
+    },
+    {
+      "id": "recognition-and-visible-labels",
+      "group": "interaction",
+      "title": {
+        "en": "Recognition over recall",
+        "ja": "思い出させず、見せて選ばせる"
+      },
+      "summary": {
+        "en": "Keep options, labels and earlier choices on screen. The commonest failure is a placeholder used as the only label.",
+        "ja": "選択肢、ラベル、前に選んだ内容は画面に残します。よくある失敗は、プレースホルダーをラベル代わりにすることです。"
+      },
+      "why": {
+        "en": "Recognising an item is easier because the screen supplies cues that recall has to find in memory.",
+        "ja": "見て分かるほうが楽なのは、思い出すための手がかりを画面が与えてくれるからです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Recall from scratch is harder than recognising an option in a list.",
+            "ja": "一から思い出すのは、一覧から見つけるより難しいことです。"
+          },
+          "url": "https://www.nngroup.com/articles/recognition-and-recall/",
+          "sourceTitle": "Memory Recognition and Recall in User Interfaces",
+          "publisher": "Nielsen Norman Group",
+          "date": "2024-01-15",
+          "quote": "Recalling items from scratch is harder than recognizing the correct option in a list of choices",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "WCAG 2.2 SC 3.3.2 (A) requires labels or instructions for input.",
+            "ja": "WCAG 2.2の達成基準3.3.2（A）は、入力にラベルか説明を求めています。"
+          },
+          "url": "https://www.w3.org/TR/WCAG22/",
+          "sourceTitle": "Web Content Accessibility Guidelines (WCAG) 2.2",
+          "publisher": "W3C",
+          "date": "2024-12-12",
+          "quote": "Labels or instructions are provided when content requires user input.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "GOV.UK bans placeholders in place of labels because they vanish on typing.",
+            "ja": "GOV.UKは、入力すると消えるため、ラベル代わりのプレースホルダーを禁じています。"
+          },
+          "url": "https://design-system.service.gov.uk/components/text-input/",
+          "sourceTitle": "Text input",
+          "publisher": "GOV.UK Design System",
+          "date": null,
+          "quote": "Do not use placeholder text in place of a label, or for hints or examples",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "The memory effect is well established in psychology, but the source used here is a practitioner summary. Showing everything at once is not the goal, because it costs scanning time.",
+        "ja": "記憶の効果は心理学で広く認められていますが、ここでの出典は実務者による要約です。すべてを一度に見せることが目的ではありません。走査の負担が増えます。"
+      },
+      "visual": {
+        "en": "A three-field address form, already filled in. Broken: no labels, only placeholders, so the filled fields show just values such as '03-1234' with no meaning. Fixed: a visible 14px/600 label above each input with a 4px gap, and an example in hint text below the label. What changes: a label element per field."
+      },
+      "rule": {
+        "do": {
+          "en": "Put a persistent visible label above each field and keep hints outside the input.",
+          "ja": "各項目の上に、消えないラベルを置き、ヒントは入力欄の外に出します。"
+        },
+        "avoid": {
+          "en": "Placeholder-only fields, icon-only navigation without text, codes the user must remember between screens.",
+          "ja": "プレースホルダーだけの入力欄。文字のないアイコンだけのナビゲーション。画面をまたいで覚えさせるコード。"
+        },
+        "check": {
+          "en": "Every input, select and textarea has a visible <label for> (or aria-labelledby pointing at visible text) after a value is typed. The accessible name must not come from placeholder alone. Icon-only buttons have an accessible name and, in navigation, visible text."
+        },
+        "level": "must"
+      }
+    },
+    {
+      "id": "jakobs-law",
+      "group": "interaction",
+      "title": {
+        "en": "Follow conventions (Jakob's law)",
+        "ja": "慣習に従う（ヤコブの法則）"
+      },
+      "summary": {
+        "en": "People arrive with habits formed on other sites. Put common things where they are expected and spend originality on what is unique to your product.",
+        "ja": "人は、ほかのサイトで身につけた習慣を持って訪れます。よくある機能は予想される場所に置き、独自性は自分の製品ならではの部分に使います。"
+      },
+      "why": {
+        "en": "Learned patterns transfer, so a familiar control has almost no learning cost.",
+        "ja": "覚えた操作は別の場所でも通用します。見慣れた部品なら、学ぶ手間がほとんどありません。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Nielsen's statement from 2000.",
+            "ja": "2000年のNielsenの記述です。"
+          },
+          "url": "https://www.nngroup.com/articles/end-of-web-design/",
+          "sourceTitle": "End of Web Design",
+          "publisher": "Nielsen Norman Group",
+          "date": "2000-07-22",
+          "quote": "Users spend most of their time on other sites.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "The same idea is written into the consistency heuristic.",
+            "ja": "同じ考えは、一貫性のヒューリスティックにも書かれています。"
+          },
+          "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+          "sourceTitle": "10 Usability Heuristics for User Interface Design",
+          "publisher": "Nielsen Norman Group",
+          "date": "1994-04-24",
+          "quote": "Follow platform and industry conventions.",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "It is called a law, but it is an argument from experience, not an equation or an experiment. It does not justify copying a harmful convention.",
+        "ja": "「法則」と呼ばれますが、経験に基づく主張で、数式でも実験結果でもありません。有害な慣習をまねる理由にはなりません。"
+      },
+      "visual": {
+        "en": "A shop header. Broken: logo on the right with no link, search as a hidden word 'Discover', cart as an abstract shape in the footer. Fixed: logo top left linking to /, a visible search field, a cart icon with the text 'Cart' and a count at top right. Only position, label and icon change."
+      },
+      "rule": {
+        "do": {
+          "en": "Use native elements and common placement for navigation, search, sign-in, cart and form controls.",
+          "ja": "ナビゲーション、検索、サインイン、カート、フォーム部品には、標準の要素と一般的な配置を使います。"
+        },
+        "avoid": {
+          "en": "Renaming common features, or replacing native controls with custom ones for style alone.",
+          "ja": "一般的な機能に独自の名前を付けること。見た目だけのために標準の部品を作り直すこと。"
+        },
+        "check": {
+          "en": "The logo is a link to the home page. Search is input[type=search] or role=searchbox. Selects, checkboxes and dates are native elements or follow the ARIA APG keyboard pattern. Flag custom labels for home, search, cart, sign in and settings."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "nielsen-heuristics",
+      "group": "interaction",
+      "title": {
+        "en": "Nielsen's ten heuristics as a review list",
+        "ja": "Nielsenの10原則を点検表に使う"
+      },
+      "summary": {
+        "en": "Ten broad rules for inspecting an interface: status, real-world language, control, consistency, error prevention, recognition, efficiency, minimalism, error recovery and help.",
+        "ja": "画面を点検するための大まかな10の原則です。状態の表示、現実の言葉、利用者の主導権、一貫性、エラー予防、再認、効率、簡潔さ、エラーからの回復、ヘルプからなります。"
+      },
+      "why": {
+        "en": "They were distilled from a set of real usability problems, so they work as reminders of where interfaces usually fail.",
+        "ja": "実際のユーザビリティ問題の分析から絞り込まれたため、画面が失敗しやすい場所を思い出す助けになります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The 1994 set came from a factor analysis of 249 problems.",
+            "ja": "1994年版は、249件の問題の因子分析から作られました。"
+          },
+          "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+          "sourceTitle": "10 Usability Heuristics for User Interface Design",
+          "publisher": "Nielsen Norman Group",
+          "date": "1994-04-24",
+          "quote": "I refined the heuristics based on a factor analysis of 249 usability problems",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Nielsen calls them broad rules of thumb.",
+            "ja": "Nielsen自身が、大まかな経験則と呼んでいます。"
+          },
+          "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+          "sourceTitle": "10 Usability Heuristics for User Interface Design",
+          "publisher": "Nielsen Norman Group",
+          "date": "1994-04-24",
+          "quote": "they are broad rules of thumb and not specific usability guidelines",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "They find candidate problems and do not prove that a design works. A pass from one reviewer, or from an AI agent, does not replace watching users.",
+        "ja": "見つかるのは問題の候補で、良いデザインだと証明するものではありません。一人の評価者やAIエージェントの点検は、利用者の観察の代わりになりません。"
+      },
+      "visual": {
+        "en": "A file-upload widget with ten numbered markers. Broken: no progress, message 'Error 0x80', no cancel, icon-only actions. Fixed: '2 of 3 uploaded' (1), 'File is over 10 MB' (2, 9), a Cancel button (3), labelled actions (6). Clicking a marker names the heuristic and flips only that detail."
+      },
+      "rule": {
+        "do": {
+          "en": "After building a screen, go through the ten one by one and record each finding with its location and severity.",
+          "ja": "画面を作ったら10項目を順に確認し、見つけた点を場所と深刻度とともに記録します。"
+        },
+        "avoid": {
+          "en": "Citing a heuristic as proof, or reporting a score without findings.",
+          "ja": "原則を証拠のように持ち出すこと。具体的な指摘のない点数だけの報告。"
+        },
+        "check": {
+          "en": "For each heuristic output: pass, fail or not applicable, a CSS selector or screenshot region, and one sentence of evidence. At minimum automate #1 (visible change after each action), #3 (Escape and Cancel work in dialogs) and #9 (error text next to the field)."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "motion-duration-easing",
+      "group": "motion",
+      "title": {
+        "en": "Short motion with eased ends",
+        "ja": "動きは短く、端をなめらかに"
+      },
+      "summary": {
+        "en": "Most interface motion belongs between 100 and 400 ms, with larger moves taking longer and exits a little shorter than entrances. Use easing instead of constant speed for things that move.",
+        "ja": "画面の動きは、多くが100〜400ミリ秒に収まります。大きな動きほど長く、消える動きは現れる動きより少し短くします。移動には等速ではなくイージングを使います。"
+      },
+      "why": {
+        "en": "Motion has to last long enough to be followed but not long enough to become a wait. Slower ends give the eye time to pick up and land.",
+        "ja": "動きは、目で追える長さが必要ですが、長すぎると待ち時間になります。両端が緩やかだと、視線が捉えやすく、止まる位置も追えます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "NN/g gives 100-500 ms as the general range.",
+            "ja": "NN/gは、一般的な範囲を100〜500ミリ秒としています。"
+          },
+          "url": "https://www.nngroup.com/articles/animation-duration/",
+          "sourceTitle": "Executing UX Animations: Duration and Motion Characteristics",
+          "publisher": "Nielsen Norman Group",
+          "date": "2020-02-09",
+          "quote": "the duration of most animations should be in the range of 100–500 ms",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "It says 500 ms already starts to feel like a drag.",
+            "ja": "500ミリ秒になると、もたつきを感じ始めるとしています。"
+          },
+          "url": "https://www.nngroup.com/articles/animation-duration/",
+          "sourceTitle": "Executing UX Animations: Duration and Motion Characteristics",
+          "publisher": "Nielsen Norman Group",
+          "date": "2020-02-09",
+          "quote": "At 500ms, animations start to feel like a real drag for users",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "In a 2011 tracking experiment slow-in/slow-out did best, though results varied with the type of transition.",
+            "ja": "2011年の追跡実験では、両端を緩めた動きが最も良い成績でした。ただし、遷移の種類で差が出ました。"
+          },
+          "url": "https://www.cs.au.dk/~elm/pdf/timedistort.pdf",
+          "sourceTitle": "Temporal Distortion for Animated Transitions",
+          "publisher": "Dragicevic et al. / CHI 2011",
+          "date": "2011",
+          "quote": "outperformed other techniques, but we saw technique differences depending on the type of visual transition",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Carbon ties duration to the distance or size change.",
+            "ja": "Carbonは、移動距離や大きさの変化に応じて長さを決めます。"
+          },
+          "url": "https://www.carbondesignsystem.com/building-blocks/foundations/motion/overview",
+          "sourceTitle": "Motion",
+          "publisher": "IBM Carbon Design System",
+          "date": null,
+          "quote": "Motion’s duration should be dynamic based on the size of the animation",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "The millisecond ranges are practitioner guidance. The easing experiment tracked moving points in visualisations, not menus or dialogs. Colour and opacity fades do not need a curve that suggests weight.",
+        "ja": "ミリ秒の範囲は実務者の目安です。イージングの実験は、可視化の中で動く点を追う課題で、メニューやダイアログではありません。色や透明度の変化に、重さを感じさせる曲線は不要です。"
+      },
+      "visual": {
+        "en": "A side panel 320px wide that slides in. Broken: transition: transform 800ms linear for both directions. Fixed: enter 250ms cubic-bezier(0,0,.2,1), exit 200ms cubic-bezier(.4,0,1,1). Show a time bar and an outline trail every 50ms. Only duration and timing function change."
+      },
+      "rule": {
+        "do": {
+          "en": "Use about 100 ms for small feedback, 200-300 ms for panels and dialogs, and never over 400 ms without a reason.",
+          "ja": "小さな反応は約100ミリ秒、パネルやダイアログは200〜300ミリ秒にし、理由なく400ミリ秒を超えません。"
+        },
+        "avoid": {
+          "en": "Linear movement, transition: all, or animation that blocks input.",
+          "ja": "等速の移動。transition: all。入力を妨げるアニメーション。"
+        },
+        "check": {
+          "en": "document.getAnimations() after each interaction: duration <= 400ms for finite UI transitions, and transform animations do not use linear easing. Animate only transform and opacity. Confirm the control accepts input before the animation ends."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "reduced-motion",
+      "group": "motion",
+      "title": {
+        "en": "Respect reduced motion",
+        "ja": "動きを減らす設定に従う"
+      },
+      "summary": {
+        "en": "When the system asks for less motion, remove sliding, zooming and parallax and keep the state change itself.",
+        "ja": "システムで動きを減らす設定になっているときは、移動、拡大、パララックスをやめ、状態の変化だけを残します。"
+      },
+      "why": {
+        "en": "Movement across the field of view can trigger dizziness and nausea in people with vestibular disorders. The reaction can outlast the visit.",
+        "ja": "視野を横切る動きは、前庭機能に障害のある人にめまいや吐き気を起こすことがあります。症状が閲覧後まで続く場合もあります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "WCAG 2.2 SC 2.3.3 (AAA) requires that interaction-triggered motion can be disabled.",
+            "ja": "WCAG 2.2の達成基準2.3.3（AAA）は、操作で起こる動きを無効にできることを求めています。"
+          },
+          "url": "https://www.w3.org/TR/WCAG22/",
+          "sourceTitle": "Web Content Accessibility Guidelines (WCAG) 2.2",
+          "publisher": "W3C",
+          "date": "2024-12-12",
+          "quote": "Motion animation triggered by interaction can be disabled, unless the animation is essential",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "W3C lists nausea, migraine and possible bed rest among the effects.",
+            "ja": "W3Cは、吐き気、片頭痛、安静が必要になる可能性を挙げています。"
+          },
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html",
+          "sourceTitle": "Understanding SC 2.3.3: Animation from Interactions",
+          "publisher": "W3C WAI",
+          "date": null,
+          "quote": "Triggered reactions include nausea, migraine headaches, and potentially needing bed rest to recover.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The media feature reports a request to remove or replace such motion.",
+            "ja": "このメディア特性は、そうした動きの除去や置き換えを望む設定を表します。"
+          },
+          "url": "https://www.w3.org/TR/mediaqueries-5/",
+          "sourceTitle": "Media Queries Level 5 (Working Draft)",
+          "publisher": "W3C",
+          "date": "2026-02-19",
+          "quote": "they prefer an interface that removes or replaces the types of motion-based animation",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "The criterion is AAA, so legal targets at AA do not require it. It is marked must here because the harm is physical and the fix is a few lines of CSS. Reduced does not mean none: a short fade is usually fine.",
+        "ja": "この基準はAAAのため、AAを目標とする場合は必須ではありません。身体への影響があり、数行のCSSで直せるため、ここでは必須としています。動きをすべてなくす必要はなく、短いフェードは通常問題ありません。"
+      },
+      "visual": {
+        "en": "A notification card and a three-layer parallax strip. Broken: the card flies 400px with a bounce over 600ms and layers move at different speeds, whatever the setting. Fixed under reduce: opacity 0 to 1 over 150ms, transform none, layers static. A switch in the page simulates the preference so no reader is forced to see the motion; keep it off by default."
+      },
+      "rule": {
+        "do": {
+          "en": "Write motion inside @media (prefers-reduced-motion: no-preference), or replace it with a fade under reduce.",
+          "ja": "動きは @media (prefers-reduced-motion: no-preference) の中に書くか、reduceのときにフェードへ置き換えます。"
+        },
+        "avoid": {
+          "en": "Autoplaying parallax, scroll-jacking, or removing the feedback along with the motion.",
+          "ja": "自動再生のパララックス。スクロールの乗っ取り。動きと一緒に反応まで消すこと。"
+        },
+        "check": {
+          "en": "Emulate prefers-reduced-motion: reduce, trigger every interaction and scroll the page. document.getAnimations() must contain no transform, translate, scale, rotate, top or left animation longer than 1ms, and the end state must equal the normal end state. Check JS libraries and scroll-behavior too."
+        },
+        "level": "must"
+      }
+    },
+    {
+      "id": "error-messages",
+      "group": "words",
+      "title": {
+        "en": "Errors: what happened, how to fix it, where",
+        "ja": "エラーは、何が、どう直すか、どこか"
+      },
+      "summary": {
+        "en": "Put the message next to the field, in text, saying what is wrong and what to do. Keep what the user typed.",
+        "ja": "メッセージは該当する項目のそばに文字で出し、何が問題で、どうすればよいかを書きます。入力済みの内容は消しません。"
+      },
+      "why": {
+        "en": "The person is stuck at that moment. A specific instruction is the shortest way forward, while a code or a scolding tells them nothing.",
+        "ja": "利用者はその場で行き詰まっています。具体的な指示が最短の解決策で、コードや叱るような言葉は役に立ちません。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "WCAG 2.2 SC 3.3.1 (A) requires the item to be identified and the error described in text.",
+            "ja": "WCAG 2.2の達成基準3.3.1（A）は、該当箇所の特定と、文字での説明を求めています。"
+          },
+          "url": "https://www.w3.org/TR/WCAG22/",
+          "sourceTitle": "Web Content Accessibility Guidelines (WCAG) 2.2",
+          "publisher": "W3C",
+          "date": "2024-12-12",
+          "quote": "the item that is in error is identified and the error is described to the user in text",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "GOV.UK asks for what happened and how to fix it.",
+            "ja": "GOV.UKは、何が起きたかと直し方を書くよう求めています。"
+          },
+          "url": "https://design-system.service.gov.uk/components/error-message/",
+          "sourceTitle": "Error message",
+          "publisher": "GOV.UK Design System",
+          "date": null,
+          "quote": "Describe what has happened and tell them how to fix it.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "GOV.UK also bans 'please' in error messages because it implies a choice.",
+            "ja": "GOV.UKは、選択の余地があるように聞こえるため、エラー文での「please」も禁じています。"
+          },
+          "url": "https://design-system.service.gov.uk/components/error-message/",
+          "sourceTitle": "Error message",
+          "publisher": "GOV.UK Design System",
+          "date": null,
+          "quote": "because it implies a choice",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "In a 2009 test of six form variants with 22 people, the best inline validation raised success by 22%.",
+            "ja": "22人で6種類のフォームを試した2009年のテストでは、最良のインライン検証で成功率が22%上がりました。"
+          },
+          "url": "https://alistapart.com/article/inline-validation-in-web-forms/",
+          "sourceTitle": "Inline Validation in Web Forms",
+          "publisher": "Luke Wroblewski / A List Apart",
+          "date": "2009-09-01",
+          "quote": "a 22% increase in success rates, a 22% decrease in errors made",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "The inline validation test was small and its figures come from a magazine article. Validating too early is hostile, so wait until the person leaves the field. The ban on 'please' is an English style rule; in Japanese, polite requests are normal.",
+        "ja": "インライン検証のテストは小規模で、数値は雑誌記事によるものです。早すぎる検証は不快なので、項目を離れてから行います。「please」を避けるのは英語の文体規則で、日本語では丁寧な依頼の形が普通です。"
+      },
+      "visual": {
+        "en": "An email field with 'taro@' typed in. Broken: a red 1px border and a banner at the top saying 'Invalid input (E-102)'. Fixed: under the field, in #b91c1c with an icon, 'Enter an email address with a domain, like name@example.com', border 2px #b91c1c, value kept. Changes: text, position, icon."
+      },
+      "rule": {
+        "do": {
+          "en": "Write '[what is wrong] + [what to do]' beside the field, link it with aria-describedby and aria-invalid, and add a summary for long forms.",
+          "ja": "項目のそばに「何が問題か」と「どう直すか」を書き、aria-describedby と aria-invalid で関連付けます。長いフォームには一覧も付けます。"
+        },
+        "avoid": {
+          "en": "'Invalid', 'An error occurred', raw codes, colour only, or clearing the form.",
+          "ja": "「不正な値です」「エラーが発生しました」、コードだけ、色だけの表示。入力内容を消すこと。"
+        },
+        "check": {
+          "en": "Submit each field empty and malformed. Expect aria-invalid=true, aria-describedby pointing to visible text within 16px of the field, the typed value preserved, and text not matching /invalid|error occurred|0x|^please/i. No error may show before first blur or submit."
+        },
+        "level": "must"
+      }
+    },
+    {
+      "id": "button-labels",
+      "group": "words",
+      "title": {
+        "en": "Buttons say what they do",
+        "ja": "ボタンには動作を書く"
+      },
+      "summary": {
+        "en": "Label a button with a verb and its object, so that it makes sense without the text around it.",
+        "ja": "ボタンには動詞と対象を書き、周りの文を読まなくても意味が通るようにします。"
+      },
+      "why": {
+        "en": "People scan controls and skip the paragraph above them. 'OK' only has meaning if the question was read.",
+        "ja": "利用者は部品だけを見て、上の文を飛ばします。「OK」は、質問を読んでいなければ意味を持ちません。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "GOV.UK: sentence case, describing the action.",
+            "ja": "GOV.UKは、文頭だけ大文字にし、動作を書くよう定めています。"
+          },
+          "url": "https://design-system.service.gov.uk/components/button/",
+          "sourceTitle": "Button",
+          "publisher": "GOV.UK Design System",
+          "date": null,
+          "quote": "Write button text in sentence case, describing the action it performs.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "NN/g: lead with a verb that says what will happen.",
+            "ja": "NN/gは、何が起きるかを示す動詞で始めるよう勧めています。"
+          },
+          "url": "https://www.nngroup.com/articles/ui-copy/",
+          "sourceTitle": "UI Copy: UX Guidelines for Command Names and Keyboard Shortcuts",
+          "publisher": "Nielsen Norman Group",
+          "date": "2019-03-03",
+          "quote": "Lead with verbs or verb phrases that clearly outline what will happen after the command is selected.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "GOV.UK warns against more than one default button on a page.",
+            "ja": "GOV.UKは、1ページに複数の標準ボタンを置かないよう注意しています。"
+          },
+          "url": "https://design-system.service.gov.uk/components/button/",
+          "sourceTitle": "Button",
+          "publisher": "GOV.UK Design System",
+          "date": null,
+          "quote": "Avoid using multiple default buttons on a single page.",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "This is expert consensus with testing behind the design systems, but no published experiment was found to quote. Common labels such as Next, Back and Undo are fine.",
+        "ja": "デザインシステムの運用に裏付けられた専門家の合意ですが、引用できる公開実験は見つかりませんでした。「次へ」「戻る」「取り消す」のような一般的なラベルは使って構いません。"
+      },
+      "visual": {
+        "en": "A dialog 'Unsaved changes'. Broken: buttons 'OK' and 'Cancel' (cancel what?). Fixed: 'Save changes', 'Discard changes', 'Keep editing'. In Japanese: 「はい／いいえ」 to 「変更を保存」「変更を破棄」「編集を続ける」. Hide the body text with a toggle to show that only the fixed version still makes sense."
+      },
+      "rule": {
+        "do": {
+          "en": "Use verb + object, 1-4 words, and keep the same word through the flow (Publish, then Published).",
+          "ja": "動詞と対象を短く書き、流れの中で同じ言葉を使います（「公開」→「公開しました」）。"
+        },
+        "avoid": {
+          "en": "OK, Yes, Submit, Click here, or a label that differs from the page it opens.",
+          "ja": "「OK」「はい」「送信」「こちら」。開いた先の題名と違うラベル。"
+        },
+        "check": {
+          "en": "List accessible names of all buttons and links. Flag /^(ok|yes|no|submit|click here|more|はい|いいえ|こちら|詳細)$/i. Duplicate names on one page must have the same destination or action. Dialog buttons read without the body must still state the outcome."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "myth-hicks-law-menus",
+      "group": "myth",
+      "title": {
+        "en": "Myth: Hick's law says cut the menu",
+        "ja": "通説：ヒックの法則だからメニューは減らす"
+      },
+      "summary": {
+        "en": "Hick's law describes choosing among known options with a clear signal, and its cost grows logarithmically. In an unfamiliar menu people search item by item, which is a different and roughly linear cost.",
+        "ja": "ヒックの法則は、よく知っている選択肢から合図に応じて選ぶ時間を表し、増え方は対数的です。初めて見るメニューでは項目を順に探すため、ほぼ直線的に増える別の負担になります。"
+      },
+      "why": {
+        "en": "The law is quoted as 'more choices, slower decisions', which drops both the logarithm and the condition that the options are already known.",
+        "ja": "「選択肢が多いほど遅い」とだけ引用され、対数であることと、選択肢を知っているという前提が抜け落ちます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The popular version ties decision time to the number and complexity of choices.",
+            "ja": "よく引用される説明は、決定時間を選択肢の数と複雑さに結び付けています。"
+          },
+          "url": "https://lawsofux.com/hicks-law/",
+          "sourceTitle": "Hick's Law",
+          "publisher": "Laws of UX",
+          "date": null,
+          "quote": "The time it takes to make a decision increases with the number and complexity of choices.",
+          "strength": "secondary"
+        },
+        {
+          "text": {
+            "en": "Menu research reports that visual search time is not modelled by the law.",
+            "ja": "メニュー研究では、視覚探索の時間はこの法則では表せないという指摘が紹介されています。"
+          },
+          "url": "https://grouplab.cpsc.ucalgary.ca/grouplab/uploads/Publications/Publications/2007-PredictiveModelMenus.CHI.pdf",
+          "sourceTitle": "A Predictive Model of Menu Performance",
+          "publisher": "Cockburn, Gutwin & Greenberg / CHI 2007",
+          "date": "2007",
+          "quote": "Hick and Hyman’s original experiments timed decision time in response to clear visual stimuli",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Selection time shifts from linear to logarithmic as people learn the menu.",
+            "ja": "選択時間は、慣れるにつれて直線的から対数的に変わります。"
+          },
+          "url": "https://grouplab.cpsc.ucalgary.ca/grouplab/uploads/Publications/Publications/2007-PredictiveModelMenus.CHI.pdf",
+          "sourceTitle": "A Predictive Model of Menu Performance",
+          "publisher": "Cockburn, Gutwin & Greenberg / CHI 2007",
+          "date": "2007",
+          "quote": "shifts from linear to logarithmic as expertise increases",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "The law is real; the usual advice drawn from it is not what it says. Splitting a list into deeper levels can cost more than it saves, because each level adds a search and a click. The Cockburn calibration used eight participants. Hick's 1952 paper could not be opened.",
+        "ja": "法則自体は確かですが、よくある助言は法則の内容と違います。階層を深くすると、段ごとに探索とクリックが増え、かえって遅くなることがあります。Cockburnらの較正実験の参加者は8人です。Hickの1952年の論文は開けませんでした。"
+      },
+      "visual": {
+        "en": "A 12-item menu with a stopwatch and a target word. Broken: 12 countries in random order that reshuffle on each opening. Fixed: the same 12 items, alphabetical, in 3 labelled groups, in a fixed order. The item count stays at 12 in both. Plot search time (0.30 + 0.08n s) beside decision time (0.24 + 0.08 log2 n s), the coefficients fitted in the CHI 2007 paper."
+      },
+      "rule": {
+        "do": {
+          "en": "Keep the options people need; order them predictably, group them under headings and keep positions stable.",
+          "ja": "必要な選択肢は残し、予測できる順に並べ、見出しで分け、位置を固定します。"
+        },
+        "avoid": {
+          "en": "Hiding items behind 'More' or extra levels only to lower the count.",
+          "ja": "数を減らすためだけに「その他」や深い階層へ隠すこと。"
+        },
+        "check": {
+          "en": "For lists over about 10 items: order is alphabetical, chronological or grouped with headings, and identical across two page loads. Lists over about 20 items have type-to-filter. Do not fail a menu on item count alone."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "myth-seven-plus-minus-two",
+      "group": "myth",
+      "title": {
+        "en": "Myth: menus need 7±2 items",
+        "ja": "通説：メニューは7±2個まで"
+      },
+      "summary": {
+        "en": "Miller wrote about repeating items from memory and judging one-dimensional stimuli. A menu stays visible, so nothing has to be memorised.",
+        "ja": "Millerが書いたのは、覚えて復唱できる数と、一次元の刺激を見分ける数です。メニューは見えたままなので、覚える必要がありません。"
+      },
+      "why": {
+        "en": "The number is memorable and the title is famous, so it spread much further than its argument.",
+        "ja": "数字が覚えやすく、題名も有名なため、論文の中身より広く伝わりました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Miller himself suspected the recurring seven was a coincidence.",
+            "ja": "Miller自身が、7が繰り返し現れるのは偶然だろうと書いています。"
+          },
+          "url": "https://psychclassics.yorku.ca/Miller/",
+          "sourceTitle": "The Magical Number Seven, Plus or Minus Two (1956)",
+          "publisher": "George A. Miller / Classics in the History of Psychology",
+          "date": "1956-03",
+          "quote": "I suspect that it is only a pernicious, Pythagorean coincidence",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "NN/g calls limiting menus to seven a common misconception.",
+            "ja": "NN/gは、メニューを7個に限るのは、よくある誤解だと述べています。"
+          },
+          "url": "https://www.nngroup.com/articles/short-term-memory-and-web-usability/",
+          "sourceTitle": "Short-Term Memory and Web Usability",
+          "publisher": "Nielsen Norman Group",
+          "date": "2009-12-07",
+          "quote": "It's a common misconception that limited short-term memory implies that menus should be similarly limited to 7 items.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Later work puts the core capacity nearer 3 to 5 items.",
+            "ja": "後の研究では、中心的な容量は3〜5項目とされています。"
+          },
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2864034/",
+          "sourceTitle": "The Magical Mystery Four: How is Working Memory Capacity Limited, and Why?",
+          "publisher": "Nelson Cowan / Current Directions in Psychological Science",
+          "date": "2010-02",
+          "quote": "a central memory store limited to 3 to 5 meaningful items in young adults",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "Memory limits do matter when something disappears: codes copied between screens, long spoken menus, comparisons across tabs. There the safer number is about 4, not 7.",
+        "ja": "見えなくなる情報では、記憶の限界が問題になります。画面をまたぐコード、長い音声メニュー、タブをまたぐ比較などです。その場合の目安は7ではなく4前後です。"
+      },
+      "visual": {
+        "en": "Two panels. Myth: a sidebar with 9 useful links cut to 7, with 2 behind 'More'. Reality: all 9 visible under two headings. Then the real case: a 6-digit code shown on step 1 and typed on step 2; broken removes it from view, fixed keeps it visible or fills it in."
+      },
+      "rule": {
+        "do": {
+          "en": "Keep needed information on screen instead of counting items; group digits people must copy.",
+          "ja": "項目を数えるより、必要な情報を画面に残します。書き写す数字は区切って表示します。"
+        },
+        "avoid": {
+          "en": "Citing Miller to cap navigation, tabs or list length.",
+          "ja": "Millerを根拠に、ナビゲーション、タブ、一覧の数を制限すること。"
+        },
+        "check": {
+          "en": "Search the flow for values shown on one step and requested on a later one: each must be prefilled, still visible or copyable. One-time-code inputs accept paste and set autocomplete=one-time-code."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "myth-f-pattern-template",
+      "group": "myth",
+      "title": {
+        "en": "Myth: lay pages out in an F",
+        "ja": "通説：ページはF字に配置する"
+      },
+      "summary": {
+        "en": "The F shape is what people fall back on when text gives them no signposts. It is a symptom to prevent, not a layout to follow.",
+        "ja": "F字の視線は、手がかりのない文章で人が取る省力の読み方です。まねる配置ではなく、防ぐべき症状です。"
+      },
+      "why": {
+        "en": "Eyetracking heatmaps from 2006 were memorable pictures, and a finding about poor text turned into a template.",
+        "ja": "2006年の視線ヒートマップは印象的な画像だったため、読みにくい文章についての発見が、配置のひな型として広まりました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The original study recorded 232 people and called the F the dominant reading pattern.",
+            "ja": "元の研究は232人を記録し、F字を主な読み方だと報告しました。"
+          },
+          "url": "https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content-discovered/",
+          "sourceTitle": "F-Shaped Pattern For Reading Web Content (original study)",
+          "publisher": "Nielsen Norman Group",
+          "date": "2006-04-16",
+          "quote": "we recorded how 232 users looked at thousands of Web pages",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "NN/g later said the pattern is bad for users and businesses.",
+            "ja": "NN/gはその後、このパターンは利用者にも事業者にも良くないと述べました。"
+          },
+          "url": "https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content/",
+          "sourceTitle": "F-Shaped Pattern of Reading on the Web: Misunderstood, But Still Relevant",
+          "publisher": "Nielsen Norman Group",
+          "date": "2017-11-12",
+          "quote": "The F-pattern is negative for users and businesses.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Good design can prevent it.",
+            "ja": "良いデザインで防ぐことができます。"
+          },
+          "url": "https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content/",
+          "sourceTitle": "F-Shaped Pattern of Reading on the Web: Misunderstood, But Still Relevant",
+          "publisher": "Nielsen Norman Group",
+          "date": "2017-11-12",
+          "quote": "Good design can prevent F-shape scanning.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Clear headings produce a more efficient 'layer cake' scan.",
+            "ja": "はっきりした見出しがあると、見出しを拾う効率のよい走査になります。"
+          },
+          "url": "https://www.nngroup.com/articles/layer-cake-pattern-scanning/",
+          "sourceTitle": "The Layer-Cake Pattern of Scanning Content on the Web",
+          "publisher": "Nielsen Norman Group",
+          "date": "2019-08-04",
+          "quote": "users engage in an efficient scanning pattern that allows them to quickly find the information that they need",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "The observation is real and was repeated by the same firm, but the full data are not public. It concerns text-heavy pages in left-to-right scripts, and it mirrors in right-to-left ones. It says nothing about dashboards or forms.",
+        "ja": "観察自体は確かで、同じ会社が再確認しています。ただし、全データは公開されていません。左から右へ読む文章中心のページが対象で、右から左の言語では反転します。ダッシュボードやフォームについては何も示していません。"
+      },
+      "visual": {
+        "en": "A 250-word help article with a simulated gaze overlay (label it 'illustration, not recorded data'). Broken: one block of text, no headings; the overlay forms an F. Fixed: the same words with four 20px/700 headings, first words carrying the meaning, one list; the overlay forms horizontal bands on the headings. Changes: headings, paragraph breaks and a list."
+      },
+      "rule": {
+        "do": {
+          "en": "Add a descriptive heading about every 2-4 paragraphs and put the informative words first.",
+          "ja": "2〜4段落ごとに内容の分かる見出しを付け、重要な語を文頭に置きます。"
+        },
+        "avoid": {
+          "en": "Placing key content by an F or Z overlay.",
+          "ja": "F字やZ字の図に合わせて重要な内容を配置すること。"
+        },
+        "check": {
+          "en": "For text over 300 words: at least one h2/h3 per 300 words, no paragraph over about 100 words, headings in order with no skipped level. Read the headings alone: they must summarise the page. The word limits are conventions."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "myth-golden-ratio",
+      "group": "myth",
+      "title": {
+        "en": "Myth: the golden ratio makes layouts beautiful",
+        "ja": "通説：黄金比なら美しい"
+      },
+      "summary": {
+        "en": "A century of studies on simple rectangles gives a weak and fragile preference at best. Nothing there shows that a 1.618 layout or type scale helps users.",
+        "ja": "単純な長方形についての1世紀分の研究から言えるのは、せいぜい弱く不安定な好みです。1.618の配置や文字サイズが役に立つと示したものではありません。"
+      },
+      "why": {
+        "en": "It offers a number with a long history, which is attractive when a choice is otherwise a matter of judgement.",
+        "ja": "判断に頼るしかない場面で、由緒ある数字は魅力的に見えます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Green's review concludes the effects may be real, but are easily disturbed.",
+            "ja": "Greenのレビューは、効果は実在するかもしれないが、崩れやすいと結論しています。"
+          },
+          "url": "https://www.yorku.ca/christo/papers/Green.golden.Perception-1995.pdf",
+          "sourceTitle": "All that glitters: a review of psychological research on the aesthetics of the golden section",
+          "publisher": "Christopher D. Green / Perception 24",
+          "date": "1995",
+          "quote": "may well be real, but that if they are, they are fragile as well",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "The abstract notes they are sensitive to method.",
+            "ja": "要旨では、実験方法に影響されやすいとしています。"
+          },
+          "url": "https://www.yorku.ca/christo/papers/Green.golden.Perception-1995.pdf",
+          "sourceTitle": "All that glitters: a review of psychological research on the aesthetics of the golden section",
+          "publisher": "Christopher D. Green / Perception 24",
+          "date": "1995",
+          "quote": "they are relatively sensitive to careless methodological practices",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "Do not overcorrect: Green did not call the effect false and criticised researchers who dismissed it. The gap is the jump from preferring a rectangle to usable web layouts, for which no study was found. Using 1.618 is harmless if the result works.",
+        "ja": "逆に言い過ぎないよう注意が必要です。Greenは効果を否定しておらず、頭から退ける研究者を批判しています。問題は、長方形の好みからWebの使いやすさへ飛躍することで、それを調べた研究は見つかりませんでした。結果が良ければ、1.618を使っても害はありません。"
+      },
+      "visual": {
+        "en": "A 960px article + sidebar layout. Myth: columns 593px / 367px (1.618:1); the sidebar table is cut off and scrolls. Better: columns sized by content, minmax(0,65ch) for text and minmax(400px,1fr) for the table. Overlay the spiral as a toggle to show it explains nothing about the fit."
+      },
+      "rule": {
+        "do": {
+          "en": "Size columns from their content: line length for text, column widths for data.",
+          "ja": "列の幅は内容で決めます。文章は行の長さ、データは列の幅に合わせます。"
+        },
+        "avoid": {
+          "en": "Justifying a layout or type scale by the golden ratio.",
+          "ja": "黄金比を根拠に配置や文字サイズを正当化すること。"
+        },
+        "check": {
+          "en": "No test for the ratio. Check outcomes instead: measure 45-75 characters for Latin text (40 or fewer for Japanese), no clipped content, no horizontal scroll at 320px. Flag comments or docs that claim the ratio improves usability."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "myth-60-30-10",
+      "group": "myth",
+      "title": {
+        "en": "Unproven: the 60-30-10 colour rule",
+        "ja": "根拠なし：配色は60-30-10"
+      },
+      "summary": {
+        "en": "A decorating rule of thumb: 60% dominant, 30% secondary, 10% accent. It is a fair reminder to use the accent sparingly, but the numbers have no evidence behind them.",
+        "ja": "主要色60%、補助色30%、強調色10%という、内装から来た目安です。強調色を控えめに使う戒めとしては妥当ですが、数字に裏付けはありません。"
+      },
+      "why": {
+        "en": "Exact percentages are easy to teach, and they get repeated from one design blog to the next.",
+        "ja": "具体的な割合は教えやすく、デザインのブログからブログへと繰り返されています。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "NN/g recommends the rule in a 2021 article, without citing a study for the proportions.",
+            "ja": "NN/gは2021年の記事でこの規則を勧めていますが、割合の根拠となる研究は挙げていません。"
+          },
+          "url": "https://www.nngroup.com/articles/color-enhance-design/",
+          "sourceTitle": "Using Color to Enhance Your Design",
+          "publisher": "Nielsen Norman Group",
+          "date": "2021-06-06",
+          "quote": "This rule simply means that colors should be used in 60%, 30%, and 10% of your design area.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "The same article expects you to adjust the result afterwards.",
+            "ja": "同じ記事は、適用後に調整することを前提にしています。"
+          },
+          "url": "https://www.nngroup.com/articles/color-enhance-design/",
+          "sourceTitle": "Using Color to Enhance Your Design",
+          "publisher": "Nielsen Norman Group",
+          "date": "2021-06-06",
+          "quote": "Once you’ve used the 60-30-10 rule, tweak your colors",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "No controlled study and no primary origin were found; sites disagree on whether it dates from the 1950s or much earlier. A typical application is far more than 60% neutral, and that is fine.",
+        "ja": "統制された研究も、確かな起源も見つかりませんでした。1950年代とする説も、さらに古いとする説もあります。一般的な業務アプリでは、無彩色が60%を大きく超えますが、問題ありません。"
+      },
+      "visual": {
+        "en": "A dashboard mock with a live pixel counter for neutral, secondary and accent area. Rule-following: 30% of the area is a #1d4ed8 sidebar and 10% #f59e0b badges, which hide the one overdue alert. Task-following: about 95% neutral, with accent only on the primary button and the alert. Changes: sidebar fill and badge fill."
+      },
+      "rule": {
+        "do": {
+          "en": "Keep most of the interface neutral and spend the accent on actions and states that need attention.",
+          "ja": "画面の大部分は無彩色にし、強調色は操作と注意が必要な状態に使います。"
+        },
+        "avoid": {
+          "en": "Adding coloured areas to reach a percentage.",
+          "ja": "割合に合わせるために色の面を増やすこと。"
+        },
+        "check": {
+          "en": "Do not test the percentages. Check that saturated colour (OKLCH chroma > 0.1) appears only on interactive, status, brand or data elements, and that the primary action is the only filled accent in its section."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "myth-45-75-characters",
+      "group": "myth",
+      "title": {
+        "en": "Overstated: 45-75 characters per line",
+        "ja": "言い過ぎ：1行は45〜75字"
+      },
+      "summary": {
+        "en": "The range is a good default from print typography. Screen studies do not agree on one best length, and longer lines have sometimes been read faster.",
+        "ja": "この範囲は、印刷の組版から来た良い初期値です。画面での研究は一つの最適値で一致しておらず、長い行のほうが速く読めた例もあります。"
+      },
+      "why": {
+        "en": "Short lines break up each fixation span, and long lines make the jump back to the next line harder. The balance depends on size, spacing and script.",
+        "ja": "短い行は一度に読める量を減らし、長い行は次の行頭へ戻りにくくなります。釣り合う点は、文字サイズ、行間、文字の種類で変わります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Bringhurst's statement is about single-column pages in a serifed text face.",
+            "ja": "Bringhurstの記述は、セリフ書体の1段組みのページについてのものです。"
+          },
+          "url": "http://webtypography.net/2.1.2",
+          "sourceTitle": "Choose a comfortable measure (quoting Bringhurst)",
+          "publisher": "The Elements of Typographic Style Applied to the Web",
+          "date": null,
+          "quote": "widely regarded as a satisfactory length of line for a single-column page set in a serifed text face",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "A 2005 test with 20 students found 95 characters the fastest, with no difference in comprehension.",
+            "ja": "学生20人による2005年の実験では、95字が最も速く、理解に差はありませんでした。"
+          },
+          "url": "https://researchinuserexperience.wordpress.com/2005/07/",
+          "sourceTitle": "The Effects of Line Length on Reading Online News",
+          "publisher": "A. Dawn Shaikh / Usability News (RUX archive)",
+          "date": "2005-07",
+          "quote": "passages formatted with 95 cpl resulted in faster reading speed",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "A 2001 study found better comprehension at 55 than at 100.",
+            "ja": "2001年の研究では、100字より55字のほうが理解度が高くなりました。"
+          },
+          "url": "http://www.eldritch.org/erskin/temp/layout_on_screen.pdf",
+          "sourceTitle": "How physical text layout affects reading from screen",
+          "publisher": "Mary C. Dyson / Behaviour & Information Technology",
+          "date": "2004-11",
+          "quote": "55 characters per line producing better comprehension scores than the longest line length (100 characters per line)",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "55 was also rated easiest to read, but was not the fastest.",
+            "ja": "55字は最も読みやすいと評価されましたが、最速ではありませんでした。"
+          },
+          "url": "http://www.eldritch.org/erskin/temp/layout_on_screen.pdf",
+          "sourceTitle": "How physical text layout affects reading from screen",
+          "publisher": "Mary C. Dyson / Behaviour & Information Technology",
+          "date": "2004-11",
+          "quote": "was rated as easiest to read, but was not read the fastest",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "Keep the default and drop the certainty. WCAG 1.4.8 (AAA) allows up to 80 characters. The numbers do not apply to Japanese, where about 40 is the ceiling, nor to tables, code or navigation.",
+        "ja": "初期値としては使い、断定は避けます。WCAG 1.4.8（AAA）は80字まで認めています。この数値は、上限が40字ほどの日本語や、表、コード、ナビゲーションには当てはまりません。"
+      },
+      "visual": {
+        "en": "A Latin paragraph at 18px/1.5 with a width slider from 25 to 140 characters and a live count. Broken: max-width none (about 140 characters at 1280px). Fixed: max-width 65ch. Mark 55 (best comprehension, 2001), 66 (Bringhurst), 80 (WCAG AAA) and 95 (fastest, 2005) on the slider so the disagreement is visible."
+      },
+      "rule": {
+        "do": {
+          "en": "Set max-width around 60-70ch on Latin prose and treat 45-80 as acceptable.",
+          "ja": "欧文の文章には max-width 60〜70ch を指定し、45〜80字は許容範囲とします。"
+        },
+        "avoid": {
+          "en": "Unlimited text width, or applying ch limits to Japanese or tables.",
+          "ja": "幅の制限がない文章。日本語や表に ch の制限を当てること。"
+        },
+        "check": {
+          "en": "For Latin paragraphs of 3+ lines at 1280px, count characters per line with Range.getClientRects(): median <= 80. At 320px do not enforce a minimum. Note that 1ch is the width of '0', so 65ch holds more than 65 average letters."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "myth-doherty-400ms",
+      "group": "myth",
+      "title": {
+        "en": "Misquoted: the Doherty threshold is 400 ms",
+        "ja": "誤引用：ドハティの閾値は400ミリ秒"
+      },
+      "summary": {
+        "en": "The 1982 IBM paper argues for sub-second response in general. Its text does not state a 400 ms threshold.",
+        "ja": "1982年のIBMの文書は、1秒未満の応答が望ましいと論じています。本文に400ミリ秒という閾値は出てきません。"
+      },
+      "why": {
+        "en": "Summaries turned a curve into one number. A named law with a number is easier to cite than a table.",
+        "ja": "要約の過程で、曲線が一つの数字に置き換わりました。数字の付いた「法則」は、表より引用しやすいのです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Laws of UX attributes a 400 ms requirement to the paper.",
+            "ja": "Laws of UXは、この文書が400ミリ秒という要件を定めたと説明しています。"
+          },
+          "url": "https://lawsofux.com/doherty-threshold/",
+          "sourceTitle": "Doherty Threshold",
+          "publisher": "Laws of UX",
+          "date": null,
+          "quote": "set the requirement for computer response time to be 400 milliseconds",
+          "strength": "secondary"
+        },
+        {
+          "text": {
+            "en": "The paper says transactions rise dramatically below one second.",
+            "ja": "原文は、応答が1秒を切ると処理数が大きく増えると述べています。"
+          },
+          "url": "https://jlelliotton.blogspot.com/p/the-economic-value-of-rapid-response.html",
+          "sourceTitle": "The Economic Value of Rapid Response Time (1982 IBM report, republished with permission)",
+          "publisher": "Doherty & Thadani, IBM / Jim Elliott",
+          "date": "1982-11",
+          "quote": "rises dramatically once system response time falls below one second",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Its data: 180 transactions an hour at 3 s and 371 at 0.3 s.",
+            "ja": "データでは、応答3秒で1時間に180件、0.3秒で371件でした。"
+          },
+          "url": "https://jlelliotton.blogspot.com/p/the-economic-value-of-rapid-response.html",
+          "sourceTitle": "The Economic Value of Rapid Response Time (1982 IBM report, republished with permission)",
+          "publisher": "Doherty & Thadani, IBM / Jim Elliott",
+          "date": "1982-11",
+          "quote": "the number of transactions the programmer can execute in an hour jumps to 371",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Checked by searching a republished transcription and the OCR text of a scan held by the Computer History Museum: '400' appears only as a chart axis value and a user count. The study is IBM's own, on 1980s terminal work, and IBM sold the faster machines. Fast is still good; use the 0.1, 1 and 10 second guides.",
+        "ja": "再掲された本文と、Computer History Museum所蔵スキャンのOCR文字を検索したところ、「400」はグラフの目盛りと利用者数だけでした。1980年代の端末作業に関するIBM自身の報告で、IBMは高速な機械を売る側でした。速いほうが良いことは変わりません。目安には0.1秒、1秒、10秒を使います。"
+      },
+      "visual": {
+        "en": "Plot the paper's own table as a line: 3.0 s 180, 2.0 s 208, 1.0 s 252, 0.6 s 279, 0.3 s 371 transactions per hour. Myth layer: a red vertical line at 0.4 s labelled 'threshold'. Fixed layer: the line removed, leaving five measured points and no kink at 0.4."
+      },
+      "rule": {
+        "do": {
+          "en": "Set latency budgets from your own measurements, and give feedback within 100 ms even when the result takes longer.",
+          "ja": "応答時間の目標は自分たちの計測から決めます。結果に時間がかかっても、100ミリ秒以内に反応を返します。"
+        },
+        "avoid": {
+          "en": "Writing '400 ms (Doherty)' as a requirement.",
+          "ja": "「400ミリ秒（ドハティ）」を要件として書くこと。"
+        },
+        "check": {
+          "en": "Measure input-to-next-paint and time to result for the top 5 actions and report the values. Flag docs that cite 400 ms as a finding of the 1982 paper."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "myth-three-clicks",
+      "group": "myth",
+      "title": {
+        "en": "Myth: everything within three clicks",
+        "ja": "通説：3クリック以内で到達させる"
+      },
+      "summary": {
+        "en": "Tests found no point at which people give up after three clicks. What matters is whether each step clearly leads closer to the goal.",
+        "ja": "調査では、3クリックで諦めるという区切りは見つかりませんでした。大切なのは、各段階で目的に近づいていると分かることです。"
+      },
+      "why": {
+        "en": "Clicks are easy to count. Complaints about them usually come from people who could not find what they wanted.",
+        "ja": "クリック数は数えやすい指標です。「クリックが多い」という不満は、たいてい目的のものが見つからなかった人から出ます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "UIE looked at 44 users and 620 tasks.",
+            "ja": "UIEは、44人の620件の作業を調べました。"
+          },
+          "url": "https://articles.centercentre.com/three_click_rule/",
+          "sourceTitle": "Testing the Three-Click Rule",
+          "publisher": "Joshua Porter / UIE",
+          "date": "2003-04-16",
+          "quote": "a recent study of 44 users attempting 620 tasks",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Quitting was no more likely after three clicks than after twelve.",
+            "ja": "やめる確率は、3クリック後も12クリック後も変わりませんでした。"
+          },
+          "url": "https://articles.centercentre.com/three_click_rule/",
+          "sourceTitle": "Testing the Three-Click Rule",
+          "publisher": "Joshua Porter / UIE",
+          "date": "2003-04-16",
+          "quote": "there wasn’t any more likelihood of a user quitting after three clicks than after 12 clicks",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Fewer clicks did not mean more satisfaction.",
+            "ja": "クリックが少なくても、満足度は上がりませんでした。"
+          },
+          "url": "https://articles.centercentre.com/three_click_rule/",
+          "sourceTitle": "Testing the Three-Click Rule",
+          "publisher": "Joshua Porter / UIE",
+          "date": "2003-04-16",
+          "quote": "Fewer clicks do not make more satisfied users.",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "NN/g calls the rule arbitrary and not backed by data.",
+            "ja": "NN/gは、この規則を根拠のない恣意的な目安だとしています。"
+          },
+          "url": "https://www.nngroup.com/articles/3-click-rule/",
+          "sourceTitle": "The 3-Click Rule for Navigation Is False",
+          "publisher": "Nielsen Norman Group",
+          "date": "2019-08-11",
+          "quote": "the 3-click rule is an arbitrary rule of thumb that is not backed by data",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "The UIE result is one 2003 study, published as an article and not peer reviewed. It does not say steps are free: for actions repeated all day, removing a step is worth doing.",
+        "ja": "UIEの結果は、2003年の一つの調査を記事にしたもので、査読論文ではありません。手順が多くてよいという意味でもありません。一日中繰り返す操作なら、1手順減らす価値があります。"
+      },
+      "visual": {
+        "en": "A route to 'Change delivery address'. Myth: 2 clicks through a mega menu of 60 vague links ('Services', 'Solutions', 'More'). Better: 4 clicks, each with a clear label and breadcrumb (Account > Orders > Order 1042 > Delivery address). Show the count and a 'confidence' note at each step. Changes: labels and depth."
+      },
+      "rule": {
+        "do": {
+          "en": "Judge navigation by task success and label clarity; shorten only the paths people repeat.",
+          "ja": "ナビゲーションは、作業の成功率とラベルの分かりやすさで評価します。短縮するのは、繰り返し使う経路だけにします。"
+        },
+        "avoid": {
+          "en": "Flattening the structure into a huge menu to meet a click count.",
+          "ja": "クリック数を守るために、構造をつぶして巨大なメニューにすること。"
+        },
+        "check": {
+          "en": "For each top task record the path. At every step the chosen link text must share a meaningful word with the goal, or a tester or agent must pick it first time without backtracking. Count back-button uses, not clicks. Do not fail a page on depth."
+        },
+        "level": "should"
+      }
+    }
+  ],
+  "openQuestions": [
+    "Hick (1952) and Fitts (1954) originals: the university host timed out, so both laws are cited through later research papers.",
+    "Hick's law and deep menus: Landauer & Nachbar (1985) on breadth versus depth was blocked by the publisher; it is known here only through the CHI 2007 paper.",
+    "Piepenbrock et al. on contrast polarity: PubMed required cookies, so the dark mode finding is cited through NN/g as secondary.",
+    "Common region: Palmer (1992) could not be opened; the claim rests on NN/g.",
+    "60-30-10: no primary origin and no controlled test of the proportions was found.",
+    "Spacing: no experiment comparing 8px with other base units, and no source for a required inner/outer gap ratio, was found.",
+    "Type pairing, modular scale ratios, tabular numerals and palt: no measured effect on reading or task performance was found. Only specifications and expert guidance are cited.",
+    "Undo versus confirmation, button wording and grid alignment: no published controlled comparison was found; these rest on expert guidance plus WCAG where it applies.",
+    "White space: the widely repeated '20% better comprehension' figure could not be traced to an original and is not used as a claim.",
+    "Japanese line height: no experiment that varied line spacing and measured reading speed was found. A Web study (Biomedical Fuzzy Systems 12(2)) reporting 32 characters and 1.5 line pitch by preference has a poor text layer, so it is not quoted.",
+    "word-break: auto-phrase and text-autospace: current support outside Chromium was not checked.",
+    "Colour vision: the prevalence figures come from a colour universal design guide, not from an epidemiological study; no figure for women was sourced.",
+    "Dyson & Haselgrove (2001) is cited through Dyson's 2004 review, not the original paper."
+  ]
+}

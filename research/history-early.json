@@ -1,0 +1,1572 @@
+{
+  "topic": "history-early",
+  "asOf": "2026-12-24",
+  "items": [
+    {
+      "id": "text-web",
+      "group": "era",
+      "title": {
+        "en": "Text pages",
+        "ja": "文字だけのページ"
+      },
+      "period": {
+        "start": 1990,
+        "end": 1993
+      },
+      "summary": {
+        "en": "The first web pages were headings, paragraphs and underlined links. The author marked up structure and the browser decided how it looked.",
+        "ja": "最初のウェブページは、見出しと段落と下線付きリンクだけでできていました。書き手は構造だけを書き、見た目はブラウザが決めていました。"
+      },
+      "why": {
+        "en": "HTML was made for sharing documents between very different computers at CERN, so appearance was left to each browser. Many people reached it through a text-only browser that ran on almost anything.",
+        "ja": "HTML は、CERN にある種類の違うコンピューター同士で文書を共有するために作られました。そのため見た目は各ブラウザに任され、多くの環境で動く文字専用ブラウザで読む人もいました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Berners-Lee wrote the proposal that led to the web in March 1989; the web itself was coded in 1990.",
+            "ja": "ウェブの元になった提案書は 1989 年 3 月に書かれ、実際のコードが書かれたのは 1990 年です。"
+          },
+          "url": "https://www.w3.org/History/1989/proposal.html",
+          "sourceTitle": "The original proposal of the WWW, HTMLized",
+          "publisher": "W3C",
+          "date": "1989-03",
+          "quote": "I decided on \"World Wide Web\" when writing the code in 1990",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The first browser ran in grey scale and could not show images inside the page. The well-known colour screenshot is from 1993.",
+            "ja": "最初のブラウザはグレースケール表示で、ページの中に画像を出せませんでした。よく見かけるカラーのスクリーンショットは 1993 年のものです。"
+          },
+          "url": "https://www.w3.org/People/Berners-Lee/WorldWideWeb.html",
+          "sourceTitle": "Tim Berners-Lee: WorldWideWeb, the first Web client",
+          "publisher": "W3C / Tim Berners-Lee",
+          "date": null,
+          "quote": "would have been displayed in separate windows, as it didn't at first do inline images",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "That first browser already let the reader load a style sheet to decide how documents were drawn.",
+            "ja": "この最初のブラウザには、文書の表示方法を読み手がスタイルシートで決める機能がすでにありました。"
+          },
+          "url": "https://www.w3.org/People/Berners-Lee/WorldWideWeb.html",
+          "sourceTitle": "Tim Berners-Lee: WorldWideWeb, the first Web client",
+          "publisher": "W3C / Tim Berners-Lee",
+          "date": null,
+          "quote": "you could load a style sheet to define how you liked your documents rendered",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Its default styles used Helvetica and a monospaced font called Ohlfs, not Times.",
+            "ja": "既定の書体は Times ではなく、Helvetica と Ohlfs という等幅書体でした。"
+          },
+          "url": "https://worldwideweb.cern.ch/typography/",
+          "sourceTitle": "Typography: WorldWideWeb NeXT Application",
+          "publisher": "CERN",
+          "date": "2019",
+          "quote": "The default styles for the WorldWideWeb browser made use of Helvetica and Ohlfs",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The line-mode browser could display only text and had no mouse support; links were followed by typing.",
+            "ja": "ラインモードブラウザは文字しか表示できず、マウスも使えません。リンクはキーボードで入力してたどりました。"
+          },
+          "url": "https://line-mode.cern.ch/",
+          "sourceTitle": "Line Mode Browser 2013",
+          "publisher": "CERN",
+          "date": "2013",
+          "quote": "The line-mode browser could only display text. You couldn't even use a mouse to click on links",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "A common picture of the early web is Times on grey. That is Mosaic (1993). The first browser drew Helvetica on a light background, and the text-only browser drew whatever the terminal used.",
+        "ja": "「灰色の背景に Times」が最初のウェブだと思われがちですが、それは 1993 年の Mosaic の見た目です。最初のブラウザは明るい背景に Helvetica を使い、文字専用ブラウザの見た目は端末しだいでした。"
+      },
+      "visual": {
+        "en": "Skeleton: one column, no header bar, no sidebar, no images. h1, one intro paragraph, then a definition list whose terms are links; the task app is a dl of links with a status word after each one. NeXT variant, documented: Helvetica for body and headings, Ohlfs (monospace) for code, grey-scale display (CERN typography page, Berners-Lee's own notes); links underlined and window title centred (his 1993 screenshot). Build it as: body #fff (greyscale only), text #000, link #000 or #555 with 1px underline, font 12px/15px Helvetica, h1 bold 18px centred, page width about 500px inside a window with a 1px #000 border and #aaa title bar; these sizes and greys are my approximation from the screenshot. Terminal variant, documented: text only, keyboard only, links numbered or typed. Build it as: 80ch wide, monospace 14px/1.2, link followed by [1], a prompt line at the bottom; colours (#0f0 or #fff on #000) are my approximation, since terminals varied. No radius, no shadow, no colour. Density: high for text, but nothing competes with it."
+      },
+      "rule": {
+        "do": {
+          "en": "Keep the page readable and usable with all styles removed.",
+          "ja": "スタイルをすべて外しても、読めて操作できる状態を保ちます。"
+        },
+        "avoid": {
+          "en": "Do not put meaning only in layout or colour.",
+          "ja": "意味をレイアウトや色だけで伝えないようにします。"
+        },
+        "check": {
+          "en": "Disable CSS: headings, reading order, links and form labels must still make sense in source order."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "mosaic-inline-images",
+      "group": "era",
+      "title": {
+        "en": "Grey pages with inline images",
+        "ja": "灰色の背景とインライン画像"
+      },
+      "period": {
+        "start": 1993,
+        "end": 1995
+      },
+      "summary": {
+        "en": "Mosaic put pictures inside the text and spread the web beyond laboratories. Pages took on its look: Times on mid-grey, blue underlined links, ridged grey buttons.",
+        "ja": "Mosaic は文章の中に画像を表示し、ウェブを研究所の外へ広げました。灰色の背景に Times、青い下線付きリンク、立体的な灰色のボタンという見た目は、このブラウザの既定値です。"
+      },
+      "why": {
+        "en": "The grey came from the Motif window toolkit Mosaic was built with, not from a page designer's choice. Until 1995 authors had no practical way to change it.",
+        "ja": "灰色は、Mosaic が使っていた Motif というウィンドウ部品の色で、ページの作者が選んだものではありません。1995 年ごろまで、作者には変える手段がほぼありませんでした。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Marc Andreessen proposed the IMG tag on the www-talk list on 25 February 1993, saying it already worked in X Mosaic.",
+            "ja": "Marc Andreessen は 1993 年 2 月 25 日にメーリングリストで IMG タグを提案し、X Mosaic ではすでに動いていると書きました。"
+          },
+          "url": "http://1997.webhistory.org/www.lists/www-talk.1993q1/0182.html",
+          "sourceTitle": "proposed new tag: IMG",
+          "publisher": "www-talk mailing list",
+          "date": "1993-02-25",
+          "quote": "This is required functionality for X Mosaic; we have this working",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Hours later Tony Johnson of SLAC replied that his Midas 2.0 browser already did almost the same thing.",
+            "ja": "その数時間後、SLAC の Tony Johnson が、自分の Midas 2.0 にほぼ同じ機能がすでにあると返信しました。"
+          },
+          "url": "http://1997.webhistory.org/www.lists/www-talk.1993q1/0183.html",
+          "sourceTitle": "Re: proposed new tag: IMG",
+          "publisher": "www-talk mailing list",
+          "date": "1993-02-25",
+          "quote": "I have something very similar in Midas 2.0 (in use here at SLAC, and due for public release any week now)",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "In the surviving Mosaic source, body text is 17-pixel Adobe Times.",
+            "ja": "残っている Mosaic のソースコードでは、本文の書体は 17 ピクセルの Adobe Times です。"
+          },
+          "url": "https://raw.githubusercontent.com/alandipert/ncsa-mosaic/master/src/xresources.h",
+          "sourceTitle": "NCSA Mosaic for X, src/xresources.h",
+          "publisher": "NCSA (source mirrored on GitHub)",
+          "date": null,
+          "quote": "\"*TitleFont: -adobe-times-bold-r-normal-*-24-*-*-*-*-*-iso10646-1\", \"*Font: -adobe-times-medium-r-normal-*-17-*-*-*-*-*-iso10646-1\",",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The same file sets visited links to #3f0f7b, unvisited links to #0000b0 and the active link to red.",
+            "ja": "同じファイルで、訪問済みリンクは #3f0f7b、未訪問は #0000b0、押下中は赤に設定されています。"
+          },
+          "url": "https://raw.githubusercontent.com/alandipert/ncsa-mosaic/master/src/xresources.h",
+          "sourceTitle": "NCSA Mosaic for X, src/xresources.h",
+          "publisher": "NCSA (source mirrored on GitHub)",
+          "date": null,
+          "quote": "\"*visitedAnchorColor: #3f3f0f0f7b7b\", \"*anchorColor: #00000000b0b0\", \"*activeAnchorFG: #ffff00000000\",",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "By December 1993 more than 5,000 copies a month were being downloaded.",
+            "ja": "1993 年 12 月には、毎月 5,000 本を超えるダウンロードがありました。"
+          },
+          "url": "https://www.ncsa.illinois.edu/research/project-highlights/ncsa-mosaic/",
+          "sourceTitle": "NCSA Mosaic",
+          "publisher": "NCSA",
+          "date": null,
+          "quote": "more than 5,000 copies of the browser were being downloaded a month",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "\"Mosaic was the first browser with inline images\" is disputed: the reply on the same day shows Midas had them too. NCSA's own page claims only the first published browser to show pictures automatically with text. The colour file comes from a later 2.x source release, so 1993 builds may differ.",
+        "ja": "「Mosaic が最初にインライン画像を表示した」という説には異論があります。同じ日の返信から、Midas にも同様の機能があったとわかります。また、色の設定ファイルは後の 2.x 系のものなので、1993 年版とは違う可能性があります。"
+      },
+      "visual": {
+        "en": "Skeleton: a window with title bar and button row, then one full-width text column; an inline image sits in the line like a large letter; hr between sections. Documented in the NCSA source: default window 640x700px; page background #bfbfbf; text #000; link #0000b0 with a 1px solid underline; visited #3f0f7b with a dashed underline; active link #ff0000; Times 17px body, h1 24px bold, h2 18px bold, h3 17px bold, fixed text Courier 17px; UI labels Helvetica bold 14px in #1d155b; push-button text #5b0000; menus Helvetica bold oblique 14px; bevel light edge #e7e7e7; scrollbar trough #646464; text fields #9c9c9c. My approximation: body padding 8px, line-height 1.2, bevel dark edge #6f6f6f, button border 2px solid with border-color #e7e7e7 #6f6f6f #6f6f6f #e7e7e7, hr as a 2px inset line, images with a 2px #0000b0 border when linked. No radius, no drop shadow. Task app: h1, hr, ul of linked tasks with 16px bitmap icons in front, form controls stacked at the bottom."
+      }
+    },
+    {
+      "id": "personal-homepages",
+      "group": "era",
+      "title": {
+        "en": "Personal home pages (GeoCities)",
+        "ja": "個人ホームページ (GeoCities)"
+      },
+      "period": {
+        "start": 1995,
+        "end": 1999
+      },
+      "summary": {
+        "en": "Free hosting let anyone publish. Amateur pages used tiled space backgrounds, animated GIFs, construction signs, hit counters and centred text in bright colours.",
+        "ja": "無料のホームページサービスが広まり、誰でも公開できるようになりました。宇宙柄の背景、動く GIF、工事中の看板、明るい色の中央揃えの文字がよく使われました。"
+      },
+      "why": {
+        "en": "Netscape 1.1 let a page tile a small image as its background, and a two-colour star tile cost almost nothing to download. People decorated their page as a place of their own, not as a publication.",
+        "ja": "Netscape 1.1 から、小さな画像を背景に敷き詰められるようになりました。2 色の星空画像なら容量もわずかです。人々はページを出版物ではなく、自分の居場所として飾りました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "In December 1996 GeoCities grouped members' pages into 29 themed neighbourhoods.",
+            "ja": "1996 年 12 月の GeoCities は、会員のページを 29 のテーマ別の「街」に分けていました。"
+          },
+          "url": "https://web.archive.org/web/19961220165942/http://www.geocities.com/homestead/homedir.html",
+          "sourceTitle": "GeoCities Neighborhood Directory",
+          "publisher": "GeoCities",
+          "date": "1996-12-20",
+          "quote": "one of our twenty-nine themed communities, based on the content of their home page",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Artist Olia Lialina, who studied these pages, sums up the mid-1990s web in one line.",
+            "ja": "こうしたページを研究したアーティストの Olia Lialina は、90 年代半ばのウェブを一文でまとめています。"
+          },
+          "url": "http://art.teleportacia.org/observation/vernacular/",
+          "sourceTitle": "A Vernacular Web. The Indigenous and The Barbarians",
+          "publisher": "Olia Lialina",
+          "date": "2005-01",
+          "quote": "it was bright, rich, personal, slow and under construction",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "The starry background could be a two-colour image of about half a kilobyte.",
+            "ja": "星空の背景は、2 色で約 0.5 キロバイトの画像でも作れました。"
+          },
+          "url": "http://art.teleportacia.org/observation/vernacular/stars/",
+          "sourceTitle": "A Vernacular Web: The Starry Night Background",
+          "publisher": "Olia Lialina",
+          "date": "2005-01",
+          "quote": "it could be just a two colors, maybe half a kilobyte in file size",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "The under-construction sign had already become a joke by about 1997.",
+            "ja": "工事中の看板は、1997 年ごろにはすでに冗談の種になっていました。"
+          },
+          "url": "http://art.teleportacia.org/observation/vernacular/uc/",
+          "sourceTitle": "A Vernacular Web: Under Construction",
+          "publisher": "Olia Lialina",
+          "date": "2005-01",
+          "quote": "Around 1997 the sign turned into a meaningless footer and became a common joke.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Yahoo! set 26 October 2009 as the date by which members had to save their pages.",
+            "ja": "Yahoo! は、2009 年 10 月 26 日までにページを保存するよう会員に案内しました。"
+          },
+          "url": "https://web.archive.org/web/20090707002734/http://help.yahoo.com/l/us/yahoo/geocities/close/close-01.html",
+          "sourceTitle": "Yahoo! GeoCities Help: GeoCities Closing",
+          "publisher": "Yahoo!",
+          "date": "2009-07-07",
+          "quote": "Please note that you must either upgrade or download your files before October 26 .",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "This look is mostly remembered through later parodies. Lialina notes that it never fully ended, but faded as professional tools and guidelines arrived; the 1999 end date is a judgement. GeoCities' own home page was a plain white table layout, not a starfield.",
+        "ja": "この見た目は、後のパロディを通して記憶されている面があります。Lialina は、消えたのではなく、専門的な道具や指針の普及とともに見えにくくなったと述べています。1999 年は編集上の区切りです。GeoCities 自体のトップページは星空ではなく、普通の表レイアウトでした。"
+      },
+      "visual": {
+        "en": "Skeleton: everything centred in one column over a tiled background; big coloured heading, animated GIF, hr made from a rainbow image, bordered table of links, guestbook and counter at the bottom. Documented: star background is black, dark blue or purple with light dots, as small as two colours (Lialina); Netscape's own sample of a dark page is bg #000000, text #F0F0F0, link #FFFF00, visited #22AA22, active #0077FF; GeoCities home page 1996 is a 630px table with a 120px right-aligned sidebar and a 480px main column, link #0000d0, red accents #ff0000. My approximation: 64x64px star tile made with radial-gradients on #000; body Comic Sans MS or Times 16px, h1 32px in #ff00ff or #00ffff; table with 4px outset grey border; construction stripe as repeating-linear-gradient(45deg,#000 0 10px,#ffcc00 10px 20px); counter as #0f0 monospace digits on #000; blinking 'NEW!' label with steps(2) animation (respect prefers-reduced-motion). No radius, no soft shadow. Task app: each task is a centred line with a spinning or static 16px icon and its own text colour."
+      },
+      "rule": {
+        "do": {
+          "en": "If decoration sits behind text, test the contrast against the busiest part of it.",
+          "ja": "文字の背景に模様を置くときは、いちばん込み入った部分でコントラストを確かめます。"
+        },
+        "avoid": {
+          "en": "Do not run endless motion next to text people must read.",
+          "ja": "読んでもらう文章の横で、動き続ける装飾を流さないようにします。"
+        },
+        "check": {
+          "en": "Text contrast at least 4.5:1 on the lightest and darkest background pixels; motion longer than 5 s can be paused."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "table-layout",
+      "group": "era",
+      "title": {
+        "en": "Table layouts and spacer GIFs",
+        "ja": "テーブルレイアウトとスペーサー GIF"
+      },
+      "period": {
+        "start": 1995,
+        "end": 2003
+      },
+      "summary": {
+        "en": "Designers used HTML tables as an invisible grid and stretched transparent one-pixel images to hold the gaps. Pages became fixed-width columns of sliced images.",
+        "ja": "デザイナーは HTML の表を見えない格子として使い、透明な 1 ピクセルの画像を引き伸ばして余白を作りました。ページは、切り分けた画像を並べた固定幅の段組みになりました。"
+      },
+      "why": {
+        "en": "HTML had no layout features and CSS was not usable yet, so tables were the only reliable way to place things side by side. The browser maker itself advertised tables for that purpose.",
+        "ja": "HTML にはレイアウト機能がなく、CSS もまだ実用になりませんでした。横に並べる確実な方法は表だけで、ブラウザの開発元自身もその用途を宣伝していました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Netscape's March 1995 announcement of Navigator 1.1 promoted tables for multi-column page layout, not only for data.",
+            "ja": "Netscape は 1995 年 3 月の Navigator 1.1 の発表で、表を段組みレイアウトの機能として紹介しました。"
+          },
+          "url": "https://web.archive.org/web/19970709161617/http://home.netscape.com/newsref/pr/newsrelease16.html",
+          "sourceTitle": "Netscape news release 16: Netscape Navigator 1.1",
+          "publisher": "Netscape Communications",
+          "date": "1995-03-06",
+          "quote": "These capabilities allow more sophisticated page presentation, including multiple text columns and flexible image placement",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The W3C's HTML 3.2 specification said tables could be used for layout, while warning that this causes problems for speech and text-only browsers.",
+            "ja": "W3C の HTML 3.2 仕様も、表をレイアウトに使えると書いています。同時に、音声や文字だけのブラウザでは問題になると注意しています。"
+          },
+          "url": "https://www.w3.org/TR/2018/SPSD-html32-20180315/",
+          "sourceTitle": "HTML 3.2 Reference Specification",
+          "publisher": "W3C",
+          "date": "1997-01-14",
+          "quote": "can be used to markup tabular material or for layout purposes",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "David Siegel, whose book spread the spacer trick, later called it an old bandage he hoped CSS would replace.",
+            "ja": "この手法を本で広めた David Siegel は、のちに「古い絆創膏」と呼び、CSS に置き換わることを望みました。"
+          },
+          "url": "https://www.killersites.com/killerSites/1-design/single_pixel.html",
+          "sourceTitle": "Single-Pixel GIF Trick",
+          "publisher": "David Siegel, Creating Killer Web Sites",
+          "date": null,
+          "quote": "While I occasionally still use that trick, I consider it a rather old bandage.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The 1997 page of that book's own site is a 605-pixel table.",
+            "ja": "その本の公式サイトも、1997 年時点では幅 605 ピクセルの表で組まれていました。"
+          },
+          "url": "https://web.archive.org/web/19970210063800/http://killersites.com/core.html",
+          "sourceTitle": "Creating Killer Web Sites Online (HTML source)",
+          "publisher": "Verso / David Siegel",
+          "date": "1997-02-10",
+          "quote": "<table width=\"605\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\">",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Before Wired News dropped tables in 2002, its designer had seen one project with tables nested ten deep.",
+            "ja": "Wired News は 2002 年に表レイアウトをやめました。担当デザイナーは、表が 10 段も入れ子になった案件を経験したと話しています。"
+          },
+          "url": "https://web.archive.org/web/20031204001804/http://devedge.netscape.com/viewsource/2002/wired-interview/",
+          "sourceTitle": "Wired News redesign: interview with Douglas Bowman",
+          "publisher": "Netscape DevEdge",
+          "date": "2002",
+          "quote": "I remember one project for Lycos where we had nested tables 10 levels deep.",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Layout tables are often described as pure abuse of HTML. The 1997 W3C specification allowed them. The end year is a judgement: large sites started leaving tables in 2002, but many kept them for years. HTML email still uses them.",
+        "ja": "表レイアウトは HTML の誤用だったと言われがちですが、1997 年の W3C 仕様は認めていました。終わりの年は編集上の判断です。大手サイトが離れ始めたのは 2002 年ごろで、その後も長く使われ、HTML メールでは今も使われています。"
+      },
+      "visual": {
+        "en": "Skeleton: outer table, 5 logical columns: about 130px left nav, 25px gutter, 445px main (itself split 200/250). Documented, killersites.com 1997 HTML: page table 605px, left aligned; nav column 130px made of stacked 108x18px image buttons; 25px gutter; main column 445px; cellpadding and cellspacing 0; tiled background image; text #000000, link #990033, visited #0033CC, active #CCCCCC; dot_clear.gif as spacer. Netscape default when nothing is set: grey page, blue link, purple visited, red active. My approximation: body bg #ffffff with a 130px-wide #003366 left stripe; Times 16px or Arial 13px (font size=2); nav buttons #336699 with a 1px light top/left and dark bottom/right edge; section headers as solid bars #cc9900 with white bold Arial 12px; 1px rules made from table cells. No radius except small corner GIFs, no CSS shadow. In live CSS use display:grid with 0 gap and dashed outlines on a toggle, so visitors can see the hidden cells and spacers. Density: high, with content packed above 600px width."
+      },
+      "rule": {
+        "do": {
+          "en": "Use tables for data and CSS grid or flexbox for layout.",
+          "ja": "表はデータに使い、レイアウトには CSS の grid や flexbox を使います。"
+        },
+        "avoid": {
+          "en": "Do not use tables or empty images to make space.",
+          "ja": "余白を作るために表や空の画像を使わないようにします。"
+        },
+        "check": {
+          "en": "Every <table> has <th> cells and holds tabular data; zero spacer images."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "web-safe-palette",
+      "group": "turning-point",
+      "title": {
+        "en": "The 216 web-safe colours",
+        "ja": "ウェブセーフカラー 216 色"
+      },
+      "period": {
+        "start": 1996,
+        "end": 2000
+      },
+      "summary": {
+        "en": "On 256-colour screens, browsers drew images with a fixed cube of 216 colours. Designers who stayed inside it avoided speckled dithering.",
+        "ja": "256 色しか出せない画面では、ブラウザは決まった 216 色で画像を描いていました。その範囲の色だけを使えば、点々のにじみ (ディザ) を避けられました。"
+      },
+      "why": {
+        "en": "Six levels each of red, green and blue give 216 combinations, which leaves 40 slots of an 8-bit display for the operating system. It was a programmers' solution that designers then had to live with.",
+        "ja": "赤・緑・青をそれぞれ 6 段階にすると 216 色になり、8 ビット表示の残り 40 色を OS が使えます。プログラマーの都合で決まった色に、デザイナーが合わせる形になりました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "A February 1996 newsletter reported that Netscape, Mosaic and Internet Explorer all used the same 216-colour palette internally.",
+            "ja": "1996 年 2 月のニュースレターは、Netscape、Mosaic、Internet Explorer が内部で同じ 216 色を使っていると伝えました。"
+          },
+          "url": "https://tbtf.com/archive/1996-02-27.html",
+          "sourceTitle": "TBTF for 1996-02-27",
+          "publisher": "Tasty Bits from the Technology Front",
+          "date": "1996-02-27",
+          "quote": "Netscape, Mosaic, and Microsoft Internet Explorer all use this 216-color palette internally",
+          "strength": "secondary"
+        },
+        {
+          "text": {
+            "en": "Lynda Weinman, usually credited with the palette, says she only identified and published it.",
+            "ja": "考案者として名前が挙がる Lynda Weinman 本人は、色を特定して公表しただけだと説明しています。"
+          },
+          "url": "https://chnm.gmu.edu/digitalhistory/links/cached/chapter4/4_22a_hexttest.htm",
+          "sourceTitle": "The Browser-Safe Web Palette (cached copy)",
+          "publisher": "Lynda Weinman / CHNM, George Mason University",
+          "date": null,
+          "quote": "I do have the distinction of being the first author to identify and publish the colors - but I can't take credit for creating them.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "She describes the makers as programmers with no design sense.",
+            "ja": "彼女は、作ったのはデザインの感覚がないプログラマーだと書いています。"
+          },
+          "url": "https://chnm.gmu.edu/digitalhistory/links/cached/chapter4/4_22a_hexttest.htm",
+          "sourceTitle": "The Browser-Safe Web Palette (cached copy)",
+          "publisher": "Lynda Weinman / CHNM, George Mason University",
+          "date": null,
+          "quote": "The browser-safe palette was developed by programmers with no design sense, I assure you.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Tests published by Webmonkey in September 2000 found that even on 256-colour screens four of the 216 failed, and on 16-bit screens many more did.",
+            "ja": "2000 年 9 月に Webmonkey が公開した検証では、256 色の画面でも 4 色が崩れ、16 ビットの画面ではさらに多くの色が崩れました。"
+          },
+          "url": "https://web.archive.org/web/20011216204603/http://hotwired.lycos.com/webmonkey/00/37/index2a_page5.html",
+          "sourceTitle": "Death of the Websafe Color Palette?, page 5",
+          "publisher": "Webmonkey",
+          "date": "2000-09-06",
+          "quote": "So now our websafe palette is now down to 212 colors.",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "The palette was not a standard and was never fully safe. By about 2000 its own promoter said it was fine to design without it. Today it has no technical purpose.",
+        "ja": "この配色は標準規格ではなく、完全に安全だったこともありません。広めた本人も、のちに使わなくてよいと書いています。現在は技術的な意味はありません。"
+      },
+      "visual": {
+        "en": "Show the cube itself: 216 swatches as six 6x6 grids, each channel one of 00, 33, 66, 99, CC, FF (documented). Then render the same task app twice: once with smooth modern colours, once with every colour rounded to the nearest of the six steps (Math.round(v/51)*51), with a CSS checkerboard of two safe colours standing in for dithering. Typical safe picks, my selection: #336699, #003366, #CC9900, #FFFFCC, #CCCCCC, #990000. Mark the four colours that failed in the 2000 test: #00FF33, #33FF00, #0033FF, #3300FF (documented). Swatch 24x24px, no gap, 1px #000 outer border."
+      }
+    },
+    {
+      "id": "usability-movement",
+      "group": "turning-point",
+      "title": {
+        "en": "The usability movement",
+        "ja": "ユーザビリティの広がり"
+      },
+      "period": {
+        "start": 1996,
+        "end": 2000
+      },
+      "summary": {
+        "en": "Jakob Nielsen and others argued from user tests that sites should be fast, predictable and plain. Their lists of mistakes became rules for commercial sites.",
+        "ja": "Jakob Nielsen らは、利用者の観察をもとに、サイトは速く、予想どおりに動き、簡素であるべきだと主張しました。失敗例のリストは、企業サイトの指針として使われるようになりました。"
+      },
+      "why": {
+        "en": "Companies were putting shops and services online, and visitors who got lost simply left. Frames, moving text and odd link colours were hurting that.",
+        "ja": "企業が店やサービスをウェブに載せ始め、迷った利用者はすぐに去ってしまいました。フレームや流れる文字、独自のリンク色がその原因になっていました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The 1996 list named non-standard link colours as a mistake because people use them to know where they have been.",
+            "ja": "1996 年のリストは、標準と違うリンク色を失敗例に挙げました。利用者は色で、どこを見たかを判断しているからです。"
+          },
+          "url": "https://www.nngroup.com/articles/original-top-ten-mistakes-in-web-design/",
+          "sourceTitle": "Original Top 10 Mistakes in Web Design",
+          "publisher": "Nielsen Norman Group",
+          "date": "1996-04-30",
+          "quote": "Links to pages that have not been seen by the user are blue; links to previously seen pages are purple or red.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "It said only 10% of users scrolled.",
+            "ja": "このリストには、スクロールする利用者は 10% だけだと書かれていました。"
+          },
+          "url": "https://www.nngroup.com/articles/original-top-ten-mistakes-in-web-design/",
+          "sourceTitle": "Original Top 10 Mistakes in Web Design",
+          "publisher": "Nielsen Norman Group",
+          "date": "1996-04-30",
+          "quote": "Only 10% of users scroll beyond the information that is visible on the screen when a page comes up.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Nielsen withdrew the scrolling ban in December 1997, about a year and a half later.",
+            "ja": "Nielsen は約 1 年半後の 1997 年 12 月に、この禁止を取り下げています。"
+          },
+          "url": "https://www.nngroup.com/articles/original-top-ten-mistakes-in-web-design/",
+          "sourceTitle": "Original Top 10 Mistakes in Web Design",
+          "publisher": "Nielsen Norman Group",
+          "date": "1996-04-30",
+          "quote": "I still recommend minimizing scrolling on navigation pages, but it is no longer an absolute ban.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "His own home page in 2000 was a yellow navigation bar over two tinted columns, with almost no images.",
+            "ja": "2000 年の本人のサイトは、黄色いナビゲーション帯と薄い色の 2 段組みで、画像はほとんどありませんでした。"
+          },
+          "url": "https://web.archive.org/web/20000302132756/http://www.useit.com/",
+          "sourceTitle": "useit.com home page (HTML source)",
+          "publisher": "Jakob Nielsen",
+          "date": "2000-03-02",
+          "quote": "<table bgcolor=\"#FFFF66\" width=\"100%\" class=\"navbar\">",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "The '10% scroll' figure still circulates without the correction its author added in 1997. Rules from this period describe people new to the web and should be re-tested before reuse.",
+        "ja": "「スクロールするのは 10%」という数字は、著者が 1997 年に加えた訂正なしで今も引用されます。当時の指針はウェブに不慣れな人を対象にしたものなので、使う前に確かめ直す必要があります。"
+      },
+      "visual": {
+        "en": "Render the task app in the style of useit.com. Documented, HTML of March 2000: page #FFFFFF, full-width bar #FFFF66 with left-aligned breadcrumb and right-aligned search link, then a 100%-wide two-column table, 50% each, 12px cell padding, left column #FFFFDD, right column #CCF6F6; no layout images. My approximation: Verdana or Arial 13-16px, h1 28px bold black, h2 18px, default blue #0000EE links with underline and purple #551A8B visited, no border, radius or shadow, liquid width. Next to it show the 1996 mistakes as toggles on the same app: frames, marquee, non-blue links, 'click here'."
+      },
+      "rule": {
+        "do": {
+          "en": "Make visited and unvisited links look different, and make links look like links.",
+          "ja": "訪問済みと未訪問のリンクを見分けられるようにし、リンクだとわかる見た目にします。"
+        },
+        "avoid": {
+          "en": "Do not quote old usability numbers without checking for later corrections.",
+          "ja": "古い調査の数字を、後の訂正を確かめずに引用しないようにします。"
+        },
+        "check": {
+          "en": ":visited colour differs from :link in content areas; links in text have an underline or another non-colour cue."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "form-webapps",
+      "group": "era",
+      "title": {
+        "en": "Form-based web apps (Hotmail)",
+        "ja": "フォーム型のウェブアプリ (Hotmail)"
+      },
+      "period": {
+        "start": 1996,
+        "end": 2004
+      },
+      "summary": {
+        "en": "Webmail brought a desktop task into the browser. Each action sent a form and reloaded the page, so the interface was tables, checkboxes and submit buttons.",
+        "ja": "ウェブメールは、パソコンのソフトでしていた作業をブラウザに持ち込みました。操作のたびにフォームを送ってページを読み直すため、画面は表とチェックボックスと送信ボタンでできていました。"
+      },
+      "why": {
+        "en": "Browsers could only show documents and send forms. In exchange, people could read their mail from any computer without installing anything, and advertising paid for it.",
+        "ja": "当時のブラウザができるのは、文書の表示とフォームの送信だけでした。その代わり、何もインストールせずにどのパソコンからでもメールを読め、費用は広告でまかなわれました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Hotmail gives 4 July 1996 as its launch.",
+            "ja": "Hotmail は、開始日を 1996 年 7 月 4 日としています。"
+          },
+          "url": "https://web.archive.org/web/19970408045953/http://www.hotmail.com/about.html",
+          "sourceTitle": "About Hotmail Corporation",
+          "publisher": "Hotmail",
+          "date": "1997-04-08",
+          "quote": "On July 4th, 1996 Hotmail realized this vision by bringing free Web-based Email to a browser near you.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "It was funded by targeted advertising based on a sign-up questionnaire.",
+            "ja": "登録時のアンケートをもとにした広告で運営されていました。"
+          },
+          "url": "https://web.archive.org/web/19970408045953/http://www.hotmail.com/about.html",
+          "sourceTitle": "About Hotmail Corporation",
+          "publisher": "Hotmail",
+          "date": "1997-04-08",
+          "quote": "Hotmail is completely supported by personalized advertising.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The December 1998 sign-in page is a 615-pixel table on a #336699 page.",
+            "ja": "1998 年 12 月のログインページは、背景 #336699 の上に幅 615 ピクセルの表を置いた作りです。"
+          },
+          "url": "https://web.archive.org/web/19981212025652/http://www.hotmail.com/",
+          "sourceTitle": "Hotmail sign-in page (HTML source)",
+          "publisher": "Hotmail / Microsoft",
+          "date": "1998-12-12",
+          "quote": "<body bgcolor=\"#336699\" text=\"#336699\" link=\"#00008B\" alink=\"#FF0000\" vlink=\"#8B008B\"",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "An Outlook Web Access developer describes the usual web app of the time as reloading for almost every action.",
+            "ja": "Outlook Web Access の開発者は、当時の一般的なウェブアプリはほぼすべての操作で画面を読み直していたと書いています。"
+          },
+          "url": "https://techcommunity.microsoft.com/blog/exchange/outlook-web-access---a-catalyst-for-web-evolution/608860",
+          "sourceTitle": "Outlook Web Access - A catalyst for web evolution",
+          "publisher": "Microsoft Exchange Team Blog",
+          "date": "2005-06-21",
+          "quote": "Traditional web applications constantly refresh the document for just about every action.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "As early as 1996-97 that team used hidden frames to send messages without clearing the page.",
+            "ja": "同チームは 1996〜97 年の時点で、隠しフレームを使い、画面を消さずにメールを送信していました。"
+          },
+          "url": "https://techcommunity.microsoft.com/blog/exchange/outlook-web-access---a-catalyst-for-web-evolution/608860",
+          "sourceTitle": "Outlook Web Access - A catalyst for web evolution",
+          "publisher": "Microsoft Exchange Team Blog",
+          "date": "2005-06-21",
+          "quote": "we used hidden frames to communicate to the server when sending messages so we wouldn't clear the user's document",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Archived pages show the sign-in and information pages, not a real inbox, so the inbox layout below is a reconstruction. The end year marks Gmail; form-based webmail carried on long after it.",
+        "ja": "アーカイブに残っているのはログインや案内のページで、実際の受信箱ではありません。以下の受信箱の構成は再現です。終わりの年は Gmail の登場に合わせたもので、フォーム型のメールはその後も長く続きました。"
+      },
+      "visual": {
+        "en": "Skeleton: logo and ad banner (468x60px) on top, a row of image tabs, then one full-width table of messages, with checkboxes at the left and submit buttons under it. Documented, Hotmail HTML: 1998 page bg #336699, 615px table with a 215px left column, link #00008B, visited #8B008B, active #FF0000, native text inputs of 16 characters and a native submit button, 'Frames / No Frames' radio choice; 1997 information page bg #FFFFFF, text #000000, Arial/Helvetica, headings #006600 at size +2, subheads #000066. My approximation: message table header row #336699 with #ffffff bold Arial 12px; rows #ffffff and #eeeecc; 1px #cccccc lines; unread rows bold; cellpadding 3px; buttons as native 2px outset #c0c0c0 with 13px system font; tabs as #cccc99 blocks. No radius, no shadow. Behaviour to show: clicking a checkbox does nothing until Submit, then the whole panel goes white for about 600ms and is redrawn. Density: high, 22px rows."
+      },
+      "rule": {
+        "do": {
+          "en": "Keep a plain form and submit path that works before any script loads.",
+          "ja": "スクリプトが読み込まれる前でも動く、普通のフォーム送信を用意します。"
+        },
+        "avoid": {
+          "en": "Do not make a core action depend only on a script handler.",
+          "ja": "主要な操作をスクリプトだけに頼らないようにします。"
+        },
+        "check": {
+          "en": "With JavaScript off, the main create and update actions still complete."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "flash-intros",
+      "group": "era",
+      "title": {
+        "en": "Flash sites and splash intros",
+        "ja": "Flash サイトとスプラッシュ画面"
+      },
+      "period": {
+        "start": 1996,
+        "end": 2005
+      },
+      "summary": {
+        "en": "A plug-in brought vector animation, sound and full-screen layouts to the web. Many sites opened with a splash page or an animated intro with a skip button.",
+        "ja": "プラグインによって、ウェブでもベクターアニメーションや音、全画面の演出が使えるようになりました。多くのサイトが、入口のページや「スキップ」付きのオープニング映像から始まりました。"
+      },
+      "why": {
+        "en": "HTML could not animate or control type, while Flash gave designers one canvas that looked the same in every browser. Its first big customers wanted the web to feel like television.",
+        "ja": "HTML では動きも書体も思うように扱えませんでした。Flash なら、どのブラウザでも同じに見える 1 枚のキャンバスが手に入ります。初期の大口顧客は、ウェブをテレビのように見せたいと考えていました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Its author says FutureSplash Animator shipped in May 1996 and became Macromedia Flash 1.0 that December.",
+            "ja": "開発者によると、FutureSplash Animator は 1996 年 5 月に発売され、同年 12 月に Macromedia Flash 1.0 になりました。"
+          },
+          "url": "https://web.archive.org/web/20060529171057/http://www.adobe.com/macromedia/events/john_gay/page04.html",
+          "sourceTitle": "The Dawn of Web Animation",
+          "publisher": "Jonathan Gay / Macromedia",
+          "date": "2001",
+          "quote": "So in December 1996, we sold FutureWave Software to Macromedia, and FutureSplash Animator became Macromedia Flash 1.0.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Microsoft adopted it for MSN in August 1996 to make a television-like site.",
+            "ja": "Microsoft は 1996 年 8 月、テレビのような体験を目指した MSN に採用しました。"
+          },
+          "url": "https://web.archive.org/web/20060529171057/http://www.adobe.com/macromedia/events/john_gay/page04.html",
+          "sourceTitle": "The Dawn of Web Animation",
+          "publisher": "Jonathan Gay / Macromedia",
+          "date": "2001",
+          "quote": "Microsoft was working on MSN and wanted to create the most TV-like experience on the Internet.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "One web historian names Hillman Curtis's Macromedia site as the first Flash website, and Gabocorp (1997) as a standout that followed.",
+            "ja": "あるウェブ史の研究者は、最初の Flash サイトを Hillman Curtis による Macromedia のサイトとし、1997 年の Gabocorp はそれに続く代表例だとしています。"
+          },
+          "url": "https://digital-archaeology.org/flash-back/",
+          "sourceTitle": "Macromedia Flash back",
+          "publisher": "Digital Archaeology (Jim Boulton)",
+          "date": "2012-09-05",
+          "quote": "redesigned the Macromedia website using the newly acquired software and in doing so created the first Flash website",
+          "strength": "secondary"
+        },
+        {
+          "text": {
+            "en": "The 2003 splash page of 2Advanced sits in an 870 by 640 pixel box on a near-black red page.",
+            "ja": "2Advanced の 2003 年の入口ページは、ほぼ黒の赤い背景に 870×640 ピクセルの枠を置いたものでした。"
+          },
+          "url": "https://web.archive.org/web/20031122232247/http://2advanced.com/",
+          "sourceTitle": "2Advanced Studios splash page (HTML source)",
+          "publisher": "2Advanced Studios",
+          "date": "2003-11-22",
+          "quote": "<table width=\"870\" height=\"640\" border=\"0\" cellspacing=\"0\" cellpadding=\"0\">",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "In October 2000 Jakob Nielsen wrote that Flash harmed usability in about 99% of cases.",
+            "ja": "Jakob Nielsen は 2000 年 10 月、Flash はおよそ 99% の場合で使いやすさを損なうと書きました。"
+          },
+          "url": "https://www.nngroup.com/articles/flash-99-percent-bad/",
+          "sourceTitle": "Flash: 99% Bad",
+          "publisher": "Nielsen Norman Group",
+          "date": "2000-10-29",
+          "quote": "About 99% of the time, the presence of Flash on a website constitutes a usability disease.",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "Nielsen's 99% is a figure of speech, not a measurement, and the article itself says the problems are not built into Flash. Flash also carried games and video for another decade; the 2005 end date covers only the intro-page fashion and is a judgement.",
+        "ja": "99% は測定値ではなく言い回しです。記事の中でも、問題は Flash そのものの性質ではないと書かれています。Flash はその後もゲームや動画で長く使われました。2005 年は、オープニング演出の流行に限った編集上の区切りです。"
+      },
+      "visual": {
+        "en": "Skeleton: a dark page with one fixed stage centred in it; step 1 is a splash (logo, plug-in notice, ENTER), step 2 a 5-8 second intro with 'skip intro' at the bottom right, step 3 the app inside the same stage with custom-drawn buttons. Documented, 2Advanced splash HTML 2003: page bg #2A0000, stage 870x640px centred, logo 206x143px, ENTER image 206x48px with a rollover state, tiny 12px-high notice images. My approximation: stage border 1px #5a1a1a; panels #1a0a0a with 45-degree cut corners (clip-path), 1px hairlines #994433, accent #ff6600; pixel-like sans 8-10px uppercase, letter-spacing 1px, colour #cc9988; loading bar with percentage; panels slide in with ease-out 400ms and overshoot. Offer sound as a muted toggle only. Show the costs too: text cannot be selected, browser Back leaves the site (both named in Nielsen's article or follow from it). Density: very low content, small text."
+      },
+      "rule": {
+        "do": {
+          "en": "Let people reach content at once; make any intro optional.",
+          "ja": "すぐに内容へたどり着けるようにし、演出は任意にします。"
+        },
+        "avoid": {
+          "en": "Do not break Back, link states, text resize or find in page.",
+          "ja": "戻る操作、リンクの状態、文字サイズ変更、ページ内検索を壊さないようにします。"
+        },
+        "check": {
+          "en": "Main content is visible without a click or timed wait; Back returns to the previous view; text is selectable."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "css-web-standards",
+      "group": "era",
+      "title": {
+        "en": "CSS and web standards",
+        "ja": "CSS とウェブ標準"
+      },
+      "period": {
+        "start": 1998,
+        "end": 2004
+      },
+      "summary": {
+        "en": "CSS existed from 1996, but broken browser support kept it out of real sites for years. A campaign by designers, then redesigns such as Wired News and the CSS Zen Garden, showed that it worked.",
+        "ja": "CSS は 1996 年にできましたが、ブラウザの対応が不完全で、何年も実際のサイトでは使えませんでした。デザイナーたちの運動と、Wired News の改装や CSS Zen Garden の登場で、実用になることが示されました。"
+      },
+      "why": {
+        "en": "Keeping content separate from its look made pages lighter, easier to change across a whole site, and usable in more devices. It needed browsers that agreed with each other first.",
+        "ja": "内容と見た目を分けると、ページが軽くなり、サイト全体の変更も楽になり、使える機器も増えます。ただし、先にブラウザ同士の表示がそろう必要がありました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "CSS level 1 became a W3C Recommendation on 17 December 1996.",
+            "ja": "CSS レベル 1 は 1996 年 12 月 17 日に W3C 勧告になりました。"
+          },
+          "url": "https://www.w3.org/TR/REC-CSS1-961217",
+          "sourceTitle": "Cascading Style Sheets, level 1",
+          "publisher": "W3C",
+          "date": "1996-12-17",
+          "quote": "Cascading Style Sheets, level 1 W3C Recommendation 17 Dec 1996",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The first commercial browser with CSS was Microsoft's Internet Explorer 3, in August 1996, before the specification was final.",
+            "ja": "CSS に最初に対応した市販ブラウザは、Microsoft の Internet Explorer 3 (1996 年 8 月) です。仕様が確定する前でした。"
+          },
+          "url": "https://www.w3.org/Style/LieBos2e/history/",
+          "sourceTitle": "The CSS saga",
+          "publisher": "Håkon Wium Lie and Bert Bos / W3C",
+          "date": "1999",
+          "quote": "The first commercial browser to support CSS was Microsoft's Internet Explorer 3 which was released in August 1996.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "In 1998 Netscape and Microsoft each held about half the market with 4.0 browsers that barely worked alike.",
+            "ja": "1998 年は Netscape と Microsoft が市場をほぼ半分ずつ持ち、4.0 版同士の互換性はほとんどありませんでした。"
+          },
+          "url": "https://www.webstandards.org/about/history/",
+          "sourceTitle": "History of the Web Standards Project",
+          "publisher": "The Web Standards Project",
+          "date": null,
+          "quote": "their 4.0 browsers were almost entirely incompatible",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "In 2001 A List Apart switched its own design to CSS and stopped styling old browsers.",
+            "ja": "A List Apart は 2001 年に自サイトを CSS に切り替え、古いブラウザ向けの見た目をやめました。"
+          },
+          "url": "https://alistapart.com/article/tohell/",
+          "sourceTitle": "To Hell With Bad Browsers",
+          "publisher": "A List Apart",
+          "date": "2001-02",
+          "quote": "the design will only work in browsers that support CSS1",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The Wired News redesign cut a typical page's HTML from 32 KB to 19 KB, though its images grew.",
+            "ja": "Wired News の改装では、標準的なページの HTML が 32 KB から 19 KB に減りました。画像の容量は増えています。"
+          },
+          "url": "https://web.archive.org/web/20031204001804/http://devedge.netscape.com/viewsource/2002/wired-interview/",
+          "sourceTitle": "Wired News redesign: interview with Douglas Bowman",
+          "publisher": "Netscape DevEdge",
+          "date": "2002",
+          "quote": "The HTML went from 32 KB down to 19 KB, but images increased from 8 to 13 KB.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The Zen Garden's default style sheet is dated 7 May 2003.",
+            "ja": "Zen Garden の標準スタイルシートには、2003 年 5 月 7 日の日付があります。"
+          },
+          "url": "https://web.archive.org/web/20031009012525/http://www.csszengarden.com/001/001.css",
+          "sourceTitle": "CSS Zen Garden default style (001.css)",
+          "publisher": "Dave Shea",
+          "date": "2003-05-07",
+          "quote": "Added: May 7th, 2003 */",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "It is often told as Microsoft holding CSS back, yet Microsoft shipped it first. File-size savings from this period are also uneven comparisons, as Wired's own designer said. The Zen Garden relied on text drawn as background images, which hides words from some users.",
+        "ja": "「Microsoft が CSS を遅らせた」と語られがちですが、最初に対応したのも Microsoft でした。容量の削減も、条件をそろえた比較ではないと Wired の担当者自身が述べています。また Zen Garden は文字を背景画像に置き換えており、一部の利用者には文字が届きません。"
+      },
+      "visual": {
+        "en": "Skeleton: the same HTML with 3 style sheets to switch between; the default is one text column at the left, a narrow link column at the right, artwork fixed to the corners. Documented, Zen Garden 001.css (2003): body 9pt/17pt Georgia, text #555753 on #fff, justified paragraphs; h3 italic 12pt Georgia, letter-spacing 1px, #7D775C; links bold, no underline, #B7A5DF, visited #D4CDDC, hover underlined #9685BA; container padding 0 175px 0 110px; link list 10px Verdana, 130px wide, at left 600px; list links #988F5E; background images in top-left and bottom-right corners; no rounded corners or shadows in CSS. My approximation: replace the photos with soft CSS gradients in #e8e4d8 and #f6eef4. Task app: title in letterspaced italic Georgia, tasks as quiet justified lines, controls as small text links. Density: low, with wide leading (about 1.9). Show a 'remove CSS' button to prove that the markup is unchanged."
+      },
+      "rule": {
+        "do": {
+          "en": "Keep structure in HTML and appearance in CSS, so a theme can change without touching markup.",
+          "ja": "構造は HTML、見た目は CSS に分け、マークアップを変えずにテーマを差し替えられるようにします。"
+        },
+        "avoid": {
+          "en": "Do not replace text with background images.",
+          "ja": "文字を背景画像に置き換えないようにします。"
+        },
+        "check": {
+          "en": "Swapping the style sheet restyles the page with zero markup changes; no heading is an image without a text equivalent."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "imode-mobile",
+      "group": "era",
+      "title": {
+        "en": "Mobile web on i-mode (Japan)",
+        "ja": "i モードの携帯サイト (日本)"
+      },
+      "period": {
+        "start": 1999,
+        "end": 2007
+      },
+      "summary": {
+        "en": "Japan had a mass-market mobile web eight years before the iPhone. Pages were a few lines of text with pictograms, driven by number keys.",
+        "ja": "日本では、iPhone の 8 年前に携帯電話のウェブが広く使われ始めました。ページは数行の文字と絵文字でできていて、数字キーで操作しました。"
+      },
+      "why": {
+        "en": "DoCoMo chose a cut-down form of ordinary HTML, so anyone who could build a web site could build a phone site. Tiny screens and slow links forced short, numbered menus.",
+        "ja": "ドコモは普通の HTML を小さくした仕様を選んだので、ウェブサイトを作れる人なら携帯サイトも作れました。小さな画面と遅い回線のため、番号付きの短いメニューが定番になりました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "NTT DOCOMO dates the launch of i-mode to February 1999.",
+            "ja": "NTT ドコモは、i モードの開始を 1999 年 2 月としています。"
+          },
+          "url": "https://www.docomo.ne.jp/english/corporate/about/outline/history/",
+          "sourceTitle": "History",
+          "publisher": "NTT DOCOMO",
+          "date": null,
+          "quote": "Launches i-mode as world's first mobile Internet-services platform",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The Compact HTML proposal of February 1998 left out tables, frames, style sheets, JPEG and background colour.",
+            "ja": "1998 年 2 月の Compact HTML の提案では、表、フレーム、スタイルシート、JPEG、背景色が外されました。"
+          },
+          "url": "https://www.w3.org/TR/1998/NOTE-compactHTML-19980209/",
+          "sourceTitle": "Compact HTML for Small Information Appliances",
+          "publisher": "W3C Note / ACCESS Co., Ltd.",
+          "date": "1998-02-09",
+          "quote": "Frames and tables which require large memory are excluded from Compact HTML.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Every basic operation had to work with four buttons.",
+            "ja": "基本操作はすべて 4 つのボタンでできるように定められました。"
+          },
+          "url": "https://www.w3.org/TR/1998/NOTE-compactHTML-19980209/",
+          "sourceTitle": "Compact HTML for Small Information Appliances",
+          "publisher": "W3C Note / ACCESS Co., Ltd.",
+          "date": "1998-02-09",
+          "quote": "all the basic operations can be done by a combination of four buttons",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Its phone example shows 7 lines of 16 characters.",
+            "ja": "同文書の携帯電話の例は、横 16 文字、縦 7 行の画面です。"
+          },
+          "url": "https://www.w3.org/TR/1998/NOTE-compactHTML-19980209/",
+          "sourceTitle": "Compact HTML for Small Information Appliances",
+          "publisher": "W3C Note / ACCESS Co., Ltd.",
+          "date": "1998-02-09",
+          "quote": "The screen is the space of 7 text lines and 16 characters wide.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "DoCoMo's developer pages give 5 KB as the default cache size for one page.",
+            "ja": "ドコモの開発者向け資料では、1 ページ分の標準のキャッシュは 5 KB でした。"
+          },
+          "url": "https://web.archive.org/web/20020602074604/http://www.nttdocomo.co.jp/english/i/tag/s2.html",
+          "sourceTitle": "Outline of i-mode compatible HTML: User agent",
+          "publisher": "NTT DoCoMo",
+          "date": "2002-06-02",
+          "quote": "without increasing its cache size (the default cache size = 5KB)",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "DoCoMo's 176 emoji of 1999 were not the first: a SoftBank phone had 90 in 1997.",
+            "ja": "1999 年のドコモの絵文字 176 個は最初ではなく、1997 年のソフトバンク (当時は別社名) の端末に 90 個ありました。"
+          },
+          "url": "https://blog.emojipedia.org/correcting-the-record-on-the-first-emoji-set/",
+          "sourceTitle": "Correcting the Record on the First Emoji Set",
+          "publisher": "Emojipedia",
+          "date": null,
+          "quote": "The 90 emojis from SoftBank in 1997 predate the set of 176 emojis released by Docomo in 1999",
+          "strength": "secondary"
+        },
+        {
+          "text": {
+            "en": "i-mode closed on 31 March 2026 together with DOCOMO's 3G network.",
+            "ja": "i モードは 2026 年 3 月 31 日、ドコモの 3G 回線とともに終了しました。"
+          },
+          "url": "https://www.nippon.com/en/japan-topics/g02591/",
+          "sourceTitle": "NTT Docomo Ends i-Mode Mobile Service That Pioneered the Emoji Economy",
+          "publisher": "Nippon.com",
+          "date": "2026-04-27",
+          "quote": "NTT Docomo shut down its third-generation mobile network (3G) and i-Mode service",
+          "strength": "secondary"
+        }
+      ],
+      "caveat": {
+        "en": "'World's first' is DOCOMO's own wording. The 2007 end date marks the iPhone, not the end of the service. Later i-mode phones had colour and larger screens, so the four-button monochrome picture fits only the first models and the specification's examples.",
+        "ja": "「世界初」はドコモ自身の表現です。2007 年は iPhone の登場に合わせた区切りで、サービスの終了ではありません。後の機種はカラーで画面も大きくなったので、白黒で 4 ボタンという姿は初期の機種と仕様書の例に限られます。"
+      },
+      "visual": {
+        "en": "Skeleton: a phone body with a small screen; status line on top, a centred title, hr, then a numbered list where each line is '1 link', then a back link with '0'. Up/down moves the focus from link to link, and number keys jump. Documented: about 16 half-width characters by 7 lines including a status line; typical displays 100x72 to 150x100 dots; black and white; one font; no table, no background colour, no CSS; GIF allowed; focus moved with four buttons; number keys select links (Compact HTML note); page budget 5 KB by default (DoCoMo); 176 pictograms (Emojipedia). My approximation: screen 96x96 to 120x130 CSS px, shown at 2.5x with image-rendering: pixelated; screen bg #c6d3b5, ink #1b2a16; 12px bitmap-style gothic (use a pixel font or DotGothic16); focused link inverted (ink background, screen-coloured text); 12x12px one-colour pictograms in front of items; hr as a 1px line. A second state for later colour models: bg #ffffff, title bar #ff6699, links #0000ff. Task app: 5 tasks per page, then '9 next'. Density: very high for the area, but only one action per line."
+      },
+      "rule": {
+        "do": {
+          "en": "On small screens, put one action on each line and keep the order linear.",
+          "ja": "小さな画面では 1 行に 1 つの操作を置き、順番に並べます。"
+        },
+        "avoid": {
+          "en": "Do not require two-dimensional pointing for a core task.",
+          "ja": "主要な操作に、縦横に狙いを定める動作を求めないようにします。"
+        },
+        "check": {
+          "en": "The main task can be finished with Tab, arrows and Enter only, in reading order."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "ajax-apps",
+      "group": "era",
+      "title": {
+        "en": "Ajax applications (Gmail, Google Maps)",
+        "ja": "Ajax アプリ (Gmail、Google マップ)"
+      },
+      "period": {
+        "start": 2004,
+        "end": 2009
+      },
+      "summary": {
+        "en": "Web apps began to update parts of the page without reloading. Gmail and Google Maps made this normal, and an essay gave it a name: Ajax.",
+        "ja": "ページ全体を読み直さずに、一部だけを更新するウェブアプリが広まりました。Gmail と Google マップがそれを当たり前にし、ある記事が Ajax という名前を付けました。"
+      },
+      "why": {
+        "en": "The key part, a script object that talks to the server in the background, had been built years earlier for Outlook Web Access and shipped inside Internet Explorer 5. It took popular products and a short name for others to adopt it.",
+        "ja": "裏側でサーバーと通信する部品は、何年も前に Outlook Web Access のために作られ、Internet Explorer 5 に入っていました。広く使われるには、人気の製品と短い名前が必要でした。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Microsoft's Exchange team built XMLHTTP for Outlook Web Access and had it installed with Internet Explorer 5.",
+            "ja": "XMLHTTP は、Microsoft の Exchange チームが Outlook Web Access 用に作り、Internet Explorer 5 に入れたものです。"
+          },
+          "url": "https://techcommunity.microsoft.com/blog/exchange/outlook-web-access---a-catalyst-for-web-evolution/608860",
+          "sourceTitle": "Outlook Web Access - A catalyst for web evolution",
+          "publisher": "Microsoft Exchange Team Blog",
+          "date": "2005-06-21",
+          "quote": "XMLHTTP was born and implemented by the OWA dev effort of Shawn Bracewell.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The XML in its name was mostly an excuse to ship it in a library that was already going out.",
+            "ja": "名前に XML が付いているのは、出荷が決まっていた XML ライブラリに入れてもらうための口実だったと、作者の一人は書いています。"
+          },
+          "url": "https://web.archive.org/web/20090130092236/http://alexhopmann.com/xmlhttp.htm",
+          "sourceTitle": "The story of XMLHTTP",
+          "publisher": "Alex Hopmann",
+          "date": null,
+          "quote": "doesn't have any specific tie to XML other than that was the easiest excuse for shipping it",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Google announced Gmail on 1 April 2004 with 1 GB of storage.",
+            "ja": "Google は 2004 年 4 月 1 日、1 GB の容量を持つ Gmail を発表しました。"
+          },
+          "url": "https://googlepress.blogspot.com/2004/04/google-gets-message-launches-gmail.html",
+          "sourceTitle": "Google Gets the Message, Launches Gmail",
+          "publisher": "Google",
+          "date": "2004-04-01",
+          "quote": "Gmail comes with 1,000 megabytes (1 gigabyte) of free storage",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Jesse James Garrett named the approach Ajax on 18 February 2005, using Google Suggest and Google Maps as examples.",
+            "ja": "Jesse James Garrett は 2005 年 2 月 18 日、Google Suggest と Google マップを例に、この手法を Ajax と名付けました。"
+          },
+          "url": "https://web.archive.org/web/20050224020936/http://www.adaptivepath.com/publications/essays/archives/000385.php",
+          "sourceTitle": "Ajax: A New Approach to Web Applications",
+          "publisher": "Adaptive Path (Jesse James Garrett)",
+          "date": "2005-02-18",
+          "quote": "Google Suggest and Google Maps are two examples of a new approach to web applications that we at Adaptive Path have been calling Ajax.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Tim O'Reilly wrote in 2005 that full applications on the web went mainstream with Gmail.",
+            "ja": "Tim O'Reilly は 2005 年、本格的なウェブアプリが広まったのは Gmail からだと書きました。"
+          },
+          "url": "https://web.archive.org/web/20051229115300/http://www.oreillynet.com/pub/a/oreilly/tim/news/2005/09/30/what-is-web-20.html?page=5",
+          "sourceTitle": "What Is Web 2.0, page 5",
+          "publisher": "O'Reilly",
+          "date": "2005-09-30",
+          "quote": "didn't hit the mainstream till Google introduced Gmail, quickly followed by Google Maps",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Garrett did not invent the technique, and Google did not either; Microsoft's team was using it by about 1998-2000. Garrett's essay itself says Ajax is several existing technologies together. Early Ajax apps often broke the Back button and gave no sign that something was loading.",
+        "ja": "この技術を発明したのは Garrett でも Google でもありません。Microsoft のチームは 1998〜2000 年ごろにはすでに使っていました。記事自体も、Ajax は既存の技術の組み合わせだと述べています。初期のアプリには、戻るボタンが効かない、読み込み中だとわからないといった問題もよくありました。"
+      },
+      "visual": {
+        "en": "Skeleton: logo top left, search field with two native buttons beside it, account links as one text row at the top right; 85px left navigation of plain links; one large blue panel holding a toolbar, a select row, the list, and the same toolbar again. The selected navigation item is joined to the panel by the same blue. Documented, sampled from Google's own 2004 screenshot (gmail.google.com/gmail/help/images/inbox1.gif, 900x736): panel and selected item #C3D9FF, list rows #E8EEF7, labels header #B5EDBC on a white box with a green outline, buttons in Windows grey #D4D0C8, storage line in green, page #FFFFFF, small rounded corner on the outer blue panel, links blue and underlined, row pitch about 14px at the screenshot's scale, sender and subject in Arial, snippet in grey after the subject, stars at the left. A Google help page of the time also uses #C3D9FF with 4px corner cells. My approximation: Arial 13px (80%), row height 22px, unread rows bold on #ffffff, link #0000CC, green #006633, row line 1px #cccccc, corner radius 5px, no shadow, liquid width at 100% (min 780px), status pill 'Loading...' in white on #cc4444 at the top right. Behaviour: starring, archiving and checking a task change at once, without a page reload. Density: high."
+      },
+      "rule": {
+        "do": {
+          "en": "Update only the part that changed, and show progress when a request takes noticeable time.",
+          "ja": "変わった部分だけを更新し、時間がかかるときは進み具合を示します。"
+        },
+        "avoid": {
+          "en": "Do not leave Back, reload or links broken after partial updates.",
+          "ja": "部分更新のあとで、戻る・再読み込み・リンクが壊れないようにします。"
+        },
+        "check": {
+          "en": "After a view change the URL changes, Back restores the previous view, and pending requests show a visible state."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "web20-gloss",
+      "group": "era",
+      "title": {
+        "en": "Web 2.0 gloss",
+        "ja": "Web 2.0 の光沢デザイン"
+      },
+      "period": {
+        "start": 2005,
+        "end": 2009
+      },
+      "summary": {
+        "en": "Soft gradients, shiny buttons, reflections, rounded corners and star badges, on a centred white page with large friendly text.",
+        "ja": "白い背景の中央揃えのページに、淡いグラデーション、つやのあるボタン、映り込み、角丸、星形のバッジ、大きめの文字を組み合わせた見た目です。"
+      },
+      "why": {
+        "en": "Larger screens and image-friendly CSS layouts made room for depth and white space, and new services wanted to look approachable. CSS had no gradients or shadows yet, so almost all of it was image slices.",
+        "ja": "画面が大きくなり、CSS のレイアウトで画像を重ねやすくなったことで、奥行きや余白を使えるようになりました。新しいサービスは親しみやすく見せたいとも考えていました。CSS にはまだグラデーションや影がなく、ほとんどは画像の切り貼りでした。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "A 2006 survey of admired sites found that every one of them used gradients in small amounts.",
+            "ja": "2006 年に評価の高いサイトを調べた記事は、すべてのサイトが控えめにグラデーションを使っていたと書いています。"
+          },
+          "url": "https://web.archive.org/web/20061107000345/http://www.webdesignfromscratch.com/current-style.cfm",
+          "sourceTitle": "Current style in web design",
+          "publisher": "Web Design from Scratch (Ben Hunt)",
+          "date": "2006",
+          "quote": "Every single one of the hotties uses gradients subtly",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "The same article reports that reflections, fades and round badges were common.",
+            "ja": "同じ記事は、映り込みやぼかし、丸いバッジがよく見られると述べています。"
+          },
+          "url": "https://web.archive.org/web/20061107000345/http://www.webdesignfromscratch.com/current-style.cfm",
+          "sourceTitle": "Current style in web design",
+          "publisher": "Web Design from Scratch (Ben Hunt)",
+          "date": "2006",
+          "quote": "Reflections & fades are very prevalent. Drop-shadows are still used, but with care.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "It also notes a move from left-aligned or full-width pages to centred ones.",
+            "ja": "左寄せや全幅のページから、中央揃えに移ったことも指摘しています。"
+          },
+          "url": "https://web.archive.org/web/20061107000345/http://www.webdesignfromscratch.com/current-style.cfm",
+          "sourceTitle": "Current style in web design",
+          "publisher": "Web Design from Scratch (Ben Hunt)",
+          "date": "2006",
+          "quote": "Left-oriented layouts are much less common than they used to be.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Digg's 2006 style sheet draws its vote boxes as shaded yellow images on #FFF299.",
+            "ja": "Digg の 2006 年のスタイルシートでは、投票ボックスを #FFF299 の上に陰影付きの画像で描いています。"
+          },
+          "url": "https://web.archive.org/web/20060629040439cs_/http://www.digg.com/css/global.css",
+          "sourceTitle": "Digg global.css",
+          "publisher": "Digg",
+          "date": "2006-06-29",
+          "quote": ".shade-1 a, .shade-1 span { background: url(",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "WebKit announced CSS gradients in April 2008; until then a gradient meant an image.",
+            "ja": "WebKit が CSS のグラデーションを発表したのは 2008 年 4 月で、それまでは画像で作っていました。"
+          },
+          "url": "https://webkit.org/blog/175/introducing-css-gradients/",
+          "sourceTitle": "Introducing CSS Gradients",
+          "publisher": "WebKit",
+          "date": "2008-04-14",
+          "quote": "WebKit now supports gradients specified in CSS.",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "'Web 2.0' was a business and software idea; O'Reilly's 2005 essay says nothing about gloss, and the visual style was attached to the name by designers and the press. The admired sites of 2006 used these effects sparingly, so a heavy pastiche shows the imitators, not the best work.",
+        "ja": "Web 2.0 はもともと事業やソフトウェアの考え方で、2005 年の O'Reilly の記事が光沢の見た目を定めたわけではありません。見た目は後から結び付けられました。2006 年に評価されていたサイトの効果は控えめで、過剰な再現は模倣例に近くなります。"
+      },
+      "visual": {
+        "en": "Skeleton: centred page on white or a pale grey-to-white fade; coloured header strip with gradient; tabs with rounded tops; 2 columns, main plus sidebar; big rounded call-to-action; star badge at a corner; three-column footer. Documented: Digg global.css 2006: page 910px with a 715px content column and a 160px sidebar, Arial/Helvetica at 83%/1.5, text #393733, link #105CB6, headings #4E463F with h2 at 200% normal weight, header #356AA0 with white bold 85% text, vote box #FFF299 with text #93883F, info box #EAF2FA; apple.com base.css 2007: 980px centred, Lucida Grande 12px/18px, text #333, link #2971a7, h1 bold 24px; Basecamp style.css 2004: 726px, Verdana, link #369, link hover white on black, highlight #ffc. My approximation of the gloss: button background linear-gradient(#a8d957 0%, #7fbf2f 49%, #6aa81f 50%, #7cc02b 100%), 1px #5b9018 border, 10px radius, inset 0 1px 0 rgba(255,255,255,.6), text-shadow 0 -1px 0 rgba(0,0,0,.3); logo reflection with -webkit-box-reflect or a flipped copy fading from 35% to 0; badge as a 16-point clip-path star in #ff6600 with 'beta'; cards with 0 2px 6px rgba(0,0,0,.2). Density: low to medium, body 13px and headlines 24-32px."
+      },
+      "rule": {
+        "do": {
+          "en": "Use depth to mark what can be pressed or what matters most.",
+          "ja": "立体感は、押せる場所や最も大事な場所を示すために使います。"
+        },
+        "avoid": {
+          "en": "Do not put gloss, badges and shadows on everything at once.",
+          "ja": "光沢、バッジ、影をすべての部品に付けないようにします。"
+        },
+        "check": {
+          "en": "At most one gradient or badge emphasis per view; button text keeps 4.5:1 contrast across the whole gradient."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "grids-and-jquery",
+      "group": "turning-point",
+      "title": {
+        "en": "Grid frameworks and jQuery",
+        "ja": "グリッドフレームワークと jQuery"
+      },
+      "period": {
+        "start": 2006,
+        "end": 2008
+      },
+      "summary": {
+        "en": "Shared code replaced hand-made layouts and scripts. jQuery hid browser differences, and Blueprint and the 960 Grid System gave everyone the same columns.",
+        "ja": "レイアウトやスクリプトを一から作る代わりに、共有のコードを使うようになりました。jQuery がブラウザの違いを吸収し、Blueprint と 960 Grid System が共通の段組みを広めました。"
+      },
+      "why": {
+        "en": "Screens of 1024 by 768 had become common, and 960 pixels fits them and divides evenly in many ways. Print designers' grids gave the method its vocabulary.",
+        "ja": "1024×768 の画面が一般的になり、960 ピクセルはそこに収まって、多くの数で割り切れます。考え方は、印刷デザインのグリッドから来ています。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "John Resig first showed jQuery at BarCampNYC in January 2006.",
+            "ja": "John Resig は 2006 年 1 月の BarCampNYC で jQuery を初めて公開しました。"
+          },
+          "url": "https://johnresig.com/blog/barcampnyc-wrap-up/",
+          "sourceTitle": "BarCampNYC Wrap-up",
+          "publisher": "John Resig",
+          "date": "2006-01-16",
+          "quote": "I announced my second new release of the evening: jQuery: New Wave Javascript",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "jQuery 1.0 followed on 26 August 2006.",
+            "ja": "jQuery 1.0 は 2006 年 8 月 26 日に公開されました。"
+          },
+          "url": "https://blog.jquery.com/2006/08/26/jquery-10/",
+          "sourceTitle": "jQuery 1.0",
+          "publisher": "Official jQuery Blog",
+          "date": "2006-08-26",
+          "quote": "I'd like to take this opportunity to announce the brand new jQuery 1.0!",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "In September 2006 Cameron Moll recommended 960 pixels because so many column counts divide it.",
+            "ja": "Cameron Moll は 2006 年 9 月、多くの数で割り切れることを理由に 960 ピクセルを勧めました。"
+          },
+          "url": "https://www.cameronmoll.com/archives/001220.html",
+          "sourceTitle": "Optimal width for 1024px resolution?",
+          "publisher": "Cameron Moll",
+          "date": "2006-09-14",
+          "quote": "it's divisible by 3, 4, 5, 6, 8, 10, 12, 15, and 16 (imagine the grid possibilities)",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Nathan Smith published the 960 Grid System in March 2008 and credits Moll's article for the width.",
+            "ja": "Nathan Smith は 2008 年 3 月に 960 Grid System を公開し、幅は Moll の記事をもとにしたと書いています。"
+          },
+          "url": "https://sonspring.com/journal/960-grid-system",
+          "sourceTitle": "960 Grid System",
+          "publisher": "SonSpring (Nathan Smith)",
+          "date": "2008-03-26",
+          "quote": "heralding a width of nine-hundred and sixty pixels as the optimal size for design",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Blueprint's default grid is 950 pixels wide with 24 columns.",
+            "ja": "Blueprint の標準グリッドは幅 950 ピクセル、24 段です。"
+          },
+          "url": "https://raw.githubusercontent.com/joshuaclayton/blueprint-css/master/blueprint/src/grid.css",
+          "sourceTitle": "Blueprint grid.css",
+          "publisher": "Blueprint CSS",
+          "date": null,
+          "quote": "the grid is 950px wide, with 24 columns spanning 30px, and a 10px margin between columns",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "960 was a convenient number for one screen size, not an ideal. These fixed grids had no answer for phones, and CSS grid and flexbox have replaced them. The Blueprint file quoted is a later version of the project.",
+        "ja": "960 は当時の画面に合わせた便利な数字で、理想の幅ではありません。固定幅のグリッドはスマートフォンに対応できず、現在は CSS の grid と flexbox が代わりを務めています。引用した Blueprint のファイルは、後の版のものです。"
+      },
+      "visual": {
+        "en": "Show the app with a grid overlay that can be switched on. Documented, 960.gs: 960px container; 12 columns of 60px, or 16 of 40px, each with 10px margins left and right (20px gutters). Blueprint: 950px container, 24 columns of 30px, 10px gutter; body 75% (12px) 'Helvetica Neue', Arial; text #222, headings #111 normal weight with h1 3em, link #06c, link hover #09f, table header #c3d9ff, even rows #e5ecf9, quiet text #666, highlight #ff0. Overlay, my approximation: columns rgba(255,0,0,.12). Layout: 4-column sidebar and 8-column list on the 12-column version. Add one jQuery-era behaviour: a new task slides down over 400ms, a deleted one fades out over 400ms. No radius, no shadow in the frameworks themselves. Density: medium."
+      },
+      "rule": {
+        "do": {
+          "en": "Pick a container width and column count from the content and the devices in use, and keep to it.",
+          "ja": "内容と利用者の端末に合わせて幅と段数を決め、それを守ります。"
+        },
+        "avoid": {
+          "en": "Do not copy 960px as a rule.",
+          "ja": "960 ピクセルを決まりとして使い続けないようにします。"
+        },
+        "check": {
+          "en": "Blocks align to the declared columns; no horizontal scroll at 320 CSS px."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "iphone-early-touch",
+      "group": "era",
+      "title": {
+        "en": "iPhone and tactile interfaces",
+        "ja": "iPhone と立体的な画面"
+      },
+      "period": {
+        "start": 2007,
+        "end": 2009
+      },
+      "summary": {
+        "en": "Fingers replaced the stylus and keyboard, and controls were drawn like glossy physical objects. For the first year, outside developers could make only web apps for it.",
+        "ja": "スタイラスやキーボードの代わりに指で操作し、部品はつやのある実物のように描かれました。最初の 1 年間、外部の開発者が作れるのはウェブアプリだけでした。"
+      },
+      "why": {
+        "en": "Few people had used a touch phone, so switches, wheels and buttons that looked like real things told them what to do. Touch also needed much larger targets than a mouse.",
+        "ja": "タッチ式の電話に慣れた人は少なかったので、本物に似たスイッチやホイール、ボタンが使い方を伝えました。指で押すには、マウスよりずっと大きな部品も必要でした。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Apple announced the iPhone on 9 January 2007 as a new interface controlled with the fingers.",
+            "ja": "Apple は 2007 年 1 月 9 日、指で操作する新しいインターフェースとして iPhone を発表しました。"
+          },
+          "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+          "sourceTitle": "Apple Reinvents the Phone with iPhone",
+          "publisher": "Apple",
+          "date": "2007-01-09",
+          "quote": "iPhone introduces an entirely new user interface based on a large multi-touch display and pioneering new software",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "In June 2007 Apple told developers to write web applications for it.",
+            "ja": "2007 年 6 月、Apple は開発者に向けて、ウェブアプリで対応すると発表しました。"
+          },
+          "url": "https://www.apple.com/newsroom/2007/06/11iPhone-to-Support-Third-Party-Web-2-0-Applications/",
+          "sourceTitle": "iPhone to Support Third-Party Web 2.0 Applications",
+          "publisher": "Apple",
+          "date": "2007-06-11",
+          "quote": "will run applications created with Web 2.0 Internet standards when it begins shipping on June 29",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Apple's guidelines advised modelling objects and actions on the real world where possible.",
+            "ja": "Apple のガイドラインは、できるだけ現実の物や動作を手本にするよう勧めていました。"
+          },
+          "url": "https://web.archive.org/web/20090321142211/http://developer.apple.com/iphone/library/documentation/UserExperience/Conceptual/MobileHIG/PrinciplesAndCharacteristics/PrinciplesAndCharacteristics.html",
+          "sourceTitle": "iPhone Human Interface Guidelines: Human Interface Principles",
+          "publisher": "Apple",
+          "date": "2009-03-04",
+          "quote": "When possible, model your application's objects and actions on objects and actions in the real world.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The same page warned against stretching a metaphor to fit.",
+            "ja": "同じページで、無理なたとえは避けるようにも書いています。"
+          },
+          "url": "https://web.archive.org/web/20090321142211/http://developer.apple.com/iphone/library/documentation/UserExperience/Conceptual/MobileHIG/PrinciplesAndCharacteristics/PrinciplesAndCharacteristics.html",
+          "sourceTitle": "iPhone Human Interface Guidelines: Human Interface Principles",
+          "publisher": "Apple",
+          "date": "2009-03-04",
+          "quote": "it's better to use standard controls and actions than to stretch a real-world object or action just to fit your application's user interface",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Mobile Safari lays pages out 980 pixels wide unless the page says otherwise.",
+            "ja": "モバイル版の Safari は、指定がなければページを幅 980 ピクセルとして表示します。"
+          },
+          "url": "https://developer.apple.com/library/archive/documentation/AppleApplications/Reference/SafariWebContent/UsingtheViewport/UsingtheViewport.html",
+          "sourceTitle": "Safari Web Content Guide: Configuring the Viewport",
+          "publisher": "Apple",
+          "date": null,
+          "quote": "The default width is 980 pixels.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "iUI, a 2007 toolkit that copied the native look in CSS, uses a 45-pixel toolbar and 20-pixel bold rows.",
+            "ja": "2007 年の iUI は、標準アプリの見た目を CSS で再現した道具です。ツールバーは 45 ピクセル、行の文字は 20 ピクセルの太字です。"
+          },
+          "url": "https://raw.githubusercontent.com/iui/iUI/master/web-app/iui/iui.css",
+          "sourceTitle": "iui.css",
+          "publisher": "iUI Project",
+          "date": "2007",
+          "quote": "border-bottom: 1px solid #2d3642; border-top: 1px solid #6d84a2; padding: 0 10px 10px 10px; height: 45px;",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "The heavy leather-and-wood style people call skeuomorphic came mostly after 2009; the first iPhone was glossy more than textured. Apple's own text asked for restraint. The word 'skeuomorphism' does not appear on the guideline page quoted here.",
+        "ja": "革や木目を多用した「スキューモーフィズム」が目立つのは、主に 2009 年より後です。最初の iPhone は、質感よりも光沢が中心でした。Apple の文書も、やりすぎないよう求めています。引用したページに skeuomorphism という語は出てきません。"
+      },
+      "visual": {
+        "en": "Skeleton: 320x480 CSS px screen; 20px status bar; 45px toolbar with a centred title, an arrow-shaped back button at the left and an action button at the right; a full-width list, or grouped rounded boxes on pinstripes. Pages slide sideways in 300ms. Documented, iUI style sheet and images (later copy of the 2007 project): Helvetica; toolbar gradient from #cdd5df (top) through #93a4ba (middle) to #6e85a2 (bottom), 1px top line #6d84a2, bottom line #2d3642; title 20px bold white with text-shadow 0 -1px 0 rgba(0,0,0,.4), 150px wide; buttons 30px high, 12px bold white; blue button #608de7 to #2764df, then flat #1f56c5 below the middle; plain tool button #89a0be to #5f7da6, then #4a6c9b; list rows 20px bold with 8px 10px padding, 1px #E0E0E0 lines; pressed row #4286f5 to #1c53dc with white text; group header 17px bold white; grouped page #c5ccd4 with pinstripes 5px #c5ccd4 and 2px #cbd2d8; boxes white, 1px #999999, 10px radius, rows at least 42px; section label #4d4d70 with a white text-shadow; switch 100x28px, on colour #194fdb. My approximation: status bar #000 with white 13px bold text; device frame #111 with 40px radius. Density: low, with 8-9 rows per screen."
+      },
+      "rule": {
+        "do": {
+          "en": "Size touch targets for fingers and give every press a visible response.",
+          "ja": "指で押せる大きさにし、押したことが目に見えるようにします。"
+        },
+        "avoid": {
+          "en": "Do not use a real-world metaphor that most users will not recognise.",
+          "ja": "多くの人に伝わらない実物のたとえは使わないようにします。"
+        },
+        "check": {
+          "en": "Touch targets at least 44x44 CSS px where possible, never under 24x24; :active state visible."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "web-fonts",
+      "group": "turning-point",
+      "title": {
+        "en": "Web fonts arrive",
+        "ja": "ウェブフォントの実用化"
+      },
+      "period": {
+        "start": 2007,
+        "end": 2009
+      },
+      "summary": {
+        "en": "Within two years the web went from about ten safe fonts to any font a site could license and serve.",
+        "ja": "約 10 種類の安全な書体しか使えなかったウェブで、配信できる書体なら何でも使えるようになるまで、2 年ほどでした。"
+      },
+      "why": {
+        "en": "The CSS had been written in 1998, but the two browser makers chose different file formats nobody used. Support for ordinary TrueType files, and then a service that handled licensing, removed the block.",
+        "ja": "書き方は 1998 年の CSS2 にありましたが、当時の 2 社がそれぞれ別の、普及していない形式を採用しました。普通の TrueType への対応と、使用許諾を引き受けるサービスの登場で、ようやく実用になりました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "CSS2 described linked fonts in 1998, and both Microsoft and Netscape shipped support.",
+            "ja": "1998 年の CSS2 にはフォントを読み込む方法があり、Microsoft と Netscape の両方が対応していました。"
+          },
+          "url": "https://alistapart.com/article/cssatten/",
+          "sourceTitle": "CSS @ Ten: The Next Big Thing",
+          "publisher": "A List Apart (Håkon Wium Lie)",
+          "date": "2007-08",
+          "quote": "In 1998, CSS2 described a way to link to fonts from style sheets, and both Microsoft and Netscape added support",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "In 2007 designers still relied on about ten universally available fonts.",
+            "ja": "2007 年になっても、デザイナーはどの環境にもある 10 種類ほどの書体に頼っていました。"
+          },
+          "url": "https://alistapart.com/article/cssatten/",
+          "sourceTitle": "CSS @ Ten: The Next Big Thing",
+          "publisher": "A List Apart (Håkon Wium Lie)",
+          "date": "2007-08",
+          "quote": "Web designers depend on ten or so universally available fonts for their designs",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "WebKit added @font-face on 3 October 2007.",
+            "ja": "WebKit は 2007 年 10 月 3 日に @font-face への対応を発表しました。"
+          },
+          "url": "https://webkit.org/blog/124/downloadable-fonts/",
+          "sourceTitle": "Downloadable Fonts",
+          "publisher": "WebKit",
+          "date": "2007-10-03",
+          "quote": "WebKit now supports CSS @font-face rules.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Safari 3.1 shipped it in March 2008.",
+            "ja": "2008 年 3 月の Safari 3.1 で製品に入りました。"
+          },
+          "url": "https://www.apple.com/newsroom/2008/03/18Apple-Releases-Safari-3-1/",
+          "sourceTitle": "Apple Releases Safari 3.1",
+          "publisher": "Apple",
+          "date": "2008-03-18",
+          "quote": "Safari also supports CSS Web Fonts, giving designers limitless choices of fonts to create stunning new web sites.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Firefox 3.5 listed downloadable fonts among its new features in 2009.",
+            "ja": "2009 年の Firefox 3.5 も、新機能の一つにダウンロードできるフォントを挙げました。"
+          },
+          "url": "https://website-archive.mozilla.org/www.mozilla.org/firefox_releasenotes/en-us/firefox/3.5/releasenotes/",
+          "sourceTitle": "Firefox 3.5 Release Notes",
+          "publisher": "Mozilla",
+          "date": "2009-06",
+          "quote": "Support for new web technologies such as: downloadable fonts, CSS media queries",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Typekit was announced on 27 May 2009 as a hosted font library added with a line of JavaScript.",
+            "ja": "Typekit は 2009 年 5 月 27 日、JavaScript を 1 行足すだけで使えるフォント配信サービスとして発表されました。"
+          },
+          "url": "https://blog.typekit.com/2009/05/27/introducing-typekit/",
+          "sourceTitle": "Introducing Typekit",
+          "publisher": "Typekit",
+          "date": "2009-05-27",
+          "quote": "Just add a line of JavaScript to your markup, tell us what fonts you want to use",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Web fonts were not a 2009 invention; Internet Explorer had them in the 1990s in its own format. They also cost download time and can leave text blank while loading. Japanese fonts, with thousands of glyphs, are far heavier than Latin ones, and this file has no sourced figure for that.",
+        "ja": "ウェブフォントは 2009 年の発明ではなく、Internet Explorer は 90 年代から独自形式で対応していました。読み込みに時間がかかり、その間に文字が見えなくなることもあります。日本語フォントは文字数が多く特に重くなりますが、その数値の出典はここでは確認できていません。"
+      },
+      "visual": {
+        "en": "Before and after on one headline of the task app. Before (documented practice): Arial or Verdana for text, and any other typeface as a background image of the words. After: the same words as live text with @font-face. My approximation: before = Verdana 12px body and a 24px heading shown as an image with a 'not selectable' tag; after = a slab or humanist serif heading at 36px (for example Museo-like slab, use a free slab such as Zilla Slab), body Georgia 14px/1.6. Add a slider that delays the font file by 0-3 seconds, to show blank text against fallback text."
+      },
+      "rule": {
+        "do": {
+          "en": "Give every web font a fallback and show text while it loads.",
+          "ja": "ウェブフォントには代わりの書体を指定し、読み込み中も文字を見せます。"
+        },
+        "avoid": {
+          "en": "Do not set text as images to get a typeface.",
+          "ja": "書体のために文字を画像にしないようにします。"
+        },
+        "check": {
+          "en": "Each @font-face sets font-display: swap or optional, and each font-family list ends in a generic family."
+        },
+        "level": "should"
+      }
+    }
+  ],
+  "openQuestions": [
+    "Hotmail inbox: no archived signed-in screen was found, so its inbox layout is a reconstruction from the sign-in and information pages.",
+    "Outlook Web Access 2000: the history is sourced from its developers, but no original screenshot or colour values were found.",
+    "Spacer GIF: David Siegel popularised it; the claim that he invented it rests on his own word, so it was left out.",
+    "Exact first use of the 6x6x6 colour cube in a browser, and who wrote it, is unsourced.",
+    "NCSA Mosaic values come from a mirrored later source release, not from a dated 1993 build.",
+    "iUI and Blueprint values come from later copies in their GitHub repositories; the 2007 first releases were not compared.",
+    "i-mode first handsets (501i): the exact screen size in pixels and the original DoCoMo press release were not opened; sizes come from the 1998 Compact HTML note.",
+    "The end years of the table, personal page, Flash intro, webmail and i-mode eras are editorial judgements. No usage data was found to fix them.",
+    "Early iPhone lack of Flash and its effect on Flash sites is not covered: no source from before 2010 was opened.",
+    "Gmail stylesheet of 2004 was not found; its colours were sampled from Google's own screenshot, which is a scaled GIF, so they may be off by a few units.",
+    "Japanese desktop web design of 1995-2009 (portal pages, text-site culture, Flash culture) has no well-sourced entry here."
+  ]
+}

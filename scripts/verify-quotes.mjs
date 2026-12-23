@@ -28,7 +28,7 @@ const norm = (s) => s.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu
 async function page(url) {
   const key = new URL(createHash('sha1').update(url).digest('hex') + '.txt', cache);
   if (!fresh && existsSync(key)) return readFileSync(key, 'utf8');
-  const r = await fetch(url, { signal: AbortSignal.timeout(25000), headers: { 'user-agent': 'Mozilla/5.0 (compatible; quote-check)', accept: 'text/html,application/pdf,*/*' } });
+  const r = await fetch(url, { signal: AbortSignal.timeout(25000), headers: { 'user-agent': 'Mozilla/5.0 (compatible; quote-check)', 'accept-language': 'en,ja;q=0.8', accept: 'text/html,application/pdf,*/*' } });
   if (!r.ok) throw new Error('HTTP ' + r.status);
   const buf = Buffer.from(await r.arrayBuffer());
   let text;
