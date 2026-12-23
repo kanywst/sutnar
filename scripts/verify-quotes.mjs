@@ -51,6 +51,8 @@ async function page(url) {
     // the raw source is kept too: some sites ship the article as JSON inside a script tag
     text = strip(raw) + '\n' + decode(raw.replace(/\\u([0-9a-f]{4})/gi, (_, h) => String.fromCharCode(parseInt(h, 16))).replace(/\\n/g, ' ').replace(/<[^>]+>/g, ''));
   }
+  // some sites answer 200 with a "prove you are human" page, more so to cloud machines; that says nothing about the quote
+  if (norm(text).length < 6000 && /recaptcha|captcha|checking your browser|just a moment|verify you are (a )?human|enable javascript and cookies/i.test(text)) throw new Error('bot check');
   writeFileSync(key, text);
   return text;
 }
