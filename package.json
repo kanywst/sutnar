@@ -13,7 +13,8 @@
     "agent": "node scripts/build-agent.mjs",
     "agent:check": "node scripts/build-agent.mjs --check",
     "e2e": "node tests/e2e.mjs",
-    "test": "node tests/audit.test.mjs && node tests/e2e.mjs"
+    "test": "node tests/audit.test.mjs && node tests/e2e.mjs",
+    "drift": "node scripts/drift.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.8",
