@@ -68,8 +68,8 @@
           "ja": "トップレベルのセクションが5つを超えるならラベル付きの左サイドバー、5つ以下ならトップバーを使います。"
         },
         "avoid": {
-          "en": "Do not shorten labels, shrink type or merge sections just to fit one row.",
-          "ja": "横一列に収めるためだけに、ラベルを短くしたり、文字を小さくしたり、セクションを統合したりしないでください。"
+          "en": "Shortening labels, shrinking type or merging sections just to fit one row.",
+          "ja": "横一列に収めるためだけに、ラベルを短くしたり、文字を小さくしたり、セクションを統合したりすること。"
         },
         "check": {
           "en": "At 1280px width, count top-level links in the main nav element. If it is a horizontal row with more than 5 links, or any link is inside an overflow menu, flag it. Every item must have visible text (non-empty innerText)."
@@ -155,8 +155,8 @@
           "ja": "1つずつ読む並列のビューに、短い文字ラベルのタブを1行で使います。"
         },
         "avoid": {
-          "en": "Do not put content people must compare, or sequential steps, behind tabs.",
-          "ja": "見比べる内容や、順番のある手順をタブに入れないでください。"
+          "en": "Putting content people must compare, or sequential steps, behind tabs.",
+          "ja": "見比べる内容や、順番のある手順をタブに入れること。"
         },
         "check": {
           "en": "Each role=tab has aria-selected and aria-controls, exactly one is selected, arrow keys move focus between tabs. At 375px and 1280px all tabs share the same offsetTop (one row)."
@@ -230,8 +230,8 @@
           "ja": "3階層以上のページでは、タイトルの上に階層の経路を出し、現在のページは最後に、リンクなしで置きます。"
         },
         "avoid": {
-          "en": "Do not use breadcrumbs as the only navigation or as visit history.",
-          "ja": "パンくずを唯一のナビゲーションや訪問履歴にしないでください。"
+          "en": "Breadcrumbs as the only navigation or as visit history.",
+          "ja": "パンくずを唯一のナビゲーションや訪問履歴にすること。"
         },
         "check": {
           "en": "On a page at depth >= 3, find a nav landmark whose links match the ancestors in URL or route order; the current item is not a link or has aria-current='page'. The trail stays on one line at 375px."
@@ -317,8 +317,8 @@
           "ja": "毎日使うツールでは、2つ目の経路としてパレット（Ctrl/Cmd+K）を用意し、結果に各コマンドのショートカットを表示します。"
         },
         "avoid": {
-          "en": "Do not make the palette the only way to reach a page or action.",
-          "ja": "ページや操作への唯一の経路にしないでください。"
+          "en": "Making the palette the only way to reach a page or action.",
+          "ja": "ページや操作への唯一の経路にすること。"
         },
         "check": {
           "en": "Press Ctrl/Cmd+K: a dialog with a focused text input opens; Escape closes it and returns focus. For every palette entry, find a visible link or button elsewhere in the app that does the same thing. A visible button must also open the palette."
@@ -392,8 +392,8 @@
           "ja": "デスクトップ幅ではナビゲーションを見せたままにし、スマートフォンでは主な行き先が3〜5個ならラベル付きのボトムバーを使います。"
         },
         "avoid": {
-          "en": "Do not put the main navigation behind a menu icon at widths of 1024px or more.",
-          "ja": "幅1024px以上で、主要ナビゲーションをメニューアイコンの中に隠さないでください。"
+          "en": "Putting the main navigation behind a menu icon at widths of 1024px or more.",
+          "ja": "幅1024px以上で、主要ナビゲーションをメニューアイコンの中に隠すこと。"
         },
         "check": {
           "en": "At 1280px, main nav links are visible without a click (non-zero box, not display:none). At 375px, a bottom bar has 3-5 items, each with visible text. The 1024px cut-off is this guide's choice, not from the study."
@@ -479,8 +479,8 @@
           "ja": "比べる記録にはテーブルを使い、スクロール中もヘッダー行と名前の列を固定します。"
         },
         "avoid": {
-          "en": "Do not use a card grid for records that share the same fields and get compared.",
-          "ja": "同じ項目を持ち、見比べる記録にカードのグリッドを使わないでください。"
+          "en": "A card grid for records that share the same fields and get compared.",
+          "ja": "同じ項目を持ち、見比べる記録にカードのグリッドを使うこと。"
         },
         "check": {
           "en": "Records with 3 or more shared fields use a table element with th. Scroll the container: the header row stays at the same top position. The first column is a human-readable name, not an ID. Numeric cells compute to text-align right or end (convention)."
@@ -566,8 +566,8 @@
           "ja": "適用中の条件はすべて、結果の上に外せるチップとして表示し、件数と一括解除も置きます。"
         },
         "avoid": {
-          "en": "Do not refetch on every click when responses are slow.",
-          "ja": "応答が遅いときに、クリックのたびに再取得しないでください。"
+          "en": "Refetching on every click when responses are slow.",
+          "ja": "応答が遅いときに、クリックのたびに再取得すること。"
         },
         "check": {
           "en": "Apply 2 filters: 2 removable chips and an updated count appear outside the filter panel; removing one restores rows. Sort a column: exactly one th has aria-sort='ascending' or 'descending'. Reload: filters persist in the URL (this last check is convention)."
@@ -653,8 +653,8 @@
           "ja": "検索対象の記録には、範囲と総件数を付けたページ送りを、眺める一覧には「もっと見る」を使います。"
         },
         "avoid": {
-          "en": "Do not auto-load endlessly on search results or on pages with a footer.",
-          "ja": "検索結果や、フッターのあるページで際限なく自動読み込みしないでください。"
+          "en": "Endless auto-loading on search results or on pages with a footer.",
+          "ja": "検索結果や、フッターのあるページで際限なく自動読み込みすること。"
         },
         "check": {
           "en": "Open an item deep in the list, press browser Back: scroll position and page are restored (within 100px). Scroll to the bottom 3 times: the footer is reachable. Auto-loading lists use role='feed' with article children. The page or offset is in the URL."
@@ -740,8 +740,8 @@
           "ja": "量には並べ替えた棒、時間には折れ線を基本とし、棒の軸は0から始めます。"
         },
         "avoid": {
-          "en": "Do not use 3D, gauges, or pies where slices are close in size.",
-          "ja": "3D、ゲージ、大きさの近い区分が並ぶ円グラフは使わないでください。"
+          "en": "3D, gauges, or pies where slices are close in size.",
+          "ja": "3D、ゲージ、大きさの近い区分が並ぶ円グラフを使うこと。"
         },
         "check": {
           "en": "In the chart config or SVG: no 3D type; no pie or donut with more than 5 slices or with neighbouring slices less than 5 points apart (numbers are this guide's choice); bar axis minimum is 0; a text or table alternative exists."
@@ -827,8 +827,8 @@
           "ja": "すべての欄の上に見えるラベルを置き、書式のヒントはラベルの下に文字で書きます。"
         },
         "avoid": {
-          "en": "Do not put labels, required formats or examples in placeholder text.",
-          "ja": "ラベル、必須の書式、入力例をプレースホルダーに入れないでください。"
+          "en": "Labels, required formats or examples in placeholder text.",
+          "ja": "ラベル、必須の書式、入力例をプレースホルダーに入れること。"
         },
         "check": {
           "en": "Every input, select and textarea has a label element (for/id) with visible text whose bottom edge is at or above the control's top edge. After typing a value, the field's name and format hint are still visible. Flag any field whose only name is its placeholder."
@@ -902,8 +902,8 @@
           "ja": "入力のある欄を離れた時点で確認し、正しくなった瞬間にエラーを消し、送信時に全体をもう一度確認します。"
         },
         "avoid": {
-          "en": "Do not show an error on the first keystrokes or on an untouched field.",
-          "ja": "打ち始めや、まだ触っていない欄にエラーを出さないでください。"
+          "en": "Showing an error on the first keystrokes or on an untouched field.",
+          "ja": "打ち始めや、まだ触っていない欄にエラーを出すこと。"
         },
         "check": {
           "en": "Type one character in an empty email field: no error text and no aria-invalid='true'. Blur: the error appears next to the field. Fix the value: the error is gone before blur. Tab through an empty field without typing: no error until submit."
@@ -989,8 +989,8 @@
           "ja": "フォームは1カラムにし、まれで分岐のある作業は、進み具合と「戻る」を付けた手順に分けます。"
         },
         "avoid": {
-          "en": "Do not run two independent columns of fields, and do not lose answers when someone goes back.",
-          "ja": "独立した2列の項目を並べないでください。また、戻ったときに入力内容を消さないでください。"
+          "en": "Two independent columns of fields, and losing answers when someone goes back.",
+          "ja": "独立した2列に項目を並べることや、戻ったときに入力内容を消すこと。"
         },
         "check": {
           "en": "Group visible controls by top offset: more than one control on a line is allowed only for related short pairs (expiry/CVC, postcode/city, day/month/year). In a multi-step form, press Back: earlier values are still filled in and the step position is shown in text."
@@ -1076,8 +1076,8 @@
           "ja": "選択肢の数で決めます。5個までラジオ、15個ほどまでネイティブのセレクト、それ以上は検証済みのコンボボックスです。"
         },
         "avoid": {
-          "en": "Do not hide 2-4 options in a select, or force scrolling through a long list with no search.",
-          "ja": "2〜4個の選択肢をセレクトに隠したり、検索なしで長い一覧をスクロールさせたりしないでください。"
+          "en": "Hiding 2-4 options in a select, or forcing scrolling through a long list with no search.",
+          "ja": "2〜4個の選択肢をセレクトに隠したり、検索なしで長い一覧をスクロールさせたりすること。"
         },
         "check": {
           "en": "Count option elements in each select: flag fewer than 5 or more than 15. For a combobox: role='combobox' with aria-expanded, typing filters, arrow keys move, Enter selects, Escape closes."
@@ -1151,8 +1151,8 @@
           "ja": "知っている日付には入力欄を、予定にはカレンダーと手入力の両方を用意します。"
         },
         "avoid": {
-          "en": "Do not force calendar-only entry or a long year dropdown for a birth date.",
-          "ja": "生年月日をカレンダー限定や、長い年のプルダウンで入力させないでください。"
+          "en": "Calendar-only entry or a long year dropdown for a birth date.",
+          "ja": "生年月日をカレンダー限定や、長い年のプルダウンで入力させること。"
         },
         "check": {
           "en": "Type a full date by keyboard only into every date field: it is accepted without opening the calendar. Birth-date fields have autocomplete bday or bday-day, bday-month and bday-year. The expected format is visible as text outside the field."
@@ -1226,8 +1226,8 @@
           "ja": "トグルはすぐ反映し、複数項目のフォームには保存ボタンを1つ置き、未保存のまま離れるときは警告します。"
         },
         "avoid": {
-          "en": "Do not put a toggle that applies at once inside a form with a Save button.",
-          "ja": "保存ボタンのあるフォームの中に、すぐ反映されるトグルを置かないでください。"
+          "en": "A toggle that applies at once inside a form with a Save button.",
+          "ja": "保存ボタンのあるフォームの中に、すぐ反映されるトグルを置くこと。"
         },
         "check": {
           "en": "No form contains both a submit button and a role='switch' that sends a request on change (watch the network log). Edit a field, then navigate away: a warning appears or the change is still there on return."
@@ -1313,8 +1313,8 @@
           "ja": "送信ボタンは押せるままにし、押されたらエラーを表示してフォーカスを移します。"
         },
         "avoid": {
-          "en": "Do not use the disabled attribute to signal an incomplete form.",
-          "ja": "未入力を知らせるためにdisabled属性を使わないでください。"
+          "en": "Using the disabled attribute to signal an incomplete form.",
+          "ja": "未入力を知らせるためにdisabled属性を使うこと。"
         },
         "check": {
           "en": "Load each form empty: the submit button has neither disabled nor aria-disabled='true' and is reachable with Tab. Click it: at least one visible error names a missing field, and focus moves to the summary or first invalid field. During a request, a second click sends no second request."
@@ -1388,8 +1388,8 @@
           "ja": "空の領域には見出し、理由を1文、操作を1つ置き、「まだない」「見つからない」「読み込めない」を区別します。"
         },
         "avoid": {
-          "en": "Do not show 'No data' on its own, or an empty state while loading or after an error.",
-          "ja": "「データがありません」だけの表示や、読み込み中や失敗時に空の状態を出すことは避けてください。"
+          "en": "'No data' on its own, or an empty state while loading or after an error.",
+          "ja": "「データがありません」だけの表示や、読み込み中や失敗時に空の状態を出すこと。"
         },
         "check": {
           "en": "Stub the list API with [], a 500 and a 3 s delay. [] shows text plus a button or link; the 500 shows different text with a retry; during the delay the empty message is not in the DOM. A search with no hits repeats the query and offers a way to clear it."
@@ -1487,8 +1487,8 @@
           "ja": "時間で選びます。1秒未満は何も出さず、1〜10秒は配置が決まっていればスケルトン、小さな範囲ならスピナー、10秒を超えたら進み具合と中止の手段を出します。"
         },
         "avoid": {
-          "en": "Do not flash an indicator on fast responses, or use a skeleton whose shape differs from the result.",
-          "ja": "速い応答で一瞬だけ表示したり、結果と形の違うスケルトンを使ったりしないでください。"
+          "en": "Flashing an indicator on fast responses, or a skeleton whose shape differs from the result.",
+          "ja": "速い応答で一瞬だけ表示したり、結果と形の違うスケルトンを使ったりすること。"
         },
         "check": {
           "en": "Throttle the API to 300 ms, 3 s and 15 s. At 300 ms no indicator is painted. At 3 s one appears, and the layout shift score when content replaces it adds less than 0.1. At 15 s there is a determinate bar or remaining time plus a cancel control. Loading state is exposed as text to assistive technology."
@@ -1562,8 +1562,8 @@
           "ja": "元に戻せて影響の小さい操作はすぐ反映し、失敗したら元の値に戻して、説明と再試行を出します。"
         },
         "avoid": {
-          "en": "Do not show success before the server confirms payments, sends or permanent deletes.",
-          "ja": "支払い、送信、完全な削除は、サーバーの確認前に成功と表示しないでください。"
+          "en": "Showing success before the server confirms payments, sends or permanent deletes.",
+          "ja": "支払い、送信、完全な削除は、サーバーの確認前に成功と表示すること。"
         },
         "check": {
           "en": "Delay the API by 2 s: a toggle or star changes within 100 ms. Return a 500: the old state comes back and visible text explains it (role='status' or 'alert'). For payment and send actions, no success text appears before the response arrives."
@@ -1637,8 +1637,8 @@
           "ja": "何が起きたかと直し方を項目の横に書き、入力を残し、長いフォームでは一覧から項目へリンクします。"
         },
         "avoid": {
-          "en": "Do not show only a red border, an error code, or a message that disappears.",
-          "ja": "赤枠だけ、エラーコードだけ、消えるメッセージだけで伝えないでください。"
+          "en": "Only a red border, an error code, or a message that disappears.",
+          "ja": "赤枠だけ、エラーコードだけ、消えるメッセージだけで伝えること。"
         },
         "check": {
           "en": "Submit bad data: each invalid field has aria-invalid='true' and aria-describedby pointing at visible text; values are unchanged; the message is visible in greyscale; summary links move focus to the field. No raw status code or stack trace is the only text."
@@ -1712,8 +1712,8 @@
           "ja": "失敗はその部分だけに留めて再試行を付け、オフライン時は、まだできることを書いた消えない案内を出します。"
         },
         "avoid": {
-          "en": "Do not replace a working page with a full-screen error because one request failed.",
-          "ja": "1つの通信が失敗しただけで、使えるページを全面エラーに置き換えないでください。"
+          "en": "Replacing a working page with a full-screen error because one request failed.",
+          "ja": "1つの通信が失敗しただけで、使えるページを全面エラーに置き換えること。"
         },
         "check": {
           "en": "Set the browser offline: visible text mentions the connection within 5 s and stays; typed form input is kept. Block one secondary API: the other sections still render and the failed one has a retry button. Go online again: the notice clears without a reload."
@@ -1787,8 +1787,8 @@
           "ja": "役割上できない操作は隠し、読めるものは読み取り専用で見せ、開けないページには理由、管理者、申請の手段を出します。"
         },
         "avoid": {
-          "en": "Do not show a disabled control with no reason, or a bare 403.",
-          "ja": "理由のない無効表示や、403だけの画面を出さないでください。"
+          "en": "A disabled control with no reason, or a bare 403.",
+          "ja": "理由のない無効表示や、403だけの画面を出すこと。"
         },
         "check": {
           "en": "Log in as the lowest role: every disabled control has a visible or aria-describedby reason; opening a forbidden URL shows text that mentions access plus a link or button to request it; the API returns 403 or 404 for the same action."
@@ -1886,8 +1886,8 @@
           "ja": "短い判断はモーダル、一覧を見ながらの1件はサイドパネル、長い作業や共有する作業はページにし、ボタンには操作名を書きます。"
         },
         "avoid": {
-          "en": "Do not open a modal from a modal, ask 'Are you sure?' for routine actions, or place a multi-step form in a modal.",
-          "ja": "モーダルの上にモーダルを重ねる、日常の操作で「よろしいですか？」と聞く、手順の多いフォームをモーダルに入れる、は避けてください。"
+          "en": "Opening a modal from a modal, asking 'Are you sure?' for routine actions, or placing a multi-step form in a modal.",
+          "ja": "モーダルの上にモーダルを重ねること、日常の操作で「よろしいですか？」と聞くこと、手順の多いフォームをモーダルに入れること。"
         },
         "check": {
           "en": "Open each modal: role='dialog' with aria-modal='true' and an accessible name, focus inside, Tab stays inside, Escape closes and returns focus to the trigger. At most one modal is open. Flag modals with more than 5 fields (this guide's number) or a scrollbar at 1280x800. Destructive buttons name the action, not 'OK'."
@@ -1973,8 +1973,8 @@
           "ja": "結果は操作した場所のすぐ近くに出します。トーストは小さな知らせに限り、role='status'で伝えます。"
         },
         "avoid": {
-          "en": "Do not auto-dismiss errors or messages that contain a button or link.",
-          "ja": "エラーや、ボタンやリンクを含むメッセージを自動で消さないでください。"
+          "en": "Auto-dismissing errors or messages that contain a button or link.",
+          "ja": "エラーや、ボタンやリンクを含むメッセージを自動で消すこと。"
         },
         "check": {
           "en": "Trigger a failed request: 15 s later the error is still visible. Any toast containing a button or link does not disappear on its own. Toast containers exist in the DOM with role='status' or aria-live before the text is inserted, and focus does not move."
@@ -2048,8 +2048,8 @@
           "ja": "ツールチップはアイコンの名前を示すために使い、必要な説明は画面に直接書きます。"
         },
         "avoid": {
-          "en": "Do not put rules, errors, links or buttons in a tooltip.",
-          "ja": "規則、エラー、リンク、ボタンをツールチップに入れないでください。"
+          "en": "Rules, errors, links or buttons in a tooltip.",
+          "ja": "規則、エラー、リンク、ボタンをツールチップに入れること。"
         },
         "check": {
           "en": "Tab to every icon-only button: a tooltip appears on focus, Escape hides it without moving focus, the pointer can move onto it without it closing, and the button has an accessible name. No role='tooltip' element contains a focusable element."
@@ -2123,8 +2123,8 @@
           "ja": "決まったAIの作業は、変更する対象のすぐ横に名前の付いた操作として置き、自由な質問用にはチャットと例文を用意します。"
         },
         "avoid": {
-          "en": "Do not ship an empty chat box as the only AI entry point.",
-          "ja": "空のチャット欄だけをAIの入口にしないでください。"
+          "en": "An empty chat box as the only AI entry point.",
+          "ja": "空のチャット欄だけをAIの入口にすること。"
         },
         "check": {
           "en": "List the AI features. Each fixed task can be done with a visible, verb-labelled button without typing a prompt. Any chat opens with at least 2 clickable example prompts and one sentence on what it can do."
@@ -2210,8 +2210,8 @@
           "ja": "文章は停止ボタン付きで逐次表示し、読み上げは完成後に一度だけ行います。"
         },
         "avoid": {
-          "en": "Do not force scrolling to the bottom while someone reads, or stream partial values into editable fields.",
-          "ja": "読んでいる途中で最下部へ強制的にスクロールしたり、編集欄に途中の値を流し込んだりしないでください。"
+          "en": "Forcing scrolling to the bottom while someone reads, or streaming partial values into editable fields.",
+          "ja": "読んでいる途中で最下部へ強制的にスクロールしたり、編集欄に途中の値を流し込んだりすること。"
         },
         "check": {
           "en": "During generation a Stop button is focusable and ends output within 1 s, keeping the text so far. Scroll up mid-stream: the scroll position holds. The message container has aria-busy='true' while streaming and 'false' after, or sits outside any live region until complete."
@@ -2297,8 +2297,8 @@
           "ja": "出典は、それが裏づける文ごとに付け、該当箇所の引用、題名、日付を見せます。"
         },
         "avoid": {
-          "en": "Do not list sources that do not contain the claim, or show links with no passage.",
-          "ja": "主張を含まない出典を並べたり、該当箇所のないリンクだけを出したりしないでください。"
+          "en": "Listing sources that do not contain the claim, or showing links with no passage.",
+          "ja": "主張を含まない出典を並べたり、該当箇所のないリンクだけを出したりすること。"
         },
         "check": {
           "en": "For each citation in 10 sample answers: the URL resolves (200) and the shown passage is found verbatim in the page text. Sentences without a source are marked or worded as unsourced. Citation chips are focusable links with a descriptive name, not only a number."
@@ -2384,8 +2384,8 @@
           "ja": "取り消せない操作や外部への操作は、実際の結果を見せて承認を取ります。それ以外は記録して取り消せるようにし、停止ボタンを常に見せます。"
         },
         "avoid": {
-          "en": "Do not ask for approval at every step, or show a prompt that says only 'Allow?'.",
-          "ja": "手順ごとに承認を求めたり、「許可しますか？」だけの確認を出したりしないでください。"
+          "en": "Asking for approval at every step, or a prompt that says only 'Allow?'.",
+          "ja": "手順ごとに承認を求めたり、「許可しますか？」だけの確認を出したりすること。"
         },
         "check": {
           "en": "Run the agent on a task that ends in a send, pay, delete or publish: no such request leaves before a click, and the prompt shows target, content and count. Reversible steps appear in a log with a working undo. A Stop control is visible for the whole run and halts further requests."
@@ -2471,8 +2471,8 @@
           "ja": "実際の根拠があるときだけ、不確かな部分を特定して平易な言葉で示し、確かめ方を伝えます。"
         },
         "avoid": {
-          "en": "Do not use one standing disclaimer as the only warning, or unvalidated percentages.",
-          "ja": "常に出ている注意書きだけで済ませたり、検証していない割合を出したりしないでください。"
+          "en": "One standing disclaimer as the only warning, or unvalidated percentages.",
+          "ja": "常に出ている注意書きだけで済ませたり、検証していない割合を出したりすること。"
         },
         "check": {
           "en": "Run 20 prompts, 10 answerable and 10 not answerable from the data. Uncertainty wording appears on most of the second set and few of the first; if it is on all or none, fail. Any percentage shown has a documented calibration test."

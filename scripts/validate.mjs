@@ -16,7 +16,7 @@ for (const f of readdirSync(new URL('research/', root)).filter((f) => f.endsWith
     say(/^[a-z0-9-]+$/.test(i.id) && !seen.has(i.id), `${w}: id missing or repeated`); seen.add(i.id);
     both(i.title, w + ' title'); both(i.summary, w + ' summary'); both(i.why, w + ' why');
     if (i.caveat?.en || i.caveat?.ja) both(i.caveat, w + ' caveat');
-    if (i.rule) { both(i.rule.do, w + ' rule.do'); if (i.rule.avoid?.en || i.rule.avoid?.ja) both(i.rule.avoid, w + ' rule.avoid'); say(['must', 'should', 'consider'].includes(i.rule.level), w + ': level'); }
+    if (i.rule) { both(i.rule.do, w + ' rule.do'); if (i.rule.avoid?.en || i.rule.avoid?.ja) { both(i.rule.avoid, w + ' rule.avoid'); say(!/^(do not|don.t|never|avoid)\b/i.test(i.rule.avoid.en) && !/(ください|ようにします)。$/.test(i.rule.avoid.ja), w + ': avoid is a double negative'); } say(['must', 'should', 'consider'].includes(i.rule.level), w + ': level'); }
     say(i.claims?.length, w + ': no claims');
     for (const c of i.claims ?? []) { claims++; both(c.text, w + ' claim'); say(/^https?:\/\/\S+$/.test(c.url), `${w}: url ${c.url}`); say(c.quote?.trim(), w + ': quote'); say(['primary', 'study', 'expert', 'secondary'].includes(c.strength), `${w}: strength ${c.strength}`); }
     for (const s of JSON.stringify([i.title, i.summary, i.why, i.caveat, i.rule]).match(/\p{Extended_Pictographic}/gu) ?? []) say(/[©®™↔→←✓✦]/.test(s), `${w}: emoji ${s}`);

@@ -96,8 +96,8 @@
           "ja": "スタイルをすべて外しても、読めて操作できる状態を保ちます。"
         },
         "avoid": {
-          "en": "Do not put meaning only in layout or colour.",
-          "ja": "意味をレイアウトや色だけで伝えないようにします。"
+          "en": "Putting meaning only in layout or colour.",
+          "ja": "意味をレイアウトや色だけで伝えること。"
         },
         "check": {
           "en": "Disable CSS: headings, reading order, links and form labels must still make sense in source order."
@@ -288,8 +288,8 @@
           "ja": "文字の背景に模様を置くときは、いちばん込み入った部分でコントラストを確かめます。"
         },
         "avoid": {
-          "en": "Do not run endless motion next to text people must read.",
-          "ja": "読んでもらう文章の横で、動き続ける装飾を流さないようにします。"
+          "en": "Endless motion next to text people must read.",
+          "ja": "読んでもらう文章の横で、動き続ける装飾を流すこと。"
         },
         "check": {
           "en": "Text contrast at least 4.5:1 on the lightest and darkest background pixels; motion longer than 5 s can be paused."
@@ -439,8 +439,8 @@
           "ja": "表はデータに使い、レイアウトには CSS の grid や flexbox を使います。"
         },
         "avoid": {
-          "en": "Do not use tables or empty images to make space.",
-          "ja": "余白を作るために表や空の画像を使わないようにします。"
+          "en": "Tables or empty images used to make space.",
+          "ja": "余白を作るために表や空の画像を使うこと。"
         },
         "check": {
           "en": "Every <table> has <th> cells and holds tabular data; zero spacer images."
@@ -530,8 +530,8 @@
           "ja": "訪問済みと未訪問のリンクを見分けられるようにし、リンクだとわかる見た目にします。"
         },
         "avoid": {
-          "en": "Do not quote old usability numbers without checking for later corrections.",
-          "ja": "古い調査の数字を、後の訂正を確かめずに引用しないようにします。"
+          "en": "Quoting old usability numbers without checking for later corrections.",
+          "ja": "古い調査の数字を、後の訂正を確かめずに引用すること。"
         },
         "check": {
           "en": ":visited colour differs from :link in content areas; links in text have an underline or another non-colour cue."
@@ -633,8 +633,8 @@
           "ja": "スクリプトが読み込まれる前でも動く、普通のフォーム送信を用意します。"
         },
         "avoid": {
-          "en": "Do not make a core action depend only on a script handler.",
-          "ja": "主要な操作をスクリプトだけに頼らないようにします。"
+          "en": "A core action that depends only on a script handler.",
+          "ja": "主要な操作をスクリプトだけに頼ること。"
         },
         "check": {
           "en": "With JavaScript off, the main create and update actions still complete."
@@ -736,8 +736,8 @@
           "ja": "すぐに内容へたどり着けるようにし、演出は任意にします。"
         },
         "avoid": {
-          "en": "Do not break Back, link states, text resize or find in page.",
-          "ja": "戻る操作、リンクの状態、文字サイズ変更、ページ内検索を壊さないようにします。"
+          "en": "Breaking Back, link states, text resize or find in page.",
+          "ja": "戻る操作、リンクの状態、文字サイズ変更、ページ内検索を壊すこと。"
         },
         "check": {
           "en": "Main content is visible without a click or timed wait; Back returns to the previous view; text is selectable."
@@ -851,8 +851,8 @@
           "ja": "構造は HTML、見た目は CSS に分け、マークアップを変えずにテーマを差し替えられるようにします。"
         },
         "avoid": {
-          "en": "Do not replace text with background images.",
-          "ja": "文字を背景画像に置き換えないようにします。"
+          "en": "Replacing text with background images.",
+          "ja": "文字を背景画像に置き換えること。"
         },
         "check": {
           "en": "Swapping the style sheet restyles the page with zero markup changes; no heading is an image without a text equivalent."
@@ -978,8 +978,8 @@
           "ja": "小さな画面では 1 行に 1 つの操作を置き、順番に並べます。"
         },
         "avoid": {
-          "en": "Do not require two-dimensional pointing for a core task.",
-          "ja": "主要な操作に、縦横に狙いを定める動作を求めないようにします。"
+          "en": "Requiring two-dimensional pointing for a core task.",
+          "ja": "主要な操作に、縦横に狙いを定める動作を求めること。"
         },
         "check": {
           "en": "The main task can be finished with Tab, arrows and Enter only, in reading order."
@@ -1081,8 +1081,8 @@
           "ja": "変わった部分だけを更新し、時間がかかるときは進み具合を示します。"
         },
         "avoid": {
-          "en": "Do not leave Back, reload or links broken after partial updates.",
-          "ja": "部分更新のあとで、戻る・再読み込み・リンクが壊れないようにします。"
+          "en": "Leaving Back, reload or links broken after partial updates.",
+          "ja": "部分更新のあとで、戻る・再読み込み・リンクが壊れたままになること。"
         },
         "check": {
           "en": "After a view change the URL changes, Back restores the previous view, and pending requests show a visible state."
@@ -1184,8 +1184,8 @@
           "ja": "立体感は、押せる場所や最も大事な場所を示すために使います。"
         },
         "avoid": {
-          "en": "Do not put gloss, badges and shadows on everything at once.",
-          "ja": "光沢、バッジ、影をすべての部品に付けないようにします。"
+          "en": "Gloss, badges and shadows on everything at once.",
+          "ja": "光沢、バッジ、影をすべての部品に付けること。"
         },
         "check": {
           "en": "At most one gradient or badge emphasis per view; button text keeps 4.5:1 contrast across the whole gradient."
@@ -1287,8 +1287,8 @@
           "ja": "内容と利用者の端末に合わせて幅と段数を決め、それを守ります。"
         },
         "avoid": {
-          "en": "Do not copy 960px as a rule.",
-          "ja": "960 ピクセルを決まりとして使い続けないようにします。"
+          "en": "Copying 960px as a rule.",
+          "ja": "960 ピクセルを決まりとして使い続けること。"
         },
         "check": {
           "en": "Blocks align to the declared columns; no horizontal scroll at 320 CSS px."
@@ -1414,8 +1414,8 @@
           "ja": "指で押せる大きさにし、押したことが目に見えるようにします。"
         },
         "avoid": {
-          "en": "Do not use a real-world metaphor that most users will not recognise.",
-          "ja": "多くの人に伝わらない実物のたとえは使わないようにします。"
+          "en": "A real-world metaphor that most users will not recognise.",
+          "ja": "多くの人に伝わらない実物のたとえを使うこと。"
         },
         "check": {
           "en": "Touch targets at least 44x44 CSS px where possible, never under 24x24; :active state visible."
@@ -1529,8 +1529,8 @@
           "ja": "ウェブフォントには代わりの書体を指定し、読み込み中も文字を見せます。"
         },
         "avoid": {
-          "en": "Do not set text as images to get a typeface.",
-          "ja": "書体のために文字を画像にしないようにします。"
+          "en": "Setting text as images to get a typeface.",
+          "ja": "書体のために文字を画像にすること。"
         },
         "check": {
           "en": "Each @font-face sets font-display: swap or optional, and each font-family list ends in a generic family."
