@@ -1,7 +1,7 @@
 // The audit against two pages whose defects are known.
 import { chromium } from 'playwright';
 import { readFileSync } from 'node:fs';
-const code = readFileSync(new URL('../skill/scripts/audit.js', import.meta.url), 'utf8');
+const code = readFileSync(new URL('../skills/design-web-ui/scripts/audit.js', import.meta.url), 'utf8');
 const b = await chromium.launch();
 const run = async (f) => { const p = await b.newPage({ viewport: { width: 1280, height: 800 } }); await p.setContent(readFileSync(new URL(`fixtures/${f}.html`, import.meta.url), 'utf8')); return p.evaluate(code); };
 const [bad, good] = await Promise.all([run('bad'), run('good')]);

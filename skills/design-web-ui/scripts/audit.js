@@ -55,8 +55,10 @@
     if (!el.checkVisibility({ opacityProperty: true, visibilityProperty: true })) return false;
     const r = el.getBoundingClientRect();
     if (r.width <= 1 || r.height <= 1) return false; // visually hidden text
-    return !el.closest('[inert],[aria-hidden="true"]');
+    return !el.closest('[inert],[aria-hidden="true"],[role="img"] *,[data-audit-ignore]');
   };
+  // Pictures built from HTML (role="img") and deliberate bad examples (data-audit-ignore) are left out, and counted.
+  const ignored = document.querySelectorAll('[data-audit-ignore]').length;
   const all = [...document.body.querySelectorAll('*')].filter((e) => !['SCRIPT', 'STYLE', 'NOSCRIPT', 'TEMPLATE'].includes(e.tagName) && !e.closest('svg') && shown(e));
   const ownText = (el) => [...el.childNodes].filter((n) => n.nodeType === 3).map((n) => n.data).join('').trim();
   const texts = all.filter((e) => ownText(e));
@@ -145,7 +147,7 @@
   let guarded = false;
   const walk = (rules) => { for (const r of rules) { if (r.media && /prefers-reduced-motion/.test(r.media.mediaText)) guarded = true; if (r.cssRules) walk(r.cssRules); } };
   for (const sh of document.styleSheets) { try { walk(sh.cssRules); } catch { /* another origin */ } }
-  const loops = document.getAnimations().filter((a) => a.effect?.getComputedTiming?.().iterations === Infinity);
+  const loops = document.getAnimations().filter((a) => !a.effect?.target?.closest('[data-audit-ignore]') && a.effect?.getComputedTiming?.().iterations === Infinity);
   if (loops.length && !guarded) add('reduced-motion', 'warn', 'Something animates forever and no style answers prefers-reduced-motion.', loops[0].effect.target, loops.length + ' endless animations');
 
   // Sameness: habits that make a page look generated. None is wrong alone, so they are "look", not "fail".
@@ -185,7 +187,7 @@
   const total = (l) => findings.filter((f) => f.level === l).length;
   return {
     page: location.href, viewport: [innerWidth, innerHeight],
-    summary: { fail: total('fail'), warn: total('warn'), look: total('look'), textElements: texts.length, contrastNotMeasured: unknownContrast },
+    summary: { fail: total('fail'), warn: total('warn'), look: total('look'), textElements: texts.length, contrastNotMeasured: unknownContrast, ignoredRegions: ignored },
     findings,
     inventory: { fonts: top(fonts), fontSizes: top(sizes), textColours: top(colours), radii: top(radii), shadows: top(shadows) },
     notChecked: ['focus visibility', 'keyboard order', 'hover and error states', 'contrast over images and gradients', 'whether the layout suits the task'],
