@@ -1,0 +1,3 @@
+<!doctype html><html lang="en"><meta name="viewport" content="width=device-width"><title>late</title>
+<style>body{font:17px/1.55 Arial;margin:20px}</style><h1>Rows arrive late</h1><div id="r"></div>
+<script>setTimeout(() => { document.getElementById('r').innerHTML = Array.from({ length: 20 }, (_, i) => `<p style="color:${i ? '#111' : '#bbb'}">Row ${i}</p>`).join(''); }, 400)</script></html>

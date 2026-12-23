@@ -483,7 +483,7 @@
           "ja": "同じ項目を持ち、見比べる記録にカードのグリッドを使うこと。"
         },
         "check": {
-          "en": "Records with 3 or more shared fields use a table element with th. Scroll the container: the header row stays at the same top position. The first column is a human-readable name, not an ID. Numeric cells compute to text-align right or end (convention)."
+          "en": "Records with 3 or more shared fields use a table element with th. Scroll the container: the header row stays at the same top position. The first column is a human-readable name (or the time, in a schedule), not an ID. Numeric cells compute to text-align right or end (convention)."
         },
         "level": "should"
       }

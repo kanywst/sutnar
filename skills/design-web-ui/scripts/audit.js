@@ -67,6 +67,10 @@
   const fonts = new Map(), sizes = new Map(), colours = new Map(), radii = new Map(), shadows = new Map();
   let unknownContrast = 0;
 
+  // Lines of text as drawn. Box height would count empty space in a tall cell.
+  const range = document.createRange();
+  const lineCount = (el, lh) => { range.selectNodeContents(el); let n = 0, y = -Infinity; for (const q of [...range.getClientRects()].filter((q) => q.width && q.height).map((q) => (q.top + q.bottom) / 2).sort((a, b) => a - b)) if (q - y > lh * 0.6) { n++; y = q; } return n; };
+
   for (const el of texts) {
     const s = getComputedStyle(el), t = ownText(el), px = parseFloat(s.fontSize), r = el.getBoundingClientRect();
     count(fonts, s.fontFamily.split(',')[0].replace(/["']/g, '')); count(sizes, px); count(colours, s.color);
@@ -84,7 +88,7 @@
     const block = ['P', 'LI', 'DD', 'BLOCKQUOTE', 'TD', 'DIV'].includes(el.tagName);
     const full = (el.innerText || '').trim();
     if (block && s.display !== 'inline') {
-      const lh = s.lineHeight === 'normal' ? px * 1.2 : parseFloat(s.lineHeight), lines = Math.round((r.height - parseFloat(s.paddingTop) - parseFloat(s.paddingBottom)) / lh);
+      const lh = s.lineHeight === 'normal' ? px * 1.2 : parseFloat(s.lineHeight), lines = lineCount(el, lh);
       if (lines >= 3 && !el.querySelector('p,ul,ol,div,table')) {
         const isJa = cjk.test(full), per = full.length / lines, lim = isJa ? 40 : 80;
         if (per > lim * 1.05) add('line-length', 'warn', 'Lines are longer than the WCAG SC 1.4.8 ceiling (80 characters, 40 for CJK).', el, `about ${Math.round(per)} characters per line`);
@@ -118,6 +122,14 @@
     if (el.matches('input:not([type=submit]):not([type=button]):not([type=image]):not([type=reset]),select,textarea')) {
       const named = el.labels?.length || el.getAttribute('aria-label') || el.getAttribute('aria-labelledby') || el.title;
       if (!named) add('field-label', 'fail', 'A form field has no label. A placeholder does not count as a visible label.', el, el.placeholder ? `placeholder only: "${el.placeholder}"` : 'no name');
+      else if (!el.labels?.length && !el.getAttribute('aria-labelledby') && !el.matches('[type=search],[role=searchbox],[role=combobox]')) add('visible-label', 'warn', 'The field is named for screen readers only. Sighted users lose the name once they type.', el, el.placeholder ? `placeholder: "${el.placeholder}"` : 'aria-label or title only');
+      // SC 1.4.11: a text field needs an edge or a fill that stands out at 3:1
+      const around = el.parentElement && behind(el.parentElement), fill = behind(el);
+      if (around && fill && !el.matches('[type=checkbox],[type=radio],[type=range],[type=color],[type=file]')) {
+        const edges = ['Top', 'Right', 'Bottom', 'Left'].filter((k) => parseFloat(s[`border${k}Width`]) > 0 && s[`border${k}Style`] !== 'none').map((k) => ratio(over(rgba(s[`border${k}Color`]), around), around));
+        const best = Math.max(ratio(fill, around), ...edges);
+        if (best < 3 && s.boxShadow === 'none') add('field-edge', 'fail', 'The edge of a field is hard to see (WCAG SC 1.4.11 asks for 3:1).', el, `${best.toFixed(2)}:1, needs 3:1`);
+      }
       if (parseFloat(s.fontSize) < 16 && !el.matches('[type=checkbox],[type=radio],[type=range],[type=color],[type=file]')) add('field-font-size', 'warn', 'Field text under 16px makes iOS Safari zoom the page on focus.', el, s.fontSize);
     } else {
       const name = el.getAttribute('aria-label') || el.getAttribute('aria-labelledby') || el.innerText?.trim() || el.title || el.value || el.querySelector('img[alt]:not([alt=""]),svg title,svg[aria-label]');
@@ -128,6 +140,7 @@
   for (const el of all) if (el.onclick && !el.matches(focusable) && el.tabIndex < 0) add('fake-button', 'fail', 'A clickable element cannot be reached by keyboard (WCAG SC 2.1.1).', el, el.tagName.toLowerCase());
 
   // Structure
+  if (texts.length < 10) add('little-text', 'warn', 'Very little text was found. The page may not have finished rendering, or an error page was measured.', null, texts.length + ' text elements');
   const heads = all.filter((e) => /^H[1-6]$/.test(e.tagName));
   const h1 = heads.filter((h) => h.tagName === 'H1').length;
   if (h1 !== 1) add('one-h1', 'warn', 'The page should have one h1.', null, h1 + ' found');
@@ -190,6 +203,6 @@
     summary: { fail: total('fail'), warn: total('warn'), look: total('look'), textElements: texts.length, contrastNotMeasured: unknownContrast, ignoredRegions: ignored },
     findings,
     inventory: { fonts: top(fonts), fontSizes: top(sizes), textColours: top(colours), radii: top(radii), shadows: top(shadows) },
-    notChecked: ['focus visibility', 'keyboard order', 'hover and error states', 'contrast over images and gradients', 'whether the layout suits the task'],
+    notChecked: ['focus visibility', 'keyboard order', 'hover styles', 'states that were not on screen (open the empty, loading and error ones and run this again)', 'click handlers added with addEventListener', 'meaning carried by colour alone', 'contrast over images and gradients', 'whether the layout suits the task'],
   };
 })()

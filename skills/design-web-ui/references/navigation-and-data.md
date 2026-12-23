@@ -66,7 +66,7 @@ Three ways to show a set of records: rows and columns, one line per item, or a g
 - Why: Use a table when people compare values or act on many records. Use a list when they look for one item by name. Use cards when they browse mixed or image-led items. Do not use cards for uniform records people scan or compare: the values sit in a different place on every card.
 - Should: Use a table for records people compare; keep the header row and the name column fixed while scrolling.
 - Avoid: A card grid for records that share the same fields and get compared.
-- Check: Records with 3 or more shared fields use a table element with th. Scroll the container: the header row stays at the same top position. The first column is a human-readable name, not an ID. Numeric cells compute to text-align right or end (convention).
+- Check: Records with 3 or more shared fields use a table element with th. Scroll the container: the header row stays at the same top position. The first column is a human-readable name (or the time, in a schedule), not an ID. Numeric cells compute to text-align right or end (convention).
 - But: The table findings are qualitative and from B2B catalogues. The same Baymard article prefers lists over tables on phones.
 - Sources: [Nielsen Norman Group](https://www.nngroup.com/articles/cards-component/), [Nielsen Norman Group](https://www.nngroup.com/articles/data-tables/), [Baymard Institute](https://baymard.com/research-articles/use-product-tables-for-desktop-product-listings)
 
