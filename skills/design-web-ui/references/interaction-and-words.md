@@ -55,7 +55,7 @@ Keep options, labels and earlier choices on screen. The commonest failure is a p
 - Why: Recognising an item is easier because the screen supplies cues that recall has to find in memory.
 - Must: Put a persistent visible label above each field and keep hints outside the input.
 - Avoid: Placeholder-only fields, icon-only navigation without text, codes the user must remember between screens.
-- Check: Every input, select and textarea has a visible <label for> (or aria-labelledby pointing at visible text) after a value is typed. The accessible name must not come from placeholder alone. Icon-only buttons have an accessible name and, in navigation, visible text.
+- Check: Every input, select and textarea has a visible `<label for>` (or aria-labelledby pointing at visible text) after a value is typed. The accessible name must not come from placeholder alone. Icon-only buttons have an accessible name and, in navigation, visible text.
 - But: The memory effect is well established in psychology, but the source used here is a practitioner summary. Showing everything at once is not the goal, because it costs scanning time.
 - Sources: [Nielsen Norman Group](https://www.nngroup.com/articles/recognition-and-recall/), [W3C](https://www.w3.org/TR/WCAG22/), [GOV.UK Design System](https://design-system.service.gov.uk/components/text-input/)
 

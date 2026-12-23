@@ -2,7 +2,7 @@
 
 # Browser support as of 2026-12-24
 
-CSS and HTML features that change how a UI is built, checked on 2026-12-24. If today is more than three months later, check https://webstatus.dev before relying on it.
+CSS and HTML features that change how a UI is built, checked on 2026-12-24. If today is more than three months later, check <https://webstatus.dev> before relying on it.
 
 ## Container queries, :has() and subgrid
 

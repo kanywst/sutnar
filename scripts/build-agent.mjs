@@ -11,7 +11,7 @@ const d = Object.fromEntries(topics.map((t) => [t, load(t)]));
 const pick = (t, ...g) => d[t].items.filter((i) => g.includes(i.group));
 const links = (i) => [...new Map(i.claims.map((c) => [c.url, c])).values()].map((c) => `[${(c.publisher || c.sourceTitle || new URL(c.url).hostname).replace(/[[\]]/g, '')}](${c.url})`).join(', ');
 // bare HTML tags would vanish when the Markdown is rendered
-const tags = (s) => s.replace(/`[^`]*`|<\/?[a-z][a-z0-9]*>/g, (m) => (m[0] === '`' ? m : '`' + m + '`'));
+const tags = (s) => s.replace(/`[^`]*`|<\/?[a-z][a-z0-9]*(?: [^<>]*)?>/g, (m) => (m[0] === '`' ? m : '`' + m + '`'));
 const rule = (i) => [
   `## ${i.title.en}`, '', i.summary.en, '',
   ...(i.why?.en ? [`- Why: ${i.why.en}`] : []),
@@ -32,7 +32,7 @@ const files = {
   forms: doc('Forms', 'Labels, validation timing, structure, choosing a control, saving.', pick('patterns', 'input')),
   'states-and-overlays': doc('States and overlays', 'Empty, loading, optimistic, error, offline and permission states. Dialogs, toasts and tooltips.', pick('patterns', 'state', 'overlay')),
   'ai-features': doc('AI features in an interface', 'Chat or embedded, streaming, sources, approval and uncertainty.', pick('patterns', 'ai')),
-  'browser-support': doc(`Browser support as of ${asOf}`, `CSS and HTML features that change how a UI is built, checked on ${asOf}. If today is more than three months later, check https://webstatus.dev before relying on it.`, pick('now', 'platform')),
+  'browser-support': doc(`Browser support as of ${asOf}`, `CSS and HTML features that change how a UI is built, checked on ${asOf}. If today is more than three months later, check <https://webstatus.dev> before relying on it.`, pick('now', 'platform')),
   'standards-and-trends': doc(`Standards, measurements and trends as of ${asOf}`, 'What accessibility law and standards ask for, what the web measures like, and which trends have numbers behind them.', pick('now', 'standard', 'measured', 'trend')),
   'generated-ui-faults': doc('Faults common in generated UI', 'What goes wrong when a model designs, and how to detect each one.', pick('agents', 'failure', 'evidence')),
   eras: doc('How each era looked', 'Values for rebuilding a period look. Each entry says which values are documented and which are approximate.', eras, era),
