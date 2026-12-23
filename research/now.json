@@ -1,0 +1,3136 @@
+{
+  "topic": "now",
+  "asOf": "2026-12-24",
+  "items": [
+    {
+      "id": "ai-default-look",
+      "group": "trend",
+      "title": {
+        "en": "The AI default look",
+        "ja": "AI 生成の既定の見た目"
+      },
+      "summary": {
+        "en": "Rising. Pages built with AI tools converge on one kit: a centred sans headline, a pill badge above it, icon-topped cards and shadcn/ui components.",
+        "ja": "Rising（拡大中）。AI ツールで作ったページは、中央寄せのサンセリフ見出し、その上の小さなバッジ、アイコン付きカード、shadcn/ui の部品という同じ組み合わせに寄りがちです。"
+      },
+      "why": {
+        "en": "Tools start from the same component kit and nobody changes the defaults.",
+        "ja": "どのツールも同じ部品集から始まり、既定値がそのまま残るためです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "In April 2026, 22% of 1,590 scored Show HN pages triggered four or more of 16 AI design patterns.",
+            "ja": "2026 年 4 月に採点された Show HN の 1,590 ページのうち、22% が 16 個の AI 的パターンのうち 4 個以上に該当しました。"
+          },
+          "url": "https://www.adriankrebs.ch/blog/design-slop/",
+          "sourceTitle": "Scoring Show HN submissions for AI design patterns",
+          "publisher": "Adrian Krebs",
+          "date": "2026-04-20",
+          "quote": "High (4+ patterns): 22% (347 sites)",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "shadcn/ui was detected on 123,921 sites in the October 2026 HTTP Archive crawl, up 192% in a year.",
+            "ja": "shadcn/ui は 2026 年 10 月の HTTP Archive の調査で 123,921 サイトから検出され、1 年で 192% 増えました。"
+          },
+          "url": "https://www.dixi.agency/blog/why-ai-websites-look-the-same",
+          "sourceTitle": "Why Do AI-Built Websites All Look the Same?",
+          "publisher": "DIXI",
+          "date": "2026-11-17",
+          "quote": "shadcn/ui is on 123,921 sites in HTTP Archive’s October 2026 crawl, up 192% in a year",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "The Web Almanac found no surge of the typical AI purples among Tailwind sites; the colours rose with Tailwind itself.",
+            "ja": "Web Almanac の調査では、Tailwind を使うサイトの中で AI 的とされる紫が急増した形跡はなく、Tailwind 自体の普及に伴って増えたとされています。"
+          },
+          "url": "https://almanac.httparchive.org/en/2025/generative-ai",
+          "sourceTitle": "Web Almanac 2025: Generative AI",
+          "publisher": "HTTP Archive",
+          "date": "2025",
+          "quote": "this trend may be less a result of AI “choosing” purple and more a reflection of the general rise in Tailwind’s popularity",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "Adoption data exists, but Show HN is a narrow sample, the scorer reports 5-10% false positives, and the purple claim is not supported as a cause: the Almanac counted CSS variables only, so it is conservative. A pattern match does not prove AI made the page.",
+        "ja": "普及のデータはあります。ただし Show HN は偏った標本で、採点者自身が 5〜10% の誤検出を認めています。「紫は AI のせい」という説は裏付けが弱く、Almanac も CSS 変数だけを数えた控えめな値です。パターンに当てはまっても AI 製とは言い切れません。"
+      },
+      "visual": {
+        "en": "Side by side. Left: white page, 56px Inter 600 centred headline, pill badge '✦ New' replaced by plain text 'New' in a 999px-radius chip, #6366f1 to #a855f7 gradient button, three identical 12px-radius cards with a 24px icon on top. Right: same copy, left-aligned, one brand typeface, a real product screenshot, and rows of unequal width."
+      },
+      "rule": {
+        "do": {
+          "en": "Choose the typeface, accent colour and section layout from the brief, and state each choice before writing code.",
+          "ja": "コードを書く前に、書体・アクセント色・セクション構成を要件から選び、その理由を書き出します。"
+        },
+        "avoid": {
+          "en": "Shipping component-kit defaults: centred Inter hero, pill badge, three identical icon cards, indigo-violet gradient.",
+          "ja": "部品集の既定値のまま出すこと。中央寄せの Inter、バッジ、同じ形のアイコンカード 3 枚、藍から紫のグラデーションなどです。"
+        },
+        "check": {
+          "en": "Count Krebs's 16 patterns on the page; fewer than 4 (his 'high' tier starts at 4)."
+        },
+        "level": "should"
+      },
+      "data": {
+        "unit": "Sites detected, shadcn/ui (HTTP Archive mobile crawl)",
+        "series": [
+          {
+            "label": "Oct 2024",
+            "value": 13779
+          },
+          {
+            "label": "Oct 2025",
+            "value": 42449
+          },
+          {
+            "label": "Oct 2026",
+            "value": 123921
+          }
+        ]
+      }
+    },
+    {
+      "id": "glass",
+      "group": "trend",
+      "title": {
+        "en": "Glass surfaces (glassmorphism, Liquid Glass)",
+        "ja": "ガラス表現（グラスモーフィズム、Liquid Glass）"
+      },
+      "summary": {
+        "en": "Established. Blurred translucent panels appear on about half of B2B SaaS homepages, so the effect no longer sets a site apart.",
+        "ja": "Established（定着）。ぼかした半透明パネルは B2B SaaS のトップページの約半数で使われており、もう差別化にはなりません。"
+      },
+      "why": {
+        "en": "backdrop-filter works in every major browser, and Apple made a translucent material its system style in 2025.",
+        "ja": "backdrop-filter が主要ブラウザすべてで動くようになり、2025 年には Apple が半透明の素材を OS 全体のスタイルに採用しました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "A November 2026 scan of 591 B2B SaaS homepages found a backdrop-filter blur on 52.3%.",
+            "ja": "2026 年 11 月に B2B SaaS のトップページ 591 件を調べた結果、52.3% に backdrop-filter のぼかしがありました。"
+          },
+          "url": "https://webyansh.com/post/saas-website-design-trends",
+          "sourceTitle": "SaaS Website Design Trends 2027: Data From 591 Sites",
+          "publisher": "Webyansh",
+          "date": "2026-11-25",
+          "quote": "At least one element uses a backdrop-filter blur on 52.3% of the homepages we read",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Apple introduced Liquid Glass on 9 June 2025.",
+            "ja": "Apple は 2025 年 6 月 9 日に Liquid Glass を発表しました。"
+          },
+          "url": "https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/",
+          "sourceTitle": "Apple introduces a delightful and elegant new software design",
+          "publisher": "Apple",
+          "date": "2025-06-09",
+          "quote": "This translucent material reflects and refracts its surroundings",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Nielsen Norman Group criticised the style for hiding content.",
+            "ja": "Nielsen Norman Group は、この表現がコンテンツを見えにくくしていると批判しました。"
+          },
+          "url": "https://www.nngroup.com/articles/liquid-glass/",
+          "sourceTitle": "Liquid Glass Is Cracked, and Usability Suffers in iOS 26",
+          "publisher": "Nielsen Norman Group",
+          "date": "2025-10-10",
+          "quote": "iOS 26’s visual language obscures content instead of letting it take the spotlight.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Infinum measured contrast as low as 1.5:1 in the iOS 26 design shown in June 2025.",
+            "ja": "Infinum の計測では、2025 年 6 月に公開された iOS 26 のデザインにコントラスト比 1.5:1 の箇所がありました。"
+          },
+          "url": "https://infinum.com/blog/apples-ios-26-liquid-glass-sleek-shiny-and-questionably-accessible/",
+          "sourceTitle": "Apple's iOS 26 Liquid Glass: Sleek, Shiny, and Questionably Accessible",
+          "publisher": "Infinum",
+          "date": "2025-06-12",
+          "quote": "We clocked 1.5:1 in places, and the bar is 4.5:1.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "iOS 27 lets users adjust the translucency with a slider.",
+            "ja": "iOS 27 では、透明度をスライダーで調整できるようになりました。"
+          },
+          "url": "https://www.macrumors.com/how-to/ios-27-tone-down-liquid-glass-transparency/",
+          "sourceTitle": "iOS 27: Tone Down Liquid Glass Transparency",
+          "publisher": "MacRumors",
+          "date": "2026-09-14",
+          "quote": "Apple has swapped the two-option Clear and Tinted setting for a continuous slider",
+          "strength": "secondary"
+        }
+      ],
+      "caveat": {
+        "en": "Adoption data exists, from one agency's scan of mostly US SaaS sites; award sites were lower (35% in its October scan). A blur detector does not separate a sticky header from a full glass look. The 1.5:1 reading is about the pre-release iOS 26 of June 2025, not the web.",
+        "ja": "普及のデータはありますが、制作会社 1 社による米国中心の SaaS サイトの調査です。同社の 10 月の調査では受賞サイトは 35% でした。また、固定ヘッダーのぼかしと全面的なガラス表現は区別されていません。1.5:1 は 2025 年 6 月時点の正式公開前の iOS 26 の値で、Web サイトの値ではありません。"
+      },
+      "visual": {
+        "en": "A photo background with three panels over it: (1) rgba(255,255,255,.12) + backdrop-filter: blur(12px) and white 16px text, live contrast readout failing in red; (2) same blur with rgba(15,23,42,.72) tint passing; (3) solid panel. Let the user drag the photo so the readout changes."
+      },
+      "rule": {
+        "do": {
+          "en": "Use glass only for short-lived or thin chrome such as sticky headers and overlays, with a tint strong enough to hold contrast.",
+          "ja": "ガラス表現は固定ヘッダーやオーバーレイなどの薄い部品に限り、コントラストを保てる濃さの色を重ねます。"
+        },
+        "avoid": {
+          "en": "Body text on a blurred panel over a photo or gradient.",
+          "ja": "写真やグラデーションの上のぼかしパネルに本文を置くことは避けます。"
+        },
+        "check": {
+          "en": "Measure text contrast against the lightest and darkest background pixels behind the panel: at least 4.5:1 (3:1 for large text). Provide a solid fallback under prefers-reduced-transparency."
+        },
+        "level": "must"
+      },
+      "data": {
+        "unit": "% of homepages with a blur (two Webyansh scans)",
+        "series": [
+          {
+            "label": "B2B SaaS, n=591, Nov 2026",
+            "value": 52.3
+          },
+          {
+            "label": "B2B SaaS, n=69, Oct 2026",
+            "value": 55
+          },
+          {
+            "label": "Awwwards sites, n=68, Oct 2026",
+            "value": 35
+          }
+        ]
+      }
+    },
+    {
+      "id": "bento",
+      "group": "trend",
+      "title": {
+        "en": "Bento grids",
+        "ja": "ベントグリッド"
+      },
+      "summary": {
+        "en": "Established. Mixed-size tile layouts are a normal feature-section pattern and look close to their peak.",
+        "ja": "Established（定着）。大きさの違うタイルを並べる配置は機能紹介の定番になり、普及はピークに近いと見られます。"
+      },
+      "why": {
+        "en": "One screen can carry several facts with a visible order of importance.",
+        "ja": "1 画面に複数の情報を、重要度の差をつけて載せられるためです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "In November 2026, 26.3% of established SaaS vendors used a bento-style grid, against 17.2% of companies founded since 2021.",
+            "ja": "2026 年 11 月の時点で、既存の SaaS 企業の 26.3%、2021 年以降に創業した企業の 17.2% がベント型のグリッドを使っていました。"
+          },
+          "url": "https://webyansh.com/post/saas-website-design-trends",
+          "sourceTitle": "SaaS Website Design Trends 2027: Data From 591 Sites",
+          "publisher": "Webyansh",
+          "date": "2026-11-25",
+          "quote": "bento-style grid on 26.3% of established vendor homepages and 17.2% of homepages from companies founded since 2021",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "An October 2026 scan found it on 29% of award sites and 25% of SaaS sites.",
+            "ja": "2026 年 10 月の調査では、受賞サイトの 29%、SaaS サイトの 25% で見つかりました。"
+          },
+          "url": "https://webyansh.com/post/top-web-design-trends",
+          "sourceTitle": "Top 19 Web Design Trends for 2027 (We Scanned 137 Sites)",
+          "publisher": "Webyansh",
+          "date": "2026-10-15",
+          "quote": "bento-like layouts on 29% of award and 25% of SaaS homepages, statistically the same",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "Adoption data exists but depends on the definition: another 2026 scan of 62 homepages found markers on only 7, because it looked for class names in raw HTML. The claim that 67% of top SaaS sites use bento circulates without a source.",
+        "ja": "普及のデータはありますが、定義で大きく変わります。62 件を調べた別の 2026 年の調査では、HTML 内のクラス名を探す方法だったため 7 件しか見つかりませんでした。「上位 SaaS の 67% が使用」という数字は出典が見当たりません。"
+      },
+      "visual": {
+        "en": "A 4-column, 16px-gap grid of 6 tiles, 20px radius, #f4f4f5 tiles on white. The largest tile (2x2) holds the main fact at 40px; others 18px. Beside it, the same six tiles at 390px wide in one column, numbered to show whether the order still makes sense."
+      },
+      "rule": {
+        "do": {
+          "en": "Give each tile a different fact, make size match importance, and set the single-column order on purpose.",
+          "ja": "タイルごとに別の情報を入れ、大きさを重要度に合わせ、1 列になったときの順番も決めておきます。"
+        },
+        "avoid": {
+          "en": "Bento as a whole-page template, or tiles that repeat one claim.",
+          "ja": "ページ全体をベントにすることや、同じ主張を繰り返すタイルは避けます。"
+        },
+        "check": {
+          "en": "At 390px wide, DOM order equals reading order and no tile is empty without its animation."
+        },
+        "level": "consider"
+      },
+      "data": {
+        "unit": "% of homepages with a bento-style grid",
+        "series": [
+          {
+            "label": "Established SaaS vendors",
+            "value": 26.3
+          },
+          {
+            "label": "SaaS founded since 2021",
+            "value": 17.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "dark-first",
+      "group": "trend",
+      "title": {
+        "en": "Dark-first pages",
+        "ja": "ダーク基調のページ"
+      },
+      "summary": {
+        "en": "Established. A dark look is common on award sites and developer tools, but most SaaS homepages still open light, and few let the visitor choose.",
+        "ja": "Established（定着）。受賞サイトや開発者向けツールでは一般的ですが、SaaS の多くは明るい画面で始まり、利用者が選べるサイトはわずかです。"
+      },
+      "why": {
+        "en": "Dark interfaces were copied from developer tools, where users already work in dark editors.",
+        "ja": "暗い画面で作業する人が多い開発者向けツールの見た目が、他の分野にも広がりました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "25.4% of 591 SaaS homepages opened on a dark first screen in November 2026.",
+            "ja": "2026 年 11 月の調査では、SaaS のトップページ 591 件のうち 25.4% が暗い画面で始まりました。"
+          },
+          "url": "https://webyansh.com/post/saas-website-design-trends",
+          "sourceTitle": "SaaS Website Design Trends 2027: Data From 591 Sites",
+          "publisher": "Webyansh",
+          "date": "2026-11-25",
+          "quote": "a dark first screen appears on only 25.4% of homepages",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "17.1% shipped CSS for the OS dark setting and 2.2% showed a switch.",
+            "ja": "OS のダーク設定に対応する CSS は 17.1%、切り替えボタンは 2.2% でした。"
+          },
+          "url": "https://webyansh.com/post/saas-website-design-trends",
+          "sourceTitle": "SaaS Website Design Trends 2027: Data From 591 Sites",
+          "publisher": "Webyansh",
+          "date": "2026-11-25",
+          "quote": "17.1% ship CSS for the operating system's dark setting and 2.2% show a light/dark switch",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "47% of 68 award homepages had a dark page background, against 15% of 69 SaaS homepages.",
+            "ja": "受賞サイト 68 件では 47%、SaaS 69 件では 15% がページ背景を暗くしていました。"
+          },
+          "url": "https://webyansh.com/post/top-web-design-trends",
+          "sourceTitle": "Top 19 Web Design Trends for 2027 (We Scanned 137 Sites)",
+          "publisher": "Webyansh",
+          "date": "2026-10-15",
+          "quote": "47% of the award homepages we scanned had a dark page background, against 15% of SaaS homepages",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "Adoption data exists, but 'dark mode' is measured four ways: first screen, page background, dark CSS, or a switch. A 62-site scan reported 48 with 'dark-default markers', which is not comparable.",
+        "ja": "普及のデータはありますが、「ダークモード」の測り方が、最初の画面、ページ背景、ダーク用 CSS、切り替えボタンと分かれています。62 サイト中 48 件という別の調査は、コード上の目印を数えたもので比較できません。"
+      },
+      "visual": {
+        "en": "One card component rendered twice from the same tokens: light (#ffffff surface, #18181b text) and dark (#111113 surface, #ededef text), with a toggle tied to color-scheme. Below, four bars for the four ways of counting 'dark'."
+      },
+      "rule": {
+        "do": {
+          "en": "Follow the visitor's setting with color-scheme and light-dark(), and test both themes.",
+          "ja": "color-scheme と light-dark() で利用者の設定に従い、両方のテーマを確認します。"
+        },
+        "avoid": {
+          "en": "Forcing a dark theme because it looks technical.",
+          "ja": "技術的に見えるという理由だけで暗い画面を強制することは避けます。"
+        },
+        "check": {
+          "en": "Run contrast checks in both schemes: body text at least 4.5:1 in each."
+        },
+        "level": "should"
+      },
+      "data": {
+        "unit": "% of 591 SaaS homepages, Nov 2026",
+        "series": [
+          {
+            "label": "Dark first screen",
+            "value": 25.4
+          },
+          {
+            "label": "CSS for OS dark setting",
+            "value": 17.1
+          },
+          {
+            "label": "Light/dark switch",
+            "value": 2.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "oversized-type",
+      "group": "trend",
+      "title": {
+        "en": "Oversized and kinetic type",
+        "ja": "巨大な文字と動く文字"
+      },
+      "summary": {
+        "en": "Rising. Very large headlines are measurably more common on award sites and newer companies; the kinetic half of the trend has no adoption count.",
+        "ja": "Rising（拡大中）。とても大きな見出しは受賞サイトや新しい企業で多いことが数字で確認できます。一方、文字を動かす表現のほうは普及率の調査がありません。"
+      },
+      "why": {
+        "en": "Type is light to load and needs no stock photo, and clamp() makes fluid sizes simple.",
+        "ja": "文字は軽く、写真素材も不要です。clamp() で画面幅に応じた大きさも簡単に指定できます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "41% of award homepages showed text of 80px or more on the first screen, against 19% of SaaS homepages (October 2026).",
+            "ja": "最初の画面に 80px 以上の文字を置いていたのは、受賞サイトの 41%、SaaS の 19% でした（2026 年 10 月）。"
+          },
+          "url": "https://webyansh.com/post/top-web-design-trends",
+          "sourceTitle": "Top 19 Web Design Trends for 2027 (We Scanned 137 Sites)",
+          "publisher": "Webyansh",
+          "date": "2026-10-15",
+          "quote": "41% of award homepages put text of 80 pixels or more on the first screen, against 19% of SaaS homepages",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "56.7% of SaaS companies founded since 2024 used a headline of 64px or more, against 41.6% of established vendors.",
+            "ja": "2024 年以降に創業した SaaS 企業の 56.7% が 64px 以上の見出しを使い、既存企業は 41.6% でした。"
+          },
+          "url": "https://webyansh.com/post/saas-website-design-trends",
+          "sourceTitle": "SaaS Website Design Trends 2027: Data From 591 Sites",
+          "publisher": "Webyansh",
+          "date": "2026-11-25",
+          "quote": "56.7% of the newest group use a main headline of 64 pixels or more, against 41.6% of vendors",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "In a scan of 62 homepages, nine returned an H1 with no readable text.",
+            "ja": "62 件の調査では、9 件の H1 に読み取れる文字がありませんでした。"
+          },
+          "url": "https://www.infrasity.com/blog/web-design-trends-2026",
+          "sourceTitle": "12 Web Design Trends for 2026",
+          "publisher": "Infrasity",
+          "date": "2026-08-17",
+          "quote": "Nine of 62 sites returned an H1 with no readable text",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "Size: adoption data from one agency's scans at 1440px. Motion: trend articles only. Large type set in canvas or SVG can disappear for screen readers and crawlers.",
+        "ja": "大きさについては、制作会社 1 社が幅 1440px で調べたデータがあります。動きについてはトレンド記事だけです。canvas や SVG で描いた大きな文字は、スクリーンリーダーやクローラーから見えないことがあります。"
+      },
+      "visual": {
+        "en": "Headline at clamp(2.5rem, 9vw, 8rem), line-height .95, letter-spacing -.03em, text-wrap: balance, black on #f5f2ea, beside 16px body text. A width slider from 320 to 1440px shows the size computed live."
+      },
+      "rule": {
+        "do": {
+          "en": "Set display type in a real h1 with clamp() and check it at 320px.",
+          "ja": "大きな見出しは本物の h1 に置き、clamp() で指定して幅 320px でも確認します。"
+        },
+        "avoid": {
+          "en": "Headlines drawn in canvas or images, or text that must animate before it can be read.",
+          "ja": "canvas や画像で描いた見出しや、動き終わるまで読めない文字は避けます。"
+        },
+        "check": {
+          "en": "Exactly one non-empty h1; no horizontal scroll at 320 CSS px; text visible with prefers-reduced-motion: reduce."
+        },
+        "level": "should"
+      },
+      "data": {
+        "unit": "% of homepages with 80px+ text on the first screen",
+        "series": [
+          {
+            "label": "Awwwards sites (n=68)",
+            "value": 41
+          },
+          {
+            "label": "B2B SaaS (n=69)",
+            "value": 19
+          }
+        ]
+      }
+    },
+    {
+      "id": "serif-warm",
+      "group": "trend",
+      "title": {
+        "en": "Editorial serif on warm neutrals",
+        "ja": "温かい背景色とセリフ見出し"
+      },
+      "summary": {
+        "en": "Rising. New SaaS companies use serif headlines about three times as often as established ones, partly to get away from Inter.",
+        "ja": "Rising（拡大中）。新しい SaaS 企業は、既存企業の約 3 倍の割合でセリフ体の見出しを使っています。Inter ばかりの見た目から離れる狙いもあります。"
+      },
+      "why": {
+        "en": "When most pages share one sans family, a serif is the cheapest visible difference.",
+        "ja": "同じサンセリフを使うページが多いため、セリフ体に変えるだけで違いを出せるからです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "22.5% of SaaS homepages from companies founded since 2024 used a serif headline, against 6.6% of established vendors.",
+            "ja": "2024 年以降に創業した SaaS 企業の 22.5% がセリフ体の見出しを使い、既存企業では 6.6% でした。"
+          },
+          "url": "https://webyansh.com/post/saas-website-design-trends",
+          "sourceTitle": "SaaS Website Design Trends 2027: Data From 591 Sites",
+          "publisher": "Webyansh",
+          "date": "2026-11-25",
+          "quote": "22.5% of homepages from companies founded since 2024 set the main headline in a serif, against 6.6% of established vendors",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "The same report cites a November 2026 comment that cream, serif and terracotta is the new AI-generated look.",
+            "ja": "同じ記事は、クリーム色、セリフ体、テラコッタの組み合わせが新しい AI 生成らしさだという 2026 年 11 月の指摘を紹介しています。"
+          },
+          "url": "https://webyansh.com/post/saas-website-design-trends",
+          "sourceTitle": "SaaS Website Design Trends 2027: Data From 591 Sites",
+          "publisher": "Webyansh",
+          "date": "2026-11-25",
+          "quote": "the typical AI-generated look is no longer the purple gradient but cream, serif type, an italic word and terracotta",
+          "strength": "secondary"
+        }
+      ],
+      "caveat": {
+        "en": "Adoption data covers the serif headline only, from one scan. The warm off-white background has no count; it is trend-article material. The look is already being called a new AI default.",
+        "ja": "データがあるのはセリフ見出しだけで、調査も 1 件です。温かいオフホワイトの背景については数字がなく、トレンド記事の話にとどまります。すでに「新しい AI の既定」とも言われています。"
+      },
+      "visual": {
+        "en": "Background #faf6ef, text #1f1b16, one accent #b4532a. Headline 64px in a system serif stack (ui-serif, Georgia) with one italic word, body 17px sans. Next to it the same layout in Inter on white, so the reader can see how little changed."
+      },
+      "rule": {
+        "do": {
+          "en": "Pick a serif because it suits the content and brand, then use it across the product.",
+          "ja": "内容とブランドに合うからという理由でセリフ体を選び、製品全体で一貫して使います。"
+        },
+        "avoid": {
+          "en": "Cream plus serif plus one italic word as an automatic answer to 'not generic'.",
+          "ja": "「ありきたりを避ける」ための定型としてクリーム色とセリフ体と斜体 1 語を使うことは避けます。"
+        },
+        "check": {
+          "en": "The type choice is written down with a reason tied to the brief."
+        },
+        "level": "consider"
+      },
+      "data": {
+        "unit": "% of homepages with a serif headline",
+        "series": [
+          {
+            "label": "SaaS founded since 2024",
+            "value": 22.5
+          },
+          {
+            "label": "SaaS founded 2016-2020",
+            "value": 6.9
+          },
+          {
+            "label": "Established vendors",
+            "value": 6.6
+          }
+        ]
+      }
+    },
+    {
+      "id": "smooth-scroll",
+      "group": "trend",
+      "title": {
+        "en": "Smooth scroll and custom cursors",
+        "ja": "スムーススクロールと独自カーソル"
+      },
+      "summary": {
+        "en": "Rising. The Lenis scroll library is growing fast from a tiny base; it marks award sites far more than business sites.",
+        "ja": "Rising（拡大中）。スクロール用ライブラリ Lenis は、小さな母数から急速に増えています。ただし多いのは受賞サイトで、企業サイトでは少数です。"
+      },
+      "why": {
+        "en": "It gives long pages a crafted feel and syncs scroll with WebGL and GSAP scenes.",
+        "ja": "長いページに作り込んだ印象を与え、WebGL や GSAP の演出とスクロールを合わせやすくなります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Lenis rose from 0.06% to 0.42% of all sites between September 2024 and September 2026 (HTTP Archive).",
+            "ja": "Lenis の利用率は 2024 年 9 月の 0.06% から 2026 年 9 月の 0.42% に増えました（HTTP Archive）。"
+          },
+          "url": "https://webyansh.com/post/top-web-design-trends",
+          "sourceTitle": "Top 19 Web Design Trends for 2027 (We Scanned 137 Sites)",
+          "publisher": "Webyansh",
+          "date": "2026-10-15",
+          "quote": "Its share of all sites rose from 0.06% to 0.42% between September 2024 and September 2026",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "It ran on 66% of award homepages and 4% of SaaS homepages.",
+            "ja": "受賞サイトの 66%、SaaS サイトの 4% で動いていました。"
+          },
+          "url": "https://webyansh.com/post/top-web-design-trends",
+          "sourceTitle": "Top 19 Web Design Trends for 2027 (We Scanned 137 Sites)",
+          "publisher": "Webyansh",
+          "date": "2026-10-15",
+          "quote": "It runs on 66% of the award-winning homepages we scanned and 4% of SaaS homepages",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "Adoption data exists. The same scan found custom cursors on 43% of award sites and 1% of SaaS sites. Lenis pages are heavier (median 4.35 MB mobile against 2.56 MB for all sites), though mostly from what ships with it.",
+        "ja": "普及のデータがあります。同じ調査で、独自カーソルは受賞サイトの 43%、SaaS の 1% でした。Lenis を使うページは中央値 4.35 MB で全体の 2.56 MB より重いものの、主な原因は一緒に使われる動画や WebGL です。"
+      },
+      "visual": {
+        "en": "Two 320px-tall scroll panes with the same content: native scroll, and one with eased scroll (JS lerp .1). A switch simulates prefers-reduced-motion and turns the easing off."
+      },
+      "rule": {
+        "do": {
+          "en": "Keep native scrolling as the default for ordinary sites.",
+          "ja": "一般的なサイトではブラウザ標準のスクロールを使います。"
+        },
+        "avoid": {
+          "en": "Hijacking scroll distance or speed, and custom cursors on task pages.",
+          "ja": "スクロールの量や速さを奪うことや、操作が目的のページでの独自カーソルは避けます。"
+        },
+        "check": {
+          "en": "With prefers-reduced-motion: reduce, no scroll library is initialised and the system cursor shows."
+        },
+        "level": "should"
+      },
+      "data": {
+        "unit": "% of all sites using Lenis (HTTP Archive)",
+        "series": [
+          {
+            "label": "Sep 2024",
+            "value": 0.06
+          },
+          {
+            "label": "Sep 2026",
+            "value": 0.42
+          }
+        ]
+      }
+    },
+    {
+      "id": "webgl-3d",
+      "group": "trend",
+      "title": {
+        "en": "3D and WebGL heroes",
+        "ja": "3D・WebGL のメインビジュアル"
+      },
+      "summary": {
+        "en": "Established. 3D is the norm on award sites and rare on business sites, and its growth has nearly stopped.",
+        "ja": "Established（定着）。受賞サイトでは当たり前ですが、企業サイトではまれで、伸びはほぼ止まっています。"
+      },
+      "why": {
+        "en": "It is hard to produce with templates, so it signals effort to judges and clients.",
+        "ja": "テンプレートでは作りにくく、手間をかけたことが審査員や顧客に伝わるためです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "57% of award homepages ran WebGL in the hero, against 10% of SaaS homepages (October 2026).",
+            "ja": "メインビジュアルで WebGL を使っていたのは、受賞サイトの 57%、SaaS の 10% でした（2026 年 10 月）。"
+          },
+          "url": "https://webyansh.com/post/top-web-design-trends",
+          "sourceTitle": "Top 19 Web Design Trends for 2027 (We Scanned 137 Sites)",
+          "publisher": "Webyansh",
+          "date": "2026-10-15",
+          "quote": "57% of award homepages ran a WebGL canvas in the hero, against 10% of SaaS homepages",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Three.js grew 70% in share over two years but only 4.6% in the last twelve months.",
+            "ja": "Three.js の利用率は 2 年で 70% 伸びましたが、直近 12 か月では 4.6% にとどまりました。"
+          },
+          "url": "https://webyansh.com/post/top-web-design-trends",
+          "sourceTitle": "Top 19 Web Design Trends for 2027 (We Scanned 137 Sites)",
+          "publisher": "Webyansh",
+          "date": "2026-10-15",
+          "quote": "grew 70% in share over two years, but only 4.6% in the last twelve months",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "The median mobile page with Three.js weighs 4.47 MB and scores 34 in Lighthouse performance.",
+            "ja": "Three.js を使うモバイルページの中央値は 4.47 MB、Lighthouse の性能スコアは 34 です。"
+          },
+          "url": "https://webyansh.com/post/top-web-design-trends",
+          "sourceTitle": "Top 19 Web Design Trends for 2027 (We Scanned 137 Sites)",
+          "publisher": "Webyansh",
+          "date": "2026-10-15",
+          "quote": "The median mobile page using Three.js weighs 4.47 MB and scores 34 on Lighthouse performance",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "Adoption data exists. The weight figure is a correlation: these pages also carry video and large images. HTTP Archive numbers here are read through the agency's article, not queried directly.",
+        "ja": "普及のデータがあります。ページの重さは相関であり、動画や大きな画像も含まれます。HTTP Archive の数字は制作会社の記事経由で、直接集計したものではありません。"
+      },
+      "visual": {
+        "en": "A lightweight CSS 3D cube (transform-style: preserve-3d) standing in for WebGL, next to two bars: 4.47 MB with Three.js, 2.56 MB for all sites."
+      },
+      "rule": {
+        "do": {
+          "en": "Use 3D when the object is the product, load it after the main content, and ship a static image fallback.",
+          "ja": "商品そのものを見せるときに 3D を使い、本文の後に読み込み、静止画の代替も用意します。"
+        },
+        "avoid": {
+          "en": "Decorative 3D above the fold on pages people visit to complete a task.",
+          "ja": "用事を済ませるためのページで、最初の画面に飾りの 3D を置くことは避けます。"
+        },
+        "check": {
+          "en": "LCP at or under 2.5 s on mobile with the 3D scene enabled; content usable with JavaScript canvas disabled."
+        },
+        "level": "should"
+      },
+      "data": {
+        "unit": "Median mobile page weight, MB (HTTP Archive, Sep 2026)",
+        "series": [
+          {
+            "label": "Three.js",
+            "value": 4.47
+          },
+          {
+            "label": "Lenis",
+            "value": 4.35
+          },
+          {
+            "label": "GSAP",
+            "value": 3.63
+          },
+          {
+            "label": "All sites",
+            "value": 2.56
+          }
+        ]
+      }
+    },
+    {
+      "id": "neo-brutalism",
+      "group": "trend",
+      "title": {
+        "en": "Neo-brutalism",
+        "ja": "ネオブルータリズム"
+      },
+      "summary": {
+        "en": "Fading. As a whole-page style it is leaving trend lists; the thick border and hard shadow survive as accents.",
+        "ja": "Fading（縮小中）。ページ全体のスタイルとしてはトレンド記事から消えつつあり、太い枠線とくっきりした影が部分的に残っています。"
+      },
+      "why": {
+        "en": "It was a reaction against soft, rounded corporate interfaces.",
+        "ja": "角が丸く柔らかい企業サイト風の見た目への反発から広まりました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "One of the three sites cited most often as examples no longer uses the style.",
+            "ja": "代表例としてよく挙がる 3 サイトのうち 1 つは、すでにこのスタイルをやめていました。"
+          },
+          "url": "https://theplusaddons.com/blog/web-design-trends-2026/",
+          "sourceTitle": "Web Design Trends 2026: Glassmorphism, Bento Grids & More",
+          "publisher": "The Plus Addons",
+          "date": "2026-09-21",
+          "quote": "one of the three most-referenced sites for this trend served zero box-shadow declarations on its current homepage",
+          "strength": "secondary"
+        },
+        {
+          "text": {
+            "en": "Another 2026 list still ranks a softer version, tactile brutalism, first.",
+            "ja": "別の 2026 年の記事は、質感を加えた「タクタイル・ブルータリズム」を 1 位に挙げています。"
+          },
+          "url": "https://whattheweb.co.in/web-design-trends-2026-2027/",
+          "sourceTitle": "Web Design Trends 2027: 21 Ideas to Steal Now",
+          "publisher": "What The Web",
+          "date": "2026-12-11",
+          "quote": "Tactile brutalism pairs raw, grid-exposed layouts with textures that feel physical.",
+          "strength": "secondary"
+        }
+      ],
+      "caveat": {
+        "en": "No adoption data: trend articles only, and they disagree with each other. The verdict is a reading of those articles, not a measurement.",
+        "ja": "普及のデータはなく、トレンド記事だけです。しかも記事同士で評価が割れています。ここでの判定は記事を読んだうえでの判断で、計測値ではありません。"
+      },
+      "visual": {
+        "en": "One button and one card: background #ffde59, 3px solid #000 border, box-shadow 6px 6px 0 #000, radius 0, 700 weight. On :active, translate(6px,6px) and shadow 0. Show it once as a full page and once as a single CTA in a plain layout."
+      },
+      "rule": {
+        "do": {
+          "en": "Use it as one accent, or when the brand is deliberately loud.",
+          "ja": "一部のアクセントとして、または意図的に派手なブランドで使います。"
+        },
+        "avoid": {
+          "en": "Applying it to dense data or trust-sensitive pages.",
+          "ja": "情報量の多い画面や信頼感が大切なページに全面的に使うことは避けます。"
+        },
+        "check": {
+          "en": "No more than one hard-shadow element type per view in an otherwise neutral system."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "native-motion",
+      "group": "trend",
+      "title": {
+        "en": "Browser-native page transitions",
+        "ja": "ブラウザ標準の画面遷移アニメーション"
+      },
+      "summary": {
+        "en": "Rising. Every 2026 trend list features view transitions, but only a few percent of sites ship them; browser support was completed only this month.",
+        "ja": "Rising（拡大中）。2026 年のトレンド記事には必ず登場しますが、使っているサイトは数 % です。ページ間の遷移が主要ブラウザすべてに揃ったのは今月です。"
+      },
+      "why": {
+        "en": "CSS now does what needed a JavaScript router and animation library.",
+        "ja": "JavaScript のルーターやアニメーション用ライブラリが必要だった処理を、CSS だけで書けるようになりました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "View transitions were in the CSS of 2.5% of 591 SaaS homepages in November 2026.",
+            "ja": "2026 年 11 月の時点で、SaaS のトップページ 591 件のうち 2.5% の CSS に View Transitions がありました。"
+          },
+          "url": "https://webyansh.com/post/saas-website-design-trends",
+          "sourceTitle": "SaaS Website Design Trends 2027: Data From 591 Sites",
+          "publisher": "Webyansh",
+          "date": "2026-11-25",
+          "quote": "View transitions appear in 2.5% of homepage CSS and anchor positioning in 1.2%",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "State of CSS 2026 respondents named it among the features they avoid most because of browser issues.",
+            "ja": "State of CSS 2026 では、ブラウザの問題で使用を避けている機能の上位に挙がりました。"
+          },
+          "url": "https://2026.stateofcss.com/en-US/usage/",
+          "sourceTitle": "State of CSS 2026: CSS Usage",
+          "publisher": "Devographics",
+          "date": "2026",
+          "quote": "Anchor Positioning and the View Transition API are still the features respondents are refraining from using the most due to browser issues.",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Cross-document view transitions: Baseline newly available since 2026-12-08 (Chrome 126, Firefox 162, Safari 18.2).",
+            "ja": "Cross-document view transitions は 2026-12-08 から Baseline の「newly available」です（Chrome 126, Firefox 162, Safari 18.2）。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/cross-document-view-transitions",
+          "sourceTitle": "webstatus.dev feature data: Cross-document view transitions",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"low_date\":\"2026-12-08\",\"status\":\"newly\"}",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Adoption data exists and is low, so 'trend' here means developer interest more than practice. Both scans predate Firefox support in December 2026.",
+        "ja": "普及のデータはありますが低い値です。現状は実践よりも開発者の関心が先行しています。調査時点では Firefox が未対応でした。"
+      },
+      "visual": {
+        "en": "Two mini pages in one frame: a thumbnail list and a detail view. Clicking morphs the 96px thumbnail into a 480px image through document.startViewTransition and view-transition-name, 250ms ease-out. A toggle runs it without the transition for comparison."
+      },
+      "rule": {
+        "do": {
+          "en": "Add view transitions as an enhancement, 200-300ms, on top of links that work without them.",
+          "ja": "リンクが単体で動くことを前提に、200〜300 ミリ秒の補助的な演出として加えます。"
+        },
+        "avoid": {
+          "en": "A JavaScript page-transition library added only for fades and morphs.",
+          "ja": "フェードや変形のためだけに遷移用の JavaScript ライブラリを入れることは避けます。"
+        },
+        "check": {
+          "en": "Navigation works with the feature unsupported; animation is removed under prefers-reduced-motion: reduce. The 200-300ms range is a working default, not a sourced limit."
+        },
+        "level": "consider"
+      },
+      "data": {
+        "unit": "% of 591 SaaS homepages with the feature in CSS, Nov 2026",
+        "series": [
+          {
+            "label": "View transitions",
+            "value": 2.5
+          },
+          {
+            "label": "Anchor positioning",
+            "value": 1.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "expressive",
+      "group": "trend",
+      "title": {
+        "en": "Expressive UI (Material 3 Expressive)",
+        "ja": "表情のある UI（Material 3 Expressive）"
+      },
+      "summary": {
+        "en": "Rising. Google moved its design system toward stronger colour, shape and motion in 2025; no count shows how far it has spread on the web.",
+        "ja": "Rising（拡大中）。Google は 2025 年に、色・形・動きを強めた方向へデザインシステムを変えました。Web での普及を示す数字はありません。"
+      },
+      "why": {
+        "en": "After a decade of flat, similar interfaces, vendors look for recognition and faster target finding.",
+        "ja": "平坦で似通った画面が 10 年続き、個性と操作対象の見つけやすさが求められるようになりました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Google reports people spotted key elements up to four times faster in its expressive designs.",
+            "ja": "Google は、表情を強めたデザインで主要な要素を見つける速さが最大 4 倍になったと報告しています。"
+          },
+          "url": "https://design.google/library/expressive-material-design-google-research",
+          "sourceTitle": "Expressive Design: Google's UX Research",
+          "publisher": "Google Design",
+          "date": null,
+          "quote": "Participants were able to spot key UI elements up to four times faster in the M3 Expressive designs",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "The same research found a strong minority preferred calmer versions.",
+            "ja": "同じ調査で、落ち着いた版を好む人も少なからずいました。"
+          },
+          "url": "https://design.google/library/expressive-material-design-google-research",
+          "sourceTitle": "Expressive Design: Google's UX Research",
+          "publisher": "Google Design",
+          "date": null,
+          "quote": "a strong minority of users preferred calmer, less intense versions",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "No web adoption data. The evidence is the vendor's own research on mobile apps, 'up to' figures describe the best case, and the paper-level data is not on the page.",
+        "ja": "Web での普及データはありません。根拠は Google 自身によるモバイルアプリの調査で、「最大」という値は最も良い例です。詳細なデータはページに載っていません。"
+      },
+      "visual": {
+        "en": "An email composer twice. Before: 24px Send icon in the top toolbar. After: a 72x56px Send button, #6750a4 fill, 28px radius, above the keyboard. A 'find Send' timer lets the reader try both."
+      },
+      "rule": {
+        "do": {
+          "en": "Spend size, colour and shape on the one primary action.",
+          "ja": "大きさ・色・形の強調は、最も重要な操作 1 つに使います。"
+        },
+        "avoid": {
+          "en": "Making everything expressive, or dropping text labels for shape.",
+          "ja": "全体を派手にすることや、形を優先して文字ラベルを消すことは避けます。"
+        },
+        "check": {
+          "en": "One visually dominant action per view, and it keeps a text label."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "webaim-2026",
+      "group": "measured",
+      "title": {
+        "en": "Home pages got less accessible",
+        "ja": "トップページのアクセシビリティは悪化"
+      },
+      "summary": {
+        "en": "In February 2026, 95.9% of the top million home pages had detectable WCAG failures, up from 94.8% a year earlier.",
+        "ja": "2026 年 2 月の調査では、上位 100 万サイトのトップページの 95.9% で WCAG 違反が自動検出されました。前年は 94.8% でした。"
+      },
+      "why": {
+        "en": "Pages grew more complex: 1,437 elements on average, 14.3% more than in 2025.",
+        "ja": "ページが複雑になっています。要素数は平均 1,437 個で、2025 年より 14.3% 増えました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "95.9% of home pages had detected WCAG 2 failures.",
+            "ja": "トップページの 95.9% で WCAG 2 の違反が検出されました。"
+          },
+          "url": "https://webaim.org/projects/million/",
+          "sourceTitle": "The WebAIM Million - The 2026 report",
+          "publisher": "WebAIM",
+          "date": "2026-02",
+          "quote": "95.9% of home pages had detected WCAG 2 failures. This number increased from 94.8% in 2025",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "The average was 56.1 errors per page.",
+            "ja": "1 ページあたりの平均エラー数は 56.1 件でした。"
+          },
+          "url": "https://webaim.org/projects/million/",
+          "sourceTitle": "The WebAIM Million - The 2026 report",
+          "publisher": "WebAIM",
+          "date": "2026-02",
+          "quote": "56,114,377 distinct accessibility errors were detected—an average of 56.1 errors per page",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Six failure types account for 96% of detected errors.",
+            "ja": "検出されたエラーの 96% は 6 種類の問題に集中しています。"
+          },
+          "url": "https://webaim.org/projects/million/",
+          "sourceTitle": "The WebAIM Million - The 2026 report",
+          "publisher": "WebAIM",
+          "date": "2026-02",
+          "quote": "96% of all errors detected fall into these six categories.",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "Automated detection only, home pages only. A page with zero detected errors can still fail.",
+        "ja": "自動検出できる問題とトップページだけの調査です。エラーが 0 件でも、適合しているとは限りません。"
+      },
+      "visual": {
+        "en": "Six horizontal bars, #b42318 on #fff, each bar beside a tiny live example of the failure (grey #aaa text on white, an unlabelled input, an icon-only empty button)."
+      },
+      "rule": {
+        "do": {
+          "en": "Fix the six common failures first: contrast, alt text, form labels, link text, button names, page language.",
+          "ja": "まず頻度の高い 6 項目を直します。コントラスト、代替テキスト、フォームのラベル、リンクの文言、ボタンの名前、ページの言語です。"
+        },
+        "avoid": {
+          "en": "Treating a clean automated scan as proof of conformance.",
+          "ja": "自動検査でエラーがないことを適合の証明とみなすことは避けます。"
+        },
+        "check": {
+          "en": "Run an automated checker (WAVE or axe): 0 errors in these six categories, then test by keyboard."
+        },
+        "level": "must"
+      },
+      "data": {
+        "unit": "% of 1,000,000 home pages, Feb 2026",
+        "series": [
+          {
+            "label": "Low contrast text",
+            "value": 83.9
+          },
+          {
+            "label": "Missing alt text",
+            "value": 53.1
+          },
+          {
+            "label": "Missing form labels",
+            "value": 51
+          },
+          {
+            "label": "Empty links",
+            "value": 46.3
+          },
+          {
+            "label": "Empty buttons",
+            "value": 30.6
+          },
+          {
+            "label": "Missing document language",
+            "value": 13.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "low-contrast",
+      "group": "measured",
+      "title": {
+        "en": "Low contrast is back at 83.9%",
+        "ja": "低コントラストは 83.9% に逆戻り"
+      },
+      "summary": {
+        "en": "Low-contrast text is the most common detected failure, and 2026 erased the gains made since 2022.",
+        "ja": "文字のコントラスト不足は最も多い問題です。2022 年以降の改善は 2026 年に失われました。"
+      },
+      "why": {
+        "en": "Light grey text and text on images or blurred panels are design choices, so they repeat across every page of a system.",
+        "ja": "薄いグレーの文字や、画像・ぼかしの上の文字は設計上の選択なので、全ページで繰り返されます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Low-contrast text was on 83.9% of home pages, up from 79.1%.",
+            "ja": "低コントラストの文字はトップページの 83.9% で見つかり、前年の 79.1% から増えました。"
+          },
+          "url": "https://webaim.org/projects/million/",
+          "sourceTitle": "The WebAIM Million - The 2026 report",
+          "publisher": "WebAIM",
+          "date": "2026-02",
+          "quote": "was found on 83.9% of home pages, an increase from 79.1% in 2025",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "The average page had 34 instances.",
+            "ja": "1 ページあたり平均 34 か所ありました。"
+          },
+          "url": "https://webaim.org/projects/million/",
+          "sourceTitle": "The WebAIM Million - The 2026 report",
+          "publisher": "WebAIM",
+          "date": "2026-02",
+          "quote": "each home page had 34 distinct instances of low-contrast text, up 15% from 2025",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "The Web Almanac 2025 reports 31% of mobile sites passing contrast.",
+            "ja": "Web Almanac 2025 では、コントラストの基準を満たすモバイルサイトは 31% でした。"
+          },
+          "url": "https://almanac.httparchive.org/en/2025/accessibility",
+          "sourceTitle": "Web Almanac 2025: Accessibility",
+          "publisher": "HTTP Archive",
+          "date": "2025",
+          "quote": "only 31% of mobile sites currently meet minimum color contrast requirements",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "The two sources use different tools and samples (WAVE on the top million, Lighthouse on millions of crawled sites), so 16.1% passing and 31% passing do not contradict each other.",
+        "ja": "2 つの調査は使う道具も対象も違います（WAVE で上位 100 万件、Lighthouse で数百万件）。そのため合格率 16.1% と 31% は矛盾しません。"
+      },
+      "visual": {
+        "en": "Line chart 2019-2026, y axis 70-90%, 2026 point highlighted. Beside it, text swatches on white: #767676 (4.54:1, pass), #999999 (2.85:1, fail), #cccccc (1.61:1, fail)."
+      },
+      "rule": {
+        "do": {
+          "en": "Set text colour tokens that pass on every surface token they may sit on.",
+          "ja": "文字色のトークンは、載る可能性のある背景すべてで基準を満たす値にします。"
+        },
+        "avoid": {
+          "en": "Light grey for secondary text, placeholders or captions without measuring.",
+          "ja": "補足文やキャプションに、計測せず薄いグレーを使うことは避けます。"
+        },
+        "check": {
+          "en": "WCAG 2.2 SC 1.4.3: at least 4.5:1 for text, 3:1 for large text."
+        },
+        "level": "must"
+      },
+      "data": {
+        "unit": "% of home pages with low-contrast text",
+        "series": [
+          {
+            "label": "2019",
+            "value": 85.3
+          },
+          {
+            "label": "2020",
+            "value": 86.3
+          },
+          {
+            "label": "2021",
+            "value": 86.4
+          },
+          {
+            "label": "2022",
+            "value": 83.9
+          },
+          {
+            "label": "2023",
+            "value": 83.6
+          },
+          {
+            "label": "2024",
+            "value": 81
+          },
+          {
+            "label": "2025",
+            "value": 79.1
+          },
+          {
+            "label": "2026",
+            "value": 83.9
+          }
+        ]
+      }
+    },
+    {
+      "id": "core-web-vitals",
+      "group": "measured",
+      "title": {
+        "en": "Core Web Vitals: 57.5% of origins pass",
+        "ja": "Core Web Vitals の合格率は 57.5%"
+      },
+      "summary": {
+        "en": "In the November 2026 CrUX dataset, 57.5% of 17.97 million origins had good Core Web Vitals. Loading speed is the weakest of the three.",
+        "ja": "2026 年 11 月の CrUX データでは、約 1,797 万オリジンの 57.5% が Core Web Vitals で「良好」でした。3 指標のうち最も低いのは読み込み速度です。"
+      },
+      "why": {
+        "en": "LCP depends on image weight, fonts and server time, which design choices drive directly.",
+        "ja": "LCP は画像の重さ、フォント、サーバーの応答に左右され、デザイン上の選択が直接影響します。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "57.5% of origins passed all three metrics in November 2026.",
+            "ja": "2026 年 11 月、57.5% のオリジンが 3 指標すべてで合格しました。"
+          },
+          "url": "https://developer.chrome.com/docs/crux/release-notes",
+          "sourceTitle": "CrUX release notes",
+          "publisher": "Chrome for Developers",
+          "date": "2026-12-08",
+          "quote": "57.5% of origins (↑ 2.3%) had good Core Web Vitals",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "70.1% had good LCP; CLS was 82.0% and INP 85.2%.",
+            "ja": "LCP が良好なのは 70.1% でした。CLS は 82.0%、INP は 85.2% です。"
+          },
+          "url": "https://developer.chrome.com/docs/crux/release-notes",
+          "sourceTitle": "CrUX release notes",
+          "publisher": "Chrome for Developers",
+          "date": "2026-12-08",
+          "quote": "70.1% of origins (↑ 1.9%) had good LCP",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Google names no cause for the monthly gain.",
+            "ja": "前月からの改善について、Google は特定の原因を示していません。"
+          },
+          "url": "https://developer.chrome.com/docs/crux/release-notes",
+          "sourceTitle": "CrUX release notes",
+          "publisher": "Chrome for Developers",
+          "date": "2026-12-08",
+          "quote": "we don't have a particular cause for this increase",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The good threshold for LCP is 2.5 seconds; for INP it is 200 milliseconds.",
+            "ja": "「良好」の基準は、LCP が 2.5 秒以内、INP が 200 ミリ秒以内です。"
+          },
+          "url": "https://web.dev/articles/vitals",
+          "sourceTitle": "Web Vitals",
+          "publisher": "web.dev",
+          "date": null,
+          "quote": "LCP should occur within 2.5 seconds of when the page first starts loading",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "The arrows in the source are relative changes; from October (56.3%) the gain is 1.2 points. Chrome users only. From May 2027 Google plans to count soft navigations, which would have given 61.8%. The Web Almanac's 48% mobile and 56% desktop is an older 2025 figure split by device.",
+        "ja": "出典の矢印は相対的な変化で、10 月の 56.3% からは 1.2 ポイント増です。対象は Chrome の利用者だけです。2027 年 5 月からはページ内遷移も含める予定で、その方法なら 61.8% になります。Web Almanac の「モバイル 48%、デスクトップ 56%」は 2025 年の機種別の値です。"
+      },
+      "visual": {
+        "en": "Four horizontal bars (All three 57.5, LCP 70.1, CLS 82.0, INP 85.2) in green #0f7b4f on grey track. Under them, a page mock loading in 1.5 s and 4 s side by side."
+      },
+      "rule": {
+        "do": {
+          "en": "Treat LCP, INP and CLS as design constraints: one hero image, sized media, few font files.",
+          "ja": "LCP・INP・CLS をデザインの制約として扱います。メイン画像は 1 枚、画像と動画には寸法を指定し、フォントは少なくします。"
+        },
+        "avoid": {
+          "en": "Lazy-loading the main image or animating layout properties.",
+          "ja": "メイン画像の遅延読み込みや、レイアウトを変えるプロパティのアニメーションは避けます。"
+        },
+        "check": {
+          "en": "At the 75th percentile: LCP <= 2.5 s, INP <= 200 ms, CLS <= 0.1."
+        },
+        "level": "should"
+      },
+      "data": {
+        "unit": "% of origins rated good, CrUX Nov 2026",
+        "series": [
+          {
+            "label": "All three",
+            "value": 57.5
+          },
+          {
+            "label": "LCP",
+            "value": 70.1
+          },
+          {
+            "label": "CLS",
+            "value": 82.0
+          },
+          {
+            "label": "INP",
+            "value": 85.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "page-weight",
+      "group": "measured",
+      "title": {
+        "en": "Median home page: 2.6 MB on mobile",
+        "ja": "トップページの中央値はモバイルで 2.6 MB"
+      },
+      "summary": {
+        "en": "In July 2025 the median mobile home page weighed 2,559 KB, 8.4% more than a year before.",
+        "ja": "2025 年 7 月、モバイル版トップページの重さの中央値は 2,559 KB で、1 年前より 8.4% 増えました。"
+      },
+      "why": {
+        "en": "Images, video and JavaScript keep growing, and few teams set a limit.",
+        "ja": "画像、動画、JavaScript が増え続け、上限を決めているチームは少ないためです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The median mobile home page is 2.6 MB, up 8.4%.",
+            "ja": "モバイル版トップページの中央値は 2.6 MB で、8.4% 増えました。"
+          },
+          "url": "https://almanac.httparchive.org/en/2025/page-weight",
+          "sourceTitle": "Web Almanac 2025: Page Weight",
+          "publisher": "HTTP Archive",
+          "date": "2025",
+          "quote": "The median mobile home page is 2.6 MB, growing 8.4% from 2.4 MB in 2024.",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "The median desktop page reached 2.9 MB.",
+            "ja": "デスクトップ版の中央値は 2.9 MB でした。"
+          },
+          "url": "https://almanac.httparchive.org/en/2025/page-weight",
+          "sourceTitle": "Web Almanac 2025: Page Weight",
+          "publisher": "HTTP Archive",
+          "date": "2025",
+          "quote": "the median desktop page size reached 2.9 MB, up 7.3% from 2024’s median of 2.7 MB",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "July 2025 data. The Web Almanac 2025 is the newest edition; the 2026 address returned 404 on 2026-12-24.",
+        "ja": "2025 年 7 月のデータです。Web Almanac は 2025 年版が最新で、2026 年版のページは 2026 年 12 月 24 日の時点で存在しません（404）。"
+      },
+      "visual": {
+        "en": "Two bars per device, 2014 and 2025: mobile 505 to 2,559 KB, desktop 1,208 to 2,862 KB, drawn to scale as stacked blocks of 100 KB."
+      },
+      "rule": {
+        "do": {
+          "en": "Set a page-weight budget before design starts and count every font, video and library against it.",
+          "ja": "デザインを始める前に容量の上限を決め、フォント、動画、ライブラリをその中に収めます。"
+        },
+        "avoid": {
+          "en": "Autoplay video and multiple font families on the first screen.",
+          "ja": "最初の画面での自動再生動画や、複数の書体ファミリーは避けます。"
+        },
+        "check": {
+          "en": "Total transfer for the mobile home page below the 2,559 KB median."
+        },
+        "level": "should"
+      },
+      "data": {
+        "unit": "KB, median home page",
+        "series": [
+          {
+            "label": "Mobile Oct 2014",
+            "value": 505
+          },
+          {
+            "label": "Desktop Oct 2014",
+            "value": 1208
+          },
+          {
+            "label": "Mobile Jul 2025",
+            "value": 2559
+          },
+          {
+            "label": "Desktop Jul 2025",
+            "value": 2862
+          }
+        ]
+      }
+    },
+    {
+      "id": "devices",
+      "group": "measured",
+      "title": {
+        "en": "Devices and screen sizes",
+        "ja": "端末の割合と画面サイズ"
+      },
+      "summary": {
+        "en": "Mobile is 60.9% of web traffic worldwide and 50.2% in Japan (November 2026). No phone size exceeds 13% of mobile.",
+        "ja": "2026 年 11 月のモバイル比率は世界で 60.9%、日本で 50.2% です。スマートフォンの画面サイズは分散していて、最多でも 13% に届きません。"
+      },
+      "why": {
+        "en": "Phone screens vary, so a layout tuned to one device width misses most visitors.",
+        "ja": "画面サイズがばらばらなので、特定の機種に合わせた配置では多くの利用者に合いません。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Worldwide, November 2026: mobile 60.9%, desktop 37.52%, tablet 1.58%.",
+            "ja": "世界全体（2026 年 11 月）は、モバイル 60.9%、デスクトップ 37.52%、タブレット 1.58% です。"
+          },
+          "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet",
+          "sourceTitle": "Desktop vs Mobile vs Tablet Market Share Worldwide",
+          "publisher": "StatCounter",
+          "date": "2026-11",
+          "quote": "Mobile 60.9% Desktop 37.52% Tablet 1.58%",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Japan, November 2026: mobile 50.18%, desktop 47.58%, tablet 2.24%.",
+            "ja": "日本（2026 年 11 月）は、モバイル 50.18%、デスクトップ 47.58%、タブレット 2.24% です。"
+          },
+          "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/japan",
+          "sourceTitle": "Desktop vs Mobile vs Tablet Market Share Japan",
+          "publisher": "StatCounter",
+          "date": "2026-11",
+          "quote": "Mobile 50.18% Desktop 47.58% Tablet 2.24%",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Top mobile sizes: 414x896, 360x800, 384x832, 390x844.",
+            "ja": "モバイルで多い順に 414x896、360x800、384x832、390x844 です。"
+          },
+          "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/worldwide",
+          "sourceTitle": "Mobile Screen Resolution Stats Worldwide",
+          "publisher": "StatCounter",
+          "date": "2026-11",
+          "quote": "414x896 12.29% 360x800 9.19% 384x832 6.61% 390x844 5%",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Top desktop sizes: 1920x1080, 1536x864, 1366x768.",
+            "ja": "デスクトップで多い順に 1920x1080、1536x864、1366x768 です。"
+          },
+          "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/worldwide",
+          "sourceTitle": "Desktop Screen Resolution Stats Worldwide",
+          "publisher": "StatCounter",
+          "date": "2026-11",
+          "quote": "1920x1080 32.21% 1536x864 8.89% 1366x768 7.16%",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "These are screen sizes, not viewport sizes: browser bars, zoom and split windows make the usable area smaller. Shares are of page views on StatCounter's network, not people, and move from month to month.",
+        "ja": "これは画面の大きさで、表示領域の大きさではありません。ブラウザのバーや拡大、画面分割で実際の領域は狭くなります。また、人数ではなく StatCounter の計測網での閲覧数の割合で、月ごとに変動します。"
+      },
+      "visual": {
+        "en": "Outlines of the top four phone sizes nested at 1:4 scale, each labelled with its share; next to them two stacked bars for world and Japan."
+      },
+      "rule": {
+        "do": {
+          "en": "Design from 360px up with fluid widths and let content set the breakpoints.",
+          "ja": "幅 360px から始めて可変幅で作り、ブレークポイントは内容に合わせて決めます。"
+        },
+        "avoid": {
+          "en": "Breakpoints named after or tuned to one phone model.",
+          "ja": "特定の機種に合わせたブレークポイントは避けます。"
+        },
+        "check": {
+          "en": "No horizontal scroll or clipped text at 320, 360, 414, 768, 1366 and 1920 CSS px wide."
+        },
+        "level": "should"
+      },
+      "data": {
+        "unit": "% of page views worldwide, Nov 2026 (StatCounter)",
+        "series": [
+          {
+            "label": "Mobile",
+            "value": 60.9
+          },
+          {
+            "label": "Desktop",
+            "value": 37.52
+          },
+          {
+            "label": "Tablet",
+            "value": 1.58
+          }
+        ]
+      }
+    },
+    {
+      "id": "state-of-css-2026",
+      "group": "measured",
+      "title": {
+        "en": "State of CSS 2026",
+        "ja": "State of CSS 2026"
+      },
+      "summary": {
+        "en": "Among surveyed developers :has() is the most-used listed feature at 83.7%, and Tailwind leads frameworks with 1,854 of 3,697 answers.",
+        "ja": "調査対象の開発者の間では、選択肢の中で :has() の利用経験が 83.7% と最も高く、フレームワークでは Tailwind が 3,697 件中 1,854 件で首位です。"
+      },
+      "why": {
+        "en": "Features spread once every browser has them; :has() became widely available in June 2026.",
+        "ja": "全ブラウザに揃った機能から広まります。:has() は 2026 年 6 月に widely available になりました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "83.7% of 3,822 respondents have used :has().",
+            "ja": "3,822 人の回答者のうち 83.7% が :has() を使ったことがあります。"
+          },
+          "url": "https://2026.stateofcss.com/en-US/features/",
+          "sourceTitle": "State of CSS 2026: Features",
+          "publisher": "Devographics",
+          "date": "2026",
+          "quote": ":has() 83.7% 12.3% 3.8% 3,822",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Anchor positioning had the largest yearly usage gain, +15%.",
+            "ja": "利用経験の伸びが最も大きかったのは Anchor Positioning で、+15% でした。"
+          },
+          "url": "https://2026.stateofcss.com/en-US/features/",
+          "sourceTitle": "State of CSS 2026: Features",
+          "publisher": "Devographics",
+          "date": "2026",
+          "quote": "Anchor Positioning is still the item with the single largest year-over-year usage increase (+15%)",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "26% of respondents generate no CSS with AI; the median share is 13%.",
+            "ja": "CSS の生成に AI をまったく使わない人は 26% で、使う割合の中央値は 13% です。"
+          },
+          "url": "https://2026.stateofcss.com/en-US/usage/",
+          "sourceTitle": "State of CSS 2026: CSS Usage",
+          "publisher": "Devographics",
+          "date": "2026",
+          "quote": "Percentage of survey respondents who do not generate any CSS code using AI whatsoever.",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "\"None\" is the second most common framework answer (1,042).",
+            "ja": "2 番目に多い回答は「使わない」（1,042 件）でした。"
+          },
+          "url": "https://2026.stateofcss.com/en-US/other-tools/",
+          "sourceTitle": "State of CSS 2026: Other Tools",
+          "publisher": "Devographics",
+          "date": "2026",
+          "quote": "The biggest threat to Tailwind's crown may not be another CSS framework, but simply not framework at all.",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "Self-selected, CSS-interested respondents: 'have used once' among survey takers is not usage on sites. In the wild, :has() accounts for about 57% of Chrome usage on webstatus.dev.",
+        "ja": "CSS に関心のある人が自主的に答えた調査です。「使ったことがある」はサイトでの利用率とは別の数字です。webstatus.dev の Chrome での値では :has() は約 57% です。"
+      },
+      "visual": {
+        "en": "Horizontal bars for the top five features, blue #2563eb. Hover flips each bar to the Chrome usage figure where one exists, to show the gap between survey and field data."
+      },
+      "data": {
+        "unit": "% of respondents who have used it",
+        "series": [
+          {
+            "label": ":has()",
+            "value": 83.7
+          },
+          {
+            "label": "aspect-ratio",
+            "value": 81.3
+          },
+          {
+            "label": "CSS Nesting",
+            "value": 70.6
+          },
+          {
+            "label": "scroll-behavior",
+            "value": 68.2
+          },
+          {
+            "label": "Viewport-relative units",
+            "value": 59.8
+          }
+        ]
+      }
+    },
+    {
+      "id": "state-of-html-2026",
+      "group": "measured",
+      "title": {
+        "en": "State of HTML 2026",
+        "ja": "State of HTML 2026"
+      },
+      "summary": {
+        "en": "Native interactive elements are replacing libraries: 67.8% of respondents have used <dialog> and 39.8% the Popover API.",
+        "ja": "ブラウザ標準の操作部品が広まっています。回答者の 67.8% が <dialog> を、39.8% が Popover API を使ったことがあります。"
+      },
+      "why": {
+        "en": "They bring focus handling, Escape to close and top-layer stacking without extra JavaScript.",
+        "ja": "フォーカスの管理、Escape キーで閉じる動作、最前面への表示が、追加の JavaScript なしで手に入るためです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "67.8% of 1,724 respondents have used <dialog>.",
+            "ja": "1,724 人の回答者のうち 67.8% が <dialog> を使ったことがあります。"
+          },
+          "url": "https://2026.stateofhtml.com/en-US/features/interactivity/",
+          "sourceTitle": "State of HTML 2026: Interactivity",
+          "publisher": "Devographics",
+          "date": "2026",
+          "quote": "<dialog> 67.8% 26.1% 5.7% 1,724",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "39.8% have used the Popover API.",
+            "ja": "39.8% が Popover API を使ったことがあります。"
+          },
+          "url": "https://2026.stateofhtml.com/en-US/features/interactivity/",
+          "sourceTitle": "State of HTML 2026: Interactivity",
+          "publisher": "Devographics",
+          "date": "2026",
+          "quote": "Popover API 39.8% 41.9% 17.8% 1,723",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Yearly gains were +15 for dialog and +19 for popover.",
+            "ja": "前年からの伸びは dialog が +15、Popover API が +19 です。"
+          },
+          "url": "https://2026.stateofhtml.com/en-US/features/",
+          "sourceTitle": "State of HTML 2026: Features",
+          "publisher": "Devographics",
+          "date": "2026",
+          "quote": "as well as dialog (+15%), the Popover API (+19%)",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "About 1,700 answers per question, down from roughly 4,400-5,200 in 2025, so part of the change may be a different audience. Self-selected sample.",
+        "ja": "1 問あたりの回答は約 1,700 件で、2025 年の約 4,400〜5,200 件から減りました。伸びの一部は回答者層の変化かもしれません。自主的な回答による調査です。"
+      },
+      "visual": {
+        "en": "Four working demos in a row (details, dialog, popover, exclusive accordion), each with its percentage underneath, no JavaScript beyond showModal()."
+      },
+      "rule": {
+        "do": {
+          "en": "Reach for <dialog>, popover and <details> before a component library.",
+          "ja": "部品集を使う前に、<dialog>、popover、<details> で作れないか検討します。"
+        },
+        "avoid": {
+          "en": "Rebuilding modals and menus from div elements.",
+          "ja": "div でモーダルやメニューを自作することは避けます。"
+        },
+        "check": {
+          "en": "Modal opens with showModal(), closes with Escape, returns focus to the trigger."
+        },
+        "level": "should"
+      },
+      "data": {
+        "unit": "% of respondents who have used it",
+        "series": [
+          {
+            "label": "<details>/<summary>",
+            "value": 72.5
+          },
+          {
+            "label": "<dialog>",
+            "value": 67.8
+          },
+          {
+            "label": "Popover API",
+            "value": 39.8
+          },
+          {
+            "label": "<details name>",
+            "value": 36.7
+          },
+          {
+            "label": "<dialog closedby>",
+            "value": 32.8
+          }
+        ]
+      }
+    },
+    {
+      "id": "user-preferences",
+      "group": "measured",
+      "title": {
+        "en": "Half of sites handle reduced motion, few handle dark",
+        "ja": "動きの軽減には半数が対応、ダークは少数"
+      },
+      "summary": {
+        "en": "prefers-reduced-motion appears on about half of pages, prefers-color-scheme on about 13% (July 2025).",
+        "ja": "prefers-reduced-motion は約半数のページにありますが、prefers-color-scheme は約 13% です（2025 年 7 月）。"
+      },
+      "why": {
+        "en": "Reduced-motion rules often arrive inside themes and libraries; dark themes need design work.",
+        "ja": "動きの軽減はテーマやライブラリに含まれていることが多い一方、ダークテーマには設計の手間がかかります。この説明は推測です。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "prefers-reduced-motion is on 49.99% of desktop and 50.55% of mobile pages.",
+            "ja": "prefers-reduced-motion はデスクトップの 49.99%、モバイルの 50.55% にあります。"
+          },
+          "url": "https://almanac.httparchive.org/en/2025/accessibility",
+          "sourceTitle": "Web Almanac 2025: Accessibility",
+          "publisher": "HTTP Archive",
+          "date": "2025",
+          "quote": "prefers-reduced-motion, appearing on about half of both desktop (49.99%) and mobile (50.55%) pages",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "prefers-color-scheme is on about 13%, prefers-contrast on about 1%.",
+            "ja": "prefers-color-scheme は約 13%、prefers-contrast は約 1% です。"
+          },
+          "url": "https://almanac.httparchive.org/en/2025/accessibility",
+          "sourceTitle": "Web Almanac 2025: Accessibility",
+          "publisher": "HTTP Archive",
+          "date": "2025",
+          "quote": "prefers-color-scheme (about 13% on both platforms) and prefers-contrast (around 1%)",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "Presence of the media query in CSS says nothing about whether it covers the site's own animations. The reason given above is inference, not from the source.",
+        "ja": "CSS に記述があっても、そのサイトの動き全体に効いているとは限りません。上の理由は出典にはない推測です。"
+      },
+      "visual": {
+        "en": "A settings panel with three switches (motion, colour scheme, contrast) driving one live card, with the share of sites that respond printed beside each switch."
+      },
+      "rule": {
+        "do": {
+          "en": "Honour prefers-reduced-motion and prefers-color-scheme in the base styles.",
+          "ja": "基本スタイルの段階で prefers-reduced-motion と prefers-color-scheme に対応します。"
+        },
+        "avoid": {
+          "en": "Leaving JavaScript animation running when CSS motion is off.",
+          "ja": "CSS の動きだけ止めて、JavaScript の動きを残すことは避けます。"
+        },
+        "check": {
+          "en": "Emulate reduced motion in DevTools: no transform or scroll-linked animation runs, content is all visible."
+        },
+        "level": "should"
+      },
+      "data": {
+        "unit": "% of mobile pages, Web Almanac 2025",
+        "series": [
+          {
+            "label": "prefers-reduced-motion",
+            "value": 50.55
+          },
+          {
+            "label": "-ms-high-contrast",
+            "value": 20
+          },
+          {
+            "label": "forced-colors",
+            "value": 19
+          },
+          {
+            "label": "prefers-color-scheme",
+            "value": 13
+          },
+          {
+            "label": "prefers-contrast",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "design-system-survey",
+      "group": "measured",
+      "title": {
+        "en": "Design systems: tokens common, automation not",
+        "ja": "デザインシステム：トークンは普及、自動化は途上"
+      },
+      "summary": {
+        "en": "In a 2026 survey of 147 practitioners, 86% had design tokens, but 60% had no token automation.",
+        "ja": "実務者 147 人を対象とした 2026 年の調査では、86% がデザイントークンを持つ一方、60% は自動化していませんでした。"
+      },
+      "why": {
+        "en": "Naming tokens is a design task; keeping design tools and code in step needs engineering time.",
+        "ja": "トークンの命名はデザイン作業ですが、デザインツールとコードの同期には開発の工数が必要です。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The sample is 147 design system practitioners.",
+            "ja": "回答者はデザインシステムの実務者 147 人です。"
+          },
+          "url": "https://report.zeroheight.com/2026/",
+          "sourceTitle": "Design Systems Report 2026",
+          "publisher": "zeroheight",
+          "date": "2026",
+          "quote": "This year, 147 design system practitioners shared their experiences",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "86% of systems include design tokens.",
+            "ja": "86% のデザインシステムにトークンがあります。"
+          },
+          "url": "https://report.zeroheight.com/2026/",
+          "sourceTitle": "Design Systems Report 2026",
+          "publisher": "zeroheight",
+          "date": "2026",
+          "quote": "Design tokens 86 86%",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "40% have any token pipeline.",
+            "ja": "何らかの自動連携があるチームは 40% です。"
+          },
+          "url": "https://report.zeroheight.com/2026/",
+          "sourceTitle": "Design Systems Report 2026",
+          "publisher": "zeroheight",
+          "date": "2026",
+          "quote": "Surprisingly, only 40% of teams have any kind of token pipelines established",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "Small, self-selected and run by a design-system vendor; 85% of respondents are in North America or Western Europe and most work at companies above 1,000 people.",
+        "ja": "小規模で自主回答の調査で、実施者はデザインシステム製品の会社です。回答者の 85% は北米か西欧、多くは従業員 1,000 人超の企業に所属しています。"
+      },
+      "visual": {
+        "en": "Three stacked token layers drawn as chips: primitive blue-600 #2563eb, semantic color.action.bg, component button.bg, with lines between them and the share of teams using each layer (90, 85, 52)."
+      },
+      "rule": {
+        "do": {
+          "en": "Use at least two token layers, primitive and semantic, and refer only to semantic tokens in components.",
+          "ja": "トークンは少なくとも「原色」と「意味」の 2 層に分け、部品からは意味の層だけを参照します。"
+        },
+        "avoid": {
+          "en": "Raw hex values and one-off pixel sizes inside components.",
+          "ja": "部品の中に色コードや場当たり的なピクセル値を書くことは避けます。"
+        },
+        "check": {
+          "en": "Search component CSS for #hex and rgb(): zero matches outside the token file."
+        },
+        "level": "should"
+      },
+      "data": {
+        "unit": "% of teams, n=147",
+        "series": [
+          {
+            "label": "Design tokens in the system",
+            "value": 86
+          },
+          {
+            "label": "Tokens in code",
+            "value": 82
+          },
+          {
+            "label": "Primitive layer",
+            "value": 90
+          },
+          {
+            "label": "Semantic layer",
+            "value": 85
+          },
+          {
+            "label": "Component layer",
+            "value": 52
+          },
+          {
+            "label": "Any token pipeline",
+            "value": 40
+          }
+        ]
+      }
+    },
+    {
+      "id": "context-layout",
+      "group": "platform",
+      "title": {
+        "en": "Container queries, :has() and subgrid",
+        "ja": "コンテナクエリ、:has()、subgrid"
+      },
+      "summary": {
+        "en": "All three are widely available, so components can respond to their container and contents instead of the screen.",
+        "ja": "3 つとも widely available です。部品は画面幅ではなく、置かれた場所や中身に応じて変化できます。"
+      },
+      "why": {
+        "en": "A component is reused in narrow and wide places, and a viewport query cannot tell them apart.",
+        "ja": "同じ部品が狭い場所にも広い場所にも置かれますが、画面幅の条件だけでは区別できません。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Container queries (size): Baseline widely available since 2025-08-14 (newly available 2023-02-14).",
+            "ja": "Container queries (size) は 2025-08-14 から Baseline の「widely available」です（「newly available」は 2023-02-14）。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/container-queries",
+          "sourceTitle": "webstatus.dev feature data: Container queries (size)",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"high_date\":\"2025-08-14\",\"low_date\":\"2023-02-14\",\"status\":\"widely\"}",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": ":has(): Baseline widely available since 2026-06-19 (newly available 2023-12-19).",
+            "ja": ":has() は 2026-06-19 から Baseline の「widely available」です（「newly available」は 2023-12-19）。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/has",
+          "sourceTitle": "webstatus.dev feature data: :has()",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"high_date\":\"2026-06-19\",\"low_date\":\"2023-12-19\",\"status\":\"widely\"}",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Subgrid: Baseline widely available since 2026-03-15 (newly available 2023-09-15).",
+            "ja": "Subgrid は 2026-03-15 から Baseline の「widely available」です（「newly available」は 2023-09-15）。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/subgrid",
+          "sourceTitle": "webstatus.dev feature data: Subgrid",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"high_date\":\"2026-03-15\",\"low_date\":\"2023-09-15\",\"status\":\"widely\"}",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Container style queries: Baseline newly available since 2026-05-19 (Chrome 111, Firefox 151, Safari 18).",
+            "ja": "Container style queries は 2026-05-19 から Baseline の「newly available」です（Chrome 111, Firefox 151, Safari 18）。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/container-style-queries",
+          "sourceTitle": "webstatus.dev feature data: Container style queries",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"low_date\":\"2026-05-19\",\"status\":\"newly\"}",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Style queries are only newly available. An element cannot be styled by a query on itself: the container must be an ancestor.",
+        "ja": "スタイルクエリはまだ newly available です。また、要素は自分自身への問い合わせでは変えられず、祖先要素をコンテナにする必要があります。"
+      },
+      "visual": {
+        "en": "One product card in a resizable box: under 360px stacked, above it a 120px image beside text. A :has(img) variant drops the media column when there is no image; three cards in a row align title, text and price rows with subgrid."
+      },
+      "rule": {
+        "do": {
+          "en": "Use @container for component layout and keep @media for page shell and user preferences.",
+          "ja": "部品の配置には @container を使い、@media はページの枠組みと利用者設定に使います。"
+        },
+        "avoid": {
+          "en": "Components that only look right at one page width.",
+          "ja": "特定のページ幅でしか成り立たない部品は避けます。"
+        },
+        "check": {
+          "en": "Resize only the parent from 280 to 800px; the component re-flows without overflow."
+        },
+        "level": "should"
+      },
+      "data": {
+        "unit": "% of Chrome usage (webstatus.dev usage.chrome.daily x 100, fetched 2026-12-24)",
+        "series": [
+          {
+            "label": ":has()",
+            "value": 56.79
+          },
+          {
+            "label": "Container queries (size)",
+            "value": 30.23
+          },
+          {
+            "label": "Subgrid",
+            "value": 1.0
+          },
+          {
+            "label": "Container style queries",
+            "value": 1.37
+          }
+        ]
+      }
+    },
+    {
+      "id": "overlays",
+      "group": "platform",
+      "title": {
+        "en": "Anchor positioning, popover and dialog",
+        "ja": "アンカー配置、popover、dialog"
+      },
+      "summary": {
+        "en": "Menus, tooltips and modals can be built without a positioning library. Anchor positioning reached all major browsers on 8 December 2026.",
+        "ja": "メニュー、ツールチップ、モーダルを、位置計算用のライブラリなしで作れます。アンカー配置は 2026 年 12 月 8 日に主要ブラウザすべてに揃いました。"
+      },
+      "why": {
+        "en": "The browser handles stacking, dismissal and overflow, which libraries used to compute in JavaScript.",
+        "ja": "重なり順、閉じる操作、はみ出しの処理をブラウザが担い、JavaScript での計算が要らなくなります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Anchor positioning: Baseline newly available since 2026-12-08 (Chrome 157, Firefox 162, Safari 27).",
+            "ja": "Anchor positioning は 2026-12-08 から Baseline の「newly available」です（Chrome 157, Firefox 162, Safari 27）。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/anchor-positioning",
+          "sourceTitle": "webstatus.dev feature data: Anchor positioning",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"low_date\":\"2026-12-08\",\"status\":\"newly\"}",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Popover: Baseline newly available since 2025-01-27 (Chrome 116, Firefox 125, Safari 17).",
+            "ja": "Popover は 2025-01-27 から Baseline の「newly available」です（Chrome 116, Firefox 125, Safari 17）。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/popover",
+          "sourceTitle": "webstatus.dev feature data: Popover",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"low_date\":\"2025-01-27\",\"status\":\"newly\"}",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "<dialog>: Baseline widely available since 2024-09-14 (newly available 2022-03-14).",
+            "ja": "<dialog> は 2024-09-14 から Baseline の「widely available」です（「newly available」は 2022-03-14）。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/dialog",
+          "sourceTitle": "webstatus.dev feature data: <dialog>",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"high_date\":\"2024-09-14\",\"low_date\":\"2022-03-14\",\"status\":\"widely\"}",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "<dialog closedby>: Baseline newly available since 2026-12-14 (Chrome 134, Firefox 141, Safari 27.3).",
+            "ja": "<dialog closedby> は 2026-12-14 から Baseline の「newly available」です（Chrome 134, Firefox 141, Safari 27.3）。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/dialog-closedby",
+          "sourceTitle": "webstatus.dev feature data: <dialog closedby>",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"low_date\":\"2026-12-14\",\"status\":\"newly\"}",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "popover=\"hint\": Baseline newly available since 2026-12-14 (Chrome 151, Firefox 153, Safari 27.3).",
+            "ja": "popover=\"hint\" は 2026-12-14 から Baseline の「newly available」です（Chrome 151, Firefox 153, Safari 27.3）。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/popover-hint",
+          "sourceTitle": "webstatus.dev feature data: popover=\"hint\"",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"low_date\":\"2026-12-14\",\"status\":\"newly\"}",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Anchor positioning is two weeks into Baseline, so many visitors still run browsers without it. Articles from before December 2026 that call it unsupported in Firefox are out of date.",
+        "ja": "アンカー配置は Baseline 入りからまだ 2 週間で、未対応のブラウザを使う人も多く残っています。「Firefox は未対応」と書かれた 2026 年 12 月より前の記事は古くなっています。"
+      },
+      "visual": {
+        "en": "A button with position-anchor and a 240px popover using position-area: bottom span-right and position-try-fallbacks: flip-block. Let the reader drag the button to the screen edge to see it flip."
+      },
+      "rule": {
+        "do": {
+          "en": "Use <dialog> with showModal() for modals, popover for menus and tips, and CSS anchors for placement with a centred fallback.",
+          "ja": "モーダルは showModal() で開く <dialog>、メニューや補足は popover、配置は CSS のアンカーで行い、未対応時は中央に表示します。"
+        },
+        "avoid": {
+          "en": "Relying on anchors alone for controls people must reach.",
+          "ja": "必須の操作をアンカー配置だけに頼ることは避けます。"
+        },
+        "check": {
+          "en": "With @supports not (anchor-name: --a), the popover is still visible and operable."
+        },
+        "level": "should"
+      },
+      "data": {
+        "unit": "% of Chrome usage (webstatus.dev usage.chrome.daily x 100, fetched 2026-12-24)",
+        "series": [
+          {
+            "label": "Anchor positioning",
+            "value": 10.97
+          },
+          {
+            "label": "<dialog>",
+            "value": 11.5
+          },
+          {
+            "label": "Popover",
+            "value": 4.58
+          },
+          {
+            "label": "popover=\"hint\"",
+            "value": 0.59
+          },
+          {
+            "label": "<dialog closedby>",
+            "value": 0.25
+          }
+        ]
+      }
+    },
+    {
+      "id": "view-transitions",
+      "group": "platform",
+      "title": {
+        "en": "View transitions",
+        "ja": "View Transitions（画面遷移）"
+      },
+      "summary": {
+        "en": "Animated changes work in all major browsers, within a page since October 2025 and between pages since December 2026.",
+        "ja": "主要ブラウザすべてで使えます。同じページ内は 2025 年 10 月から、ページ間は 2026 年 12 月からです。"
+      },
+      "why": {
+        "en": "The browser snapshots the old and new states, so a multi-page site can animate without becoming a single-page app.",
+        "ja": "変化の前後をブラウザが記録して補間するため、SPA にしなくてもページ間を滑らかにつなげます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "View transitions: Baseline newly available since 2025-10-14 (Chrome 111, Firefox 144, Safari 18).",
+            "ja": "View transitions は 2025-10-14 から Baseline の「newly available」です（Chrome 111, Firefox 144, Safari 18）。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/view-transitions",
+          "sourceTitle": "webstatus.dev feature data: View transitions",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"low_date\":\"2025-10-14\",\"status\":\"newly\"}",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Cross-document view transitions: Baseline newly available since 2026-12-08 (Chrome 126, Firefox 162, Safari 18.2).",
+            "ja": "Cross-document view transitions は 2026-12-08 から Baseline の「newly available」です（Chrome 126, Firefox 162, Safari 18.2）。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/cross-document-view-transitions",
+          "sourceTitle": "webstatus.dev feature data: Cross-document view transitions",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"low_date\":\"2026-12-08\",\"status\":\"newly\"}",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Both are newly, not widely, available. Unsupported browsers just navigate normally. Long transitions make repeated navigation slower.",
+        "ja": "どちらも newly available の段階です。未対応ブラウザでは通常どおり遷移します。長い演出は、繰り返しの移動を遅く感じさせます。"
+      },
+      "visual": {
+        "en": "@view-transition { navigation: auto; } shown as the only code line, above a two-page demo in iframes: the header stays still, the title moves, the rest cross-fades."
+      },
+      "rule": {
+        "do": {
+          "en": "Enable cross-document transitions as progressive enhancement and name only the elements that persist.",
+          "ja": "ページ間遷移は補助として有効にし、両ページに共通する要素だけに名前を付けます。"
+        },
+        "avoid": {
+          "en": "Turning a content site into a single-page app only for transitions.",
+          "ja": "演出のためだけに情報サイトを SPA にすることは避けます。"
+        },
+        "check": {
+          "en": "Every view-transition-name is unique per page; reduced-motion users get no movement."
+        },
+        "level": "consider"
+      },
+      "data": {
+        "unit": "% of Chrome usage (webstatus.dev usage.chrome.daily x 100, fetched 2026-12-24)",
+        "series": [
+          {
+            "label": "Cross-document view transitions",
+            "value": 10.7
+          },
+          {
+            "label": "View transitions",
+            "value": 1.31
+          }
+        ]
+      }
+    },
+    {
+      "id": "scroll-driven",
+      "group": "platform",
+      "title": {
+        "en": "Scroll-driven animations",
+        "ja": "スクロール連動アニメーション"
+      },
+      "summary": {
+        "en": "CSS can tie animation progress to scroll position in all major browsers since 27 October 2026.",
+        "ja": "スクロール位置に合わせたアニメーションを CSS だけで書けます。2026 年 10 月 27 日に主要ブラウザすべてに揃いました。"
+      },
+      "why": {
+        "en": "It replaces scroll listeners that ran on the main thread.",
+        "ja": "メインスレッドで動いていたスクロール監視の JavaScript が不要になります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Scroll-driven animations: Baseline newly available since 2026-10-27 (Chrome 115, Firefox 159, Safari 26).",
+            "ja": "Scroll-driven animations は 2026-10-27 から Baseline の「newly available」です（Chrome 115, Firefox 159, Safari 26）。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/scroll-driven-animations",
+          "sourceTitle": "webstatus.dev feature data: Scroll-driven animations",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"low_date\":\"2026-10-27\",\"status\":\"newly\"}",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Newly available for two months. Content that starts at opacity 0 and waits for a scroll timeline can stay hidden for some visitors.",
+        "ja": "newly available になって 2 か月です。最初に透明にしてスクロールで表示する作りでは、環境によって内容が見えないままになることがあります。"
+      },
+      "visual": {
+        "en": "A 4px reading-progress bar (#2563eb) on animation-timeline: scroll(), and a figure that fades from opacity .4 to 1 on view(). A switch disables support to show the content remains readable."
+      },
+      "rule": {
+        "do": {
+          "en": "Wrap it in @supports (animation-timeline: view()) and in a no-preference motion query.",
+          "ja": "@supports (animation-timeline: view()) と、動きを許可する設定のメディアクエリの中に書きます。"
+        },
+        "avoid": {
+          "en": "Hiding content by default and revealing it on scroll.",
+          "ja": "初期状態で内容を隠し、スクロールで見せる作りは避けます。"
+        },
+        "check": {
+          "en": "With the feature off, all content is visible at full opacity."
+        },
+        "level": "should"
+      },
+      "data": {
+        "unit": "% of Chrome usage (webstatus.dev usage.chrome.daily x 100, fetched 2026-12-24)",
+        "series": [
+          {
+            "label": "Scroll-driven animations",
+            "value": 8.88
+          }
+        ]
+      }
+    },
+    {
+      "id": "colour",
+      "group": "platform",
+      "title": {
+        "en": "OKLCH, relative colour and light-dark()",
+        "ja": "OKLCH、相対カラー、light-dark()"
+      },
+      "summary": {
+        "en": "OKLCH, color-mix() and light-dark() are widely available; relative colours and contrast-color() are newly available.",
+        "ja": "OKLCH、color-mix()、light-dark() は widely available、相対カラーと contrast-color() は newly available です。"
+      },
+      "why": {
+        "en": "OKLCH separates lightness from hue, so steps of a palette look evenly spaced and themes can be derived in CSS.",
+        "ja": "OKLCH は明るさと色相を分けて扱うため、段階が均等に見える配色を作りやすく、テーマも CSS 内で導けます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Oklab and OkLCh: Baseline widely available since 2025-11-09 (newly available 2023-05-09).",
+            "ja": "Oklab and OkLCh は 2025-11-09 から Baseline の「widely available」です（「newly available」は 2023-05-09）。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/oklab",
+          "sourceTitle": "webstatus.dev feature data: Oklab and OkLCh",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"high_date\":\"2025-11-09\",\"low_date\":\"2023-05-09\",\"status\":\"widely\"}",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "light-dark(): Baseline widely available since 2026-11-13 (newly available 2024-05-13).",
+            "ja": "light-dark() は 2026-11-13 から Baseline の「widely available」です（「newly available」は 2024-05-13）。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/light-dark",
+          "sourceTitle": "webstatus.dev feature data: light-dark()",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"high_date\":\"2026-11-13\",\"low_date\":\"2024-05-13\",\"status\":\"widely\"}",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "color-mix(): Baseline widely available since 2025-11-09 (newly available 2023-05-09).",
+            "ja": "color-mix() は 2025-11-09 から Baseline の「widely available」です（「newly available」は 2023-05-09）。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/color-mix",
+          "sourceTitle": "webstatus.dev feature data: color-mix()",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"high_date\":\"2025-11-09\",\"low_date\":\"2023-05-09\",\"status\":\"widely\"}",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Relative colors: Baseline newly available since 2024-09-16 (Chrome 125, Firefox 128, Safari 18).",
+            "ja": "Relative colors は 2024-09-16 から Baseline の「newly available」です（Chrome 125, Firefox 128, Safari 18）。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/relative-color",
+          "sourceTitle": "webstatus.dev feature data: Relative colors",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"low_date\":\"2024-09-16\",\"status\":\"newly\"}",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "contrast-color(): Baseline newly available since 2026-04-10 (Chrome 147, Firefox 146, Safari 26).",
+            "ja": "contrast-color() は 2026-04-10 から Baseline の「newly available」です（Chrome 147, Firefox 146, Safari 26）。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/contrast-color",
+          "sourceTitle": "webstatus.dev feature data: contrast-color()",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"low_date\":\"2026-04-10\",\"status\":\"newly\"}",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "OKLCH can name colours outside sRGB, which browsers must map back on ordinary screens. Equal OKLCH lightness does not guarantee a WCAG ratio: measure it.",
+        "ja": "OKLCH では sRGB の範囲外の色も指定でき、通常の画面では近い色に置き換えられます。明るさの値が同じでも WCAG の比を満たすとは限らないため、計測が必要です。"
+      },
+      "visual": {
+        "en": "Two 10-step ramps of one hue: HSL with equal L steps, and oklch(L .15 255) from L .95 to .25, with a greyscale copy beneath each. One card uses light-dark() and flips with a toggle."
+      },
+      "rule": {
+        "do": {
+          "en": "Define palettes in oklch(), derive hover and border shades with relative colour, and pair themes with light-dark().",
+          "ja": "配色は oklch() で定義し、ホバーや枠線の色は相対カラーで導き、明暗は light-dark() で対にします。"
+        },
+        "avoid": {
+          "en": "Hand-picked hover shades and duplicated dark theme files.",
+          "ja": "ホバー色の手作業での調整や、ダーク用ファイルの二重管理は避けます。"
+        },
+        "check": {
+          "en": "color-scheme: light dark is set on :root; both values of each light-dark() pair pass 4.5:1 for text."
+        },
+        "level": "should"
+      },
+      "data": {
+        "unit": "% of Chrome usage (webstatus.dev usage.chrome.daily x 100, fetched 2026-12-24)",
+        "series": [
+          {
+            "label": "color-mix()",
+            "value": 26.68
+          },
+          {
+            "label": "Relative colors",
+            "value": 13.28
+          },
+          {
+            "label": "Oklab and OkLCh",
+            "value": 4.9
+          },
+          {
+            "label": "light-dark()",
+            "value": 3.83
+          },
+          {
+            "label": "contrast-color()",
+            "value": 0.17
+          }
+        ]
+      }
+    },
+    {
+      "id": "text-layout",
+      "group": "platform",
+      "title": {
+        "en": "text-wrap and text-box",
+        "ja": "text-wrap と text-box"
+      },
+      "summary": {
+        "en": "text-wrap: balance is widely available and text-box newly available, but text-wrap: pretty still lacks Firefox.",
+        "ja": "text-wrap: balance は widely available、text-box は newly available です。text-wrap: pretty は Firefox が未対応です。"
+      },
+      "why": {
+        "en": "Line breaks and the extra space above and below glyphs used to need manual br tags and negative margins.",
+        "ja": "改行の調整や文字の上下の余白は、これまで br タグや負のマージンで手作業で直していました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "text-wrap: balance: Baseline widely available since 2026-11-13 (newly available 2024-05-13).",
+            "ja": "text-wrap: balance は 2026-11-13 から Baseline の「widely available」です（「newly available」は 2024-05-13）。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/text-wrap-balance",
+          "sourceTitle": "webstatus.dev feature data: text-wrap: balance",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"high_date\":\"2026-11-13\",\"low_date\":\"2024-05-13\",\"status\":\"widely\"}",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "text-wrap: pretty: limited availability. Ships in Chrome 117, Safari 26; not in Firefox.",
+            "ja": "text-wrap: pretty は「limited availability」です。対応は Chrome 117, Safari 26 で、Firefox は未対応です。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/text-wrap-pretty",
+          "sourceTitle": "webstatus.dev feature data: text-wrap: pretty",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"status\":\"limited\"}",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "text-box: Baseline newly available since 2026-08-18 (Chrome 133, Firefox 154, Safari 18.2).",
+            "ja": "text-box は 2026-08-18 から Baseline の「newly available」です（Chrome 133, Firefox 154, Safari 18.2）。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/text-box",
+          "sourceTitle": "webstatus.dev feature data: text-box",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"low_date\":\"2026-08-18\",\"status\":\"newly\"}",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "balance is meant for short text such as headings. All three fail safely: unsupported browsers keep normal wrapping. text-box metrics depend on the font, so check Japanese fonts separately.",
+        "ja": "balance は見出しなど短い文字列向けです。どれも未対応なら通常の表示になるだけで、壊れません。text-box の結果は書体で変わるため、和文フォントでは別に確認してください。"
+      },
+      "visual": {
+        "en": "One headline at 40px in a 420px box, before (last line one word) and after balance. A button with 16px padding before and after text-box: trim-both cap alphabetic, with red guide lines showing the equalised space."
+      },
+      "rule": {
+        "do": {
+          "en": "Put text-wrap: balance on headings and pretty on paragraphs.",
+          "ja": "見出しには text-wrap: balance、段落には pretty を指定します。"
+        },
+        "avoid": {
+          "en": "Manual line breaks in headings.",
+          "ja": "見出しに手作業で改行を入れることは避けます。"
+        },
+        "check": {
+          "en": "No <br> inside h1-h3; no single-word last line in headings at 390px in a supporting browser."
+        },
+        "level": "should"
+      },
+      "data": {
+        "unit": "% of Chrome usage (webstatus.dev usage.chrome.daily x 100, fetched 2026-12-24)",
+        "series": [
+          {
+            "label": "text-wrap: balance",
+            "value": 4.02
+          },
+          {
+            "label": "text-wrap: pretty",
+            "value": 5.66
+          },
+          {
+            "label": "text-box",
+            "value": 4.65
+          }
+        ]
+      }
+    },
+    {
+      "id": "controls-motion",
+      "group": "platform",
+      "title": {
+        "en": "Form controls and entry animations",
+        "ja": "フォーム部品と出現アニメーション"
+      },
+      "summary": {
+        "en": "@starting-style and field-sizing are newly available. Customizable select and interpolate-size are still limited.",
+        "ja": "@starting-style と field-sizing は newly available です。カスタマイズ可能な select と interpolate-size はまだ limited availability です。"
+      },
+      "why": {
+        "en": "Animating from display: none, growing a textarea and styling a select all used to need JavaScript.",
+        "ja": "display: none からの出現、入力に合わせて伸びる入力欄、select の装飾は、どれも JavaScript が必要でした。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "@starting-style: Baseline newly available since 2024-08-06 (Chrome 117, Firefox 129, Safari 17.5).",
+            "ja": "@starting-style は 2024-08-06 から Baseline の「newly available」です（Chrome 117, Firefox 129, Safari 17.5）。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/starting-style",
+          "sourceTitle": "webstatus.dev feature data: @starting-style",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"low_date\":\"2024-08-06\",\"status\":\"newly\"}",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "field-sizing: Baseline newly available since 2026-06-16 (Chrome 123, Firefox 152, Safari 26.2).",
+            "ja": "field-sizing は 2026-06-16 から Baseline の「newly available」です（Chrome 123, Firefox 152, Safari 26.2）。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/field-sizing",
+          "sourceTitle": "webstatus.dev feature data: field-sizing",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"low_date\":\"2026-06-16\",\"status\":\"newly\"}",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Customizable <select>: limited availability. Ships in Chrome 135, Safari 27; not in Firefox.",
+            "ja": "Customizable <select> は「limited availability」です。対応は Chrome 135, Safari 27 で、Firefox は未対応です。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/customizable-select",
+          "sourceTitle": "webstatus.dev feature data: Customizable <select>",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"status\":\"limited\"}",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "interpolate-size: limited availability. Ships in Chrome 129; not in Firefox or Safari.",
+            "ja": "interpolate-size は「limited availability」です。対応は Chrome 129 で、Firefox・Safari は未対応です。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/interpolate-size",
+          "sourceTitle": "webstatus.dev feature data: interpolate-size",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"status\":\"limited\"}",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Customizable select lacks Firefox and interpolate-size is Chromium only. Both degrade well: a normal select, and an instant height change.",
+        "ja": "カスタマイズ可能な select は Firefox が未対応で、interpolate-size は Chromium 系だけです。どちらも未対応なら通常の select と一瞬の高さ変化になるだけです。"
+      },
+      "visual": {
+        "en": "Three live controls: a textarea with field-sizing: content and max-height 12lh; a popover fading in over 180ms with @starting-style; a select with appearance: base-select showing colour swatches, beside its plain fallback."
+      },
+      "rule": {
+        "do": {
+          "en": "Use the native element first and layer the new styling on top.",
+          "ja": "まず標準の要素を使い、その上に新しい装飾を重ねます。"
+        },
+        "avoid": {
+          "en": "Replacing <select> with a div-based widget only for looks.",
+          "ja": "見た目のためだけに <select> を div の自作部品へ置き換えることは避けます。"
+        },
+        "check": {
+          "en": "In Firefox the select still opens, is keyboard operable and submits its value."
+        },
+        "level": "should"
+      },
+      "data": {
+        "unit": "% of Chrome usage (webstatus.dev usage.chrome.daily x 100, fetched 2026-12-24)",
+        "series": [
+          {
+            "label": "@starting-style",
+            "value": 15.69
+          },
+          {
+            "label": "field-sizing",
+            "value": 9.03
+          },
+          {
+            "label": "interpolate-size",
+            "value": 10.48
+          },
+          {
+            "label": "Customizable <select>",
+            "value": 0.05
+          }
+        ]
+      }
+    },
+    {
+      "id": "not-yet",
+      "group": "platform",
+      "title": {
+        "en": "Not ready alone: grid lanes, corner-shape, if()",
+        "ja": "まだ単独では使えない：grid lanes、corner-shape、if()"
+      },
+      "summary": {
+        "en": "Masonry has a final syntax, display: grid-lanes, but only Safari ships it. corner-shape and if() lack Firefox.",
+        "ja": "メイソンリー配置の書き方は display: grid-lanes に決まりましたが、対応は Safari だけです。corner-shape と if() は Firefox が未対応です。"
+      },
+      "why": {
+        "en": "The masonry syntax was debated for years, so older demos use names that never shipped.",
+        "ja": "メイソンリーの書き方は長く議論されていたため、古いデモには採用されなかった記法が残っています。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Grid lanes: limited availability. Ships in Safari 27.2; not in Chrome or Firefox.",
+            "ja": "Grid lanes は「limited availability」です。対応は Safari 27.2 で、Chrome・Firefox は未対応です。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/grid-lanes",
+          "sourceTitle": "webstatus.dev feature data: Grid lanes",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"status\":\"limited\"}",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "corner-shape: limited availability. Ships in Chrome 139, Safari 27.3; not in Firefox.",
+            "ja": "corner-shape は「limited availability」です。対応は Chrome 139, Safari 27.3 で、Firefox は未対応です。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/corner-shape",
+          "sourceTitle": "webstatus.dev feature data: corner-shape",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"status\":\"limited\"}",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "if(): limited availability. Ships in Chrome 137, Safari 27.3; not in Firefox.",
+            "ja": "if() は「limited availability」です。対応は Chrome 137, Safari 27.3 で、Firefox は未対応です。"
+          },
+          "url": "https://api.webstatus.dev/v1/features/if",
+          "sourceTitle": "webstatus.dev feature data: if()",
+          "publisher": "Web Platform Status (Google / WebDX)",
+          "date": "2026-12-24",
+          "quote": "\"baseline\":{\"status\":\"limited\"}",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "WebKit announced grid lanes for Safari 26.4.",
+            "ja": "WebKit は Safari 26.4 で grid lanes に対応したと発表しました。"
+          },
+          "url": "https://webkit.org/blog/17862/webkit-features-for-safari-26-4/",
+          "sourceTitle": "WebKit Features for Safari 26.4",
+          "publisher": "WebKit",
+          "date": "2026-03-24",
+          "quote": "Safari 26.4 adds support for Grid Lanes.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Safari 27.2 renamed a grid-lanes property to fit-tolerance.",
+            "ja": "Safari 27.2 で、関連プロパティの名前が fit-tolerance に変わりました。"
+          },
+          "url": "https://web.dev/blog/web-platform-10-2026",
+          "sourceTitle": "New to the web platform in October 2026",
+          "publisher": "web.dev",
+          "date": "2026-10",
+          "quote": "Safari 27.2 renames the flow-tolerance property to fit-tolerance for grid lanes",
+          "strength": "secondary"
+        }
+      ],
+      "caveat": {
+        "en": "Sources give two Safari versions: WebKit says 26.4, webstatus.dev says 27.2. The rename in 27.2 probably explains it, but that is inference.",
+        "ja": "Safari の対応版は出典で異なり、WebKit は 26.4、webstatus.dev は 27.2 としています。27.2 での名称変更が理由と思われますが、推測です。"
+      },
+      "visual": {
+        "en": "Ten image tiles of varied height in columns: grid-lanes where supported, plain grid with gaps otherwise. Below, a 120px square with corner-shape: squircle and border-radius 32px beside the ordinary radius."
+      },
+      "rule": {
+        "do": {
+          "en": "Use these only behind @supports, with a layout that is complete without them.",
+          "ja": "@supports の中でだけ使い、なくても成立する配置を先に作ります。"
+        },
+        "avoid": {
+          "en": "Generating grid-template-rows: masonry or display: masonry from old articles.",
+          "ja": "古い記事をもとに grid-template-rows: masonry や display: masonry を書くことは避けます。"
+        },
+        "check": {
+          "en": "Grep output for 'masonry' as a CSS value: none. Page is complete in Firefox."
+        },
+        "level": "should"
+      },
+      "data": {
+        "unit": "% of Chrome usage (webstatus.dev usage.chrome.daily x 100, fetched 2026-12-24)",
+        "series": [
+          {
+            "label": "if()",
+            "value": 0.31
+          }
+        ]
+      }
+    },
+    {
+      "id": "design-tokens",
+      "group": "standard",
+      "title": {
+        "en": "Design Tokens format",
+        "ja": "Design Tokens フォーマット"
+      },
+      "summary": {
+        "en": "The format reached its first stable version, 2025.10, on 28 October 2025. It is a community group report, not a W3C standard.",
+        "ja": "2025 年 10 月 28 日に最初の安定版 2025.10 が公開されました。コミュニティグループの報告書で、W3C 標準ではありません。"
+      },
+      "why": {
+        "en": "Design tools and code each had their own token format, so values had to be converted by hand.",
+        "ja": "デザインツールとコードで形式が異なり、値を手作業で変換する必要がありました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Version 2025.10 is a Final Community Group Report dated 28 October 2025.",
+            "ja": "2025.10 版は、2025 年 10 月 28 日付の最終コミュニティグループ報告書です。"
+          },
+          "url": "https://www.designtokens.org/tr/2025.10/format/",
+          "sourceTitle": "Design Tokens Format Module 2025.10",
+          "publisher": "Design Tokens Community Group",
+          "date": "2025-10-28",
+          "quote": "Final Community Group Report 28 October 2025",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The group calls it the first stable version.",
+            "ja": "グループはこれを最初の安定版と発表しています。"
+          },
+          "url": "https://www.w3.org/community/design-tokens/",
+          "sourceTitle": "Design Tokens Community Group",
+          "publisher": "W3C Community Groups",
+          "date": "2026",
+          "quote": "The Design Tokens Community Group today announced the first stable version of the Design Tokens Specification (2025.10)",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The drafts page, updated 8 September 2026, is a preview and must not be implemented.",
+            "ja": "2026 年 9 月 8 日更新の drafts ページは作業中の下書きで、実装してはいけないとされています。"
+          },
+          "url": "https://www.designtokens.org/tr/drafts/format/",
+          "sourceTitle": "Design Tokens Format Module (preview draft)",
+          "publisher": "Design Tokens Community Group",
+          "date": "2026-09-08",
+          "quote": "This is a preview draft of in progress changes.",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "The draft page carries the same '2025.10' title, so check the address: /tr/2025.10/ is the stable one.",
+        "ja": "下書きのページにも同じ「2025.10」の題名が付いています。安定版のアドレスは /tr/2025.10/ です。"
+      },
+      "visual": {
+        "en": "A JSON token on the left ({\"brand\":{\"$type\":\"color\",\"$value\":…}}) with arrows to three outputs: a CSS variable, a Figma variable chip and a button."
+      },
+      "rule": {
+        "do": {
+          "en": "Store tokens as DTCG JSON with $type and $value, following the stable 2025.10 modules.",
+          "ja": "トークンは安定版 2025.10 に従い、$type と $value を持つ JSON で保存します。"
+        },
+        "avoid": {
+          "en": "Implementing from the drafts address or older pre-2025.10 examples.",
+          "ja": "drafts のページや 2025.10 より前の例をもとに実装することは避けます。"
+        },
+        "check": {
+          "en": "Token files validate against the 2025.10 format; every token resolves a $type."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "wcag-22",
+      "group": "standard",
+      "title": {
+        "en": "WCAG 2.2",
+        "ja": "WCAG 2.2"
+      },
+      "summary": {
+        "en": "WCAG 2.2 is the current W3C recommendation and the version to design against. It includes a minimum target size of 24 by 24 CSS pixels.",
+        "ja": "WCAG 2.2 は現行の W3C 勧告で、設計の基準にすべき版です。操作対象の最小サイズとして 24×24 CSS ピクセルが加わりました。"
+      },
+      "why": {
+        "en": "It adds needs seen on touch screens and for people with cognitive disabilities.",
+        "ja": "タッチ操作や認知面の障害に関わる課題が加えられました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The current text is dated 12 December 2024.",
+            "ja": "現在の文書は 2024 年 12 月 12 日付です。"
+          },
+          "url": "https://www.w3.org/TR/WCAG22/",
+          "sourceTitle": "Web Content Accessibility Guidelines (WCAG) 2.2",
+          "publisher": "W3C",
+          "date": "2024-12-12",
+          "quote": "W3C Recommendation 12 December 2024",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "It was first published on 5 October 2023.",
+            "ja": "最初の公開は 2023 年 10 月 5 日です。"
+          },
+          "url": "https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/",
+          "sourceTitle": "What's New in WCAG 2.2",
+          "publisher": "W3C WAI",
+          "date": "2023-10",
+          "quote": "WCAG 2.2 was published as a “W3C Recommendation” web standard on 5 October 2023.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Pointer targets must be at least 24 by 24 CSS pixels, with exceptions.",
+            "ja": "ポインターの操作対象は、例外を除き 24×24 CSS ピクセル以上が必要です。"
+          },
+          "url": "https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/",
+          "sourceTitle": "What's New in WCAG 2.2",
+          "publisher": "W3C WAI",
+          "date": "2023-10",
+          "quote": "The size of the target for pointer inputs is at least 24 by 24 CSS pixels",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "W3C advises using 2.2 over 2.0 and 2.1.",
+            "ja": "W3C は 2.0 や 2.1 より 2.2 の利用を勧めています。"
+          },
+          "url": "https://www.w3.org/TR/WCAG22/",
+          "sourceTitle": "Web Content Accessibility Guidelines (WCAG) 2.2",
+          "publisher": "W3C",
+          "date": "2024-12-12",
+          "quote": "the W3C advises the use of WCAG 2.2 to maximize future applicability of accessibility efforts",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "24px is a floor with a spacing exception, not a comfortable size. 4.1.1 Parsing was removed, so tools still reporting it are out of date.",
+        "ja": "24px は最低限の値で、間隔による例外もあり、押しやすい大きさという意味ではありません。4.1.1（構文解析）は削除されたため、これを指摘する検査ツールは古い可能性があります。"
+      },
+      "visual": {
+        "en": "A row of icon buttons at 16, 24 and 44px with a 24px dashed circle overlaid on each centre; overlapping circles turn red #d92d20."
+      },
+      "rule": {
+        "do": {
+          "en": "Meet WCAG 2.2 level AA on every page.",
+          "ja": "すべてのページで WCAG 2.2 の AA を満たします。"
+        },
+        "avoid": {
+          "en": "Small icon buttons packed together and sticky bars that cover the focused element.",
+          "ja": "密集した小さなアイコンボタンや、フォーカス中の要素を隠す固定バーは避けます。"
+        },
+        "check": {
+          "en": "Targets >= 24x24 CSS px or spaced so 24px circles do not intersect; focused element never fully hidden; text >= 4.5:1."
+        },
+        "level": "must"
+      }
+    },
+    {
+      "id": "wcag3-apca",
+      "group": "standard",
+      "title": {
+        "en": "WCAG 3 and APCA",
+        "ja": "WCAG 3 と APCA"
+      },
+      "summary": {
+        "en": "WCAG 3 is a working draft (10 September 2026) that has not chosen a contrast algorithm. APCA is not part of any W3C standard.",
+        "ja": "WCAG 3 は作業草案（2026 年 9 月 10 日版）で、コントラストの計算方法は未定です。APCA は W3C のどの標準にも採用されていません。"
+      },
+      "why": {
+        "en": "The WCAG 2 ratio treats text size and weight in only two steps and handles dark backgrounds poorly, according to APCA's authors, so a better measure is wanted but not agreed.",
+        "ja": "APCA の作者らは、WCAG 2 の比では文字の大きさや太さの扱いが粗く、暗い背景での見え方も十分に表せないと指摘しています。新しい指標が求められていますが、合意には至っていません。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The latest WCAG 3 text is a Working Draft of 10 September 2026.",
+            "ja": "WCAG 3 の最新版は 2026 年 9 月 10 日の作業草案です。"
+          },
+          "url": "https://www.w3.org/TR/wcag-3.0/",
+          "sourceTitle": "W3C Accessibility Guidelines (WCAG) 3.0",
+          "publisher": "W3C",
+          "date": "2026-09-10",
+          "quote": "W3C Working Draft 10 September 2026",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Its contrast algorithm is undecided.",
+            "ja": "使用するコントラストの計算方法は決まっていません。"
+          },
+          "url": "https://www.w3.org/TR/wcag-3.0/",
+          "sourceTitle": "W3C Accessibility Guidelines (WCAG) 3.0",
+          "publisher": "W3C",
+          "date": "2026-09-10",
+          "quote": "The contrast algorithm used in WCAG 3 is yet to be determined.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "W3C expects completion to take a few more years.",
+            "ja": "W3C は、完成まであと数年かかると見込んでいます。"
+          },
+          "url": "https://www.w3.org/WAI/standards-guidelines/wcag/wcag3-intro/",
+          "sourceTitle": "WCAG 3 Introduction",
+          "publisher": "W3C WAI",
+          "date": "2026-09",
+          "quote": "WCAG 3 is not expected to be a completed W3C standard for a few more years.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "APCA's own guideline set calls itself independent.",
+            "ja": "APCA の指針も、自らを独立した別の指針と位置付けています。"
+          },
+          "url": "https://readtech.org/ARC/",
+          "sourceTitle": "APCA Readability Criterion",
+          "publisher": "Inclusive Reading Technologies / Myndex",
+          "date": null,
+          "quote": "ARC is an alternative, independent set of guidelines as embodied herein.",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Many articles say 'WCAG 3 uses APCA'. The current draft does not mention it. APCA can guide dark themes and thin text, but passing it does not prove WCAG 2 conformance.",
+        "ja": "「WCAG 3 は APCA を採用」と書く記事は多いものの、現在の草案に APCA の記載はありません。ダークテーマや細い文字の目安にはなりますが、APCA で合格しても WCAG 2 に適合した証明にはなりません。"
+      },
+      "visual": {
+        "en": "Pairs of text swatches at 16px/400 with both scores printed: #777 on #fff, white on #ff6a00, #8a8a8a on #111. Mark where the WCAG 2 ratio and APCA Lc disagree; compute both live."
+      },
+      "rule": {
+        "do": {
+          "en": "Test against WCAG 2.2 ratios; use APCA as a second opinion only.",
+          "ja": "判定は WCAG 2.2 の比で行い、APCA は補助的な目安にとどめます。"
+        },
+        "avoid": {
+          "en": "Claiming WCAG 3 conformance or replacing the 4.5:1 check with an Lc value.",
+          "ja": "WCAG 3 への適合をうたうことや、4.5:1 の検査を Lc 値で置き換えることは避けます。"
+        },
+        "check": {
+          "en": "Every text pair passes 4.5:1 or 3:1 for large text, whatever its APCA score."
+        },
+        "level": "must"
+      }
+    },
+    {
+      "id": "eaa",
+      "group": "standard",
+      "title": {
+        "en": "European Accessibility Act",
+        "ja": "欧州アクセシビリティ法（EAA）"
+      },
+      "summary": {
+        "en": "The Act has applied since 28 June 2025. The updated standard EN 301 549 v4.1.1 uses WCAG 2.2, but was not yet cited under the Act on 23 December 2026.",
+        "ja": "2025 年 6 月 28 日から適用されています。改訂された規格 EN 301 549 v4.1.1 は WCAG 2.2 を採用しましたが、2026 年 12 月 23 日の時点で、この法律の整合規格としては官報に掲載されていません。"
+      },
+      "why": {
+        "en": "The Act states goals, and a cited standard gives companies a recognised way to show they meet them.",
+        "ja": "法律は目標だけを定めているため、官報に掲載された規格に沿うことが適合を示す手段になります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The Act has applied since 28 June 2025.",
+            "ja": "この法律は 2025 年 6 月 28 日から適用されています。"
+          },
+          "url": "https://onchange.app/blog/european-accessibility-act-websites",
+          "sourceTitle": "What the European Accessibility Act Means for Your Website",
+          "publisher": "OnChange",
+          "date": "2026-12-01",
+          "quote": "The European Accessibility Act has applied since 28 June 2025.",
+          "strength": "secondary"
+        },
+        {
+          "text": {
+            "en": "EN 301 549 v4.1.1, published in September 2026, adopts WCAG 2.2.",
+            "ja": "2026 年 9 月に公開された EN 301 549 v4.1.1 は WCAG 2.2 を採用しました。"
+          },
+          "url": "https://accessible-eu-centre.ec.europa.eu/content-corner/news/european-accessibility-standard-en-301-549-has-been-updated-2026-09-07_en",
+          "sourceTitle": "The European accessibility standard EN 301 549 has been updated",
+          "publisher": "AccessibleEU (European Commission)",
+          "date": "2026-09-07",
+          "quote": "it adopts WCAG 2.2 as the accessibility benchmark for websites, software and digital documents, replacing WCAG 2.1",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "A tracker checked on 23 December 2026 found no citation; ETSI now targets 22 January 2027.",
+            "ja": "2026 年 12 月 23 日の確認では未掲載で、ETSI の現在の目標日は 2027 年 1 月 22 日です。"
+          },
+          "url": "https://usableaccess.io/en-301-549-eaa-citation-status.html",
+          "sourceTitle": "Has EN 301 549 been cited for the European Accessibility Act?",
+          "publisher": "Usable Access",
+          "date": "2026-12-23",
+          "quote": "Status as of 23 December 2026: not cited under Directive (EU) 2019/882.",
+          "strength": "secondary"
+        }
+      ],
+      "caveat": {
+        "en": "Not legal advice. The Act covers listed consumer products and services such as e-commerce, and microenterprises that provide services are exempt. The target date has already moved. The directive text could not be opened here (EUR-Lex returned an empty page).",
+        "ja": "法的助言ではありません。対象は電子商取引など定められた消費者向けの製品とサービスで、サービスを提供する零細企業は除かれます。掲載の目標日はすでに延びています。指令の原文は、EUR-Lex が空の応答を返したため確認できませんでした。"
+      },
+      "visual": {
+        "en": "A horizontal timeline: 28 Jun 2025 Act applies, 2 Sep 2026 EN 301 549 v4.1.1, 23 Dec 2026 not cited, 22 Jan 2027 target (dashed outline)."
+      },
+      "rule": {
+        "do": {
+          "en": "For services sold to EU consumers, target WCAG 2.2 AA now.",
+          "ja": "EU の消費者に提供するサービスでは、今から WCAG 2.2 の AA を目標にします。"
+        },
+        "avoid": {
+          "en": "Saying a site is 'EAA certified' or legally compliant because of an automated scan.",
+          "ja": "自動検査だけで「EAA 適合」や「認証済み」と表示することは避けます。"
+        },
+        "check": {
+          "en": "WCAG 2.2 AA audit exists for checkout, account and support flows."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "japan-law",
+      "group": "standard",
+      "title": {
+        "en": "Japan: reasonable accommodation is mandatory",
+        "ja": "日本：合理的配慮の提供が義務に"
+      },
+      "summary": {
+        "en": "Since 1 April 2024 private businesses must provide reasonable accommodation on request. Making a site accessible in advance remains a duty of effort.",
+        "ja": "2024 年 4 月 1 日から、民間事業者にも合理的配慮の提供が義務付けられました。一方、事前にウェブサイトを使いやすくしておく「環境の整備」は努力義務です。"
+      },
+      "why": {
+        "en": "The 2021 amendment raised the private-sector duty from effort to obligation.",
+        "ja": "2021 年の法改正で、事業者の努力義務が義務に引き上げられました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The amended act took effect on 1 April 2024.",
+            "ja": "改正法は 2024 年 4 月 1 日に施行されました。"
+          },
+          "url": "https://www8.cao.go.jp/shougai/suishin/sabekai.html",
+          "sourceTitle": "障害を理由とする差別の解消の推進",
+          "publisher": "内閣府",
+          "date": null,
+          "quote": "同改正法は、令和６年４月１日に施行されました",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Reasonable accommodation by businesses moved from a duty of effort to an obligation.",
+            "ja": "事業者による合理的配慮の提供は、努力義務から義務に改められました。"
+          },
+          "url": "https://www8.cao.go.jp/shougai/suishin/txt/law_r03-56_gaiyo.txt",
+          "sourceTitle": "障害者差別解消法の一部を改正する法律 概要",
+          "publisher": "内閣府",
+          "date": "2021",
+          "quote": "現行の努力義務から義務へと改める",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Improving information accessibility in advance is a duty of effort.",
+            "ja": "情報アクセシビリティの向上などの事前の整備は、努力義務とされています。"
+          },
+          "url": "https://www8.cao.go.jp/shougai/suishin/sabekai/kihonhoushin/r05/txt/honbun.txt",
+          "sourceTitle": "障害を理由とする差別の解消の推進に関する基本方針",
+          "publisher": "内閣府",
+          "date": "2023-03-14",
+          "quote": "環境の整備として行政機関等及び事業者の努力義務としている",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The basic policy uses improving a hard-to-use application site as an example.",
+            "ja": "基本方針は、使いにくい申込みサイトの改良を環境の整備の例に挙げています。"
+          },
+          "url": "https://www8.cao.go.jp/shougai/suishin/sabekai/kihonhoushin/r05/txt/honbun.txt",
+          "sourceTitle": "障害を理由とする差別の解消の推進に関する基本方針",
+          "publisher": "内閣府",
+          "date": "2023-03-14",
+          "quote": "ウェブサイトの改良を行う（環境の整備）",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Articles that say 'web accessibility became mandatory in Japan in 2024' overstate it: the obligation is to respond to a request, within limits of excessive burden. Not legal advice.",
+        "ja": "「2024 年からウェブアクセシビリティが義務化された」という説明は言い過ぎです。義務は、過重な負担のない範囲で個別の申し出に応じることです。法的助言ではありません。"
+      },
+      "visual": {
+        "en": "Two columns labelled 義務 and 努力義務. Left: a person asks, staff help by phone or email. Right: the form itself is fixed (label, focus ring, error text) so the request is no longer needed."
+      },
+      "rule": {
+        "do": {
+          "en": "Give every form an alternative contact route, and fix the form as well.",
+          "ja": "フォームには別の連絡手段を用意し、フォーム自体も改善します。"
+        },
+        "avoid": {
+          "en": "Describing JIS or WCAG conformance as a legal requirement for all Japanese companies.",
+          "ja": "JIS や WCAG への準拠を、国内の全企業の法的義務と説明することは避けます。"
+        },
+        "check": {
+          "en": "Each application or contact flow shows a phone or email alternative in plain text."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "jis-x-8341-3",
+      "group": "standard",
+      "title": {
+        "en": "JIS X 8341-3",
+        "ja": "JIS X 8341-3"
+      },
+      "summary": {
+        "en": "The 2016 edition, equal to WCAG 2.0, is still in force. A revision matching ISO/IEC 40500:2025 (WCAG 2.2) is being drafted and is now expected around autumn 2027.",
+        "ja": "WCAG 2.0 と同じ内容の 2016 年版が今も有効です。ISO/IEC 40500:2025（WCAG 2.2）に合わせた改正の作業が進み、2027 年秋ごろの見込みとされています。"
+      },
+      "why": {
+        "en": "JIS follows the ISO edition, and ISO adopted WCAG 2.2 only in 2025.",
+        "ja": "JIS は ISO 規格に合わせて改正され、その ISO が WCAG 2.2 を採用したのが 2025 年だったためです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The 2016 edition was reconfirmed on 20 October 2025 and is listed as valid.",
+            "ja": "2016 年版は 2025 年 10 月 20 日に確認され、有効とされています。"
+          },
+          "url": "https://webdesk.jsa.or.jp/books/W11M0090/index/?bunsyo_id=JIS+X+8341-3%3A2016",
+          "sourceTitle": "JIS X 8341-3:2016",
+          "publisher": "日本規格協会 (JSA GROUP Webdesk)",
+          "date": "2016-03-22",
+          "quote": "発行年月日： 2016-03-22 確認年月日： 2025-10-20 状態： 有効",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The drafting committee plans an identical adoption of ISO/IEC 40500:2025.",
+            "ja": "改正原案の作成委員会は、ISO/IEC 40500:2025 との一致規格とする方針です。"
+          },
+          "url": "https://waic.jp/news/20251113/",
+          "sourceTitle": "JIS X 8341-3改正原案作成委員会 発足のお知らせ",
+          "publisher": "ウェブアクセシビリティ基盤委員会 (WAIC)",
+          "date": "2025-11-13",
+          "quote": "ISO/IEC 40500:2025との一致規格とする方針であること",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "A government study group heard in late September 2026 that revision is expected in September or October 2027.",
+            "ja": "2026 年 9 月末の総務省の研究会で、翌年 9 月または 10 月の改正が見込まれると共有されました。"
+          },
+          "url": "https://www.aao.ne.jp/author/admin_aao",
+          "sourceTitle": "2026年自治体調査ほか",
+          "publisher": "A.A.O.",
+          "date": "2026",
+          "quote": "現時点では来年9月または10月の改正が見込まれるとの情報が共有されました",
+          "strength": "secondary"
+        }
+      ],
+      "caveat": {
+        "en": "The 2027 date is second-hand, from a consultancy's report of the meeting, with the year inferred from its 2026 survey. Company blogs still say 2026 or fiscal 2026.",
+        "ja": "2027 年という時期は、会合を伝えた支援会社の記事による二次情報で、年は同社の 2026 年の調査から判断しました。2026 年内や 2026 年度内と書いた企業ブログも残っています。"
+      },
+      "visual": {
+        "en": "Three rows on one time axis, 2008-2027: WCAG 2.0 / 2.1 / 2.2, ISO/IEC 40500:2012 / 2025, JIS 2010 / 2016 / next (dashed, 2027), with connecting lines."
+      },
+      "rule": {
+        "do": {
+          "en": "Write policy as JIS X 8341-3:2016 AA today and build to WCAG 2.2 AA.",
+          "ja": "方針の表記は現行の JIS X 8341-3:2016 の AA とし、制作は WCAG 2.2 の AA に合わせます。"
+        },
+        "avoid": {
+          "en": "Citing 'JIS X 8341-3:2026' or any revised edition before it is published.",
+          "ja": "公示されていない「JIS X 8341-3:2026」などの版を引用することは避けます。"
+        },
+        "check": {
+          "en": "Any JIS reference in copy reads JIS X 8341-3:2016 until JSA lists a newer edition."
+        },
+        "level": "should"
+      }
+    }
+  ],
+  "openQuestions": [
+    "Web Almanac 2026: https://almanac.httparchive.org/en/2026/ returned 404 on 2026-12-24, so 2025 (July 2025 crawl) is the newest edition. The 2025 edition also has no CSS chapter that I found.",
+    "No adoption data found for: kinetic typography, neo-brutalism, warm off-white palettes, Material 3 Expressive on the web, generative/adaptive UI on marketing sites, hand-made textures and grain.",
+    "The 137-site and 591-site scans and the HTTP Archive library shares (Lenis, Three.js, GSAP) come from one agency, Webyansh. The shadcn/ui counts come from another, DIXI. I did not rerun the HTTP Archive queries.",
+    "'67% of top SaaS sites use bento' appeared in search results without a source; not used as a claim.",
+    "webstatus.dev usage.chrome.daily is copied as published. I did not find its definition on the page, so treat it as a relative indicator; cross-document view transitions, interpolate-size and anchor positioning look high next to site scans.",
+    "StatCounter publishes screen resolution, not viewport size. No current public source for viewport sizes was found.",
+    "EN 301 549 citation: only secondary trackers checked. EUR-Lex returned an empty response, so the directive text and any late-December Official Journal entry are unconfirmed. Recheck after 2027-01-22.",
+    "JIS X 8341-3 revision date (September or October 2027) is second-hand; the MIC study group's own papers were not opened.",
+    "State of HTML 2026 and State of CSS 2026 total respondent counts were not confirmed on the survey sites; per-question counts are used instead. State of JS 2026 was opened but no figures were taken.",
+    "HTTP Archive's device split for November 2026 CrUX (62.1% desktop, 54.4% mobile) was seen only in a search summary; the page loads it by script, so it is not used."
+  ]
+}
