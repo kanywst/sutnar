@@ -1,0 +1,1632 @@
+{
+  "topic": "history-late",
+  "asOf": "2026-12-24",
+  "items": [
+    {
+      "id": "responsive-web-design-to-css-grid",
+      "group": "turning-point",
+      "title": {
+        "en": "Responsive web design, then CSS Grid",
+        "ja": "レスポンシブWebデザインからCSS Gridへ"
+      },
+      "period": {
+        "start": 2010,
+        "end": 2017
+      },
+      "summary": {
+        "en": "In May 2010 Ethan Marcotte named the recipe for one page that fits every screen: fluid grid, flexible images, media queries. In March 2017 CSS Grid gave browsers a native two-dimensional layout system to replace the float-based workarounds.",
+        "ja": "2010年5月、イーサン・マルコッテが、1つのページをあらゆる画面に合わせる方法に名前を付けました。流動グリッド、伸縮する画像、メディアクエリの3つです。2017年3月にはCSS Gridが主要ブラウザに入り、floatに頼らずに縦横のレイアウトを組めるようになりました。"
+      },
+      "why": {
+        "en": "Clients had started asking for a separate 'iPhone website', and making one design per device did not scale.",
+        "ja": "「iPhone用サイト」を別に頼まれることが増え、端末ごとに作り分けるやり方では追いつかなくなったためです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Marcotte defined responsive design as three technical ingredients.",
+            "ja": "マルコッテはレスポンシブデザインを3つの技術要素で定義しました。"
+          },
+          "url": "https://alistapart.com/article/responsive-web-design/",
+          "sourceTitle": "Responsive Web Design",
+          "publisher": "A List Apart",
+          "date": "2010-05",
+          "quote": "Fluid grids, flexible images, and media queries are the three technical ingredients for responsive web design",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The article argued against tailoring a separate design to each device.",
+            "ja": "記事は、端末ごとに別のデザインを作ることに反対しました。"
+          },
+          "url": "https://alistapart.com/article/responsive-web-design/",
+          "sourceTitle": "Responsive Web Design",
+          "publisher": "A List Apart",
+          "date": "2010-05",
+          "quote": "Rather than tailoring disconnected designs to each of an ever-increasing number of web devices",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Firefox 52 shipped CSS Grid in March 2017 as a two-dimensional layout system.",
+            "ja": "2017年3月のFirefox 52が、2次元レイアウトの仕組みとしてCSS Gridを搭載しました。"
+          },
+          "url": "https://hacks.mozilla.org/2017/03/firefox-52-introducing-web-assembly-css-grid-and-the-grid-inspector/",
+          "sourceTitle": "Firefox 52: Introducing WebAssembly, CSS Grid and the Grid Inspector",
+          "publisher": "Mozilla Hacks",
+          "date": "2017-03",
+          "quote": "CSS Grid is a two-dimensional layout system for the web",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Media queries and fluid layouts both existed before 2010; the article says other people had already tried resolution-aware layouts. What was new was the combination and the name.",
+        "ja": "メディアクエリも流動レイアウトも2010年より前からありました。記事自身も先行例に触れています。新しかったのは、組み合わせ方と名前です。"
+      },
+      "visual": {
+        "en": "Show the same task app in a resizable frame. Documented breakpoints from the 2010 article: below 600px the floats are switched off and blocks stack; below 400px the three-column image row becomes two columns. Approximation for the rest: max-width 960px, main column about 65% and sidebar about 30%, Georgia 16px/1.5 body, #333 on #fff. Toggle A: fixed 960px with a horizontal scrollbar at 375px. Toggle B: fluid percentages with media queries. Toggle C: display:grid; grid-template-columns:240px 1fr 320px; gap:24px, collapsing to one column."
+      },
+      "rule": {
+        "do": {
+          "en": "Let one HTML document reflow from 320px wide to desktop.",
+          "ja": "1つのHTMLを、幅320pxからデスクトップまで組み替えて表示します。"
+        },
+        "avoid": {
+          "en": "Building a separate layout for each named device.",
+          "ja": "機種ごとに別のレイアウトを作ること。"
+        },
+        "check": {
+          "en": "Render at 320, 768 and 1280 CSS px; document.documentElement.scrollWidth must not exceed innerWidth."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "skeuomorphism-peak",
+      "group": "era",
+      "title": {
+        "en": "Skeuomorphism: peak and end",
+        "ja": "スキューモーフィズムの絶頂と終わり"
+      },
+      "period": {
+        "start": 2010,
+        "end": 2013
+      },
+      "summary": {
+        "en": "Apps imitated linen, leather, wood and glossy buttons. The style ended at Apple between the October 2012 management change and iOS 7 in June 2013.",
+        "ja": "アプリが布、革、木目、つやのあるボタンをまねていた時期です。Appleでは、2012年10月の役員交代から2013年6月のiOS 7までの間に終わりました。"
+      },
+      "why": {
+        "en": "Real-world references were meant to reassure people new to touch screens, and high-resolution displays and CSS3 gradients made the textures cheap to draw. The second half of that sentence is our inference.",
+        "ja": "現実の物に似せることで、タッチ画面に不慣れな人を安心させる狙いがありました。高精細な画面とCSS3のグラデーションで質感を描きやすくなったことも後押ししたと考えられます(後半は本調査の推測です)。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The iOS notification panel sat on a linen texture.",
+            "ja": "iOSの通知パネルの背景は、リネン(麻布)の質感でした。"
+          },
+          "url": "https://web.archive.org/web/20121101000000/http://www.nytimes.com/2012/11/01/technology/apple-shake-up-could-mean-end-to-real-world-images-in-software.html",
+          "sourceTitle": "Apple Shake-Up Could End Real-World Images",
+          "publisher": "The New York Times (archived)",
+          "date": "2012-11-01",
+          "quote": "is a gray background with the unmistakable texture of fine linen",
+          "strength": "secondary"
+        },
+        {
+          "text": {
+            "en": "Contemporaries defined the style by its real-world references.",
+            "ja": "当時の報道は、現実の物の引用としてこの様式を説明しています。"
+          },
+          "url": "https://web.archive.org/web/20121101000000/http://www.nytimes.com/2012/11/01/technology/apple-shake-up-could-mean-end-to-real-world-images-in-software.html",
+          "sourceTitle": "Apple Shake-Up Could End Real-World Images",
+          "publisher": "The New York Times (archived)",
+          "date": "2012-11-01",
+          "quote": "like a spiral-bound notebook or stitched leather, are used in software to give people a reassuring real-world reference",
+          "strength": "secondary"
+        },
+        {
+          "text": {
+            "en": "On 29 October 2012 Apple put Jony Ive in charge of Human Interface.",
+            "ja": "2012年10月29日、Appleはジョニー・アイブにヒューマンインターフェースの統括を任せました。"
+          },
+          "url": "https://www.apple.com/newsroom/2012/10/29Apple-Announces-Changes-to-Increase-Collaboration-Across-Hardware-Software-Services/",
+          "sourceTitle": "Apple Announces Changes to Increase Collaboration Across Hardware, Software & Services",
+          "publisher": "Apple",
+          "date": "2012-10-29",
+          "quote": "Jony Ive will provide leadership and direction for Human Interface (HI) across the company",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Early iPad apps were not all textured: NN/g's May 2010 test found a flat, etched-screen look with no lighting cues.",
+            "ja": "初期のiPadアプリがすべて質感重視だったわけではありません。NN/gの2010年5月の調査は、陰影のない平らな画面が主流だと報告しました。"
+          },
+          "url": "https://www.nngroup.com/articles/ipad-usability-first-findings/",
+          "sourceTitle": "iPad Usability: First Findings From User Testing",
+          "publisher": "Nielsen Norman Group",
+          "date": "2010-05-10",
+          "quote": "The prevailing aesthetic is very much that of flat images that fill the screen as if they were etched",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "Skeuomorphism and realism are different: a wood texture that supports no metaphor is realism. The style did not start in 2010 either; 2010 to 2013 is its peak on touch devices.",
+        "ja": "スキューモーフィズムと写実表現は別のものです。何の比喩にもなっていない木目は、単なる写実です。また、2010年に始まった様式ではなく、タッチ端末での絶頂期が2010〜2013年です。"
+      },
+      "visual": {
+        "en": "iOS 5/6-style list app, 320px wide phone frame or 768px iPad split view. Documented values, from the iUI library that copied the iPhone look: toolbar 45px high, fallback #6d84a2, border-bottom 1px #2d3642, title Helvetica bold 20px white with text-shadow 0 -1px 0 rgba(0,0,0,.4); buttons 30px high, bold 12px white; panel background #c5ccd4 with vertical pinstripes; selected row #194fdb. Approximations: toolbar gradient linear-gradient(#b0bccd 0,#889bb3 50%,#8195af 50%,#6d84a2 100%); grouped white rows with 1px #a9abae border, 10px radius, 44px high; blue gloss button linear-gradient(#7aa7f0,#2f6be0 50%,#1c55cf 50%,#3b79ea) with inset 0 1px 0 rgba(255,255,255,.5). iPad variant: stitched leather bar #6b3f22 with a 1px dashed #c89b6d line, cream ruled paper #fdfbe9 with #b9d3e6 lines every 28px, dark linen #2b2d31 behind."
+      },
+      "rule": {
+        "do": {
+          "en": "Use a real-world metaphor only where it explains what the control does.",
+          "ja": "現実の物の比喩は、操作の意味を説明できる場合だけに使います。"
+        },
+        "avoid": {
+          "en": "Textures that explain nothing.",
+          "ja": "何も説明しない質感の装飾。"
+        },
+        "check": {
+          "en": "For each texture or material effect, name the interaction it explains; remove it if there is none."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "metro-windows-phone-windows-8",
+      "group": "era",
+      "title": {
+        "en": "Metro: Windows Phone 7 to Windows 8",
+        "ja": "Metro(Windows Phone 7からWindows 8)"
+      },
+      "period": {
+        "start": 2010,
+        "end": 2017
+      },
+      "summary": {
+        "en": "Microsoft dropped chrome, gloss and shadows for big light type and solid-colour tiles, three years before iOS 7. Windows 8 took it to every PC in October 2012, and Fluent Design replaced it from 2017.",
+        "ja": "Microsoftは、枠やつや、影をやめ、大きく細い文字と単色のタイルだけで画面を作りました。iOS 7より3年早い動きです。2012年10月のWindows 8で全PCに広がり、2017年からFluent Designに置き換わりました。"
+      },
+      "why": {
+        "en": "Microsoft wanted a phone that did not look like the icon grids of its rivals; the design took cues from Swiss graphic design and transport signs.",
+        "ja": "他社のアイコン画面と違って見える電話を作りたかったためです。スイスのグラフィックデザインと、交通機関の案内表示が手本になりました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Microsoft announced Windows Phone 7 Series on 15 February 2010 with live tiles.",
+            "ja": "Microsoftは2010年2月15日、ライブタイルを備えたWindows Phone 7 Seriesを発表しました。"
+          },
+          "url": "https://news.microsoft.com/source/2010/02/15/microsoft-unveils-windows-phone-7-series/",
+          "sourceTitle": "Microsoft Unveils Windows Phone 7 Series",
+          "publisher": "Microsoft",
+          "date": "2010-02-15",
+          "quote": "dynamically updated “live tiles” show users real-time content directly, breaking the mold of static icons",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Windows 8 became generally available on 26 October 2012.",
+            "ja": "Windows 8は2012年10月26日に一般発売されました。"
+          },
+          "url": "https://news.microsoft.com/source/2012/10/25/windows-8-arrives/",
+          "sourceTitle": "Windows 8 Arrives",
+          "publisher": "Microsoft",
+          "date": "2012-10-25",
+          "quote": "Beginning Friday, Oct. 26, consumers and businesses worldwide will be able to experience all that Windows 8 has to offer",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "NN/g's test of 12 experienced PC users found the flat style removed cues about what can be clicked.",
+            "ja": "NN/gはPCに慣れた12人で試し、平らな見た目が「押せる場所」の手がかりを消したと批判しました。"
+          },
+          "url": "https://www.nngroup.com/articles/windows-8-disappointing-usability/",
+          "sourceTitle": "Windows 8 — Disappointing Usability for Both Novice and Power Users",
+          "publisher": "Nielsen Norman Group",
+          "date": "2012-11-19",
+          "quote": "There's no pseudo-3D or lighting model to cast subtle shadows that indicate what's clickable",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Fluent Design gradually replaced Metro after 2017.",
+            "ja": "2017年以降、Fluent DesignがMetroを徐々に置き換えました。"
+          },
+          "url": "https://en.wikipedia.org/wiki/Metro_(design_language)",
+          "sourceTitle": "Metro (design language)",
+          "publisher": "Wikipedia",
+          "date": null,
+          "quote": "In 2017, Microsoft introduced the Fluent Design System, which gradually replaced Metro in the years following",
+          "strength": "secondary"
+        },
+        {
+          "text": {
+            "en": "Microsoft told staff and developers to stop using the name 'Metro' in August 2012.",
+            "ja": "Microsoftは2012年8月、社員と開発者に「Metro」という名称の使用をやめるよう伝えました。"
+          },
+          "url": "https://en.wikipedia.org/wiki/Metro_(design_language)",
+          "sourceTitle": "Metro (design language)",
+          "publisher": "Wikipedia",
+          "date": null,
+          "quote": "announcing the decision to \"discontinue the use\" of the term \"Metro\"",
+          "strength": "secondary"
+        }
+      ],
+      "caveat": {
+        "en": "Metro did not begin in 2010: Windows Media Center and the Zune already used the approach. Microsoft also stopped using the name 'Metro' in August 2012.",
+        "ja": "Metroは2010年に突然生まれたものではなく、Windows Media CenterやZuneに原型があります。Microsoftは2012年8月に「Metro」という呼び名の使用もやめました。"
+      },
+      "visual": {
+        "en": "Windows 8 mail app at 1366x768. All values here are approximations drawn from the public look, because Microsoft's archived theme page no longer shows its hex table. Font: 'Segoe UI Light','Segoe UI',sans-serif; page title 42pt (56px) weight 200, left margin 120px, no bar behind it; body 11pt (15px). Background solid #001940 or #fff; accents #1ba1e2 (cyan), #00aba9 (teal), #f09609 (orange), #e51400 (red). Tiles 150x150 and 310x150, 10px gaps, white 11pt label bottom-left, white line icon centred. border-radius 0, box-shadow none, no gradients. Buttons: transparent with 2px solid white border. Layout scrolls horizontally in groups and cuts the next group at the right edge. Phone variant: black #000 page, lower-case 72px light title that runs off the screen edge."
+      },
+      "rule": {
+        "do": {
+          "en": "Pair a flat style with another cue for clickable things: label, underline or border.",
+          "ja": "フラットな見た目にするなら、押せるものには文言・下線・枠線など別の手がかりを付けます。"
+        },
+        "avoid": {
+          "en": "Tiles and text links that look identical to static blocks.",
+          "ja": "ただの色面や文章と見分けがつかないタイルやリンク。"
+        },
+        "check": {
+          "en": "List every interactive element; each must differ from static neighbours by at least one non-colour cue."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "bootstrap-default-look",
+      "group": "era",
+      "title": {
+        "en": "Bootstrap and the template web",
+        "ja": "Bootstrapとテンプレート化するWeb"
+      },
+      "period": {
+        "start": 2011,
+        "end": 2018
+      },
+      "summary": {
+        "en": "Twitter released Bootstrap on 19 August 2011. Its dark navbar, 940px grid and glossy blue button became the look of thousands of sites; version 3 went flat in 2013.",
+        "ja": "Twitterは2011年8月19日にBootstrapを公開しました。暗いナビバー、940pxのグリッド、つやのある青いボタンが無数のサイトの標準の顔になり、2013年のバージョン3で平らになりました。"
+      },
+      "why": {
+        "en": "It began as a fix for inconsistent internal tools at Twitter, and it gave engineers without a designer a complete, decent default.",
+        "ja": "もともとはTwitter社内ツールの不統一を直すためのものでした。デザイナーがいなくても整った画面を作れる既定値が、一式そろっていたことが普及の理由です。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Twitter introduced Bootstrap as a toolkit for quickly building web applications.",
+            "ja": "TwitterはBootstrapを、Webアプリケーションを素早く作るための道具として発表しました。"
+          },
+          "url": "https://web.archive.org/web/2011/https://blog.twitter.com/2011/bootstrap-twitter",
+          "sourceTitle": "Bootstrap from Twitter",
+          "publisher": "Twitter (archived)",
+          "date": "2011-08-19",
+          "quote": "Bootstrap, a front-end toolkit for rapidly developing web applications",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Bootstrap 3 dropped the glossy styling two years to the day after release.",
+            "ja": "公開からちょうど2年後のBootstrap 3で、つやのある装飾は廃止されました。"
+          },
+          "url": "https://blog.getbootstrap.com/2013/08/19/bootstrap-3-released/",
+          "sourceTitle": "Bootstrap 3 released",
+          "publisher": "Bootstrap Blog",
+          "date": "2013-08-19",
+          "quote": "With v3, we've gone flat. Don't call it a trend",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "A CHI 2021 study measured site layouts growing more alike: average layout distance fell 44% from 2010 to 2019.",
+            "ja": "CHI 2021の研究は、サイトのレイアウトが似ていったことを測定しました。レイアウト間の距離は2010年から2019年で44%縮みました。"
+          },
+          "url": "https://aux.engineering.ucsc.edu/publications/Goree_Doosti_Crandall_Su-HomogenizationWebDesign-CHI21.pdf",
+          "sourceTitle": "Investigating the Homogenization of Web Design: A Mixed-Methods Approach",
+          "publisher": "ACM CHI 2021 (Goree, Doosti, Crandall, Su)",
+          "date": "2021-05",
+          "quote": "Layout distance declines 44% from 2010 to 2019",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "In that study Bootstrap was the library most strongly associated with similar layouts.",
+            "ja": "同じ研究で、似たレイアウトとの関連が最も強かったライブラリはBootstrapでした。"
+          },
+          "url": "https://aux.engineering.ucsc.edu/publications/Goree_Doosti_Crandall_Su-HomogenizationWebDesign-CHI21.pdf",
+          "sourceTitle": "Investigating the Homogenization of Web Design: A Mixed-Methods Approach",
+          "publisher": "ACM CHI 2021 (Goree, Doosti, Crandall, Su)",
+          "date": "2021-05",
+          "quote": "Bootstrap correlates strongly with decreased layout distance, relative to other libraries",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Version 2.0 defined the 940px grid in its source.",
+            "ja": "バージョン2.0のソースには940pxのグリッドが定義されています。"
+          },
+          "url": "https://raw.githubusercontent.com/twbs/bootstrap/v2.0.0/less/variables.less",
+          "sourceTitle": "less/variables.less, v2.0.0",
+          "publisher": "Bootstrap (GitHub)",
+          "date": null,
+          "quote": "// Default 940px grid @gridColumns: 12; @gridColumnWidth: 60px; @gridGutterWidth: 20px;",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "The study shows correlation, not that Bootstrap caused the sameness, and its sample is popular sites. The authors also name mobile support and shared colour schemes as factors. The end year 2018 is our cut-off for the recognisable look; the library itself is still used.",
+        "ja": "この研究が示すのは相関で、Bootstrapが均質化の原因だと証明したわけではありません。対象も有名サイトです。著者はモバイル対応や配色の標準化も要因に挙げています。終わりの2018年は見た目の区切りとして本調査で置いた年で、ライブラリ自体は今も使われています。"
+      },
+      "visual": {
+        "en": "Bootstrap 2.0 (all values documented in its v2.0.0 source unless marked). 940px centred container, 12 columns of 60px with 20px gutters. Font 'Helvetica Neue',Helvetica,Arial 13px/18px (14px/20px from later 2.x), text #333, links #08c, page #fff. Fixed navbar 40px high, gradient #333 to #222, link text #999, hover #fff. Default button: gradient #fff 25% to #e6e6e6, border 1px #ccc with bottom #bbb, radius 4px, padding 4px 10px, text-shadow 0 1px 1px rgba(255,255,255,.75), box-shadow inset 0 1px 0 rgba(255,255,255,.2),0 1px 2px rgba(0,0,0,.05). Primary button gradient #08c to #04c (computed from the 2.3.2 variables), white text with text-shadow 0 -1px 0 rgba(0,0,0,.25) (approx). Well #f5f5f5, hero unit #eee with 6px radius and 60px padding (padding approx). Alert #fcf8e3 / text #c09853. Skeleton: navbar, grey hero with one large button, three equal span4 columns. Bootstrap 3 toggle, documented: primary #428bca, no gradients, navbar 50px #f8f8f8, 14px text, radius 4px."
+      },
+      "rule": {
+        "do": {
+          "en": "Change type, colour and spacing tokens before shipping a framework default.",
+          "ja": "フレームワークの既定値のまま出さず、書体・色・余白のトークンを先に決めます。"
+        },
+        "avoid": {
+          "en": "Shipping untouched defaults for a brand-facing page.",
+          "ja": "ブランドの顔になるページを初期設定のまま公開すること。"
+        },
+        "check": {
+          "en": "Diff computed font-family, primary colour and radius against the framework defaults; at least two should be deliberate choices."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "flat-design-ios-7",
+      "group": "era",
+      "title": {
+        "en": "Flat design and iOS 7",
+        "ja": "フラットデザインとiOS 7"
+      },
+      "period": {
+        "start": 2012,
+        "end": 2015
+      },
+      "summary": {
+        "en": "Web designers argued for flat interfaces in 2012, and Apple's iOS 7 in June 2013 made it the mainstream. By 2015 shadows were returning as 'flat 2.0'.",
+        "ja": "2012年にWebデザイナーがフラットな画面を提唱し、2013年6月のiOS 7で主流になりました。2015年には、控えめな影を戻した「フラット2.0」へ移っていきます。"
+      },
+      "why": {
+        "en": "Texture had become a cliche, and flat shapes are easier to scale across many screen sizes. The scaling point is a common explanation that we did not find in a primary source.",
+        "ja": "質感の表現がありふれたものになったためです。多様な画面サイズに合わせやすいという説明もよく聞きますが、一次資料では確認できていません。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "LayerVault named 'the flat design era' in September 2012, almost nine months before iOS 7.",
+            "ja": "LayerVaultは2012年9月、iOS 7の約9か月前に「フラットデザインの時代」と呼びました。"
+          },
+          "url": "https://layervault.tumblr.com/post/32267022219/flat-interface-design",
+          "sourceTitle": "The Flat Design Era",
+          "publisher": "LayerVault Blog",
+          "date": "2012-09-25",
+          "quote": "we believed that we were taking a risk by pursuing an entirely flat interface",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "iOS 7 was presented with layers and translucency, not as a purely flat design.",
+            "ja": "iOS 7は、完全な平面ではなく、層と半透明を使う設計として発表されました。"
+          },
+          "url": "https://www.apple.com/newsroom/2013/06/10Apple-Unveils-iOS-7/",
+          "sourceTitle": "Apple Unveils iOS 7",
+          "publisher": "Apple",
+          "date": "2013-06-10",
+          "quote": "completely redesigned with subtle motion, an elegant color palette and distinct, functional layers",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "In an eye-tracking experiment, pages with weak click cues took 22% more viewing time than pages with strong ones.",
+            "ja": "視線計測の実験では、押せる手がかりが弱いページは、強いページより見る時間が22%長くなりました。"
+          },
+          "url": "https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/",
+          "sourceTitle": "Flat UI Elements Attract Less Attention and Cause Uncertainty",
+          "publisher": "Nielsen Norman Group",
+          "date": "2017-09-03",
+          "quote": "On average participants spent 22% more time (i.e., slower task performance) looking at the pages with weak signifiers",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "NN/g described the softer successor as flat 2.0.",
+            "ja": "NN/gは、影を少し戻した後継を「フラット2.0」と説明しました。"
+          },
+          "url": "https://www.nngroup.com/articles/flat-design/",
+          "sourceTitle": "Flat Design: Its Origins, Its Problems, and Why Flat 2.0 Is Better for Users",
+          "publisher": "Nielsen Norman Group",
+          "date": "2015-09-27",
+          "quote": "mostly flat, but it makes use of subtle shadows, highlights, and layers to create some depth in the UI",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "Apple did not invent flat design: Microsoft and small web companies were earlier. iOS 7 itself used heavy background blur, so it is also the start of the glass line. The 22% figure is time spent looking for where to click in narrow tasks, not overall productivity.",
+        "ja": "フラットデザインを始めたのはAppleではありません。Microsoftや小さなWeb企業のほうが先です。iOS 7は背景のぼかしを多用しており、のちの「ガラス」表現の出発点でもあります。22%という数字は、押す場所を探す場面に限った時間で、作業全体の効率ではありません。"
+      },
+      "visual": {
+        "en": "iOS 7-style task list. Documented through Ratchet 2's iOS theme CSS: tint #007aff, pressed #0062cc, page #efeff4, bar rgba(247,247,247,.98), positive #4cd964, negative #dd524d, muted #8f8f94 / #929292. Approximations: 'Helvetica Neue' weight 300, 17px rows, 34px light headings; rows white, 44px high, 1px (0.5px on retina) #c8c7cc separators inset 15px; bars use backdrop-filter:blur(20px) saturate(180%); buttons are plain blue text without a border. Web variant (2012-14 flat): solid colour bands #1abc9c, #34495e, #e74c3c; Lato or Open Sans; buttons 6px radius with no shadow; optional 45-degree long shadow on icons; ghost button with 2px white border over a full-width photo."
+      },
+      "rule": {
+        "do": {
+          "en": "Give every clickable element a visible cue such as fill, border or underline.",
+          "ja": "押せる要素には、塗り・枠線・下線のどれかで見える手がかりを付けます。"
+        },
+        "avoid": {
+          "en": "Borderless coloured text as the only sign of a button.",
+          "ja": "色付きの文字だけでボタンを表すこと。"
+        },
+        "check": {
+          "en": "Convert the page to greyscale; interactive elements must still be distinguishable from body text."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "components-atomic-tokens-figma",
+      "group": "turning-point",
+      "title": {
+        "en": "From pages to components: React, Atomic Design, tokens, Figma",
+        "ja": "ページから部品へ(React、Atomic Design、トークン、Figma)"
+      },
+      "period": {
+        "start": 2013,
+        "end": 2016
+      },
+      "summary": {
+        "en": "Within about three years code, method, values and tools all moved from whole pages to reusable parts. React and Atomic Design came in 2013, Salesforce showed design tokens in 2015, and Figma opened to the public in September 2016.",
+        "ja": "約3年の間に、コード、考え方、値の管理、道具がそろって「ページ単位」から「部品単位」へ移りました。2013年にReactとAtomic Design、2015年にSalesforceのデザイントークン、2016年9月にFigmaの一般公開が続きます。"
+      },
+      "why": {
+        "en": "Products had to keep dozens of screens and several platforms consistent, which page-by-page mockups could not do.",
+        "ja": "数十の画面と複数のプラットフォームで見た目をそろえる必要があり、1ページずつ絵を描く方法では管理できなくなったためです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "React's authors framed UI as composable, reusable components in June 2013.",
+            "ja": "Reactの開発者は2013年6月、UIを組み合わせ可能な再利用部品として説明しました。"
+          },
+          "url": "https://legacy.reactjs.org/blog/2013/06/05/why-react.html",
+          "sourceTitle": "Why did we build React?",
+          "publisher": "React Blog",
+          "date": "2013-06-05",
+          "quote": "It encourages the creation of reusable UI components which present data that changes over time",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Brad Frost described atomic design as five levels.",
+            "ja": "ブラッド・フロストは、Atomic Designを5つの階層として示しました。"
+          },
+          "url": "https://bradfrost.com/blog/post/atomic-web-design/",
+          "sourceTitle": "Atomic Design",
+          "publisher": "Brad Frost",
+          "date": null,
+          "quote": "Atomic design is methodology for creating design systems. There are five distinct levels in atomic design",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Salesforce's Jina called design tokens the basic atoms of its Lightning Design System in October 2015.",
+            "ja": "SalesforceのJina氏は2015年10月、デザイントークンをLightning Design Systemの基本単位と説明しました。"
+          },
+          "url": "https://speakerdeck.com/jina/lightning-design-system",
+          "sourceTitle": "Lightning Design System",
+          "publisher": "Speaker Deck (Jina, Salesforce)",
+          "date": "2015-10-15",
+          "quote": "Design Tokens The basic atoms of the Design System",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Figma's public release, with multiplayer editing, was announced on 28 September 2016.",
+            "ja": "Figmaは2016年9月28日のブログで、同時編集を含む一般公開を発表しました。"
+          },
+          "url": "https://www.figma.com/blog/multiplayer-editing-in-figma/",
+          "sourceTitle": "Multiplayer Editing in Figma",
+          "publisher": "Figma",
+          "date": "2016-09-28",
+          "quote": "Today’s public release of Figma contains two long-awaited changes",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The design token file format reached its first stable version in October 2025, about ten years later.",
+            "ja": "デザイントークンのファイル形式が初の安定版になったのは、約10年後の2025年10月です。"
+          },
+          "url": "https://www.designtokens.org/",
+          "sourceTitle": "Design Tokens Community Group",
+          "publisher": "W3C Design Tokens Community Group",
+          "date": "2025-10",
+          "quote": "First stable version 2025.10 now available",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "This is a change in method, not a look. Atomic Design is a mental model; its author says it is not a linear process. The token format is a Community Group report, not a W3C Recommendation.",
+        "ja": "これは見た目ではなく作り方の変化です。Atomic Designは考え方の模型で、順番どおりに進める手順ではないと著者自身が書いています。トークン形式もコミュニティグループの報告書で、W3C勧告ではありません。"
+      },
+      "visual": {
+        "en": "Exploded view of one task row: checkbox, label, avatar, badge (atoms) assemble into a row (molecule), a list (organism) and the app (page). Beside it, a token panel with live inputs (--color-primary, --radius, --space) that restyles every instance at once. Neutral drawing style: white canvas #ffffff, 1px #7b61ff dashed component outlines, 12px labels in the system font. This styling is ours, not a historical artefact."
+      },
+      "rule": {
+        "do": {
+          "en": "Store colours, spacing, radius and type sizes as named tokens and build screens from shared components.",
+          "ja": "色・余白・角丸・文字サイズを名前付きトークンとして持ち、共通の部品から画面を組みます。"
+        },
+        "avoid": {
+          "en": "Raw hex and pixel values repeated inside screens.",
+          "ja": "画面ごとに色コードやピクセル値を直接書くこと。"
+        },
+        "check": {
+          "en": "Search component styles for raw hex colours outside the token file; target 0."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "material-design",
+      "group": "era",
+      "title": {
+        "en": "Material Design",
+        "ja": "マテリアルデザイン"
+      },
+      "period": {
+        "start": 2014,
+        "end": 2021
+      },
+      "summary": {
+        "en": "Google's 2014 system treated the screen as sheets of paper with real shadows, bold colour bars and a floating round button. It put depth back into flat design with strict rules.",
+        "ja": "Googleが2014年に出した体系です。画面を影の落ちる紙の重なりとして扱い、鮮やかな色のバーと丸い浮遊ボタンを組み合わせました。平らなデザインに、決まりのある奥行きを戻したものです。"
+      },
+      "why": {
+        "en": "Google needed one system for phones, tablets, desktop and the web, and wanted surfaces that explain what can move or be touched.",
+        "ja": "電話、タブレット、パソコン、Webを1つの体系でまとめ、何が動き何に触れるかを面の重なりで伝えるためです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Google announced it in June 2014 with the Android L preview.",
+            "ja": "Googleは2014年6月、Android Lのプレビューと合わせて発表しました。"
+          },
+          "url": "https://googleblog.blogspot.com/2014/06/google-io-2014-keynote.html",
+          "sourceTitle": "Coming to a screen near you",
+          "publisher": "Google Official Blog",
+          "date": "2014-06-25",
+          "quote": "a new, consistent design approach called material design, we’re continuing to evolve the Android platform",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The spec based its metaphor on paper and ink.",
+            "ja": "仕様書は、比喩の元を紙とインクに置いています。"
+          },
+          "url": "https://m1.material.io/",
+          "sourceTitle": "Introduction - Material Design",
+          "publisher": "Google",
+          "date": null,
+          "quote": "The material is grounded in tactile reality, inspired by the study of paper and ink",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Everything aligned to an 8dp grid.",
+            "ja": "すべての部品を8dpのグリッドにそろえる決まりでした。"
+          },
+          "url": "https://m1.material.io/layout/metrics-keylines.html",
+          "sourceTitle": "Metrics & keylines - Material Design",
+          "publisher": "Google",
+          "date": null,
+          "quote": "All components align to an 8dp square baseline grid for mobile, tablet, and desktop",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The spec set buttons at 36dp high with 48dp touch targets.",
+            "ja": "仕様では、ボタンの高さは36dp、触れる範囲は48dpでした。"
+          },
+          "url": "https://m1.material.io/components/buttons.html",
+          "sourceTitle": "Buttons - Material Design",
+          "publisher": "Google",
+          "date": null,
+          "quote": "give buttons a height of 36dp and give touchable targets a minimum height of 48dp",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "NN/g praised it as flat 2.0 done with the right priorities, but because it shipped as a complete kit, many Android apps ended up looking like Google's. The first version is no longer maintained.",
+        "ja": "NN/gは、優先順位の正しいフラット2.0だと評価しました。一方で一式そろった部品集だったため、Google製品に似たアプリが増えました。初版はすでに保守されていません。"
+      },
+      "visual": {
+        "en": "Material 1 mail app. Documented (m1.material.io and Material Design Lite source): app bar 56dp mobile, primary indigo #3f51b5, status bar #303f9f, accent pink #ff4081; Roboto, body text 14sp mobile / 13sp desktop, buttons 14px medium; button 36px high, min-width 88px, 16px side padding, radius 2px; card radius 2px and elevation 2dp = 0 2px 2px 0 rgba(0,0,0,.14),0 3px 1px -2px rgba(0,0,0,.2),0 1px 5px 0 rgba(0,0,0,.12); app bar 4dp = 0 4px 5px 0 rgba(0,0,0,.14),0 1px 10px 0 rgba(0,0,0,.12),0 2px 4px -1px rgba(0,0,0,.2); text rgba(0,0,0,.87). Approximations: page #fafafa, FAB 56px circle bottom-right 16px in the accent with 6dp shadow, list rows 72px with 40px circular avatars, uppercase button labels, 64px desktop bar, 240px drawer, ripple on press."
+      },
+      "rule": {
+        "do": {
+          "en": "Use a small fixed set of elevations and give each one a meaning.",
+          "ja": "影の段階は少数に固定し、それぞれに意味を持たせます。"
+        },
+        "avoid": {
+          "en": "A different shadow on every card.",
+          "ja": "カードごとに違う影を付けること。"
+        },
+        "check": {
+          "en": "Count distinct box-shadow values; more than 5 needs a reason. Touch targets at least 48x48px (Material's figure)."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "brutalism-neobrutalism",
+      "group": "era",
+      "title": {
+        "en": "Web brutalism and neo-brutalism",
+        "ja": "Webブルータリズムとネオブルータリズム"
+      },
+      "period": {
+        "start": 2014,
+        "end": null
+      },
+      "summary": {
+        "en": "Raw, default-looking pages were collected as 'brutalist websites' from 2014 as a protest against polished templates. A friendlier product version with thick black borders, bright fills and hard offset shadows followed.",
+        "ja": "整いすぎたテンプレートへの反発として、2014年から素のHTMLのようなページが「ブルータリスト」として集められました。のちに、太い黒枠、明るい塗り、ぼかしのない影を使う、親しみやすい製品向けの様式へ変わりました。"
+      },
+      "why": {
+        "en": "Designers wanted out of the look-alike template web; the hard border and shadow also cost almost nothing in CSS.",
+        "ja": "似たページばかりのWebから抜け出したいという動機がありました。太い枠と硬い影は、CSSで簡単に作れます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Pascal Deville founded brutalistwebsites.com in 2014 as a showcase.",
+            "ja": "パスカル・ドゥヴィルは2014年、事例集brutalistwebsites.comを作りました。"
+          },
+          "url": "https://web.archive.org/web/20160504120000/https://www.washingtonpost.com/news/the-intersect/wp/2016/05/09/the-hottest-trend-in-web-design-is-intentionally-ugly-unusable-sites/",
+          "sourceTitle": "The hottest trend in web design is intentionally ugly, unusable sites",
+          "publisher": "The Washington Post (archived)",
+          "date": "2016-05-09",
+          "quote": "founded brutalistwebsites.com. He meant it as a place to showcase websites that he thought fit the “brutalist” aesthetic",
+          "strength": "secondary"
+        },
+        {
+          "text": {
+            "en": "NN/g described brutalism as deliberately raw or unadorned.",
+            "ja": "NN/gは、ブルータリズムを意図的に生々しく飾らない様式と説明しました。"
+          },
+          "url": "https://www.nngroup.com/articles/brutalism-antidesign/",
+          "sourceTitle": "Brutalism and Antidesign",
+          "publisher": "Nielsen Norman Group",
+          "date": "2017-11-05",
+          "quote": "a style that intentionally attempts to look raw, haphazard, or unadorned",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Neo-brutalism combines brutalism with 1990s graphic elements.",
+            "ja": "ネオブルータリズムは、ブルータリズムに90年代のグラフィック要素を足したものです。"
+          },
+          "url": "https://www.nngroup.com/articles/neobrutalism/",
+          "sourceTitle": "Neobrutalism: Definition and Best Practices",
+          "publisher": "Nielsen Norman Group",
+          "date": "2025-04-11",
+          "quote": "neobrutalism combines the brutalist design style with nostalgic 90s graphic-design elements",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "NN/g's example of the shadow is solid black, offset by 4px.",
+            "ja": "NN/gが挙げる影の例は、4pxずらした黒一色です。"
+          },
+          "url": "https://www.nngroup.com/articles/neobrutalism/",
+          "sourceTitle": "Neobrutalism: Definition and Best Practices",
+          "publisher": "Nielsen Norman Group",
+          "date": "2025-04-11",
+          "quote": "solid, single-color shadows (e.g., a black drop shadow offset by 4px)",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "Three things share the name: raw HTML minimalism, deliberately hostile 'antidesign', and tidy neo-brutalism. NN/g advises against antidesign for most products. We found no reliable first use of 'neo-brutalism'.",
+        "ja": "同じ名前で3つのものが混ざっています。素のHTML風、わざと使いにくくする「アンチデザイン」、整ったネオブルータリズムです。NN/gは多くの製品にアンチデザインを勧めていません。「ネオブルータリズム」の確かな初出は見つかりませんでした。"
+      },
+      "visual": {
+        "en": "Neo-brutalist task app. Documented by NN/g: thick borders, no gradients, solid black shadow offset 4px. Approximations: page #fffdf5 or #a7f3d0; cards #ffffff, #ffde59, #ff90e8, #7dd3fc; border 2-3px solid #000; box-shadow 4px 4px 0 #000; radius 0 or 8px; 'Space Grotesk' or 'Archivo Black' 700 headings 40-64px, body 16px 500; button #ff90e8 with black text that moves translate(4px,4px) and loses its shadow on press; 24px gaps; tags as bordered rectangles. Raw variant (2014-17): browser defaults, Times or monospace 16px, #0000ee links, white page, left-aligned, no max-width, 1px table borders."
+      },
+      "rule": {
+        "do": {
+          "en": "Keep text contrast and focus states intact when using loud colours.",
+          "ja": "派手な色を使うときも、文字のコントラストとフォーカス表示を守ります。"
+        },
+        "avoid": {
+          "en": "Disorder that hides navigation or meaning.",
+          "ja": "ナビゲーションや意味が分からなくなる乱雑さ。"
+        },
+        "check": {
+          "en": "Text contrast at least 4.5:1 on every fill colour; visible focus outline distinct from the default border."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "corporate-memphis",
+      "group": "era",
+      "title": {
+        "en": "Corporate illustration ('Corporate Memphis')",
+        "ja": "企業イラスト様式(コーポレート・メンフィス)"
+      },
+      "period": {
+        "start": 2017,
+        "end": 2023
+      },
+      "summary": {
+        "en": "Flat figures with small heads, long bendy arms and purple or blue skin filled tech landing pages. Facebook's Alegria system by the studio Buck is the best-known case.",
+        "ja": "小さな頭、長く曲がる腕、紫や青の肌をした平らな人物が、IT企業のページを埋めました。スタジオBuckがFacebookのために作ったAlegriaが代表例です。"
+      },
+      "why": {
+        "en": "Flat vector figures scale, animate and recolour easily, and stand-in skin colours let one image represent everybody.",
+        "ja": "平らなベクター画像は拡大も動きも色替えも簡単です。また、現実にない肌色なら、特定の誰かではない人物を描けます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Buck says Facebook approached it in 2017 and Alegria was finished a year later.",
+            "ja": "Buckによると、Facebookからの依頼は2017年で、Alegriaが完成したのはその1年後です。"
+          },
+          "url": "https://web.archive.org/web/20211119195942/https://buck.co/work/facebook-alegria",
+          "sourceTitle": "Facebook Alegria",
+          "publisher": "BUCK (archived)",
+          "date": "2021-11",
+          "quote": "We assembled a team of illustrators and a year later, Alegria was born",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Buck describes the figures as abstracted, with oversized limbs and unreal skin colours.",
+            "ja": "Buckは、人物を抽象化し、大きな手足と現実にない肌色を使ったと説明しています。"
+          },
+          "url": "https://web.archive.org/web/20211119195942/https://buck.co/work/facebook-alegria",
+          "sourceTitle": "Facebook Alegria",
+          "publisher": "BUCK (archived)",
+          "date": "2021-11",
+          "quote": "oversized limbs and non-representational skin colors help them instantly achieve a universal feel",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The name 'Corporate Memphis' was coined by Mike Merrill and spread by Claire L. Evans's collection.",
+            "ja": "「Corporate Memphis」という呼び名はマイク・メリルが考え、クレア・L・エヴァンスの収集で広まりました。"
+          },
+          "url": "https://www.wired.com/story/corporate-memphis-design-tech/",
+          "sourceTitle": "Why does every advert look the same? Blame Corporate Memphis",
+          "publisher": "WIRED",
+          "date": "2021-01-24",
+          "quote": "actually coined by Mike Merrill, who was working in advertising",
+          "strength": "secondary"
+        },
+        {
+          "text": {
+            "en": "AIGA Eye on Design disputes the single-origin story.",
+            "ja": "AIGA Eye on Designは、起源を1つに決める語り方に反対しています。"
+          },
+          "url": "https://eyeondesign.aiga.org/what-the-think-pieces-about-corporate-memphis-tell-us-about-the-state-of-illustration/",
+          "sourceTitle": "What the Think Pieces About “Corporate Memphis” Tell Us About the State of Illustration",
+          "publisher": "AIGA Eye on Design",
+          "date": null,
+          "quote": "commentators have agreed on a mythical origin: the illustration system “Alegria,” created by the creative agency Buck",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "Often dated to '2017', but by the maker's own account Alegria was only finished about a year after the 2017 brief. 'Corporate Memphis' is a critics' label, not a name used by its makers. The end year follows a secondary claim that popularity had fallen by 2023.",
+        "ja": "「2017年に登場」とよく書かれますが、制作側の説明では、完成は2017年の依頼から約1年後です。「Corporate Memphis」は批判する側が付けた呼び名です。終わりの年は、2023年までに人気が落ちたという二次資料にもとづきます。"
+      },
+      "visual": {
+        "en": "SaaS landing page plus an empty state in the task app. All values are approximations from the public look. White page, 1200px container, left headline in a geometric sans (Circular-like; use 'Poppins' or 'DM Sans') 56px bold #1f1f3d, 18px grey #5c5c7a text, pill or 8px-radius button #5b4bff. Right half: inline SVG scene of 2 or 3 people with heads about 1/10 of body height, tubular arms bending without elbows, skin #7b61ff, #2f9ee5, #f7a08c, clothes #ffc93c, #ff6b6b, #1b1464, no outlines, no facial detail beyond a line, one oversized plant and a floating UI card, on a pale blob #f1edff. No gradients or shadows inside the figures."
+      },
+      "rule": {
+        "do": {
+          "en": "Use illustration to explain the feature or state being shown.",
+          "ja": "イラストは、その機能や状態を説明するために使います。"
+        },
+        "avoid": {
+          "en": "Generic cheerful figures that would fit any company.",
+          "ja": "どの会社にも当てはまる、楽しげな人物の絵。"
+        },
+        "check": {
+          "en": "Remove the image: if no information is lost, replace it with the product or real content."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "tailwind-shadcn",
+      "group": "era",
+      "title": {
+        "en": "Tailwind and the shadcn/ui default",
+        "ja": "Tailwindとshadcn/uiの標準の見た目"
+      },
+      "period": {
+        "start": 2017,
+        "end": null
+      },
+      "summary": {
+        "en": "Tailwind (first release at Halloween 2017) moved styling into utility classes. shadcn/ui (repository opened January 2023) hands you component source to copy, and its white, black and thin-grey default became the new neutral look of web apps.",
+        "ja": "Tailwindは2017年のハロウィンに初版が出て、スタイルをHTMLのクラスとして書く方法を広めました。shadcn/ui(2023年1月にリポジトリ開設)は部品のソースをコピーして使う仕組みで、白・黒・細い灰色の既定値が、Webアプリの新しい「普通」になりました。"
+      },
+      "why": {
+        "en": "Teams wanted ready components without fighting a library's styling, and code that sits in the repo is also easy for coding agents to read and edit.",
+        "ja": "ライブラリの見た目と格闘せずに、部品を自分のものにしたいという需要がありました。リポジトリ内にソースがあるため、AIエージェントも読み書きしやすくなります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Tailwind's author recalls finishing the first release on Halloween night 2017.",
+            "ja": "Tailwindの作者は、2017年のハロウィンの夜に初版を仕上げたと振り返っています。"
+          },
+          "url": "https://adamwathan.me/tailwindcss-from-side-project-byproduct-to-multi-mullion-dollar-business/",
+          "sourceTitle": "Tailwind CSS: From Side-Project Byproduct to Multi-Million Dollar Business",
+          "publisher": "Adam Wathan",
+          "date": null,
+          "quote": "on Halloween night 2017 we were putting the finishing touches on the first release",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "shadcn/ui says it is a way to build your own library, not a library.",
+            "ja": "shadcn/uiは、自分はライブラリではなく、ライブラリを作る方法だと説明しています。"
+          },
+          "url": "https://ui.shadcn.com/docs",
+          "sourceTitle": "Introduction",
+          "publisher": "shadcn/ui",
+          "date": null,
+          "quote": "This is not a component library. It is how you build your component library.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Its default radius is 0.625rem and its primary colour is a near-black grey.",
+            "ja": "既定の角丸は0.625rem、主要色はほぼ黒の灰色です。"
+          },
+          "url": "https://ui.shadcn.com/docs/theming",
+          "sourceTitle": "Theming",
+          "publisher": "shadcn/ui",
+          "date": null,
+          "quote": "--radius: 0.625rem; --background: oklch(1 0 0); --foreground: oklch(0.145 0 0);",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The project now lists readability for language models as a principle.",
+            "ja": "現在は、LLMが読みやすいことも原則に挙げています。"
+          },
+          "url": "https://ui.shadcn.com/docs",
+          "sourceTitle": "Introduction",
+          "publisher": "shadcn/ui",
+          "date": null,
+          "quote": "AI-Ready: Open code for LLMs to read, understand, and improve",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Bootstrap was still on 13.0% of all websites in November 2026, per W3Techs as cited by Wikipedia.",
+            "ja": "Wikipediaが引くW3Techsの数字では、2026年11月もBootstrapは全サイトの13.0%で使われています。"
+          },
+          "url": "https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)",
+          "sourceTitle": "Bootstrap (front-end framework)",
+          "publisher": "Wikipedia",
+          "date": null,
+          "quote": "W3Techs reports Bootstrap on 13.0% of all websites",
+          "strength": "secondary"
+        }
+      ],
+      "caveat": {
+        "en": "Bootstrap has not disappeared: W3Techs, as cited by Wikipedia, had it on 13.0% of all websites in November 2026. Tailwind itself has no visual default; the sameness comes from kits built on it. 2017 is the start of the method; the shadcn look dates from 2023.",
+        "ja": "Bootstrapは消えていません。Wikipediaが引くW3Techsの数字では、2026年11月時点で全サイトの13.0%が使っています。Tailwind自体に決まった見た目はなく、似てしまうのはその上に作られた部品集のためです。2017年は手法の始まりで、shadcn風の見た目は2023年からです。"
+      },
+      "visual": {
+        "en": "shadcn/ui neutral theme. Documented tokens (oklch converted to approximate hex): background #ffffff, foreground oklch(0.145 0 0) ~#0a0a0a, primary oklch(0.205 0 0) ~#171717 with ~#fafafa text, secondary/muted/accent oklch(0.97 0 0) ~#f5f5f5, muted text oklch(0.556 0 0) ~#737373, border and input oklch(0.922 0 0) ~#e5e5e5, ring oklch(0.708 0 0) ~#a1a1a1, destructive oklch(0.577 0.245 27.325) ~#e7000b, sidebar oklch(0.985 0 0) ~#fafafa; radius 0.625rem (10px), sm x0.6, md x0.8, xl x1.4. Dark: background ~#0a0a0a, card ~#171717, primary ~#e5e5e5. Approximations: Geist or Inter 14px/20px, 36px-high buttons weight 500 with 16px padding, cards 1px border, 24px padding, shadow 0 1px 2px rgba(0,0,0,.05), 16px Lucide line icons with 2px stroke, 256px sidebar, data table with 1px row lines, outline badges, focus ring 3px at 50%."
+      },
+      "rule": {
+        "do": {
+          "en": "Treat the copied components as a starting point and change tokens to fit the product.",
+          "ja": "コピーした部品は出発点と考え、製品に合わせてトークンを変えます。"
+        },
+        "avoid": {
+          "en": "Leaving neutral theme, radius and font at defaults in a branded product.",
+          "ja": "ブランドのある製品で、配色・角丸・書体を既定のままにすること。"
+        },
+        "check": {
+          "en": "Compare :root tokens with shadcn's published defaults; flag if --primary, --radius and font-family are all unchanged."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "dark-saas-linear-bento",
+      "group": "era",
+      "title": {
+        "en": "Dark mode, the Linear look and bento grids",
+        "ja": "ダークモード、Linear風、ベントグリッド"
+      },
+      "period": {
+        "start": 2018,
+        "end": null
+      },
+      "summary": {
+        "en": "macOS Mojave made dark mode a system setting in 2018 and browsers exposed it to websites in 2019. Product companies then made near-black the main look, with Linear as the reference, and presented features in bento grids of unequal rounded tiles.",
+        "ja": "2018年のmacOS Mojaveでダークモードがシステム設定になり、2019年にはWebサイトからも参照できるようになりました。その後、ほぼ黒の画面を主役にする製品が増え、Linearが手本になりました。機能紹介には、大きさの違う角丸の枠を並べるベントグリッドが使われます。"
+      },
+      "why": {
+        "en": "Developers already lived in dark editors, and Apple's keynote summary slides showed a compact way to list many features. The link to dark editors is our inference.",
+        "ja": "開発者が暗いエディタに慣れていたこと(本調査の推測です)と、Appleの発表会のまとめスライドが多くの機能を1画面で見せる型を示したことが背景にあります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Apple previewed macOS Mojave's Dark Mode in June 2018.",
+            "ja": "Appleは2018年6月、macOS Mojaveのダークモードを発表しました。"
+          },
+          "url": "https://www.apple.com/newsroom/2018/06/apple-introduces-macos-mojave/",
+          "sourceTitle": "Apple introduces macOS Mojave",
+          "publisher": "Apple",
+          "date": "2018-06-04",
+          "quote": "a new Dark Mode transforms the desktop with a dramatic new look that puts the focus on user content",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Safari 12.1 let sites supply dark styles through a media query.",
+            "ja": "Safari 12.1で、サイト側がメディアクエリを使って暗い配色を用意できるようになりました。"
+          },
+          "url": "https://webkit.org/blog/8718/new-webkit-features-in-safari-12-1/",
+          "sourceTitle": "New WebKit Features in Safari 12.1",
+          "publisher": "WebKit",
+          "date": "2019-03",
+          "quote": "media query to provide dark mode styles that override a default light theme",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "NN/g's literature review found light mode usually reads better for people with normal vision.",
+            "ja": "NN/gの文献調査では、視力が正常な人は明るい画面のほうが読み取り成績が良い傾向でした。"
+          },
+          "url": "https://www.nngroup.com/articles/dark-mode/",
+          "sourceTitle": "Dark Mode vs. Light Mode: Which Is Better?",
+          "publisher": "Nielsen Norman Group",
+          "date": "2020-02-02",
+          "quote": "visual performance tends to be better with light mode, whereas some people with cataract and related disorders may perform better with dark mode",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "In 2024 Linear reduced its theme to three inputs: base colour, accent colour and contrast.",
+            "ja": "Linearは2024年、テーマの定義を基本色・アクセント色・コントラストの3つに減らしました。"
+          },
+          "url": "https://linear.app/now/how-we-redesigned-the-linear-ui",
+          "sourceTitle": "How we redesigned the Linear UI (part II)",
+          "publisher": "Linear",
+          "date": "2024-03-28",
+          "quote": "instead of having to define 98 specific variables for each theme, we defined three: base color, accent color, and contrast",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "In March 2026 Linear moved away from its cool blue-grey towards warmer, less saturated greys.",
+            "ja": "2026年3月、Linearは青みの強い灰色から、暖かく彩度の低い灰色へ寄せました。"
+          },
+          "url": "https://linear.app/now/behind-the-latest-design-refresh",
+          "sourceTitle": "A calmer interface for a product in motion",
+          "publisher": "Linear",
+          "date": "2026-03-12",
+          "quote": "the aim was to inch toward a warmer gray that still feels crisp, but less saturated",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The bentogrids.com gallery already lists Apple slides from WWDC 2020 beside Linear's 2021 page.",
+            "ja": "事例集bentogrids.comには、WWDC 2020などのAppleのスライドとLinearの2021年のページが並んでいます。"
+          },
+          "url": "https://web.archive.org/web/20230801000000/https://bentogrids.com/",
+          "sourceTitle": "BentoGrids",
+          "publisher": "bentogrids.com (archived)",
+          "date": "2023-08",
+          "quote": "WWDC 2020: New Home Features Go to source",
+          "strength": "secondary"
+        }
+      ],
+      "caveat": {
+        "en": "Dark themes are not proven to be easier on the eyes for most people. Bento grids are often dated to 2023, but Apple slides from 2020 already show them; similarity to Metro tiles is visual, and we found no document proving descent. The style is now so common that it no longer sets a product apart.",
+        "ja": "ダークモードが多くの人の目に優しいという証拠はありません。ベントグリッドは2023年の流行とされがちですが、Appleは2020年のスライドで使っていました。Metroのタイルとの関係は見た目の類似だけで、系譜を示す資料は見つかりませんでした。今は広まりすぎて、差別化にはなりません。"
+      },
+      "visual": {
+        "en": "Documented from linear.app's public CSS (read December 2026): backgrounds #08090a, panel #0f1011, levels #141516 / #191a1b, borders #23252a / #34343a or rgba(255,255,255,.08), text #f7f8f8 / #d0d6e0 / #8a8f98 / #62666d, brand button #5e6ad2, accent #7170ff, 'Inter Variable'; radii 4/6/8/12/16px. Marketing-site values, not the app's. In January 2021 the site body was #060606 with a #455eb5 to #673fd7 button gradient. Approximations: app shell with 240px dimmer sidebar, 36px rows, 13px/20px text weight 450-510, 0.5-1px hairlines, status circles, keyboard hints in 11px boxes, Cmd-K palette 640px wide with radius 12px. Landing: 64px headline, letter-spacing -0.02em, one soft radial glow behind a tilted screenshot. Bento: display:grid with 4 columns, 16px gap, tiles spanning 2x2, 2x1, 1x1, radius 20-24px, 24-32px padding; Apple light version #f5f5f7 page, white tiles, #1d1d1f text; dark version #0f1011 tiles with a 1px border."
+      },
+      "rule": {
+        "do": {
+          "en": "Design light and dark themes separately from shared tokens, and follow the user's system setting.",
+          "ja": "共通のトークンから明暗それぞれを設計し、利用者のシステム設定に従います。"
+        },
+        "avoid": {
+          "en": "Inverting colours, or forcing dark for long reading.",
+          "ja": "色の単純な反転や、長文を読む画面で暗い配色を強制すること。"
+        },
+        "check": {
+          "en": "Emulate prefers-color-scheme light and dark; both must pass 4.5:1 text contrast. In bento grids, DOM order must match reading order."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "neumorphism-glassmorphism",
+      "group": "era",
+      "title": {
+        "en": "Soft UI and frosted glass (neumorphism, glassmorphism)",
+        "ja": "ニューモーフィズムとグラスモーフィズム"
+      },
+      "period": {
+        "start": 2019,
+        "end": 2025
+      },
+      "summary": {
+        "en": "Two reactions to flatness. Neumorphism (late 2019) pressed controls out of a single soft surface and mostly stayed in concept shots; glassmorphism (named in November 2020) floated blurred translucent panels and entered real products.",
+        "ja": "平らな画面への反動として、2つの様式が続きました。2019年末のニューモーフィズムは、背景と同じ素材から部品が盛り上がる表現で、大半は作品例にとどまりました。2020年11月に名前が付いたグラスモーフィズムは、ぼかした半透明の板を重ねる表現で、実際の製品にも入りました。"
+      },
+      "why": {
+        "en": "Designers missed depth. Dribbble rewarded striking static images, which suited the first; macOS Big Sur and Microsoft's Acrylic gave the second real platforms.",
+        "ja": "奥行きが恋しくなったためです。前者はDribbbleで映える静止画に向いていました。後者にはmacOS Big SurやMicrosoftのAcrylicという実際の土台がありました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Michal Malewicz credits Jason Kelley's comment for the word and says he shortened it to 'neumorphism'.",
+            "ja": "ミハウ・マレヴィチは、語の元はジェイソン・ケリーのコメントで、自分は「o」を省いただけだと書いています。"
+          },
+          "url": "https://hype4.academy/articles/design/neumorphism-in-user-interfaces",
+          "sourceTitle": "Neumorphism in user interfaces",
+          "publisher": "Hype4 Academy (Michal Malewicz)",
+          "date": null,
+          "quote": "has been called by Jason Kelley Neuomorphism in the comments. I decided to skip the “o”",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "One Dribbble shot by alexplyuto started the wave.",
+            "ja": "きっかけは、alexplyutoがDribbbleに投稿した1枚でした。"
+          },
+          "url": "https://hype4.academy/articles/design/neumorphism-in-user-interfaces",
+          "sourceTitle": "Neumorphism in user interfaces",
+          "publisher": "Hype4 Academy (Michal Malewicz)",
+          "date": null,
+          "quote": "This shot by Dribbble user alexplyuto gained over 3000 likes and pushed the trend forward",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "A year later the same author said neumorphism had not taken over and named glassmorphism.",
+            "ja": "1年後、同じ著者がニューモーフィズムは定着しなかったと書き、グラスモーフィズムという名を提案しました。"
+          },
+          "url": "https://web.archive.org/web/20201001000000/https://uxdesign.cc/glassmorphism-in-user-interfaces-1f39bb1308c9",
+          "sourceTitle": "Glassmorphism in user interfaces",
+          "publisher": "UX Collective (Michal Malewicz, archived)",
+          "date": "2020-11",
+          "quote": "as I predicted then, it didn’t really take over the design scene",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "He dates mainstream background blur to iOS 7 in 2013, not 2020.",
+            "ja": "背景のぼかしが広まったのは2020年ではなく、2013年のiOS 7だと述べています。"
+          },
+          "url": "https://web.archive.org/web/20201001000000/https://uxdesign.cc/glassmorphism-in-user-interfaces-1f39bb1308c9",
+          "sourceTitle": "Glassmorphism in user interfaces",
+          "publisher": "UX Collective (Michal Malewicz, archived)",
+          "date": "2020-11",
+          "quote": "Background blur was first widely introduced in 2013 with iOS 7",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "NN/g warns that overused glass creates accessibility problems.",
+            "ja": "NN/gは、ガラス表現の使いすぎがアクセシビリティの問題になると警告しています。"
+          },
+          "url": "https://www.nngroup.com/articles/glassmorphism/",
+          "sourceTitle": "Glassmorphism: Definition and Best Practices",
+          "publisher": "Nielsen Norman Group",
+          "date": "2024-06-07",
+          "quote": "glassmorphism can pose significant accessibility and usability challenges",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "Malewicz is often named as the inventor of neumorphism; his own article credits a comment by Kelley and a shot by Plyuto. Neumorphic buttons fail on contrast because the control and the page share one colour. The glass line did not end in 2025; it continues in Liquid Glass.",
+        "ja": "マレヴィチがニューモーフィズムの考案者とされることがありますが、本人の記事はケリーのコメントとプリュトの作品を挙げています。部品と背景が同じ色なので、ボタンの境界のコントラストが足りません。ガラス表現は2025年で終わらず、Liquid Glassへ続きます。"
+      },
+      "visual": {
+        "en": "Two side-by-side variants; hex and blur values are approximations unless noted. A) Neumorphism: page and cards the same #e0e5ec (must be tinted, neither pure white nor black, as documented by Malewicz); raised = box-shadow 9px 9px 16px #a3b1c6, -9px -9px 16px #ffffff; pressed = the same two shadows inset; radius 20-30px; no borders; text #6b7a90; one accent #6d5dfc; round 48px icon buttons; 32px padding, very low density. B) Glassmorphism: vivid background linear-gradient(135deg,#7f5af0,#2cb1ff 50%,#ff7ac6) with two blurred circles; card rgba(255,255,255,.3) with backdrop-filter:blur(25px) (30% and 25px is NN/g's worked example), 1px solid rgba(255,255,255,.4) edge (Malewicz documents a 1-point semi-transparent white outline), radius 16-24px, shadow 0 8px 32px rgba(31,38,135,.2), Inter or SF 16px white or #1a1a2e text."
+      },
+      "rule": {
+        "do": {
+          "en": "Put glass only over content you control and add a solid fallback; give soft-UI buttons a visible edge.",
+          "ja": "ガラスは背景を管理できる場所だけに使い、不透明な代替も用意します。ソフトUIのボタンには見える縁を付けます。"
+        },
+        "avoid": {
+          "en": "Controls whose only boundary is a faint shadow.",
+          "ja": "境界が薄い影だけの操作部品。"
+        },
+        "check": {
+          "en": "Non-text contrast of control boundaries at least 3:1; text at least 4.5:1 over the lightest and darkest backdrop; test prefers-reduced-transparency."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "material-you-expressive",
+      "group": "era",
+      "title": {
+        "en": "Material You and Material 3 Expressive",
+        "ja": "Material YouとMaterial 3 Expressive"
+      },
+      "period": {
+        "start": 2021,
+        "end": null
+      },
+      "summary": {
+        "en": "Material You (Android 12, 2021) took colours from the user's wallpaper and rounded everything. Material 3 Expressive (May 2025) added bigger type, more varied shapes and springy motion.",
+        "ja": "2021年のMaterial You(Android 12)は、壁紙から配色を作り、部品を大きく丸くしました。2025年5月のMaterial 3 Expressiveは、大きな文字、多様な形、ばねのような動きを加えました。"
+      },
+      "why": {
+        "en": "Google wanted phones to feel personal, and later cited its own research showing people preferred more emotional designs.",
+        "ja": "端末を自分のものと感じられるようにする狙いがありました。Expressiveでは、感情に訴えるデザインが好まれたという自社調査が根拠に挙げられています。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Google called Android 12 the biggest design change in Android's history.",
+            "ja": "Googleは、Android 12をAndroid史上最大のデザイン変更と呼びました。"
+          },
+          "url": "https://blog.google/products/android/android-12-beta/",
+          "sourceTitle": "Android 12 Beta: Designed for you",
+          "publisher": "Google",
+          "date": "2021-05-18",
+          "quote": "Android 12 includes the biggest design change in Android's history",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Colours are extracted from the wallpaper.",
+            "ja": "配色は壁紙から取り出されます。"
+          },
+          "url": "https://blog.google/products/android/android-12/",
+          "sourceTitle": "A dozen things to love in Android 12",
+          "publisher": "Google",
+          "date": "2021-10-19",
+          "quote": "When you change your wallpaper, the entire Android 12 experience changes to match its colors",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Material 3 Expressive was announced on 13 May 2025.",
+            "ja": "Material 3 Expressiveは2025年5月13日に発表されました。"
+          },
+          "url": "https://blog.google/products/android/material-3-expressive-android-wearos-launch/",
+          "sourceTitle": "Google launches Material 3 Expressive redesign for Android, Wear OS devices",
+          "publisher": "Google",
+          "date": "2025-05-13",
+          "quote": "Material 3 Expressive — one of our biggest updates in years",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Google reports 46 studies with more than 18,000 participants.",
+            "ja": "Googleは、46件の調査に1万8千人以上が参加したと報告しています。"
+          },
+          "url": "https://design.google/library/expressive-material-design-google-research",
+          "sourceTitle": "Expressive Design: Google's UX Research",
+          "publisher": "Google Design",
+          "date": "2025-05",
+          "quote": "Through 46 separate research studies with hundreds of designs, and more than 18,000 participants from around the world",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Google also reports that breaking familiar patterns lowered usability scores.",
+            "ja": "一方で、見慣れた型を崩すと使いやすさの点数が下がったことも報告しています。"
+          },
+          "url": "https://design.google/library/expressive-material-design-google-research",
+          "sourceTitle": "Expressive Design: Google's UX Research",
+          "publisher": "Google Design",
+          "date": "2025-05",
+          "quote": "While users reported the interface looked modern and exciting, usability scores suffered",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "The research is Google evaluating Google's own system, published as an article without a full dataset. The 'four times faster' result is about spotting a key element such as a larger Send button, not finishing tasks. We found no 'Material 4' as of December 2026.",
+        "ja": "これはGoogleが自社の体系を自分で評価した調査で、記事に全データは載っていません。「4倍速い」は、大きくした送信ボタンなどを見つける速さで、作業全体の速さではありません。2026年12月時点で「Material 4」は確認できませんでした。"
+      },
+      "visual": {
+        "en": "Material 3 mail app. Documented baseline tokens (Google material-web v0.192 and Compose ShapeTokens): primary #6750a4, primary-container #eaddff, secondary-container #e8def8, surface #fef7ff, on-surface-variant #49454f; radii 4/8/12/16/28px and full, Expressive adds 20, 32 and 48px. Approximations: Roboto or 'Google Sans', 16px body, 45px display; pill buttons 40px high with full radius; FAB 56px, radius 16px, container colour instead of accent; nav bar 80px with a 64x32 pill behind the active icon in #e8def8; tonal surfaces instead of shadows. Let a colour picker stand in for the wallpaper and regenerate tones. Expressive toggle: 57px weight-700 headline, toolbar as a floating pill, button groups that change width on press, shape morph from circle to rounded square, spring easing cubic-bezier(.2,1.4,.4,1) 350ms, saturated containers such as #ffb4a8 and #b8f397."
+      },
+      "rule": {
+        "do": {
+          "en": "Use size, colour and containment to mark the one main action.",
+          "ja": "大きさ・色・囲みで、主要な操作を1つだけ目立たせます。"
+        },
+        "avoid": {
+          "en": "Breaking a familiar list or removing labels just to look expressive.",
+          "ja": "目新しさのために、見慣れた一覧を崩したり文言を消したりすること。"
+        },
+        "check": {
+          "en": "One primary-coloured action per screen; every icon-only control has a visible or accessible label."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "chat-generative-ui",
+      "group": "era",
+      "title": {
+        "en": "Chat, then generative UI",
+        "ja": "チャット画面から生成UIへ"
+      },
+      "period": {
+        "start": 2022,
+        "end": null
+      },
+      "summary": {
+        "en": "ChatGPT made one text box and one column of messages the standard AI interface in November 2022. From October 2025 to November 2026 the reply itself turned into an interface: embedded apps, charts, forms and layouts composed for each question.",
+        "ja": "2022年11月のChatGPTで、入力欄1つと1列の会話がAIの標準画面になりました。2025年10月から2026年11月にかけて、返答そのものが画面へ変わります。アプリの埋め込み、グラフ、フォーム、質問ごとに組まれるレイアウトなどです。"
+      },
+      "why": {
+        "en": "A text box can accept any request, but long text is a poor way to compare, edit or approve things.",
+        "ja": "入力欄はどんな依頼も受けられますが、比較や編集、承認には長い文章が向かないためです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "OpenAI launched ChatGPT on 30 November 2022 around a dialogue format.",
+            "ja": "OpenAIは2022年11月30日、対話形式のChatGPTを公開しました。"
+          },
+          "url": "https://openai.com/index/chatgpt/",
+          "sourceTitle": "Introducing ChatGPT",
+          "publisher": "OpenAI",
+          "date": "2022-11-30",
+          "quote": "The dialogue format makes it possible for ChatGPT to answer followup questions",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Apps inside ChatGPT arrived in October 2025.",
+            "ja": "2025年10月、ChatGPTの中で動くアプリが登場しました。"
+          },
+          "url": "https://openai.com/index/introducing-apps-in-chatgpt/",
+          "sourceTitle": "Introducing apps in ChatGPT and the new Apps SDK",
+          "publisher": "OpenAI",
+          "date": "2025-10-06",
+          "quote": "Apps respond to natural language and include interactive interfaces you can use right in the chat",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "MCP Apps became the first official MCP extension on 26 January 2026.",
+            "ja": "2026年1月26日、MCP Appsが最初の公式MCP拡張になりました。"
+          },
+          "url": "https://blog.modelcontextprotocol.io/posts/2026-01-26-mcp-apps/",
+          "sourceTitle": "MCP Apps - Bringing UI Capabilities To MCP Clients",
+          "publisher": "Model Context Protocol Blog",
+          "date": "2026-01-26",
+          "quote": "Tools can now return interactive UI components that render directly in the conversation",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Google redesigned Gemini in May 2026 with a language called Neural Expressive.",
+            "ja": "Googleは2026年5月、Neural Expressiveという新しいデザイン言語でGeminiを作り直しました。"
+          },
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-io-2026-all-our-announcements/",
+          "sourceTitle": "100 things we announced at Google I/O 2026",
+          "publisher": "Google",
+          "date": "2026-05",
+          "quote": "a new design language we call Neural Expressive, which has fluid animations, vibrant colors, new typography and haptic feedback throughout",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "GPT-6's Intelligent UI (October 2026) composes graphics, buttons, forms and charts in replies.",
+            "ja": "2026年10月のGPT-6のIntelligent UIは、返答に図、ボタン、フォーム、グラフを組み込みます。"
+          },
+          "url": "https://openai.com/index/gpt-6-for-everyone/",
+          "sourceTitle": "GPT-6 and Intelligent UI for everyone",
+          "publisher": "OpenAI",
+          "date": "2026-10-07",
+          "quote": "responses can include graphics, tappable buttons, forms, charts, and interactive experiences you can use directly in your conversation",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Google released A2UI 1.0, a protocol for agent-made interfaces, on 11 November 2026.",
+            "ja": "Googleは2026年11月11日、エージェントが画面を返すための規格A2UI 1.0を公開しました。"
+          },
+          "url": "https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/",
+          "sourceTitle": "A2UI 1.0: Build delightful, fast, reliable, agentic experiences",
+          "publisher": "Google Developers Blog",
+          "date": "2026-11-11",
+          "quote": "the first stable version of our open protocol for generative UI",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Chatbots and text consoles are much older than 2022; what changed is that chat became a general-purpose application shell. Most 2026 claims about generative UI come from the companies selling it. OpenAI itself says plain text is sometimes the most useful answer.",
+        "ja": "チャットや文字だけの画面は2022年よりずっと前からあります。変わったのは、チャットが何にでも使うアプリの枠になったことです。2026年の生成UIの利点は、大半が提供企業自身の説明です。OpenAIも、文章だけの返答が最も役立つ場合があると書いています。"
+      },
+      "visual": {
+        "en": "All values are approximations; no vendor publishes them as a spec. A) 2022-24 chat: 260px sidebar #202123, main #343541 (light: #ffffff), centred 768px column, system or Sohne-like sans 16px/28px, alternating assistant rows #444654, composer 768px wide at the bottom, radius 12px, 1px border, streaming caret. B) 2025 chat: white or #212121 main, user message in a right-aligned #f4f4f4 bubble with 24px radius, assistant text with no bubble, pill composer 28px radius with 0 2px 8px rgba(0,0,0,.08), collapsed 'Thinking' row, tool steps as 14px lines with 16px icons. C) 2026 generative reply to 'plan my tasks for Friday': short bold answer first, then an inline card (1px #e5e5e5, radius 16px) with a timeline, two sliders, a small bar chart and Confirm / Edit buttons, appearing block by block with 150ms fades. Gemini 2026 variant (9to5Google describes a pill prompt box, gradient background and centred greeting): soft blue-to-violet gradient, 64px-high pill, large centred greeting."
+      },
+      "rule": {
+        "do": {
+          "en": "Choose the reply format by task: text for a fact, a table to compare, a form to edit, a confirm step before acting.",
+          "ja": "返答の形は用件で選びます。事実は文章、比較は表、編集はフォーム、実行前には確認画面です。"
+        },
+        "avoid": {
+          "en": "A wall of text for a choice, or a widget for a one-line answer.",
+          "ja": "選択肢を長文で並べること。1行で済む答えに部品を出すこと。"
+        },
+        "check": {
+          "en": "Generated controls must be keyboard-operable and labelled; any action with side effects needs an explicit confirm button."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "ai-generated-look",
+      "group": "era",
+      "title": {
+        "en": "The AI-generated look, first and second wave",
+        "ja": "AI生成っぽい見た目(第1波と第2波)"
+      },
+      "period": {
+        "start": 2024,
+        "end": null
+      },
+      "summary": {
+        "en": "Models asked for 'a landing page' returned Inter, purple gradients and three rounded cards. Once people banned purple, output moved to a second default by 2026: cream background, high-contrast serif and terracotta accent.",
+        "ja": "AIに「ランディングページを作って」と頼むと、Inter、紫のグラデーション、角丸カード3枚が返ってきました。紫が禁じられると、2026年には第2の定番へ移ります。クリーム色の背景、コントラストの強いセリフ体、テラコッタ色のアクセントです。"
+      },
+      "why": {
+        "en": "Models return the most likely answer, and the most likely page is the average of what they were trained on.",
+        "ja": "モデルは最もありそうな答えを返します。最もありそうなページとは、学習したページの平均だからです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Anthropic described the first default: Inter, purple gradients on white, little animation.",
+            "ja": "Anthropicは第1の定番を、Inter、白地に紫のグラデーション、控えめな動きと説明しました。"
+          },
+          "url": "https://claude.com/blog/improving-frontend-design-through-skills",
+          "sourceTitle": "Improving frontend design through Skills",
+          "publisher": "Anthropic",
+          "date": "2025-11-12",
+          "quote": "it will almost always conform to Inter fonts, purple gradients on white backgrounds, and minimal animations",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Tailwind's author joked in August 2025 that his Tailwind UI buttons made AI output indigo.",
+            "ja": "Tailwindの作者は2025年8月、自分のTailwind UIのボタンのせいでAIの画面が藍色になったと冗談を書きました。"
+          },
+          "url": "https://tannerhodges.com/blog/purple-buttons/",
+          "sourceTitle": "Purple Buttons (quoting Adam Wathan's post)",
+          "publisher": "Tanner Hodges",
+          "date": "2025-08-09",
+          "quote": "apologize for making every button in Tailwind UI `bg-indigo-500` five years ago, leading to every AI generated UI on earth also being indigo",
+          "strength": "secondary"
+        },
+        {
+          "text": {
+            "en": "Anthropic's design skill now names cream with a serif and terracotta as a tell.",
+            "ja": "Anthropicのデザイン用スキルは現在、クリーム色・セリフ体・テラコッタの組み合わせをAIらしさの印に挙げています。"
+          },
+          "url": "https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md",
+          "sourceTitle": "frontend-design SKILL.md",
+          "publisher": "Anthropic (GitHub)",
+          "date": "2026-09-03",
+          "quote": "a warm cream background (near #F4F1EA) with a high-contrast serif display and a terracotta or warm-clay accent",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "An October 2026 benchmark found designs from different models closer to each other (0.592) than to human designs (0.764).",
+            "ja": "2026年10月のベンチマークでは、異なるモデル同士のデザインの独自性は0.592で、人とモデルの組の0.764を下回りました。"
+          },
+          "url": "https://arxiv.org/abs/2610.11539",
+          "sourceTitle": "Design Creativity Bench: Measuring creativity in LLM-Generated UI",
+          "publisher": "arXiv",
+          "date": "2026-10-08",
+          "quote": "the default output of LLMs, though generally appropriate, is substantially more repetitive than the human baseline",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "A November 2026 study found models use the web's elements but combine them in fewer ways.",
+            "ja": "2026年11月の研究では、モデルはWebと同じ要素を使うものの、組み合わせの種類が少ないと分かりました。"
+          },
+          "url": "https://arxiv.org/abs/2612.04369",
+          "sourceTitle": "Are LLMs producing the sum of the web's parts?",
+          "publisher": "arXiv",
+          "date": "2026-11-18",
+          "quote": "compose those elements differently, producing a narrower set of recurring combinations",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "A December 2026 review of the indigo story found no study behind it.",
+            "ja": "2026年12月の検証記事は、藍色の由来説を裏付ける研究はないとしています。"
+          },
+          "url": "https://theterminal.space/software/llm-ui-smells-gist-eight-checks-indigo-500",
+          "sourceTitle": "LLM UI Smells: Eight Checks From a Viral Gist, and Where the Indigo Came From",
+          "publisher": "The Terminal (AI-written outlet)",
+          "date": "2026-12-08",
+          "quote": "his bg-indigo-500 Tailwind UI buttons caused it; no study confirms the link",
+          "strength": "secondary"
+        }
+      ],
+      "caveat": {
+        "en": "The 'indigo-500' cause is a joke; one December 2026 review says no study confirms it, and the post is about Tailwind UI, not a Tailwind CSS default. The web was already converging from 2010 to 2019, before generative AI. The two arXiv papers are preprints. The 2024 start is our estimate; we found no dated first sighting.",
+        "ja": "「indigo-500が原因」は冗談で、裏付ける研究はないとする2026年12月の記事があります。投稿が指すのも有料部品集のTailwind UIで、Tailwind CSSの既定色ではありません。Webの均質化は、生成AI以前の2010〜2019年に進んでいました。arXivの2本は査読前です。開始年の2024年は本調査の推定で、初出の資料は見つかっていません。"
+      },
+      "visual": {
+        "en": "Two waves side by side. Wave 1 (colours documented in a widely shared checklist: #6366f1 and #8b5cf6, 135-degree gradients; the rest approximate): white page or #0f0a1f, hero background linear-gradient(135deg,#6366f1,#8b5cf6), centred Inter 60px bold headline with one gradient-clipped word, pill badge with a pulsing dot above it, two buttons (filled and outline, 8px radius), then three identical cards: 1px #e5e7eb, radius 16px, shadow 0 10px 25px rgba(0,0,0,.1), emoji in a tinted square, fade-up on scroll. Wave 2 (background, accent and shadow documented in Anthropic's skill file): page #f4f1ea, accent #d97757, high-contrast serif display (approx 'Instrument Serif' or 'Playfair Display' 72px weight 400) with one italic word, all-caps tracked 11px eyebrow, 'A · B · C' meta lines, hairline #d8d2c4 rules, 01 / 02 / 03 markers, arrows after links, near-black #111 for text. Label both panels as 'default', not 'bad'."
+      },
+      "rule": {
+        "do": {
+          "en": "Start from the product's subject and write a short design plan with named colours, typefaces and one distinctive choice before coding.",
+          "ja": "コードを書く前に、製品の題材から出発し、色・書体・特徴を1つ決めた短い設計メモを作ります。"
+        },
+        "avoid": {
+          "en": "Banning purple and accepting whatever default comes next.",
+          "ja": "紫を禁止しただけで、次に出てきた定番をそのまま使うこと。"
+        },
+        "check": {
+          "en": "Check output for: #6366f1/#8b5cf6 gradients, Inter plus three equal cards, #f4f1ea with serif and #d97757, all-caps eyebrow on every section. Two or more hits that the brief did not ask for: revise."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "liquid-glass",
+      "group": "era",
+      "title": {
+        "en": "Apple Liquid Glass",
+        "ja": "Apple Liquid Glass"
+      },
+      "period": {
+        "start": 2025,
+        "end": null
+      },
+      "summary": {
+        "en": "Apple introduced a refracting glass material across all its systems in June 2025. After complaints about legibility it added a tinted option in iOS 26.1, then a full slider and a less see-through default in iOS 27 in 2026.",
+        "ja": "Appleは2025年6月、屈折するガラスのような素材を全OSに導入しました。読みにくいという批判を受け、iOS 26.1で濃いめの表示を選べるようにし、2026年のiOS 27では調整スライダーと、透けにくい既定値を用意しました。"
+      },
+      "why": {
+        "en": "Apple wanted one design language from watch to headset and had chips fast enough for real-time refraction.",
+        "ja": "腕時計からヘッドセットまでを1つの言語でそろえる狙いがありました。屈折をその場で計算できるチップがあったことも理由です。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Apple announced Liquid Glass on 9 June 2025 as a translucent material that refracts its surroundings.",
+            "ja": "Appleは2025年6月9日、周囲を屈折させる半透明の素材としてLiquid Glassを発表しました。"
+          },
+          "url": "https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/",
+          "sourceTitle": "Apple introduces a delightful and elegant new software design",
+          "publisher": "Apple",
+          "date": "2025-06-09",
+          "quote": "translucent material reflects and refracts its surroundings",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "NN/g's review said the result is often invisible controls.",
+            "ja": "NN/gは、操作部品が見えなくなりがちだと評価しました。"
+          },
+          "url": "https://www.nngroup.com/articles/liquid-glass/",
+          "sourceTitle": "Liquid Glass Is Cracked, and Usability Suffers in iOS 26",
+          "publisher": "Nielsen Norman Group",
+          "date": "2025-10-10",
+          "quote": "Liquid Glass makes UI elements translucent and bubbly. The result is light, airy — and often invisible.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "iOS 26.1 (November 2025) let users choose Clear or Tinted.",
+            "ja": "2025年11月のiOS 26.1で、ClearとTintedを選べるようになりました。"
+          },
+          "url": "https://techcrunch.com/2025/11/04/ios-26-1-lets-you-turn-down-liquid-glass-transparency/",
+          "sourceTitle": "iOS 26.1 lets you turn down liquid glass' transparency",
+          "publisher": "TechCrunch",
+          "date": "2025-11-04",
+          "quote": "select either the original “Clear” option or a more opaque “Tinted” option",
+          "strength": "secondary"
+        },
+        {
+          "text": {
+            "en": "iOS 27 added a slider from ultraclear to fully tinted and improved contrast.",
+            "ja": "iOS 27は、極めて透明から完全な着色まで選べるスライダーを加え、コントラストも改善しました。"
+          },
+          "url": "https://www.apple.com/os/ios/",
+          "sourceTitle": "OS - iOS 27",
+          "publisher": "Apple",
+          "date": "2026",
+          "quote": "a new slider lets you easily customize how Liquid Glass looks, from ultraclear to fully tinted",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Apps built with the iOS 27 SDK can no longer opt out.",
+            "ja": "iOS 27のSDKで作るアプリは、旧デザインのままにする設定が効かなくなりました。"
+          },
+          "url": "https://developer.apple.com/documentation/bundleresources/information-property-list/uidesignrequirescompatibility",
+          "sourceTitle": "UIDesignRequiresCompatibility",
+          "publisher": "Apple Developer Documentation",
+          "date": null,
+          "quote": "The system ignores this key when you build for iOS 27 or later",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Apple's own guidelines keep the glass out of the content layer.",
+            "ja": "Appleの指針は、コンテンツの層にLiquid Glassを使わないよう求めています。"
+          },
+          "url": "https://developer.apple.com/design/human-interface-guidelines/materials",
+          "sourceTitle": "Materials - Human Interface Guidelines",
+          "publisher": "Apple",
+          "date": null,
+          "quote": "Don’t use Liquid Glass in the content layer",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Apple did not withdraw Liquid Glass; it made it adjustable and, for new builds, mandatory. A web imitation with backdrop-filter gives blur, not real refraction. It is a material for controls, so copying it onto cards goes against Apple's own guideline.",
+        "ja": "AppleはLiquid Glassを撤回していません。調整できるようにしたうえで、新しくビルドするアプリには必須にしました。Webのbackdrop-filterで再現できるのはぼかしまでで、本物の屈折にはなりません。操作部品のための素材なので、カードに使うのはApple自身の指針に反します。"
+      },
+      "visual": {
+        "en": "Mail app with content edge to edge and floating controls. Apple publishes behaviour, not CSS, so values are approximations except where noted. Photo or colourful wallpaper behind; list on opaque #ffffff / #000. Floating pill toolbar, 48-52px high, full radius, inset 16-21px from the edges: background rgba(255,255,255,.18); backdrop-filter:blur(12px) saturate(180%); border 1px solid rgba(255,255,255,.45); box-shadow inset 0 1px 1px rgba(255,255,255,.7), inset 0 -1px 1px rgba(255,255,255,.25), 0 8px 30px rgba(0,0,0,.18). Optional SVG feDisplacementMap at the rim for refraction in Chromium. Separate round 48px search button beside the tab bar; bar shrinks on scroll. SF Pro (-apple-system) 17px, bold left titles 34px; accent #007aff. Slider 0-100 as the exhibit's key control: maps fill alpha .08 to .85 and blur 4px to 30px. Presets: 'iOS 26.0' alpha .18; 'iOS 26.1 Tinted' .7; 'iOS 27 default' about .45 with darker rim rgba(0,0,0,.12). Documented by Apple: over bright content, clear glass gets a dark dimming layer of 35% opacity."
+      },
+      "rule": {
+        "do": {
+          "en": "Limit glass to floating controls and give users an opaque alternative.",
+          "ja": "ガラスは浮いている操作部品だけに使い、不透明な表示も選べるようにします。"
+        },
+        "avoid": {
+          "en": "Glass on glass, or glass behind body text.",
+          "ja": "ガラスの重ね掛けや、本文の背景に使うこと。"
+        },
+        "check": {
+          "en": "With prefers-reduced-transparency or prefers-contrast: more, backgrounds must be opaque; text contrast at least 4.5:1 over both black and white backdrops."
+        },
+        "level": "should"
+      }
+    }
+  ],
+  "openQuestions": [
+    "shadcn/ui's start date rests on the GitHub API creation date of the repository (2023-01-04, https://api.github.com/repos/shadcn-ui/ui); the original launch post was not found.",
+    "Microsoft's archived Windows Phone theme page no longer renders its accent-colour table, so the Metro hex values are approximations.",
+    "No primary source for the first use of 'neo-brutalism', or for Gumroad's redesign announcement; Gumroad is only cited by NN/g without a date.",
+    "No primary Apple or Microsoft document links bento grids to Metro tiles; who coined 'bento grid' is also unsourced.",
+    "The date of Malewicz's neumorphism article (commonly given as December 2019) and the original Dribbble shots could not be opened directly.",
+    "Brad Frost's Atomic Design post is commonly dated June 2013, but the page as fetched shows no date. The first public use of the term 'design tokens' (often said to be 2014) has no primary source here.",
+    "No Apple Newsroom text for iOS 27 was found; the changes are sourced to Apple's iOS 27 product page and developer documentation. Exact opacity and blur values are not published.",
+    "No dated first sighting of the purple-gradient AI look; the 2024 start is an estimate. No study tests the 'indigo-500 caused it' story.",
+    "ChatGPT and Gemini colour and size values are approximations; neither vendor publishes an interface spec.",
+    "The original React open-sourcing talk (JSConf US, May 2013) was not opened; the earliest source used is the React blog of 5 June 2013.",
+    "The start of the 'Linear look' as an imitated style has no dated source; the only hard evidence is the archived January 2021 site and Linear's own 2024 and 2026 posts.",
+    "Era end years for Bootstrap (2018), flat design (2015), glassmorphism (2025) and corporate illustration (2023) are editorial cut-offs, not documented endings."
+  ]
+}

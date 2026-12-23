@@ -1,0 +1,22 @@
+---
+import labels from '../lib/chart-labels.mjs';
+const { data, lang, id } = Astro.props as { data: any; lang: 'en' | 'ja'; id: string };
+const tr = (s: string) => (lang === 'ja' ? labels[s] ?? s : s);
+const pct = data.unit.startsWith('%');
+const max = pct ? 100 : Math.max(...data.series.map((s: any) => s.value));
+const show = (v: number) => (pct ? v + '%' : v.toLocaleString('en'));
+const line = data.series.length > 5 && data.series.every((s: any) => /^\d{4}$/.test(s.label));
+const lo = 70, hi = 90, X = (i: number) => 34 + (i * 540) / (data.series.length - 1), Y = (v: number) => 200 - ((v - lo) / (hi - lo)) * 180;
+---
+<figure class="chart" id={'chart-' + id}>
+  <figcaption>{tr(data.unit)}</figcaption>
+  {line ? (
+    <svg viewBox="0 0 600 235" role="img" aria-label={data.series.map((s: any) => `${s.label}: ${show(s.value)}`).join(', ')}>
+      {[70, 80, 90].map((g) => <><line class="g" x1="34" x2="590" y1={Y(g)} y2={Y(g)} /><text x="0" y={Y(g) + 4}>{g}</text></>)}
+      <polyline class="l" points={data.series.map((s: any, i: number) => `${X(i)},${Y(s.value)}`).join(' ')} />
+      {data.series.map((s: any, i: number) => <><circle cx={X(i)} cy={Y(s.value)} r="5"><title>{s.label + ': ' + show(s.value)}</title></circle><text x={X(i)} y={Y(s.value) - 12} text-anchor="middle">{s.value}</text><text x={X(i)} y="225" text-anchor="middle">{s.label}</text></>)}
+    </svg>
+  ) : (
+    <dl>{data.series.map((s: any) => <div><dt><span>{tr(s.label)}</span><b>{show(s.value)}</b></dt><dd><i style={`width:${(s.value / max) * 100}%`}></i></dd></div>)}</dl>
+  )}
+</figure>

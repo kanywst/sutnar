@@ -1,0 +1,2499 @@
+{
+  "topic": "patterns",
+  "asOf": "2026-12-24",
+  "items": [
+    {
+      "id": "sidebar-vs-top-bar",
+      "group": "navigation",
+      "title": {
+        "en": "Sidebar or top bar",
+        "ja": "サイドバーかトップバーか"
+      },
+      "summary": {
+        "en": "Two ways to show the main sections of an app: a list down the left edge, or a row across the top.",
+        "ja": "アプリの主要セクションの見せ方は2つあります。左端に縦に並べるか、上に横一列で並べるかです。"
+      },
+      "why": {
+        "en": "Use a sidebar when there are more than about five sections, when the list will grow, or when people move between sections all day. Do not use it when there are five or fewer sections and the content needs the full width; use a top bar then. A vertical list can grow without shortening labels; a row runs out of width.",
+        "ja": "セクションが5つを超える、今後増える、一日中行き来する、という場合はサイドバーを使います。5つ以下で、コンテンツに横幅をすべて使いたい場合は使わず、トップバーにします。縦のリストはラベルを縮めずに項目を増やせますが、横一列は幅が先に尽きます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Microsoft recommends top navigation for five or fewer equally important categories, and left navigation for 5-10.",
+            "ja": "Microsoftは、同じ重要度のカテゴリが5つ以下なら上部、5〜10なら左のナビゲーションを勧めています。"
+          },
+          "url": "https://learn.microsoft.com/en-us/windows/apps/design/controls/navigationview",
+          "sourceTitle": "NavigationView",
+          "publisher": "Microsoft Learn",
+          "date": null,
+          "quote": "You have 5 or fewer top-level navigation categories that are equally important",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "NN/g recommends vertical navigation for broad or growing structures, at the cost of space.",
+            "ja": "NN/gは、項目が多い、または増えていく構造には縦のナビゲーションが合うとし、代わりに場所を取ると述べています。"
+          },
+          "url": "https://www.nngroup.com/articles/vertical-nav/",
+          "sourceTitle": "Left-Side Vertical Navigation on Desktop",
+          "publisher": "Nielsen Norman Group",
+          "date": "2021-05-16",
+          "quote": "Vertical navigation is a good fit for broad or growing IAs, but takes up more space than horizontal navigation.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "In a 1987 experiment with eight operators, people found items faster in vertical menus than in horizontal ones.",
+            "ja": "1987年の実験（被験者8人）では、横より縦のメニューのほうが項目を早く見つけられました。"
+          },
+          "url": "https://api.crossref.org/works/10.1177/154193128703100705",
+          "sourceTitle": "Comparison of Horizontal and Vertical Menu Formats",
+          "publisher": "Human Factors Society (Crossref record)",
+          "date": "1987",
+          "quote": "operator search time is shorter for vertical than for horizontal menus",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "The five-item line is a design-system convention, not a measured threshold. The menu experiment had eight people and 1980s screens. No study found compares a sidebar with a top bar in a modern web app.",
+        "ja": "「5つ」という境目はデザインシステムの慣例で、測定された閾値ではありません。メニューの実験は8人、1980年代の画面によるものです。現代のWebアプリでサイドバーとトップバーを比べた研究は見つかりませんでした。"
+      },
+      "visual": {
+        "en": "Two 320x200 app frames side by side, both with the same 8 sections. Left: 72px sidebar, all 8 labels readable at 11px, one highlighted with a #E8EEFC pill. Right: top bar where 5 labels fit and the rest fall into a 'More' button. A stepper changes the section count from 3 to 12 so the reader sees the top bar overflow while the sidebar just gets longer."
+      },
+      "rule": {
+        "do": {
+          "en": "Use a labelled left sidebar when the app has more than 5 top-level sections; use a top bar for 5 or fewer.",
+          "ja": "トップレベルのセクションが5つを超えるならラベル付きの左サイドバー、5つ以下ならトップバーを使います。"
+        },
+        "avoid": {
+          "en": "Do not shorten labels, shrink type or merge sections just to fit one row.",
+          "ja": "横一列に収めるためだけに、ラベルを短くしたり、文字を小さくしたり、セクションを統合したりしないでください。"
+        },
+        "check": {
+          "en": "At 1280px width, count top-level links in the main nav element. If it is a horizontal row with more than 5 links, or any link is inside an overflow menu, flag it. Every item must have visible text (non-empty innerText)."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "tabs",
+      "group": "navigation",
+      "title": {
+        "en": "Tabs",
+        "ja": "タブ"
+      },
+      "summary": {
+        "en": "Tabs swap between sibling panels in the same place, showing one at a time.",
+        "ja": "タブは、同じ場所で並列のパネルを切り替え、一度に1つだけ見せます。"
+      },
+      "why": {
+        "en": "Use when the content splits into a few clearly named groups and most people need only one of them. Do not use when people must compare panels, read everything in order, or when the labels do not fit one row. Hiding panels saves space only if nobody needs two at once.",
+        "ja": "内容が、はっきり名前の付く少数のグループに分かれ、多くの人がそのうち1つだけを必要とするときに使います。パネル同士を比べる、順に全部読む、ラベルが1行に収まらない、という場合は使いません。隠して場所を節約できるのは、2つ同時に見る必要がないときだけです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "GOV.UK warns that not everyone notices tabs or understands them.",
+            "ja": "GOV.UKは、タブに気づかない人や仕組みがわからない人もいると注意しています。"
+          },
+          "url": "https://design-system.service.gov.uk/components/tabs/",
+          "sourceTitle": "Tabs",
+          "publisher": "GOV.UK Design System",
+          "date": null,
+          "quote": "Tabs hide content from users and not everyone will notice them or understand how they work.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "GOV.UK sees tabs as a better fit for regular users, such as caseworkers.",
+            "ja": "GOV.UKは、業務システムの担当者など、日常的に使う人にはタブが向くとしています。"
+          },
+          "url": "https://design-system.service.gov.uk/components/tabs/",
+          "sourceTitle": "Tabs",
+          "publisher": "GOV.UK Design System",
+          "date": null,
+          "quote": "Tabs can work well for people who use a service regularly, for example, users of a caseworking system.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "NN/g says tabs load short-term memory when people need to compare what is under them.",
+            "ja": "NN/gは、タブの中身を見比べる必要がある場合、短期記憶に負担がかかるとしています。"
+          },
+          "url": "https://www.nngroup.com/articles/tabs-used-right/",
+          "sourceTitle": "Tabs, Used Right",
+          "publisher": "Nielsen Norman Group",
+          "date": "2024-08-02",
+          "quote": "a tab-based design taxes users’ short-term memory, increases cognitive load and interaction cost",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "The ARIA pattern defines keyboard behaviour for tabs, including manual activation with Space or Enter.",
+            "ja": "ARIAのパターンは、SpaceやEnterによる手動切り替えなど、タブのキーボード操作を定めています。"
+          },
+          "url": "https://www.w3.org/WAI/ARIA/apg/patterns/tabs/",
+          "sourceTitle": "Tabs Pattern",
+          "publisher": "W3C WAI-ARIA APG",
+          "date": null,
+          "quote": "users activate a tab and display its panel by pressing Space or Enter",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Guidance is based on usability testing, not published measurements. GOV.UK's caution comes from public services used once; it is less strict for daily tools.",
+        "ja": "指針はユーザビリティテストに基づくもので、公開された測定値はありません。GOV.UKの慎重さは、一度しか使わない公共サービスを前提としています。毎日使うツールにはもう少し緩やかです。"
+      },
+      "visual": {
+        "en": "A settings card with 3 tabs (Profile, Billing, Members), 2px #1F5FD6 underline on the active one. Beside it, a plan comparison broken into tabs, with a prompt 'Which plan has more storage?' so the reader has to flip back and forth; a toggle turns it into one table."
+      },
+      "rule": {
+        "do": {
+          "en": "Use one row of short text tabs for sibling views that people read one at a time.",
+          "ja": "1つずつ読む並列のビューに、短い文字ラベルのタブを1行で使います。"
+        },
+        "avoid": {
+          "en": "Do not put content people must compare, or sequential steps, behind tabs.",
+          "ja": "見比べる内容や、順番のある手順をタブに入れないでください。"
+        },
+        "check": {
+          "en": "Each role=tab has aria-selected and aria-controls, exactly one is selected, arrow keys move focus between tabs. At 375px and 1280px all tabs share the same offsetTop (one row)."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "breadcrumbs",
+      "group": "navigation",
+      "title": {
+        "en": "Breadcrumbs",
+        "ja": "パンくずリスト"
+      },
+      "summary": {
+        "en": "A short trail of links from the top of the hierarchy down to the current page.",
+        "ja": "階層の最上位から現在のページまでを、短いリンクの列で示します。"
+      },
+      "why": {
+        "en": "Use when content is three or more levels deep and people arrive in the middle from search, a notification or a shared link. Do not use in flat apps with one or two levels, in linear flows, or as a history of visited pages.",
+        "ja": "階層が3段以上あり、検索や通知、共有リンクから途中のページに直接来る人がいるときに使います。1〜2階層の平らなアプリ、一直線の手順、訪問履歴の代わりには使いません。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "NN/g says a hierarchy of one or two levels does not need breadcrumbs.",
+            "ja": "NN/gは、1〜2階層ならパンくずは不要としています。"
+          },
+          "url": "https://www.nngroup.com/articles/breadcrumbs/",
+          "sourceTitle": "Breadcrumbs: 11 Design Guidelines for Desktop and Mobile",
+          "publisher": "Nielsen Norman Group",
+          "date": "2018-12-23",
+          "quote": "For sites with flat hierarchies with only 1 or 2 levels of categories, a breadcrumb isn’t needed as a wayfinding device.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Breadcrumbs show position in the hierarchy, not the path the user took.",
+            "ja": "パンくずが示すのは階層上の位置で、たどってきた経路ではありません。"
+          },
+          "url": "https://www.nngroup.com/articles/breadcrumbs/",
+          "sourceTitle": "Breadcrumbs: 11 Design Guidelines for Desktop and Mobile",
+          "publisher": "Nielsen Norman Group",
+          "date": "2018-12-23",
+          "quote": "Breadcrumbs Should Display the Current Location in the Site’s Hierarchical Structure, Not the Session History.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "The ARIA pattern marks the current page with aria-current.",
+            "ja": "ARIAのパターンでは、現在のページをaria-currentで示します。"
+          },
+          "url": "https://www.w3.org/WAI/ARIA/apg/patterns/breadcrumb/",
+          "sourceTitle": "Breadcrumb Pattern",
+          "publisher": "W3C WAI-ARIA APG",
+          "date": null,
+          "quote": "The link to the current page has aria-current set to page.",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Expert guidance and convention; no measured effect was found for web apps. On small screens a full trail can push content down.",
+        "ja": "専門家の指針と慣例によるもので、Webアプリでの効果を測った資料は見つかりませんでした。小さい画面では、全階層を出すと本文が押し下げられます。"
+      },
+      "visual": {
+        "en": "A 13px trail 'Projects / Website / Issues / #214' above a page title, last crumb in #555 and not a link. A toggle flattens the app to one level, and the trail collapses to a single crumb that repeats the title, showing why it is useless there."
+      },
+      "rule": {
+        "do": {
+          "en": "Show the hierarchy path above the title on pages three or more levels deep, with the current page last and not linked.",
+          "ja": "3階層以上のページでは、タイトルの上に階層の経路を出し、現在のページは最後に、リンクなしで置きます。"
+        },
+        "avoid": {
+          "en": "Do not use breadcrumbs as the only navigation or as visit history.",
+          "ja": "パンくずを唯一のナビゲーションや訪問履歴にしないでください。"
+        },
+        "check": {
+          "en": "On a page at depth >= 3, find a nav landmark whose links match the ancestors in URL or route order; the current item is not a link or has aria-current='page'. The trail stays on one line at 375px."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "command-palette",
+      "group": "navigation",
+      "title": {
+        "en": "Command palette",
+        "ja": "コマンドパレット"
+      },
+      "summary": {
+        "en": "A keyboard-opened search box that jumps to pages and runs commands.",
+        "ja": "キーボードで開く検索欄です。ページへの移動やコマンドの実行ができます。"
+      },
+      "why": {
+        "en": "Use when people work in the app for hours and there are many destinations or commands. Do not use it as the only route to anything, or in an app people open a few times a year. It speeds up people who already know the names of things and does not help those who do not.",
+        "ja": "何時間もアプリで作業する人がいて、行き先やコマンドが多いときに使います。何かへの唯一の入口にはしません。年に数回しか開かないアプリにも使いません。名前を知っている人は速くなりますが、知らない人の助けにはなりません。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "NN/g defines accelerators as optional faster routes for expert users that do not get in novices' way.",
+            "ja": "NN/gは、近道の機能を、初心者の邪魔をせずに熟練者を速くするものと位置づけています。"
+          },
+          "url": "https://www.nngroup.com/articles/ui-accelerators/",
+          "sourceTitle": "Accelerators Maximize Efficiency in User Interfaces",
+          "publisher": "Nielsen Norman Group",
+          "date": "2024-10-18",
+          "quote": "support expert users by speeding up their interactions, without hindering novice users",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "VS Code tells extension authors that findability depends on command names.",
+            "ja": "VS Codeは、コマンドを見つけられるかどうかは名前の付け方で決まると説明しています。"
+          },
+          "url": "https://code.visualstudio.com/api/ux-guidelines/command-palette",
+          "sourceTitle": "Command Palette UX guidelines",
+          "publisher": "Visual Studio Code",
+          "date": "2026-12",
+          "quote": "It's important that your command names are labeled appropriately so users can easily find them.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "In July 2025 GitHub paused a plan to remove its command palette after user feedback.",
+            "ja": "GitHubは2025年7月、利用者の声を受けてコマンドパレットの廃止計画を止めました。"
+          },
+          "url": "https://github.blog/changelog/2025-07-15-upcoming-deprecation-of-github-command-palette-feature-preview/",
+          "sourceTitle": "Update: Pausing Command Palette Deprecation",
+          "publisher": "GitHub Changelog",
+          "date": "2025-07-16",
+          "quote": "We’re pausing the planned deprecation of Command Palette.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "GitHub said its usage metrics had not captured how much some developers relied on the palette.",
+            "ja": "GitHubは、利用データだけでは一部の開発者にとっての価値が見えていなかったと述べています。"
+          },
+          "url": "https://github.blog/changelog/2025-07-15-upcoming-deprecation-of-github-command-palette-feature-preview/",
+          "sourceTitle": "Update: Pausing Command Palette Deprecation",
+          "publisher": "GitHub Changelog",
+          "date": "2025-07-16",
+          "quote": "helped us better understand its value beyond what our usage metrics captured",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Evidence is convention plus product experience. No controlled study of command palettes was found. GitHub's case shows both sides: usage looked low enough to plan removal, yet some users depended on it.",
+        "ja": "根拠は慣例と製品での経験で、コマンドパレットの比較実験は見つかりませんでした。GitHubの例は両面を示しています。廃止を計画するほど利用が少なく見えた一方で、頼り切っている人もいました。"
+      },
+      "visual": {
+        "en": "A 420px palette with 12px radius over a dimmed app; typing 'inv' filters 6 rows to 'Invite member' and 'Open invoices', each with its shortcut in a grey key cap on the right. Next to it, the same 'Invite member' button is highlighted in the normal UI to show the second route."
+      },
+      "rule": {
+        "do": {
+          "en": "Offer a palette (Ctrl/Cmd+K) as a second route in tools used daily, and show each command's shortcut in the results.",
+          "ja": "毎日使うツールでは、2つ目の経路としてパレット（Ctrl/Cmd+K）を用意し、結果に各コマンドのショートカットを表示します。"
+        },
+        "avoid": {
+          "en": "Do not make the palette the only way to reach a page or action.",
+          "ja": "ページや操作への唯一の経路にしないでください。"
+        },
+        "check": {
+          "en": "Press Ctrl/Cmd+K: a dialog with a focused text input opens; Escape closes it and returns focus. For every palette entry, find a visible link or button elsewhere in the app that does the same thing. A visible button must also open the palette."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "hidden-nav-and-bottom-bar",
+      "group": "navigation",
+      "title": {
+        "en": "Hidden menu, bottom bar or visible links",
+        "ja": "ハンバーガーメニュー、ボトムバー、常時表示"
+      },
+      "summary": {
+        "en": "When space is short, navigation can hide behind a menu icon, sit in a bar at the bottom, or stay visible.",
+        "ja": "場所が足りないとき、ナビゲーションはメニューアイコンに隠す、下部のバーに置く、見せたままにする、の3通りがあります。"
+      },
+      "why": {
+        "en": "Use a bottom bar on phones for three to five equally important destinations. Use a menu icon on small screens when there are more, and keep the most used ones visible beside it. Do not hide navigation on desktop: people use what they can see.",
+        "ja": "スマートフォンで同じ重要度の行き先が3〜5個なら、ボトムバーを使います。それより多ければ小さい画面に限ってメニューアイコンに入れ、よく使うものは横に見せておきます。デスクトップでは隠しません。人は見えているものを使うからです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "In a 179-person study, hidden menus on desktop were used in 27% of cases; visible navigation in 48% and combined navigation in 50%.",
+            "ja": "179人の調査では、デスクトップの隠れたメニューが使われたのは27%でした。常時表示は48%、併用は50%です。"
+          },
+          "url": "https://www.nngroup.com/articles/hamburger-menus/",
+          "sourceTitle": "Hamburger Menus and Hidden Navigation Hurt UX Metrics",
+          "publisher": "Nielsen Norman Group",
+          "date": "2016-06-26",
+          "quote": "On desktop, people used the hidden menus in only 27% of the cases",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "On phones hidden navigation was used in 57% of cases, against 86% when some links stayed visible beside the menu.",
+            "ja": "スマートフォンでは隠れたナビゲーションの利用は57%、一部を見せた併用型は86%でした。"
+          },
+          "url": "https://www.nngroup.com/articles/hamburger-menus/",
+          "sourceTitle": "Hamburger Menus and Hidden Navigation Hurt UX Metrics",
+          "publisher": "Nielsen Norman Group",
+          "date": "2016-06-26",
+          "quote": "On mobile people used the hidden navigation in 57% of the cases, and the combo navigation in 86% of the cases",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Android guidance limits the bottom navigation bar to three to five equally important destinations.",
+            "ja": "Androidの指針では、ボトムナビゲーションは同じ重要度の行き先3〜5個までです。"
+          },
+          "url": "https://developer.android.com/develop/ui/compose/components/navigation-bar",
+          "sourceTitle": "Navigation bar",
+          "publisher": "Android Developers",
+          "date": null,
+          "quote": "Three to five destinations of equal importance",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "The NN/g study is from 2016 and tested six content and shopping sites, not apps. People may recognise the icon more now; no newer study of the same size was found. The 3-5 range is a platform convention.",
+        "ja": "NN/gの調査は2016年のもので、対象はアプリではなく6つのサイトです。今はアイコンの認知が進んでいる可能性がありますが、同規模の新しい調査は見つかりませんでした。3〜5個という範囲はプラットフォームの慣例です。"
+      },
+      "visual": {
+        "en": "Three 160x300 phone frames with the same 4 destinations: menu icon only; bottom bar with 4 icon+label items 56px high; menu icon plus 2 visible links. Under each a horizontal bar with the study figure where one exists (57%, 86%), and 'not tested' under the bottom bar."
+      },
+      "rule": {
+        "do": {
+          "en": "Keep navigation visible at desktop widths; on phones use a labelled bottom bar for 3-5 main destinations.",
+          "ja": "デスクトップ幅ではナビゲーションを見せたままにし、スマートフォンでは主な行き先が3〜5個ならラベル付きのボトムバーを使います。"
+        },
+        "avoid": {
+          "en": "Do not put the main navigation behind a menu icon at widths of 1024px or more.",
+          "ja": "幅1024px以上で、主要ナビゲーションをメニューアイコンの中に隠さないでください。"
+        },
+        "check": {
+          "en": "At 1280px, main nav links are visible without a click (non-zero box, not display:none). At 375px, a bottom bar has 3-5 items, each with visible text. The 1024px cut-off is this guide's choice, not from the study."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "table-vs-list-vs-cards",
+      "group": "data",
+      "title": {
+        "en": "Table, list or cards",
+        "ja": "テーブル、リスト、カード"
+      },
+      "summary": {
+        "en": "Three ways to show a set of records: rows and columns, one line per item, or a grid of boxes.",
+        "ja": "記録の集まりを見せる方法は3つです。行と列の表、1件1行のリスト、箱を並べたカードです。"
+      },
+      "why": {
+        "en": "Use a table when people compare values or act on many records. Use a list when they look for one item by name. Use cards when they browse mixed or image-led items. Do not use cards for uniform records people scan or compare: the values sit in a different place on every card.",
+        "ja": "値を比べる、多くの記録をまとめて操作する、という場合はテーブルを使います。名前で1件を探すならリスト、画像中心や種類の混ざった項目を眺めるならカードです。同じ形の記録を見渡したり比べたりする場面ではカードを使いません。見たい値の位置が揃わないからです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "NN/g finds card layouts harder to scan than lists.",
+            "ja": "NN/gは、カードはリストより見渡しにくいとしています。"
+          },
+          "url": "https://www.nngroup.com/articles/cards-component/",
+          "sourceTitle": "Cards: UI-Component Definition",
+          "publisher": "Nielsen Norman Group",
+          "date": "2016-11-06",
+          "quote": "Card layouts are less scannable than lists.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Cards suit browsing better than searching.",
+            "ja": "カードは、探すより眺める場面に向いています。"
+          },
+          "url": "https://www.nngroup.com/articles/cards-component/",
+          "sourceTitle": "Cards: UI-Component Definition",
+          "publisher": "Nielsen Norman Group",
+          "date": "2016-11-06",
+          "quote": "Cards are better suited when users browse for information than when they search.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "NN/g lists the four jobs of a data table: find, compare, edit one row, and act on records.",
+            "ja": "NN/gは、データテーブルの役割を、探す、比べる、1件を編集する、操作する、の4つに整理しています。"
+          },
+          "url": "https://www.nngroup.com/articles/data-tables/",
+          "sourceTitle": "Data Tables: Four Major User Tasks",
+          "publisher": "Nielsen Norman Group",
+          "date": "2022-04-03",
+          "quote": "find records that fit specific criteria, compare data, view/edit/add a single row’s data, and take actions on records",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "In Baymard's testing of electronics parts sites, tables let people scan and compare detailed specs quickly on desktop.",
+            "ja": "Baymardが電子部品サイトで行ったテストでは、デスクトップの表で細かい仕様をすばやく見比べられました。"
+          },
+          "url": "https://baymard.com/research-articles/use-product-tables-for-desktop-product-listings",
+          "sourceTitle": "B2B Electronics: Use Product Tables on Desktop",
+          "publisher": "Baymard Institute",
+          "date": "2024-04-10",
+          "quote": "allow users to quickly scan, evaluate, and compare a wide array of complex product information",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "The table findings are qualitative and from B2B catalogues. The same Baymard article prefers lists over tables on phones.",
+        "ja": "表に関する知見は定性的なもので、法人向けカタログでの結果です。同じ記事は、スマートフォンでは表よりリストを勧めています。"
+      },
+      "visual": {
+        "en": "The same 6 invoices drawn three ways with a switch: table (36px rows, right-aligned amounts with tabular-nums), list (one line each), cards (2x3 grid). A prompt 'Find the largest overdue invoice' lets the reader feel the difference."
+      },
+      "rule": {
+        "do": {
+          "en": "Use a table for records people compare; keep the header row and the name column fixed while scrolling.",
+          "ja": "比べる記録にはテーブルを使い、スクロール中もヘッダー行と名前の列を固定します。"
+        },
+        "avoid": {
+          "en": "Do not use a card grid for records that share the same fields and get compared.",
+          "ja": "同じ項目を持ち、見比べる記録にカードのグリッドを使わないでください。"
+        },
+        "check": {
+          "en": "Records with 3 or more shared fields use a table element with th. Scroll the container: the header row stays at the same top position. The first column is a human-readable name, not an ID. Numeric cells compute to text-align right or end (convention)."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "filters-and-sort",
+      "group": "data",
+      "title": {
+        "en": "Filters and sorting",
+        "ja": "絞り込みと並べ替え"
+      },
+      "summary": {
+        "en": "Filters remove records; sorting reorders them. Results can update at once or after an Apply button.",
+        "ja": "絞り込みは記録を減らし、並べ替えは順番を変えます。結果はすぐ更新する方法と、「適用」ボタンで更新する方法があります。"
+      },
+      "why": {
+        "en": "Update instantly when results come back fast and people explore. Use an Apply button when queries are slow, on phones, or when people set several conditions at once. Do not leave active filters visible only inside the panel: people lose track of why rows are missing.",
+        "ja": "結果がすぐ返り、探りながら使う場面では即時更新にします。応答が遅い、スマートフォンで使う、条件を一度に複数決める、という場合は「適用」ボタンを使います。適用中の条件をパネル内だけに表示してはいけません。なぜ件数が減ったのかわからなくなります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "NN/g recommends instant filters for exploratory use and batch filters when criteria are clear or the site is slow.",
+            "ja": "NN/gは、探りながら使うなら即時、条件が明確またはサイトが遅いなら一括適用を勧めています。"
+          },
+          "url": "https://www.nngroup.com/articles/applying-filters/",
+          "sourceTitle": "User Intent Affects Filter Design",
+          "publisher": "Nielsen Norman Group",
+          "date": "2016-02-07",
+          "quote": "Use interactive filters if your users are exploratory in their search.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Carbon also recommends batch filtering when data comes back slowly.",
+            "ja": "Carbonも、データの返りが遅い場合は一括適用を勧めています。"
+          },
+          "url": "https://carbondesignsystem.com/patterns/filtering/",
+          "sourceTitle": "Filtering",
+          "publisher": "IBM Carbon Design System",
+          "date": null,
+          "quote": "Batch filtering is also a good solution for slow data-return speeds.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Baymard's testing found that missing overviews of applied filters slowed or disoriented some people; 28% of benchmarked sites had none.",
+            "ja": "Baymardのテストでは、適用中の条件の一覧がないと操作が遅れたり迷ったりする人がいました。調査対象サイトの28%に一覧がありませんでした。"
+          },
+          "url": "https://baymard.com/blog/how-to-design-applied-filters",
+          "sourceTitle": "Display Applied Filters in an Overview",
+          "publisher": "Baymard Institute",
+          "date": "2020-10-06",
+          "quote": "28% of sites across our UX benchmarks don’t display an overview at all",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "The ARIA example marks the sorted column with aria-sort and puts a button in each sortable header.",
+            "ja": "ARIAの例では、並べ替え中の列にaria-sortを付け、見出しの中にボタンを置きます。"
+          },
+          "url": "https://www.w3.org/WAI/ARIA/apg/patterns/table/examples/sortable-table/",
+          "sourceTitle": "Sortable Table Example",
+          "publisher": "W3C WAI-ARIA APG",
+          "date": null,
+          "quote": "The aria-sort attribute is set on the column header of the currently sorted column",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Most filter research is on shops, not work apps. No source gives a response-time limit for choosing instant updates.",
+        "ja": "絞り込みの研究の多くは業務アプリではなくECサイトのものです。即時更新を選べる応答時間の上限を示した資料はありませんでした。"
+      },
+      "visual": {
+        "en": "A 10-row table with a filter panel. Selecting 'Overdue' adds a removable chip 'Status: Overdue x' above the table and changes '248 results' to '12 results'. A latency slider (100 ms to 3 s) shows instant mode flickering four times against one Apply click."
+      },
+      "rule": {
+        "do": {
+          "en": "Show every active filter as a removable chip above the results, with a result count and a clear-all action.",
+          "ja": "適用中の条件はすべて、結果の上に外せるチップとして表示し、件数と一括解除も置きます。"
+        },
+        "avoid": {
+          "en": "Do not refetch on every click when responses are slow.",
+          "ja": "応答が遅いときに、クリックのたびに再取得しないでください。"
+        },
+        "check": {
+          "en": "Apply 2 filters: 2 removable chips and an updated count appear outside the filter panel; removing one restores rows. Sort a column: exactly one th has aria-sort='ascending' or 'descending'. Reload: filters persist in the URL (this last check is convention)."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "pagination-infinite-load-more",
+      "group": "data",
+      "title": {
+        "en": "Pagination, infinite scroll or Load more",
+        "ja": "ページ送り、無限スクロール、もっと見る"
+      },
+      "summary": {
+        "en": "Three ways to reveal a long list: numbered pages, automatic loading, or a button that adds more.",
+        "ja": "長いリストの見せ方は3つです。番号付きのページ、自動読み込み、続きを足すボタンです。"
+      },
+      "why": {
+        "en": "Use pagination when people look for a specific record, return to it, or need a position to refer to. Use Load more for browsing lists of a moderate size. Use infinite scroll only for feeds with no goal and no footer. Do not use infinite scroll for search results or work queues.",
+        "ja": "特定の記録を探す、後で戻る、位置を伝える必要がある、という場合はページ送りにします。ほどほどの長さの一覧を眺めるなら「もっと見る」です。無限スクロールは、目的なく眺めるフィードで、フッターがない場合だけにします。検索結果や業務の一覧には使いません。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "In Baymard's shop testing, infinite scroll made people view far more items but pay less attention to each.",
+            "ja": "BaymardのECサイトのテストでは、無限スクロールは見る件数が大きく増える一方、1件ごとの注意は薄れました。"
+          },
+          "url": "https://www.smashingmagazine.com/2016/03/pagination-infinite-scrolling-load-more-buttons/",
+          "sourceTitle": "Infinite Scrolling, Pagination Or Load More Buttons?",
+          "publisher": "Baymard Institute, Smashing Magazine",
+          "date": "2016-03-01",
+          "quote": "they tend to scan more and focus less on individual products on the list",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "The same research calls infinite scroll harmful for search results and on mobile, and prefers Load more with lazy loading.",
+            "ja": "同じ調査は、検索結果とモバイルでは無限スクロールが有害だとし、遅延読み込みと「もっと見る」の組み合わせを勧めています。"
+          },
+          "url": "https://www.smashingmagazine.com/2016/03/pagination-infinite-scrolling-load-more-buttons/",
+          "sourceTitle": "Infinite Scrolling, Pagination Or Load More Buttons?",
+          "publisher": "Baymard Institute, Smashing Magazine",
+          "date": "2016-03-01",
+          "quote": "infinite scrolling can be downright harmful to usability — in particular, for search results and on mobile",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "NN/g warns that infinite scroll can block access to the footer and makes items hard to find again.",
+            "ja": "NN/gは、無限スクロールではフッターに届かなくなり、一度見た項目を見つけ直しにくいと指摘しています。"
+          },
+          "url": "https://www.nngroup.com/articles/infinite-scrolling-tips/",
+          "sourceTitle": "Infinite Scrolling: When to Use It, When to Avoid It",
+          "publisher": "Nielsen Norman Group",
+          "date": "2022-09-04",
+          "quote": "can make it impossible to access the footer of a website",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "ARIA defines a feed role for lists that load as the user scrolls.",
+            "ja": "ARIAには、スクロールに応じて読み込むリスト向けのfeedロールがあります。"
+          },
+          "url": "https://www.w3.org/WAI/ARIA/apg/patterns/feed/",
+          "sourceTitle": "Feed Pattern",
+          "publisher": "W3C WAI-ARIA APG",
+          "date": null,
+          "quote": "A feed is a section of a page that automatically loads new sections of content as the user scrolls.",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "The evidence is mixed. Infinite scroll wins on items viewed and loses on focus, refinding and footer access. Baymard favours Load more, but only tested shops, around 2016, and gives no task times. Pagination for work apps rests on NN/g's refinding argument, not a measured comparison.",
+        "ja": "根拠は割れています。無限スクロールは、見る件数では勝り、集中、見つけ直し、フッターへの到達では劣ります。Baymardは「もっと見る」を推しますが、2016年ごろのECサイトのテストで、作業時間は公表していません。業務アプリでページ送りを選ぶ根拠は、NN/gの「見つけ直しにくい」という指摘で、測定による比較ではありません。"
+      },
+      "visual": {
+        "en": "Three 160x260 scroll boxes with 200 numbered rows: 'Rows 21-40 of 200' with page buttons; auto-loading with a footer that keeps escaping; 'Load 20 more' with the footer reachable. A task button says 'Open row 73, then go back' and shows where each one leaves you."
+      },
+      "rule": {
+        "do": {
+          "en": "Use pagination with a range and total for searchable records; use Load more for browsing.",
+          "ja": "検索対象の記録には、範囲と総件数を付けたページ送りを、眺める一覧には「もっと見る」を使います。"
+        },
+        "avoid": {
+          "en": "Do not auto-load endlessly on search results or on pages with a footer.",
+          "ja": "検索結果や、フッターのあるページで際限なく自動読み込みしないでください。"
+        },
+        "check": {
+          "en": "Open an item deep in the list, press browser Back: scroll position and page are restored (within 100px). Scroll to the bottom 3 times: the footer is reachable. Auto-loading lists use role='feed' with article children. The page or offset is in the URL."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "chart-choice",
+      "group": "data",
+      "title": {
+        "en": "Choosing a chart",
+        "ja": "グラフの選び方"
+      },
+      "summary": {
+        "en": "The chart type decides which comparison is easy to read.",
+        "ja": "グラフの種類で、どの比較が読みやすくなるかが決まります。"
+      },
+      "why": {
+        "en": "Use bars to compare amounts, a line for change over time, a scatter plot for a relationship, and a table when exact numbers matter. Do not use pies, donuts, gauges or 3D when people must judge differences. We read length and position more accurately than angle and area.",
+        "ja": "量の比較には棒、時間の変化には折れ線、関係には散布図、正確な数値が要るなら表を使います。差を見極めてほしい場面で、円、ドーナツ、ゲージ、3Dは使いません。人は角度や面積より、長さや位置を正確に読めるからです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Heer and Bostock repeated the classic 1984 experiment on reading position, length and angle with online participants.",
+            "ja": "HeerとBostockは、位置、長さ、角度の読み取りに関する1984年の古典的実験を、オンラインの参加者で再現しました。"
+          },
+          "url": "https://idl.cs.washington.edu/files/2010-MTurk-CHI.pdf",
+          "sourceTitle": "Crowdsourcing Graphical Perception (Heer and Bostock)",
+          "publisher": "ACM CHI 2010",
+          "date": "2010",
+          "quote": "We first replicated Cleveland & McGill’s seminal study [7] on Mechanical Turk.",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "NN/g tells dashboard designers to encode amounts as length and position.",
+            "ja": "NN/gは、ダッシュボードの数量を長さと位置で表すよう勧めています。"
+          },
+          "url": "https://www.nngroup.com/articles/dashboards-preattentive/",
+          "sourceTitle": "Dashboards: Making Charts and Graphs Easier to Understand",
+          "publisher": "Nielsen Norman Group",
+          "date": "2017-06-18",
+          "quote": "Visualizations should leverage human cognition and use length and 2D position to communicate quantitative information quickly.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "NN/g says pies, gauges and radar charts convey amounts poorly because they use area and angle.",
+            "ja": "NN/gは、円グラフ、ゲージ、レーダーは面積と角度に頼るため、量が伝わりにくいとしています。"
+          },
+          "url": "https://www.nngroup.com/articles/dashboards-preattentive/",
+          "sourceTitle": "Dashboards: Making Charts and Graphs Easier to Understand",
+          "publisher": "Nielsen Norman Group",
+          "date": "2017-06-18",
+          "quote": "as they rely on area and angle to communicate quantitative information",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Carbon uses line charts for trends over time.",
+            "ja": "Carbonは、時間の推移には折れ線グラフを使うとしています。"
+          },
+          "url": "https://carbondesignsystem.com/data-visualization/simple-charts/",
+          "sourceTitle": "Simple charts",
+          "publisher": "IBM Carbon Design System",
+          "date": null,
+          "quote": "You can use line visualizations to show trends over time and compare several data sets.",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "The perception studies measure reading values from small static charts, not decisions made with a dashboard. A pie can still show one dominant share. Carbon itself includes pie, donut and gauge charts.",
+        "ja": "知覚の研究が測っているのは、小さな静止グラフの値の読み取りで、ダッシュボードを使った判断ではありません。1つの割合が圧倒的に大きいことを示すなら、円グラフでも伝わります。Carbon自体も円、ドーナツ、ゲージを用意しています。"
+      },
+      "visual": {
+        "en": "The same five values (23, 21, 20, 19, 17) as a pie and as sorted horizontal bars in one colour #1F5FD6, 200px each, with the question 'Which is third?'. A third panel shows a time series as bars, then as a line."
+      },
+      "rule": {
+        "do": {
+          "en": "Default to sorted bars for amounts and lines for time, with a zero baseline for bars.",
+          "ja": "量には並べ替えた棒、時間には折れ線を基本とし、棒の軸は0から始めます。"
+        },
+        "avoid": {
+          "en": "Do not use 3D, gauges, or pies where slices are close in size.",
+          "ja": "3D、ゲージ、大きさの近い区分が並ぶ円グラフは使わないでください。"
+        },
+        "check": {
+          "en": "In the chart config or SVG: no 3D type; no pie or donut with more than 5 slices or with neighbouring slices less than 5 points apart (numbers are this guide's choice); bar axis minimum is 0; a text or table alternative exists."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "labels-and-placeholders",
+      "group": "input",
+      "title": {
+        "en": "Label placement and placeholders",
+        "ja": "ラベルの位置とプレースホルダー"
+      },
+      "summary": {
+        "en": "Where a field's name goes: above it, beside it, or inside it as grey text that vanishes.",
+        "ja": "項目名をどこに置くかです。欄の上、横、または入力すると消える灰色の文字として欄の中、の3通りがあります。"
+      },
+      "why": {
+        "en": "Put the label above the field in almost every form. Use labels beside the field only in wide, read-mostly settings pages. Do not use a placeholder as the label: it disappears on typing, so people cannot check what they entered.",
+        "ja": "ほとんどのフォームで、ラベルは欄の上に置きます。横に置くのは、幅が広く、主に見るための設定画面に限ります。プレースホルダーをラベル代わりにしてはいけません。入力すると消え、何を入れた欄なのか確認できなくなります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Japan's Digital Agency design system says not to use placeholder text as a rule.",
+            "ja": "デジタル庁デザインシステムは、原則としてプレースホルダーを使わないよう求めています。"
+          },
+          "url": "https://design.digital.go.jp/dads/components/input-text/accessibility/",
+          "sourceTitle": "インプットテキスト（アクセシビリティ）",
+          "publisher": "デジタル庁デザインシステム",
+          "date": null,
+          "quote": "原則としてプレースホルダーテキストを使用しないでください。",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "GOV.UK places labels above the input and rules out placeholder text as a label, hint or example.",
+            "ja": "GOV.UKはラベルを欄の上に置き、プレースホルダーをラベルやヒント、例の代わりに使わないとしています。"
+          },
+          "url": "https://design-system.service.gov.uk/components/text-input/",
+          "sourceTitle": "Text input",
+          "publisher": "GOV.UK Design System",
+          "date": null,
+          "quote": "You should align labels above the text input they refer to.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "NN/g reports that vanishing placeholder text strains short-term memory.",
+            "ja": "NN/gは、消えてしまうプレースホルダーは短期記憶に負担をかけるとしています。"
+          },
+          "url": "https://www.nngroup.com/articles/form-design-placeholders/",
+          "sourceTitle": "Placeholders in Form Fields Are Harmful",
+          "publisher": "Nielsen Norman Group",
+          "date": "2014-05-11",
+          "quote": "Disappearing placeholder text strains users’ short-term memory.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "An eye-tracking test in 2006 measured eye jumps from label to field of about 50 ms with labels above, against 500 ms with left-aligned labels at the side.",
+            "ja": "2006年の視線計測では、ラベルから欄への視線移動は、上に置くと約50ms、横に左揃えで置くと約500msでした。"
+          },
+          "url": "https://www.uxmatters.com/mt/archives/2006/07/label-placement-in-forms.php",
+          "sourceTitle": "Label Placement in Forms",
+          "publisher": "UXmatters (Matteo Penzo)",
+          "date": "2006-07",
+          "quote": "Placing a label above an input field works better in most cases",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "The eye-tracking test is small and from 2006, and measured eye movement, not completion or errors. Floating labels, which shrink instead of vanishing, are not covered by these sources.",
+        "ja": "視線計測は2006年の小規模なテストで、測ったのは目の動きです。完了率や誤りではありません。消えずに縮むフローティングラベルは、これらの資料では扱われていません。"
+      },
+      "visual": {
+        "en": "The same 3-field form twice. Left: labels above at 14px #222, hint text below in #595959. Right: placeholders only. Both already filled with '03-1234' and '1980'; the caption asks 'What were these fields?'."
+      },
+      "rule": {
+        "do": {
+          "en": "Give every field a visible label above it and put format hints in text below the label.",
+          "ja": "すべての欄の上に見えるラベルを置き、書式のヒントはラベルの下に文字で書きます。"
+        },
+        "avoid": {
+          "en": "Do not put labels, required formats or examples in placeholder text.",
+          "ja": "ラベル、必須の書式、入力例をプレースホルダーに入れないでください。"
+        },
+        "check": {
+          "en": "Every input, select and textarea has a label element (for/id) with visible text whose bottom edge is at or above the control's top edge. After typing a value, the field's name and format hint are still visible. Flag any field whose only name is its placeholder."
+        },
+        "level": "must"
+      }
+    },
+    {
+      "id": "inline-validation-timing",
+      "group": "input",
+      "title": {
+        "en": "When to show a validation error",
+        "ja": "入力エラーを出すタイミング"
+      },
+      "summary": {
+        "en": "Errors can appear while typing, on leaving a field, or only after pressing submit.",
+        "ja": "エラーは、入力中、欄を離れたとき、送信後のいずれかで出せます。"
+      },
+      "why": {
+        "en": "Check on leaving a field when the format is hard to guess, such as passwords and usernames, and clear the error as soon as it is fixed. Check only on submit in short public forms with simple questions. Do not flag errors while someone is still typing: the entry is wrong only because it is unfinished.",
+        "ja": "パスワードやユーザー名など、条件がわかりにくい欄では離れたときに確認し、直ったらすぐエラーを消します。簡単な質問だけの短い公共向けフォームでは、送信時だけ確認します。入力の途中でエラーを出してはいけません。未完成なだけで、間違いではないからです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "In a 2009 test, the best inline version raised success by 22% and cut completion time by 42% against checking after submit.",
+            "ja": "2009年のテストでは、最も良かった即時確認の版は、送信後の確認に比べて成功率が22%上がり、完了時間が42%短くなりました。"
+          },
+          "url": "https://alistapart.com/article/inline-validation-in-web-forms/",
+          "sourceTitle": "Inline Validation in Web Forms (Luke Wroblewski)",
+          "publisher": "A List Apart",
+          "date": "2009-09-01",
+          "quote": "a 22% increase in success rates, a 22% decrease in errors made, a 31% increase in satisfaction rating, a 42% decrease in completion times",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Baymard saw frustration when errors appeared before people finished typing, and recommends checking when they leave the field.",
+            "ja": "Baymardは、入力し終える前のエラーが苛立ちを生むことを観察し、欄を離れたときの確認を勧めています。"
+          },
+          "url": "https://baymard.com/blog/inline-form-validation",
+          "sourceTitle": "Usability Testing of Inline Form Validation",
+          "publisher": "Baymard Institute",
+          "date": "2024-01-09",
+          "quote": "participants were often frustrated by overzealous inline validation suggesting they had made a mistake before they even had a chance",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "GOV.UK says the opposite: do not validate on leaving a field, wait for the submit button.",
+            "ja": "GOV.UKは逆に、欄を離れたときには確認せず、送信ボタンまで待つよう求めています。"
+          },
+          "url": "https://design-system.service.gov.uk/patterns/validation/",
+          "sourceTitle": "Recover from validation errors",
+          "publisher": "GOV.UK Design System",
+          "date": null,
+          "quote": "Do not validate when the user moves away from a field.",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Sources disagree directly. Baymard, NN/g and Wroblewski favour checking when a field is complete; GOV.UK says wait until submit unless your research shows a benefit. The 2009 test covered one registration form, and most people ignored messages on easy questions.",
+        "ja": "資料の意見は正面から分かれています。Baymard、NN/g、Wroblewskiは入力し終えた時点の確認を推し、GOV.UKは、自分たちの調査で効果が示されない限り送信まで待つとしています。2009年のテストは登録フォーム1つが対象で、簡単な質問ではメッセージの多くが見過ごされました。"
+      },
+      "visual": {
+        "en": "One email field played as a loop, 'a', 'an', 'ana@', 'ana@mail.jp', in three lanes: while typing (red after 'a'), on leaving (quiet until blur), on submit (quiet until the button). Error text #B3261E with an icon, below the field."
+      },
+      "rule": {
+        "do": {
+          "en": "Validate on blur once the field has content, clear the error the moment it is valid, and check everything again on submit.",
+          "ja": "入力のある欄を離れた時点で確認し、正しくなった瞬間にエラーを消し、送信時に全体をもう一度確認します。"
+        },
+        "avoid": {
+          "en": "Do not show an error on the first keystrokes or on an untouched field.",
+          "ja": "打ち始めや、まだ触っていない欄にエラーを出さないでください。"
+        },
+        "check": {
+          "en": "Type one character in an empty email field: no error text and no aria-invalid='true'. Blur: the error appears next to the field. Fix the value: the error is gone before blur. Tab through an empty field without typing: no error until submit."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "form-structure",
+      "group": "input",
+      "title": {
+        "en": "One column, one page or several steps",
+        "ja": "1カラム、1ページ、複数ステップ"
+      },
+      "summary": {
+        "en": "How to lay out a form: one or more columns, and one page or a series of steps.",
+        "ja": "フォームの組み方です。列をいくつにするか、1ページにまとめるか、手順に分けるかを決めます。"
+      },
+      "why": {
+        "en": "Use a single column by default. Split into steps when the task is rare or unfamiliar, or when early answers change later questions. Keep everything on one page when trained staff repeat the task many times a day. Do not use two independent columns: people miss fields.",
+        "ja": "基本は1カラムです。まれにしか行わない、慣れていない、前の答えで後の質問が変わる、という作業は手順に分けます。慣れた担当者が一日に何度も行う作業は1ページにまとめます。独立した2列の構成は、見落としが出るので使いません。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Across several rounds of testing, Baymard saw people struggle more with multi-column forms; some skipped required fields.",
+            "ja": "Baymardの複数回のテストでは、複数列のフォームで苦労する人が多く、必須項目を飛ばす人もいました。"
+          },
+          "url": "https://baymard.com/blog/avoid-multi-column-forms",
+          "sourceTitle": "Form Field Usability: Avoid Extensive Multicolumn Layouts",
+          "publisher": "Baymard Institute",
+          "date": "2023-10-31",
+          "quote": "participants often struggled with them compared to single-column forms",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "GOV.UK recommends starting with one question per page.",
+            "ja": "GOV.UKは、まず1ページに1問から始めることを勧めています。"
+          },
+          "url": "https://design-system.service.gov.uk/patterns/question-pages/",
+          "sourceTitle": "Question pages",
+          "publisher": "GOV.UK Design System",
+          "date": null,
+          "quote": "Asking just one question per question page helps users understand what you’re asking them to do",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "GOV.UK gives internal tools with fast, repeated tasks as a case for merging pages.",
+            "ja": "GOV.UKは、すばやく繰り返す内部向けの業務ツールを、ページをまとめてよい例に挙げています。"
+          },
+          "url": "https://www.gov.uk/service-manual/design/form-structure",
+          "sourceTitle": "Structuring forms",
+          "publisher": "GOV.UK Service Manual",
+          "date": "2016-12-07",
+          "quote": "internal service for government users who need to repeat and switch between tasks quickly",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "NN/g recommends wizards for unfamiliar or rare processes.",
+            "ja": "NN/gは、不慣れな作業やまれな作業にウィザードを勧めています。"
+          },
+          "url": "https://www.nngroup.com/articles/wizards/",
+          "sourceTitle": "Wizards: Definition and Design Recommendations",
+          "publisher": "Nielsen Norman Group",
+          "date": "2017-06-25",
+          "quote": "use wizards for situations where the users are likely to be unfamiliar with the process",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "Baymard's evidence is from checkout forms and is qualitative. It accepts short related pairs, such as expiry date and security code, on one line. One question per page suits public services and can slow daily users down.",
+        "ja": "Baymardの根拠は購入フォームの定性的な観察です。有効期限とセキュリティコードのような短い関連項目は、横並びでも問題ないとしています。1ページ1問は公共サービス向きで、毎日使う人には遅く感じられることがあります。"
+      },
+      "visual": {
+        "en": "A 6-field form in 2 columns with a dashed line for the eye path zigzagging, and one missed field outlined in #B3261E; next to it the same fields in one 360px column with a straight path. A second row shows 3 steps with 'Step 2 of 3' and a Back link."
+      },
+      "rule": {
+        "do": {
+          "en": "Lay forms out in one column; use steps with progress and Back for rare, branching tasks.",
+          "ja": "フォームは1カラムにし、まれで分岐のある作業は、進み具合と「戻る」を付けた手順に分けます。"
+        },
+        "avoid": {
+          "en": "Do not run two independent columns of fields, and do not lose answers when someone goes back.",
+          "ja": "独立した2列の項目を並べないでください。また、戻ったときに入力内容を消さないでください。"
+        },
+        "check": {
+          "en": "Group visible controls by top offset: more than one control on a line is allowed only for related short pairs (expiry/CVC, postcode/city, day/month/year). In a multi-step form, press Back: earlier values are still filled in and the step position is shown in text."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "radio-select-combobox",
+      "group": "input",
+      "title": {
+        "en": "Radio buttons, select or combobox",
+        "ja": "ラジオボタン、セレクト、コンボボックス"
+      },
+      "summary": {
+        "en": "Three controls for picking one option from a list.",
+        "ja": "一覧から1つを選ぶための、3種類の部品です。"
+      },
+      "why": {
+        "en": "Use radio buttons for up to about five options so all are visible. Use a select for about 6-15 known options. Use a searchable combobox above that. Do not use a dropdown when typing is faster, such as a birth year, or a combobox that has not been tested with a screen reader.",
+        "ja": "5個くらいまでならラジオボタンにして、選択肢をすべて見せます。6〜15個ほどのよく知られた選択肢ならセレクト、それ以上なら検索できるコンボボックスです。生まれ年のように打つほうが速いものをプルダウンにしてはいけません。スクリーンリーダーで試していないコンボボックスも避けます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Baymard advises against dropdowns for fewer than 5 or more than 10 options.",
+            "ja": "Baymardは、選択肢が5個未満または10個を超える場合、プルダウンを勧めていません。"
+          },
+          "url": "https://baymard.com/blog/drop-down-usability",
+          "sourceTitle": "Drop-Down Usability: When You Should (and Shouldn’t) Use Them",
+          "publisher": "Baymard Institute",
+          "date": "2018-11-13",
+          "quote": "Drop-downs are generally a poor choice for offering fewer than 5 or more than 10 options",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "USWDS sets the combobox threshold at more than 15 choices.",
+            "ja": "USWDSは、選択肢が15個を超えたらコンボボックスを使うとしています。"
+          },
+          "url": "https://designsystem.digital.gov/components/combo-box/",
+          "sourceTitle": "Combo box",
+          "publisher": "U.S. Web Design System",
+          "date": "2026-10-20",
+          "quote": "Use a combo box when there are more than 15 choices in a drop-down list.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The same page currently suggests a select instead, because assistive-technology testing raised concerns.",
+            "ja": "同じページは現在、支援技術でのテストに課題が出たため、代わりにセレクトを検討するよう書いています。"
+          },
+          "url": "https://designsystem.digital.gov/components/combo-box/",
+          "sourceTitle": "Combo box",
+          "publisher": "U.S. Web Design System",
+          "date": "2026-10-20",
+          "quote": "At this time, consider using a Select component instead of a Combo box.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "GOV.UK treats select as a last resort because its research found some people struggle with it.",
+            "ja": "GOV.UKは、使うのに苦労する人がいるという調査結果から、セレクトを最後の手段としています。"
+          },
+          "url": "https://design-system.service.gov.uk/components/select/",
+          "sourceTitle": "Select",
+          "publisher": "GOV.UK Design System",
+          "date": null,
+          "quote": "research shows that some users find selects very difficult to use",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "The numbers do not agree: NN/g and Baymard draw the lower line at 5, Baymard caps dropdowns at 10, USWDS starts comboboxes above 15. Treat them as ranges. A custom combobox is easy to get wrong for assistive technology.",
+        "ja": "数字は一致していません。NN/gとBaymardは下限を5個、Baymardは上限を10個、USWDSはコンボボックスを15個超としています。目安の幅として扱ってください。自作のコンボボックスは、支援技術での不具合が起きやすい部品です。"
+      },
+      "visual": {
+        "en": "A slider for the number of options (2 to 200). The same field 'Country' or 'Priority' changes from radios to a select to a combobox with 'jap' typed and one match highlighted. A counter shows clicks needed for each control."
+      },
+      "rule": {
+        "do": {
+          "en": "Choose by option count: radios up to 5, native select to about 15, tested combobox above that.",
+          "ja": "選択肢の数で決めます。5個までラジオ、15個ほどまでネイティブのセレクト、それ以上は検証済みのコンボボックスです。"
+        },
+        "avoid": {
+          "en": "Do not hide 2-4 options in a select, or force scrolling through a long list with no search.",
+          "ja": "2〜4個の選択肢をセレクトに隠したり、検索なしで長い一覧をスクロールさせたりしないでください。"
+        },
+        "check": {
+          "en": "Count option elements in each select: flag fewer than 5 or more than 15. For a combobox: role='combobox' with aria-expanded, typing filters, arrow keys move, Enter selects, Escape closes."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "date-input",
+      "group": "input",
+      "title": {
+        "en": "Date entry",
+        "ja": "日付の入力"
+      },
+      "summary": {
+        "en": "Dates can be typed into fields or picked from a calendar.",
+        "ja": "日付は、欄に打ち込む方法と、カレンダーから選ぶ方法があります。"
+      },
+      "why": {
+        "en": "Use typed day, month and year fields for dates people know, such as a birthday. Use a calendar for near dates where the weekday matters, or for ranges. Do not make a calendar the only way in: far dates take many clicks and some people prefer to type.",
+        "ja": "誕生日のように知っている日付は、年、月、日を打ち込む欄にします。曜日が大事な近い日付や、期間を選ぶ場合はカレンダーを使います。カレンダーだけにしてはいけません。遠い日付は何度もクリックが要り、打ち込みたい人もいるからです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "GOV.UK uses three typed fields for memorable dates.",
+            "ja": "GOV.UKは、覚えている日付には3つの入力欄を使います。"
+          },
+          "url": "https://design-system.service.gov.uk/components/date-input/",
+          "sourceTitle": "Date input",
+          "publisher": "GOV.UK Design System",
+          "date": null,
+          "quote": "help users enter a memorable date or one they can easily look up",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "USWDS found that some people prefer typing, and says to always allow it.",
+            "ja": "USWDSは、打ち込むほうを好む人がいるとし、手入力を必ず認めるよう求めています。"
+          },
+          "url": "https://designsystem.digital.gov/components/date-picker/",
+          "sourceTitle": "Date picker",
+          "publisher": "U.S. Web Design System",
+          "date": "2026-10-20",
+          "quote": "Usability testing suggests some people prefer manually typing the date rather than using the calendar picker.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "NN/g limits calendars to dates within about a year.",
+            "ja": "NN/gは、カレンダーは1年以内の日付に使うものとしています。"
+          },
+          "url": "https://www.nngroup.com/articles/date-input/",
+          "sourceTitle": "Date-Input Form Fields: UX Design Guidelines",
+          "publisher": "Nielsen Norman Group",
+          "date": "2017-01-22",
+          "quote": "Calendar pickers should be used for events close to the present time — within less than a year.",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "These rules come from design-system research summaries without published numbers. Japanese era years are not covered by these sources and need their own testing.",
+        "ja": "これらはデザインシステムの調査に基づく要約で、数値は公開されていません。和暦の扱いは、これらの資料に含まれていないため、別途の検証が必要です。"
+      },
+      "visual": {
+        "en": "Two fields: 'Date of birth' as three boxes (day, month, year) filled in 3 seconds, and the same date through a month calendar needing about 500 clicks back; then 'Meeting date' where the calendar with weekdays wins."
+      },
+      "rule": {
+        "do": {
+          "en": "Use typed fields for known dates, and a calendar plus typing for scheduling.",
+          "ja": "知っている日付には入力欄を、予定にはカレンダーと手入力の両方を用意します。"
+        },
+        "avoid": {
+          "en": "Do not force calendar-only entry or a long year dropdown for a birth date.",
+          "ja": "生年月日をカレンダー限定や、長い年のプルダウンで入力させないでください。"
+        },
+        "check": {
+          "en": "Type a full date by keyboard only into every date field: it is accepted without opening the calendar. Birth-date fields have autocomplete bday or bday-day, bday-month and bday-year. The expected format is visible as text outside the field."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "autosave-vs-save",
+      "group": "input",
+      "title": {
+        "en": "Autosave or Save button",
+        "ja": "自動保存か保存ボタンか"
+      },
+      "summary": {
+        "en": "Changes can apply at once, or wait until the person presses Save.",
+        "ja": "変更は、すぐ反映するか、保存ボタンを押すまで待つかのどちらかです。"
+      },
+      "why": {
+        "en": "Apply at once for a single toggle or a choice that takes effect visibly. Use a Save button for a group of related fields, for changes that affect others, and for anything reviewed before it goes live. Do not mix both in one form: nobody can tell what has already been saved.",
+        "ja": "切り替えスイッチ1つや、結果がその場で見える選択は、すぐ反映します。関連する項目のまとまり、他の人に影響する変更、確認してから反映したいものは保存ボタンにします。1つのフォームで混ぜてはいけません。どこまで保存されたのか、誰にもわからなくなります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Primer starts forms from an explicit Save pattern.",
+            "ja": "Primerは、フォームではまず明示的な保存から始めるとしています。"
+          },
+          "url": "https://primer.style/product/ui-patterns/saving/",
+          "sourceTitle": "Saving",
+          "publisher": "GitHub Primer",
+          "date": null,
+          "quote": "When designing a form, start with an explicit saving pattern.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Primer says never to mix automatic and explicit saving in one form.",
+            "ja": "Primerは、1つのフォームで自動保存と明示的な保存を混ぜないよう求めています。"
+          },
+          "url": "https://primer.style/product/ui-patterns/saving/",
+          "sourceTitle": "Saving",
+          "publisher": "GitHub Primer",
+          "date": null,
+          "quote": "never mix save patterns in a single form",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "NN/g says a toggle switch takes effect immediately, without a Save button.",
+            "ja": "NN/gは、トグルは保存ボタンなしですぐ効くべきだとしています。"
+          },
+          "url": "https://www.nngroup.com/articles/toggle-switch-guidelines/",
+          "sourceTitle": "Toggle-Switch Guidelines",
+          "publisher": "Nielsen Norman Group",
+          "date": "2018-07-29",
+          "quote": "Toggle switches should take immediate effect and should not require the user to click Save or Submit",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "This is design-system convention; no study measuring autosave against a Save button was found. Document editors that autosave with version history are a separate case these sources do not cover.",
+        "ja": "デザインシステムの慣例で、自動保存と保存ボタンを測定で比べた研究は見つかりませんでした。版の履歴を持つ文書エディタの自動保存は別のケースで、これらの資料では扱われていません。"
+      },
+      "visual": {
+        "en": "A settings card where a toggle 'Email alerts' flips and applies at once, and a profile form whose sticky bar 'Unsaved changes  Discard  Save' slides in after the first edit. A third card mixes both, with a '?' next to each field to show the doubt."
+      },
+      "rule": {
+        "do": {
+          "en": "Apply toggles immediately; give multi-field forms one Save button and a warning before leaving with unsaved changes.",
+          "ja": "トグルはすぐ反映し、複数項目のフォームには保存ボタンを1つ置き、未保存のまま離れるときは警告します。"
+        },
+        "avoid": {
+          "en": "Do not put a toggle that applies at once inside a form with a Save button.",
+          "ja": "保存ボタンのあるフォームの中に、すぐ反映されるトグルを置かないでください。"
+        },
+        "check": {
+          "en": "No form contains both a submit button and a role='switch' that sends a request on change (watch the network log). Edit a field, then navigate away: a warning appears or the change is still there on return."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "disabled-submit",
+      "group": "input",
+      "title": {
+        "en": "Disabled submit buttons",
+        "ja": "無効化した送信ボタン"
+      },
+      "summary": {
+        "en": "A greyed-out submit button waits for a complete form, but does not say what is missing.",
+        "ja": "灰色の送信ボタンは、入力が揃うまで押せませんが、何が足りないかは伝えません。"
+      },
+      "why": {
+        "en": "Keep submit enabled and explain what is missing when it is pressed. Disable only briefly, while a request is running, to stop a double send. Do not disable it because the form is incomplete: people cannot tell why, and keyboard users may not reach it.",
+        "ja": "送信ボタンは押せるままにし、押されたときに何が足りないかを伝えます。無効にするのは、二重送信を防ぐために処理中のわずかな間だけです。未入力を理由に無効にしてはいけません。理由がわからず、キーボードではたどり着けないこともあります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Japan's Digital Agency says there is no need to disable the submit button; show error messages when it is pressed early.",
+            "ja": "デジタル庁デザインシステムは、送信ボタンを無効にする必要はなく、早く押されたらエラーで案内するとしています。"
+          },
+          "url": "https://design.digital.go.jp/dads/components/button/usage/",
+          "sourceTitle": "ボタン（使い方）",
+          "publisher": "デジタル庁デザインシステム",
+          "date": null,
+          "quote": "また、送信ボタンを無効にする必要はありません。",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "GOV.UK says to avoid disabled buttons where possible.",
+            "ja": "GOV.UKは、無効なボタンはできるだけ避けるとしています。"
+          },
+          "url": "https://design-system.service.gov.uk/components/button/",
+          "sourceTitle": "Button",
+          "publisher": "GOV.UK Design System",
+          "date": null,
+          "quote": "Disabled buttons have poor contrast and can confuse some users, so avoid them if possible.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Atlassian says not to disable form submission buttons.",
+            "ja": "Atlassianも、フォームの送信ボタンを無効にしないよう求めています。"
+          },
+          "url": "https://atlassian.design/components/button/usage",
+          "sourceTitle": "Button usage",
+          "publisher": "Atlassian Design System",
+          "date": null,
+          "quote": "Don't disable form submission buttons, as this doesn't give people clear a direction for how to proceed.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "A button with the HTML disabled attribute cannot be reached with the Tab key.",
+            "ja": "HTMLのdisabledを付けたボタンには、Tabキーで到達できません。"
+          },
+          "url": "https://design.digital.go.jp/dads/components/button/accessibility/",
+          "sourceTitle": "ボタン（アクセシビリティ）",
+          "publisher": "デジタル庁デザインシステム",
+          "date": null,
+          "quote": "無効ボタン（disabled）はタブフォーカスでアクセスできない",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Three design systems agree, but none publishes the numbers. Carbon still defines a disabled state for unmet prerequisites, with a warning notification as an option. If a system forces you to disable, the Digital Agency asks for the reason in text next to the button.",
+        "ja": "3つのデザインシステムが一致していますが、数値は公開されていません。Carbonは、前提が満たされない場合の無効状態を今も定義し、警告の表示を選択肢に挙げています。どうしても無効にする場合、デジタル庁は理由をボタンのすぐ近くに文字で書くよう求めています。"
+      },
+      "visual": {
+        "en": "Two forms with one empty required field. Left: grey 'Send' (#BDBDBD on #EEE) that does nothing when clicked. Right: blue 'Send' (#1F5FD6) that, when clicked, moves focus to an error list 'Enter your name'."
+      },
+      "rule": {
+        "do": {
+          "en": "Leave submit enabled, and on press show errors and move focus to them.",
+          "ja": "送信ボタンは押せるままにし、押されたらエラーを表示してフォーカスを移します。"
+        },
+        "avoid": {
+          "en": "Do not use the disabled attribute to signal an incomplete form.",
+          "ja": "未入力を知らせるためにdisabled属性を使わないでください。"
+        },
+        "check": {
+          "en": "Load each form empty: the submit button has neither disabled nor aria-disabled='true' and is reachable with Tab. Click it: at least one visible error names a missing field, and focus moves to the summary or first invalid field. During a request, a second click sends no second request."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "empty-state",
+      "group": "state",
+      "title": {
+        "en": "Empty state",
+        "ja": "空の状態"
+      },
+      "summary": {
+        "en": "What a screen shows when there is nothing to list yet, or a search finds nothing.",
+        "ja": "まだ何もない画面や、検索で何も見つからない画面に何を出すかです。"
+      },
+      "why": {
+        "en": "Use a short message plus one next action when a list is empty for a reason the person can act on. Write a different message for first use, no search results and no access. Do not leave a blank area, and do not show it before loading has finished: blank looks the same as broken.",
+        "ja": "利用者が何かできる理由で空のときは、短い説明と次の操作を1つ出します。初めて使うとき、検索結果がないとき、権限がないときで文を変えます。空白のままにしたり、読み込みが終わる前に出したりしてはいけません。空白は故障と見分けがつかないからです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "NN/g says leaving an empty space blank creates confusion and lowers confidence.",
+            "ja": "NN/gは、空の領域をそのままにすると混乱を招き、安心感を損なうとしています。"
+          },
+          "url": "https://www.nngroup.com/articles/empty-state-interface-design/",
+          "sourceTitle": "Designing Empty States in Complex Applications",
+          "publisher": "Nielsen Norman Group",
+          "date": "2021-09-19",
+          "quote": "it ultimately creates confusion and decreases user confidence",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Atlassian defines an empty state as one that also says what to do next.",
+            "ja": "Atlassianは、空の状態を、次に何ができるかまで伝えるものと定義しています。"
+          },
+          "url": "https://atlassian.design/components/empty-state/usage",
+          "sourceTitle": "Empty state usage",
+          "publisher": "Atlassian Design System",
+          "date": null,
+          "quote": "An empty state appears when there is no data to display and describes what the user can do next.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Primer warns against showing an empty state when data exists but failed to load, because it looks like data loss.",
+            "ja": "Primerは、データがあるのに読み込めないときに空の状態を出さないよう求めています。消えたように見えるからです。"
+          },
+          "url": "https://primer.style/product/ui-patterns/degraded-experiences/",
+          "sourceTitle": "Degraded experiences",
+          "publisher": "GitHub Primer",
+          "date": null,
+          "quote": "If we know a user created something, don't show a generic \"empty state\".",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Expert guidance and convention; no measured effect of better empty states was found. Illustrations are optional in all of these sources.",
+        "ja": "専門家の指針と慣例で、効果を測った資料は見つかりませんでした。イラストはどの資料でも必須ではありません。"
+      },
+      "visual": {
+        "en": "One table frame with four switchable states: blank white, 'No invoices yet' with a 'Create invoice' button, 'No results for \"acme\"' with 'Clear search', and 'Could not load invoices' with 'Try again'. Text left-aligned, 16px heading, 14px body."
+      },
+      "rule": {
+        "do": {
+          "en": "Give each empty container a heading, one sentence of cause and one action, and keep empty, no-results and failed-to-load separate.",
+          "ja": "空の領域には見出し、理由を1文、操作を1つ置き、「まだない」「見つからない」「読み込めない」を区別します。"
+        },
+        "avoid": {
+          "en": "Do not show 'No data' on its own, or an empty state while loading or after an error.",
+          "ja": "「データがありません」だけの表示や、読み込み中や失敗時に空の状態を出すことは避けてください。"
+        },
+        "check": {
+          "en": "Stub the list API with [], a 500 and a 3 s delay. [] shows text plus a button or link; the 500 shows different text with a retry; during the delay the empty message is not in the DOM. A search with no hits repeats the query and offers a way to clear it."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "loading-indicator",
+      "group": "state",
+      "title": {
+        "en": "Skeleton, spinner or progress bar",
+        "ja": "スケルトン、スピナー、進捗バー"
+      },
+      "summary": {
+        "en": "What to show while waiting: nothing, a grey outline of the page, a spinning mark, or a bar with a percentage.",
+        "ja": "待ち時間に何を見せるかです。何も出さない、灰色の骨組み、回転する印、割合の分かるバーがあります。"
+      },
+      "why": {
+        "en": "Under 1 second show nothing. Use a skeleton for a full page or list whose layout is known, a spinner for one small part, and a progress bar beyond 10 seconds. Do not use a skeleton to make a slow page feel fast: the evidence for that is weak. Its safer benefit is keeping the layout still.",
+        "ja": "1秒未満なら何も出しません。配置の決まったページや一覧全体にはスケルトン、小さな一部分にはスピナー、10秒を超えるなら進捗バーを使います。遅いページを速く感じさせる目的でスケルトンを使ってはいけません。その効果の根拠は弱いからです。より確かな利点は、配置がずれないことです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "In a 136-person test by Viget, the skeleton did worse than a spinner and a blank screen on every measure.",
+            "ja": "Vigetの136人のテストでは、スケルトンはすべての指標でスピナーや空白の画面より悪い結果でした。"
+          },
+          "url": "https://web.archive.org/web/2023/https://www.viget.com/articles/a-bone-to-pick-with-skeleton-screens",
+          "sourceTitle": "A Bone to Pick with Skeleton Screens",
+          "publisher": "Viget",
+          "date": "2017-10-19",
+          "quote": "We gave the test to 136 people, and the skeleton screen performed the worst by all metrics.",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "A review of the often-cited 2018 ECCE paper reports 14 participants and no significant difference between skeleton and spinner.",
+            "ja": "よく引用される2018年のECCE論文について、あるレビューは、参加者14人でスケルトンとスピナーに有意差はなかったと報告しています。"
+          },
+          "url": "https://hosdocumentary.com/articles/psychology-of-waiting",
+          "sourceTitle": "The Psychology of Waiting: What the Evidence Shows",
+          "publisher": "hosdocumentary.com",
+          "date": "2026-10-17",
+          "quote": "All three tests were null: time to click a link p = 0.69",
+          "strength": "secondary"
+        },
+        {
+          "text": {
+            "en": "A 2025 pair of studies found that a realistic stand-in page beat both spinner and skeleton for perceived speed and task time.",
+            "ja": "2025年の2つの実験では、本物そっくりの仮ページが、体感速度と作業時間でスピナーとスケルトンの両方を上回りました。"
+          },
+          "url": "https://api.crossref.org/works/10.1145/3735593",
+          "sourceTitle": "Fake it til you load it: False Front Web Pages (abstract)",
+          "publisher": "ACM PACM HCI (Crossref record)",
+          "date": "2025-06",
+          "quote": "false fronts led to better ratings of responsiveness and speed, faster task completion, and higher preference",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "NN/g accepts either below 10 seconds: skeletons for full pages, spinners for single modules.",
+            "ja": "NN/gは、10秒未満ならどちらでもよいとし、ページ全体にはスケルトン、部分にはスピナーを勧めています。"
+          },
+          "url": "https://www.nngroup.com/articles/skeleton-screens/",
+          "sourceTitle": "Skeleton Screens 101",
+          "publisher": "Nielsen Norman Group",
+          "date": "2023-06-04",
+          "quote": "For waiting periods less than 10 seconds, both skeleton screens and spinners could work.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Primer shows no loading state below 1 second and a determinate one, where possible, from 3 seconds.",
+            "ja": "Primerは、1秒未満では何も出さず、3秒以上ではできれば進み具合の分かる表示にします。"
+          },
+          "url": "https://primer.style/product/ui-patterns/loading/",
+          "sourceTitle": "Loading",
+          "publisher": "GitHub Primer",
+          "date": null,
+          "quote": "Less than 1 second: Don't show a loading state.",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Mixed evidence. Viget found skeletons worst; NN/g and Carbon say loading indicators such as skeletons help; the peer-reviewed 2018 paper is too small to settle it, and its statistics here come from a secondary review because the paper is paywalled. The Viget test used GIFs in a mobile task. The 1 s and 10 s limits are older, general response-time guidance.",
+        "ja": "根拠は割れています。Vigetではスケルトンが最下位で、NN/gとCarbonは役立つとし、査読のある2018年の論文は小さすぎて決着がつきません。論文は有料のため、ここでの統計値は二次資料によります。VigetのテストはモバイルでGIFを使ったものです。1秒と10秒という境目は、古くからある一般的な応答時間の指針です。"
+      },
+      "visual": {
+        "en": "A slider for wait time (0.3 s, 2 s, 6 s, 20 s) driving three identical cards: skeleton with #E6E6E6 blocks matching the final text lines, a 24px spinner, and a bar with '40%, about 12 s left'. The recommended one for that duration gets a check mark. A fourth card shows a mismatched skeleton that jumps on load."
+      },
+      "rule": {
+        "do": {
+          "en": "Pick by duration: nothing under 1 s, skeleton (known layout) or spinner (small area) from 1 to 10 s, progress with a way to cancel above 10 s.",
+          "ja": "時間で選びます。1秒未満は何も出さず、1〜10秒は配置が決まっていればスケルトン、小さな範囲ならスピナー、10秒を超えたら進み具合と中止の手段を出します。"
+        },
+        "avoid": {
+          "en": "Do not flash an indicator on fast responses, or use a skeleton whose shape differs from the result.",
+          "ja": "速い応答で一瞬だけ表示したり、結果と形の違うスケルトンを使ったりしないでください。"
+        },
+        "check": {
+          "en": "Throttle the API to 300 ms, 3 s and 15 s. At 300 ms no indicator is painted. At 3 s one appears, and the layout shift score when content replaces it adds less than 0.1. At 15 s there is a determinate bar or remaining time plus a cancel control. Loading state is exposed as text to assistive technology."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "optimistic-ui",
+      "group": "state",
+      "title": {
+        "en": "Optimistic update",
+        "ja": "楽観的更新"
+      },
+      "summary": {
+        "en": "The screen shows the result at once and confirms with the server afterwards.",
+        "ja": "結果を先に画面に出し、サーバーへの確認は後で行う方法です。"
+      },
+      "why": {
+        "en": "Use for small, reversible actions that almost always succeed: like, star, rename, reorder. Do not use for payments, sending, deleting for good, permissions, or anything another person may have changed. If it fails, put the old value back and say so; a silent reversal looks like a bug.",
+        "ja": "いいね、スター、名前の変更、並べ替えなど、小さくて元に戻せ、ほぼ必ず成功する操作に使います。支払い、送信、完全な削除、権限の変更、他の人が変えたかもしれないものには使いません。失敗したら元の値に戻し、そのことを伝えます。黙って戻ると不具合に見えます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "React ships a built-in hook for optimistic updates.",
+            "ja": "Reactには、楽観的更新のための専用フックがあります。"
+          },
+          "url": "https://react.dev/reference/react/useOptimistic",
+          "sourceTitle": "useOptimistic",
+          "publisher": "React documentation",
+          "date": null,
+          "quote": "useOptimistic is a React Hook that lets you optimistically update the UI.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Mishunov argues for optimistic updates only when the API is stable, putting expected errors at no more than 1 to 3%.",
+            "ja": "Mishunovは、APIが安定していることを前提とし、想定される失敗は1〜3%までとしています。"
+          },
+          "url": "https://www.smashingmagazine.com/2016/11/true-lies-of-optimistic-user-interfaces/",
+          "sourceTitle": "True Lies Of Optimistic User Interfaces",
+          "publisher": "Smashing Magazine",
+          "date": "2016-11-15",
+          "quote": "as long as the API is stable and predictable",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Below about 0.1 second a response feels instant, which network calls often miss.",
+            "ja": "約0.1秒以内なら即座に反応したと感じます。通信を挟むと超えることがよくあります。"
+          },
+          "url": "https://www.nngroup.com/articles/response-times-3-important-limits/",
+          "sourceTitle": "Response Time Limits",
+          "publisher": "Nielsen Norman Group",
+          "date": null,
+          "quote": "0.1 second is about the limit for having the user feel that the system is reacting instantaneously",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "Evidence is practitioner convention. The 1-3% figure is the author's estimate, not data. No named design system or user study on when to use optimistic updates was found; the list of unsuitable actions is this guide's inference from reversibility.",
+        "ja": "根拠は実務者の慣例です。1〜3%という数字は著者の見積もりで、データではありません。使う場面を定めた主要デザインシステムやユーザー調査は見つかりませんでした。向かない操作の一覧は、元に戻せるかどうかからこのガイドが導いたものです。"
+      },
+      "visual": {
+        "en": "Two star buttons with a 1.5 s fake server. Left: spinner, then filled star. Right: filled at once in #E3A008. A 'server fails' switch makes the right one revert with the inline text 'Could not save. Try again'."
+      },
+      "rule": {
+        "do": {
+          "en": "Update at once for reversible, low-risk actions, and on failure restore the old value with a message and a retry.",
+          "ja": "元に戻せて影響の小さい操作はすぐ反映し、失敗したら元の値に戻して、説明と再試行を出します。"
+        },
+        "avoid": {
+          "en": "Do not show success before the server confirms payments, sends or permanent deletes.",
+          "ja": "支払い、送信、完全な削除は、サーバーの確認前に成功と表示しないでください。"
+        },
+        "check": {
+          "en": "Delay the API by 2 s: a toggle or star changes within 100 ms. Return a 500: the old state comes back and visible text explains it (role='status' or 'alert'). For payment and send actions, no success text appears before the response arrives."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "error-message",
+      "group": "state",
+      "title": {
+        "en": "Error messages",
+        "ja": "エラーメッセージ"
+      },
+      "summary": {
+        "en": "Text that says what went wrong and how to fix it, placed where the problem is.",
+        "ja": "何が起きたか、どう直すかを、問題のある場所で伝える文です。"
+      },
+      "why": {
+        "en": "Put a field error next to its field, add a summary at the top of long forms, and use a page-level message when the whole request failed. Do not rely on colour alone, on a toast, or on a code. People fix errors fastest when the message is beside the thing to fix and their input is still there.",
+        "ja": "項目のエラーはその項目の横に出し、長いフォームでは上部に一覧も付けます。処理全体が失敗したときは、ページ単位のメッセージにします。色だけ、トースト、エラーコードに頼ってはいけません。直す場所のすぐ横に説明があり、入力が残っていれば、直しやすくなります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "GOV.UK requires both a summary and a message beside each wrong answer.",
+            "ja": "GOV.UKは、一覧と、誤りのある各回答の横のメッセージの両方を必須としています。"
+          },
+          "url": "https://design-system.service.gov.uk/components/error-summary/",
+          "sourceTitle": "Error summary",
+          "publisher": "GOV.UK Design System",
+          "date": null,
+          "quote": "you must show both an error summary and an Error message component next to each answer that contains an error",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "NN/g says a summary alone forces people to hunt for the field.",
+            "ja": "NN/gは、一覧だけでは該当の欄を探させることになるとしています。"
+          },
+          "url": "https://www.nngroup.com/articles/errors-forms-design-guidelines/",
+          "sourceTitle": "10 Design Guidelines for Reporting Errors in Forms",
+          "publisher": "Nielsen Norman Group",
+          "date": "2019-02-03",
+          "quote": "shouldn’t be used as the only form of error indication, as it forces the user to search for the field in error",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "NN/g advises against wording that blames the user, such as 'invalid'.",
+            "ja": "NN/gは、「無効」「不正」など、利用者を責める言い方を避けるよう勧めています。"
+          },
+          "url": "https://www.nngroup.com/articles/error-message-guidelines/",
+          "sourceTitle": "Error-Message Guidelines",
+          "publisher": "Nielsen Norman Group",
+          "date": "2023-05-15",
+          "quote": "Don't use phrasing that blames users or implies they are doing something wrong, such as invalid, illegal, or incorrect.",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "Strong agreement among guidelines and standards. The GOV.UK summary suits page-by-page forms; for a 2-field form it is usually more than needed (inference).",
+        "ja": "指針と標準の間でよく一致しています。GOV.UKの一覧は、ページ送り型のフォームに合うものです。2項目だけのフォームには過剰なことが多いでしょう（これは推論です）。"
+      },
+      "visual": {
+        "en": "A 4-field form after submit: a red-bordered box at the top, 'There are 2 problems', with links; each bad field has a 4px left bar in #B3261E, an icon and 'Enter an email address like name@example.com'. Next to it, a weak version with only red outlines and 'Error 422'."
+      },
+      "rule": {
+        "do": {
+          "en": "Say what happened and how to fix it, beside the field, keep the input, and link a summary to the fields in long forms.",
+          "ja": "何が起きたかと直し方を項目の横に書き、入力を残し、長いフォームでは一覧から項目へリンクします。"
+        },
+        "avoid": {
+          "en": "Do not show only a red border, an error code, or a message that disappears.",
+          "ja": "赤枠だけ、エラーコードだけ、消えるメッセージだけで伝えないでください。"
+        },
+        "check": {
+          "en": "Submit bad data: each invalid field has aria-invalid='true' and aria-describedby pointing at visible text; values are unchanged; the message is visible in greyscale; summary links move focus to the field. No raw status code or stack trace is the only text."
+        },
+        "level": "must"
+      }
+    },
+    {
+      "id": "offline-and-degraded",
+      "group": "state",
+      "title": {
+        "en": "Offline and partial failure",
+        "ja": "オフラインと一部の障害"
+      },
+      "summary": {
+        "en": "What the app shows when the network is gone or only one part of the page fails.",
+        "ja": "通信が切れたときや、ページの一部だけが失敗したときの見せ方です。"
+      },
+      "why": {
+        "en": "Keep the page and show a persistent notice when the network drops or a secondary part fails. Use a full error page only when the main content cannot load. Do not blank the whole screen, and do not show an empty list for data that exists: people think it was deleted.",
+        "ja": "通信が切れたり、補助的な部分だけが失敗したりしたときは、ページを残して、消えない案内を出します。全面のエラーページは、主な内容が出せないときだけです。画面全体を白紙にしてはいけません。実在するデータを空の一覧で見せるのも避けます。消えたと思われるからです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Google's offline guidance says to state both the condition and what still works.",
+            "ja": "Googleのオフライン指針は、今の状態と、まだできる操作の両方を伝えるよう求めています。"
+          },
+          "url": "https://web.dev/articles/offline-ux-design-guidelines",
+          "sourceTitle": "Offline UX design guidelines",
+          "publisher": "web.dev (Google)",
+          "date": "2026-11-23",
+          "quote": "Tell the user both the application's state and the actions they can still take when they have a network failure.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Primer renders the page without the failed part when the primary experience still works.",
+            "ja": "Primerは、主な機能が使えるなら、失敗した部分を除いてページを表示します。"
+          },
+          "url": "https://primer.style/product/ui-patterns/degraded-experiences/",
+          "sourceTitle": "Degraded experiences",
+          "publisher": "GitHub Primer",
+          "date": null,
+          "quote": "it's best to render a degraded page to reduce disruptions",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Primer's reason for not using a generic empty state is that it can look like lost data.",
+            "ja": "Primerが汎用の空表示を使わない理由は、データが消えたように見えるからです。"
+          },
+          "url": "https://primer.style/product/ui-patterns/degraded-experiences/",
+          "sourceTitle": "Degraded experiences",
+          "publisher": "GitHub Primer",
+          "date": null,
+          "quote": "We don't want users to think they've suffered data loss.",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Vendor guidance only; no comparative study was found. Google's example uses a toast for going offline, which conflicts with guidance that important messages should not disappear.",
+        "ja": "提供元の指針のみで、比較した研究は見つかりませんでした。Googleの例はオフラインの通知にトーストを使っており、重要な情報は消してはいけないという指針と食い違います。"
+      },
+      "visual": {
+        "en": "A dashboard of 4 cards with a 'cut network' switch: a #FFF4CE bar says 'You are offline. Edits will be sent when you reconnect', cards keep their data with 'Updated 10:42', and one card reads 'Could not load comments. Try again' while the other three stay normal."
+      },
+      "rule": {
+        "do": {
+          "en": "Isolate failures to the affected section with a retry, and show a persistent offline notice that says what still works.",
+          "ja": "失敗はその部分だけに留めて再試行を付け、オフライン時は、まだできることを書いた消えない案内を出します。"
+        },
+        "avoid": {
+          "en": "Do not replace a working page with a full-screen error because one request failed.",
+          "ja": "1つの通信が失敗しただけで、使えるページを全面エラーに置き換えないでください。"
+        },
+        "check": {
+          "en": "Set the browser offline: visible text mentions the connection within 5 s and stays; typed form input is kept. Block one secondary API: the other sections still render and the failed one has a retry button. Go online again: the notice clears without a reload."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "permission-denied",
+      "group": "state",
+      "title": {
+        "en": "No permission: hide, disable or explain",
+        "ja": "権限がないとき：隠す、無効にする、説明する"
+      },
+      "summary": {
+        "en": "How to treat something a person is not allowed to see or use.",
+        "ja": "見たり使ったりする権限がないものを、どう扱うかです。"
+      },
+      "why": {
+        "en": "Hide controls a role can never use. Show content as read-only when it still helps. Explain and offer a request when someone opens a link they lack access to, or could reasonably get access. Do not leave a greyed-out control with no reason: people cannot tell a rule from a fault.",
+        "ja": "その役割では決して使えない操作は隠します。見るだけでも役立つ内容は、読み取り専用で見せます。権限のないリンクを開いた人や、申請すれば使えそうな人には、理由を説明して申請の手段を出します。理由のない灰色の部品を残してはいけません。決まりなのか故障なのか見分けられないからです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Emplifi's system hides features the user has no permission for, with exceptions such as promoting a feature.",
+            "ja": "Emplifiのデザインシステムは、権限のない機能を隠します。機能を知らせたい場合などは例外です。"
+          },
+          "url": "https://soul.emplifi.io/patterns/disabled-states/",
+          "sourceTitle": "Disabled states",
+          "publisher": "Emplifi Soul Design System",
+          "date": null,
+          "quote": "Use the hidden, disabled variation when the user doesn’t have permission to view, interact with, or take action on a UI feature.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Friedman suggests disabling when people should know the feature exists, with the reason explained.",
+            "ja": "Friedmanは、機能の存在を知らせたいなら無効表示にし、理由を説明するよう勧めています。"
+          },
+          "url": "https://www.smashingmagazine.com/2024/05/hidden-vs-disabled-ux/",
+          "sourceTitle": "Hidden vs. Disabled In UX",
+          "publisher": "Smashing Magazine (Vitaly Friedman)",
+          "date": "2024-05-21",
+          "quote": "disable if you want the user to know a feature exists but is unavailable",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "For a no-permission empty state, Carbon says to suggest how to request access.",
+            "ja": "権限がない場合の空表示について、Carbonは申請の手順を示すよう求めています。"
+          },
+          "url": "https://carbondesignsystem.com/patterns/empty-states-pattern/",
+          "sourceTitle": "Empty states",
+          "publisher": "IBM Carbon Design System",
+          "date": null,
+          "quote": "Suggest steps or process to request access.",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Sources differ on hiding against showing, and none measures it. Hiding hurts discovery; showing can clutter or reveal that something exists. UI treatment is not access control: the server must still refuse the request (engineering practice, not from these sources).",
+        "ja": "隠すか見せるかで資料の意見は分かれ、測定した資料はありません。隠すと機能に気づけず、見せると画面が込み合ったり、存在が知られたりします。画面上の扱いはアクセス制御ではありません。サーバー側での拒否が別に必要です（これは一般的な実装上の常識で、上の資料によるものではありません）。"
+      },
+      "visual": {
+        "en": "One toolbar seen by a role switcher (Owner, Editor, Viewer): for Viewer 'Delete' is gone, the title field turns into plain text, and opening a private project shows 'You need access to Payroll. Ask Mika (owner)' with a 'Request access' button."
+      },
+      "rule": {
+        "do": {
+          "en": "Hide what a role can never do, show read-only what it may read, and give blocked pages a reason, an owner and a request action.",
+          "ja": "役割上できない操作は隠し、読めるものは読み取り専用で見せ、開けないページには理由、管理者、申請の手段を出します。"
+        },
+        "avoid": {
+          "en": "Do not show a disabled control with no reason, or a bare 403.",
+          "ja": "理由のない無効表示や、403だけの画面を出さないでください。"
+        },
+        "check": {
+          "en": "Log in as the lowest role: every disabled control has a visible or aria-describedby reason; opening a forbidden URL shows text that mentions access plus a link or button to request it; the API returns 403 or 404 for the same action."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "dialog-drawer-page",
+      "group": "overlay",
+      "title": {
+        "en": "Dialog, side panel or new page",
+        "ja": "ダイアログ、サイドパネル、新しいページ"
+      },
+      "summary": {
+        "en": "Where to put a task that starts from the current screen.",
+        "ja": "今の画面から始まる作業を、どこに置くかです。"
+      },
+      "why": {
+        "en": "Use a modal dialog for one short decision that must be made now, or before an action that cannot be undone. Use a side panel when people need the list behind it while viewing or editing one record. Use a page for long, multi-step or shareable work. Do not put complex forms in a modal: it covers what people need to look up.",
+        "ja": "今すぐ必要な短い判断が1つだけのとき、または取り消せない操作の前にはモーダルを使います。1件を見たり直したりしながら後ろの一覧も見たいなら、サイドパネルです。長い、手順が多い、共有したい作業はページにします。複雑なフォームをモーダルに入れてはいけません。参照したい情報を覆ってしまうからです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "USWDS says to avoid modals for complex forms or large amounts of information.",
+            "ja": "USWDSは、複雑なフォームや大量の情報にモーダルを使わないよう求めています。"
+          },
+          "url": "https://designsystem.digital.gov/components/modal/",
+          "sourceTitle": "Modal",
+          "publisher": "U.S. Web Design System",
+          "date": "2026-10-20",
+          "quote": "Avoid using modals to display complex forms or large amounts of information.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "NN/g points to a nonmodal side panel for editing one record while the table stays visible.",
+            "ja": "NN/gは、表を見せたまま1件を編集する方法として、モーダルでないサイドパネルを挙げています。"
+          },
+          "url": "https://www.nngroup.com/articles/data-tables/",
+          "sourceTitle": "Data Tables: Four Major User Tasks",
+          "publisher": "Nielsen Norman Group",
+          "date": "2022-04-03",
+          "quote": "A nonmodal side panel allows for the full display (and editing) of a single record while still allowing the user to view",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "NN/g warns that frequent confirmations stop working because people stop reading them.",
+            "ja": "NN/gは、確認を出しすぎると読まれなくなり、効果を失うとしています。"
+          },
+          "url": "https://www.nngroup.com/articles/confirmation-dialog/",
+          "sourceTitle": "Confirmation Dialogs Can Prevent User Errors",
+          "publisher": "Nielsen Norman Group",
+          "date": "2018-02-18",
+          "quote": "if you cry wolf too many times, people will stop paying attention to the question",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "The ARIA pattern moves focus into the dialog and keeps Tab inside it.",
+            "ja": "ARIAのパターンでは、開いたらフォーカスを中に移し、Tabも中に留めます。"
+          },
+          "url": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/",
+          "sourceTitle": "Dialog (Modal) Pattern",
+          "publisher": "W3C WAI-ARIA APG",
+          "date": null,
+          "quote": "When a dialog opens, focus moves to an element inside the dialog.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "WCAG 3.3.4 (AA) requires legal, financial and data-changing submissions to be reversible, checked or confirmed.",
+            "ja": "WCAG 3.3.4（AA）は、法的、金銭的、データを変更する送信について、取り消し、確認、見直しのいずれかを求めています。"
+          },
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-legal-financial-data.html",
+          "sourceTitle": "Understanding SC 3.3.4: Error Prevention (Legal, Financial, Data)",
+          "publisher": "W3C WCAG 2.2",
+          "date": null,
+          "quote": "A mechanism is available for reviewing, confirming, and correcting information before finalizing the submission.",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Design systems agree on keeping modals short. Side panel against page is mostly convention; no measured comparison was found.",
+        "ja": "モーダルを短く保つ点では、デザインシステムの意見は一致しています。サイドパネルとページの使い分けはほぼ慣例で、測定による比較は見つかりませんでした。"
+      },
+      "visual": {
+        "en": "A 6-row table; clicking a row opens it three ways by a switch: centred 400px modal with rgba(0,0,0,.5) backdrop hiding the rows, 320px right panel with the row highlighted and the table still scrollable, full page with a back link and its own URL. The prompt: 'Copy the address from the row above'."
+      },
+      "rule": {
+        "do": {
+          "en": "Modal for a short decision, side panel for one record in context, page for long or shareable work; label the buttons with the action.",
+          "ja": "短い判断はモーダル、一覧を見ながらの1件はサイドパネル、長い作業や共有する作業はページにし、ボタンには操作名を書きます。"
+        },
+        "avoid": {
+          "en": "Do not open a modal from a modal, ask 'Are you sure?' for routine actions, or place a multi-step form in a modal.",
+          "ja": "モーダルの上にモーダルを重ねる、日常の操作で「よろしいですか？」と聞く、手順の多いフォームをモーダルに入れる、は避けてください。"
+        },
+        "check": {
+          "en": "Open each modal: role='dialog' with aria-modal='true' and an accessible name, focus inside, Tab stays inside, Escape closes and returns focus to the trigger. At most one modal is open. Flag modals with more than 5 fields (this guide's number) or a scrollbar at 1280x800. Destructive buttons name the action, not 'OK'."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "toast",
+      "group": "overlay",
+      "title": {
+        "en": "Toast messages",
+        "ja": "トースト通知"
+      },
+      "summary": {
+        "en": "A small message that slides in at a corner and usually goes away by itself.",
+        "ja": "画面の隅に出て、たいてい自動で消える小さなメッセージです。"
+      },
+      "why": {
+        "en": "Use only for low-stakes news that people can safely miss, such as 'Link copied'. Do not use for errors, for the only copy of important information, or for an action with a time limit such as Undo that has no other route. Anything that disappears will be missed by someone who is looking elsewhere, zoomed in, or slower to read.",
+        "ja": "「リンクをコピーしました」のように、見逃しても困らない知らせだけに使います。エラー、他に残らない重要な情報、他に手段のない時間制限付きの「元に戻す」には使いません。消えるものは、別の場所を見ている人、画面を拡大している人、ゆっくり読む人が見逃します。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "GitHub's Primer does not recommend toasts at all.",
+            "ja": "GitHubのPrimerは、トーストの使用自体を勧めていません。"
+          },
+          "url": "https://primer.style/accessibility/toasts/",
+          "sourceTitle": "Accessible notifications and messages",
+          "publisher": "GitHub Primer (Accessibility)",
+          "date": null,
+          "quote": "Toasts pose significant accessibility concerns and are not recommended for use.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Atlassian allows auto-dismissing flags, but never for critical warnings or errors.",
+            "ja": "Atlassianは自動で消える通知を認めますが、重大な警告やエラーには使わないとしています。"
+          },
+          "url": "https://atlassian.design/components/flag/usage",
+          "sourceTitle": "Flag usage",
+          "publisher": "Atlassian Design System",
+          "date": null,
+          "quote": "Never use auto dismiss flags for any critical warning or error messages",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Carbon lets plain toasts disappear but keeps any toast with an action until it is dismissed.",
+            "ja": "Carbonは、操作のないトーストは消えてもよいとし、操作付きのものは閉じるまで残します。"
+          },
+          "url": "https://carbondesignsystem.com/patterns/notification-pattern/",
+          "sourceTitle": "Notifications",
+          "publisher": "IBM Carbon Design System",
+          "date": null,
+          "quote": "Toast notifications with actions persist until dismissed by user.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "WCAG 4.1.3 (AA) requires status messages to reach assistive technology without taking focus.",
+            "ja": "WCAG 4.1.3（AA）は、状態のメッセージがフォーカスを奪わずに支援技術へ伝わることを求めています。"
+          },
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html",
+          "sourceTitle": "Understanding SC 4.1.3: Status Messages",
+          "publisher": "W3C WCAG 2.2",
+          "date": null,
+          "quote": "presented to the user by assistive technologies without receiving focus",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Sources disagree on whether to use toasts at all: Primer rejects them, Carbon and Atlassian allow them with limits. No study giving a safe number of seconds was found.",
+        "ja": "使うかどうかで資料が分かれています。Primerは使わない立場、CarbonとAtlassianは条件付きで認めています。何秒なら安全かを示す研究は見つかりませんでした。"
+      },
+      "visual": {
+        "en": "A form at the left; pressing Save shows the result two ways: a dark toast bottom-right that fades after 4 s, and inline text 'Saved' beside the button. A 'zoom 300%' switch crops the frame around the button so the toast falls outside the view."
+      },
+      "rule": {
+        "do": {
+          "en": "Confirm results next to where the person acted; keep a toast for minor news, announced with role='status'.",
+          "ja": "結果は操作した場所のすぐ近くに出します。トーストは小さな知らせに限り、role='status'で伝えます。"
+        },
+        "avoid": {
+          "en": "Do not auto-dismiss errors or messages that contain a button or link.",
+          "ja": "エラーや、ボタンやリンクを含むメッセージを自動で消さないでください。"
+        },
+        "check": {
+          "en": "Trigger a failed request: 15 s later the error is still visible. Any toast containing a button or link does not disappear on its own. Toast containers exist in the DOM with role='status' or aria-live before the text is inserted, and focus does not move."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "tooltip",
+      "group": "overlay",
+      "title": {
+        "en": "Tooltips",
+        "ja": "ツールチップ"
+      },
+      "summary": {
+        "en": "A short hint that appears when the pointer or keyboard focus rests on a control.",
+        "ja": "部品にポインターやフォーカスを置くと出る、短い補足です。"
+      },
+      "why": {
+        "en": "Use to name an icon button or show its shortcut on pointer devices. Do not use for anything needed to finish the task, for text with links or buttons, or as the only help on touch screens, where hover does not exist.",
+        "ja": "ポインターで使う画面で、アイコンボタンの名前やショートカットを示すのに使います。作業に欠かせない情報、リンクやボタンを含む内容には使いません。ホバーのないタッチ画面で、唯一の説明にするのも避けます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "NN/g says never to put information vital to the task in a tooltip.",
+            "ja": "NN/gは、作業に欠かせない情報をツールチップに入れないよう求めています。"
+          },
+          "url": "https://www.nngroup.com/articles/tooltip-guidelines/",
+          "sourceTitle": "Tooltip Guidelines",
+          "publisher": "Nielsen Norman Group",
+          "date": "2019-01-27",
+          "quote": "Don’t use tooltips for information that is vital to task completion.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "WCAG 1.4.13 (AA) requires hover content to be dismissible, hoverable and persistent.",
+            "ja": "WCAG 1.4.13（AA）は、ホバーで出る内容について、消せること、ポインターを重ねられること、出たままであることを求めています。"
+          },
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/content-on-hover-or-focus.html",
+          "sourceTitle": "Understanding SC 1.4.13: Content on Hover or Focus",
+          "publisher": "W3C WCAG 2.2",
+          "date": null,
+          "quote": "The additional content remains visible until the hover or focus trigger is removed, the user dismisses it",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "In the ARIA pattern a tooltip never takes focus, so it cannot hold controls.",
+            "ja": "ARIAのパターンでは、ツールチップはフォーカスを受けません。そのため、中に操作部品は置けません。"
+          },
+          "url": "https://www.w3.org/WAI/ARIA/apg/patterns/tooltip/",
+          "sourceTitle": "Tooltip Pattern",
+          "publisher": "W3C WAI-ARIA APG",
+          "date": null,
+          "quote": "Tooltip widgets do not receive focus.",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Good agreement between sources. The ARIA tooltip pattern is still marked as work in progress by its authors, so test with real screen readers.",
+        "ja": "資料の間でよく一致しています。ただしARIAのツールチップのパターンは作成途中とされているので、実際のスクリーンリーダーで確認してください。"
+      },
+      "visual": {
+        "en": "A toolbar of 5 icon buttons, 32px each; focusing one shows a #222 bubble 'Archive  E' with 12px white text. Below, a password field whose rules live in a tooltip and vanish while typing, next to one with the rules printed under the field."
+      },
+      "rule": {
+        "do": {
+          "en": "Use tooltips to repeat an icon's accessible name; put needed instructions on the page.",
+          "ja": "ツールチップはアイコンの名前を示すために使い、必要な説明は画面に直接書きます。"
+        },
+        "avoid": {
+          "en": "Do not put rules, errors, links or buttons in a tooltip.",
+          "ja": "規則、エラー、リンク、ボタンをツールチップに入れないでください。"
+        },
+        "check": {
+          "en": "Tab to every icon-only button: a tooltip appears on focus, Escape hides it without moving focus, the pointer can move onto it without it closing, and the button has an accessible name. No role='tooltip' element contains a focusable element."
+        },
+        "level": "must"
+      }
+    },
+    {
+      "id": "ai-chat-vs-embedded",
+      "group": "ai",
+      "title": {
+        "en": "AI: chat box or built into the screen",
+        "ja": "AI：チャットか、画面への組み込みか"
+      },
+      "summary": {
+        "en": "AI can sit in an open chat box, or behind a button or option in the place where the work happens.",
+        "ja": "AIは、自由に書けるチャットに置くことも、作業している場所のボタンや選択肢として組み込むこともできます。"
+      },
+      "why": {
+        "en": "Build AI into the screen when the task is known: summarise this, fill these fields, fix this query. Use chat when questions are open and follow-ups are likely. Do not make chat the only route to a feature: people must guess what it can do and write a good request.",
+        "ja": "要約する、項目を埋める、クエリを直すなど、作業が決まっているなら画面に組み込みます。質問の幅が広く、やり取りが続きそうならチャットにします。チャットを機能への唯一の入口にしてはいけません。何ができるかを推測し、うまく文章にする負担がかかるからです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "In NN/g's qualitative study, narrow AI features tended to do better than open-ended ones.",
+            "ja": "NN/gの定性調査では、範囲を絞ったAI機能のほうが、何でもできるものより良い傾向でした。"
+          },
+          "url": "https://www.nngroup.com/articles/scope-ai-features/",
+          "sourceTitle": "Scope in Generative AI Features",
+          "publisher": "Nielsen Norman Group",
+          "date": "2025-02-28",
+          "quote": "narrow-scope AI features tended to perform better than open-ended, broad-scope features",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "NN/g argues that AI can add value without being conversational or even visible.",
+            "ja": "NN/gは、会話形式でなくても、見えなくても、AIは役に立てるとしています。"
+          },
+          "url": "https://www.nngroup.com/articles/ai-chat-not-the-answer/",
+          "sourceTitle": "AI Chat Is Not (Always) the Answer",
+          "publisher": "Nielsen Norman Group",
+          "date": "2024-03-01",
+          "quote": "AI does not have to be anthropomorphized, conversational, or even visible to the user to add value",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "In a 16-person study, people preferred generated on-screen controls over fixed ones for steering AI answers.",
+            "ja": "16人の実験では、AIの答えを調整する際、固定の選択肢より、その場で生成される操作部品が好まれました。"
+          },
+          "url": "https://arxiv.org/pdf/2412.02357",
+          "sourceTitle": "Dynamic Prompt Middleware (Drosos et al.)",
+          "publisher": "arXiv",
+          "date": "2024-12",
+          "quote": "it afforded more control, lowered barriers to providing context, and encouraged exploration and reflection",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "No study found compares the same feature as chat and as an embedded control. NN/g's evidence is qualitative and travel-focused, and it notes that broad chat could answer questions the narrow tool could not. The arXiv study compared two kinds of controls, not controls against chat.",
+        "ja": "同じ機能をチャットと組み込みで比べた研究は見つかりませんでした。NN/gの根拠は定性的で、旅行の計画が中心です。幅広いチャットなら、絞った機能では答えられない質問に答えられた、とも書いています。arXivの研究が比べたのは2種類の操作部品で、チャットとの比較ではありません。"
+      },
+      "visual": {
+        "en": "An invoice screen twice. Left: chat panel with an empty box and a blinking caret. Right: a 'Fill from PDF' button beside the fields; pressing it fills 3 fields with a pale #F1ECFB background and 'Undo'. A step counter under each: words typed against clicks."
+      },
+      "rule": {
+        "do": {
+          "en": "Put known AI tasks behind a labelled control next to the content they change; add chat for open questions, with example prompts.",
+          "ja": "決まったAIの作業は、変更する対象のすぐ横に名前の付いた操作として置き、自由な質問用にはチャットと例文を用意します。"
+        },
+        "avoid": {
+          "en": "Do not ship an empty chat box as the only AI entry point.",
+          "ja": "空のチャット欄だけをAIの入口にしないでください。"
+        },
+        "check": {
+          "en": "List the AI features. Each fixed task can be done with a visible, verb-labelled button without typing a prompt. Any chat opens with at least 2 clickable example prompts and one sentence on what it can do."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "ai-streaming",
+      "group": "ai",
+      "title": {
+        "en": "AI: streaming the answer",
+        "ja": "AI：回答の逐次表示"
+      },
+      "summary": {
+        "en": "Show the answer word by word as it is produced, or wait and show it whole.",
+        "ja": "答えを、できた順に少しずつ見せるか、できあがってから全部見せるかです。"
+      },
+      "why": {
+        "en": "Stream long prose, so people can start reading and stop early. Do not stream short values, tables, code that will be run, or fields to be saved; show those when complete. Always offer Stop, and do not read each fragment aloud to screen readers.",
+        "ja": "長い文章は逐次表示にし、読み始めたり途中で止めたりできるようにします。短い値、表、実行するコード、保存する項目は、完成してから見せます。停止ボタンは必ず置き、断片ごとにスクリーンリーダーへ読み上げさせないようにします。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "With 240 people and the same streaming speed, a 2-second wait before the first word led to lower quality ratings than 9 or 20 seconds.",
+            "ja": "240人の実験では、表示速度が同じでも、最初の文字まで2秒の場合は、9秒や20秒より答えの質が低く評価されました。"
+          },
+          "url": "https://arxiv.org/pdf/2604.06183",
+          "sourceTitle": "The Impact of Response Latency and Task Type on Human-LLM Interaction",
+          "publisher": "CHI 2026 (arXiv)",
+          "date": "2026-02",
+          "quote": "participants who experienced 2-second latencies rated the LLM’s outputs less thoughtful and useful than those who experienced 9- or 20-second latencies",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "The Andes authors argue that streaming faster than people read adds nothing.",
+            "ja": "Andesの著者は、読む速さを超えて表示しても体験は良くならないと論じています。"
+          },
+          "url": "https://arxiv.org/pdf/2404.16283",
+          "sourceTitle": "Andes: Quality-of-Experience in LLM-Based Text Streaming Services",
+          "publisher": "arXiv",
+          "date": "2024-12",
+          "quote": "This does not improve user experience because the token consumption speed of users is capped at their reading or listening speed.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "ARIA has a log role, and lists chat logs as an example of it.",
+            "ja": "ARIAにはlogロールがあり、チャットの記録が例に挙がっています。"
+          },
+          "url": "https://www.w3.org/TR/wai-aria-1.2/",
+          "sourceTitle": "WAI-ARIA 1.2",
+          "publisher": "W3C",
+          "date": "2023-06",
+          "quote": "A type of live region where new information is added in meaningful order and old information may disappear.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "aria-busy tells assistive technology that it may wait until changes are finished.",
+            "ja": "aria-busyは、変更が終わるまで待ってよいことを支援技術に伝えます。"
+          },
+          "url": "https://www.w3.org/TR/wai-aria-1.2/",
+          "sourceTitle": "WAI-ARIA 1.2",
+          "publisher": "W3C",
+          "date": "2023-06",
+          "quote": "assistive technologies MAY want to wait until the modifications are complete before exposing them to the user",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "No controlled study of streaming against showing the full answer at once was found; streaming is convention backed by general response-time guidance. The CHI result is a warning, not advice to slow down: people read waiting as effort. Which content not to stream is this guide's inference. Screen reader support for aria-busy varies ('MAY').",
+        "ja": "逐次表示と一括表示を比べた実験は見つかりませんでした。逐次表示は、一般的な応答時間の考え方に支えられた慣例です。CHIの結果は「遅くせよ」という助言ではなく、待ち時間が努力の印と受け取られるという注意点です。逐次表示に向かない内容の一覧は、このガイドの推論です。aria-busyへの対応は支援技術によって異なります（仕様でも「MAY」）。"
+      },
+      "visual": {
+        "en": "Two answer cards started together: one types at about 25 words per 5 s with a square Stop button, the other shows 'Writing...' and then the full text at 8 s. Below, a table streamed row by row with jumping column widths against one shown when complete."
+      },
+      "rule": {
+        "do": {
+          "en": "Stream prose with a visible Stop button, and announce the finished answer once.",
+          "ja": "文章は停止ボタン付きで逐次表示し、読み上げは完成後に一度だけ行います。"
+        },
+        "avoid": {
+          "en": "Do not force scrolling to the bottom while someone reads, or stream partial values into editable fields.",
+          "ja": "読んでいる途中で最下部へ強制的にスクロールしたり、編集欄に途中の値を流し込んだりしないでください。"
+        },
+        "check": {
+          "en": "During generation a Stop button is focusable and ends output within 1 s, keeping the text so far. Scroll up mid-stream: the scroll position holds. The message container has aria-busy='true' while streaming and 'false' after, or sits outside any live region until complete."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "ai-sources",
+      "group": "ai",
+      "title": {
+        "en": "AI: showing sources",
+        "ja": "AI：出典の表示"
+      },
+      "summary": {
+        "en": "Links or quotes that let people check where an AI answer came from.",
+        "ja": "AIの答えがどこから来たかを確かめるための、リンクや引用です。"
+      },
+      "why": {
+        "en": "Use when people will act on facts, and link each claim to the exact passage. Do not show citations you have not checked against the text, or add them for decoration: people trust an answer more when it has links, even wrong ones.",
+        "ja": "事実に基づいて行動する場面で使い、主張ごとに該当の箇所へリンクします。本文と照合していない出典や、飾りとしての出典は出しません。リンクがあるだけで、間違っていても信用が上がるからです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Citations raised trust even when the links were random.",
+            "ja": "出典があると、リンクが無関係なものでも信頼が上がりました。"
+          },
+          "url": "https://arxiv.org/pdf/2501.01303",
+          "sourceTitle": "Citations and Trust in LLM Generated Responses (Ding et al.)",
+          "publisher": "arXiv (also in AAAI proceedings)",
+          "date": "2025-01",
+          "quote": "a significant increase in trust when citations were present, a result that held true even when the citations were random",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Trust was lower among people who opened the citations.",
+            "ja": "出典を実際に確かめた人では、信頼が下がりました。"
+          },
+          "url": "https://arxiv.org/pdf/2501.01303",
+          "sourceTitle": "Citations and Trust in LLM Generated Responses (Ding et al.)",
+          "publisher": "arXiv (also in AAAI proceedings)",
+          "date": "2025-01",
+          "quote": "a significant decrease in trust when participants checked the citations",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Microsoft's guideline warns that an explanation raises trust just by being there.",
+            "ja": "Microsoftの指針は、説明があるだけで信頼が上がると注意しています。"
+          },
+          "url": "https://www.microsoft.com/en-us/haxtoolkit/guideline/make-clear-why-the-system-did-what-it-did/",
+          "sourceTitle": "Guideline 11: Make clear why the system did what it did",
+          "publisher": "Microsoft HAX Toolkit",
+          "date": "2021-04",
+          "quote": "the mere presence of an explanation has been shown to increase user trust",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "In another study, explanations made people accept AI advice more often whether or not it was right.",
+            "ja": "別の研究では、説明があると、正誤にかかわらずAIの提案が受け入れられやすくなりました。"
+          },
+          "url": "https://arxiv.org/pdf/2006.14779",
+          "sourceTitle": "Does the Whole Exceed its Parts? (Bansal et al.)",
+          "publisher": "CHI 2021 (arXiv)",
+          "date": "2021-01",
+          "quote": "explanations increased the chance that humans will accept the AI’s recommendation, regardless of its correctness",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "Citations are often presented as a safety feature, but the evidence says they raise trust more surely than they raise accuracy. Checking was observed, not assigned, so doubt may have caused the checking. No good figure was found for how often people open sources in work apps.",
+        "ja": "出典は安全策として語られがちですが、研究が示すのは、正確さより信頼が上がりやすいということです。確認するかどうかは参加者の自由だったため、疑っていた人が確かめただけかもしれません。業務アプリで出典がどのくらい開かれるかは、確かな数字が見つかりませんでした。"
+      },
+      "visual": {
+        "en": "An answer with numbered chips [1] [2]; hovering or focusing [2] opens a card with the source title, date and the exact sentence highlighted in #FFF2B3. A second answer has [1] pointing to an unrelated page, with the caption 'People trusted this one too'."
+      },
+      "rule": {
+        "do": {
+          "en": "Attach each source to the sentence it supports and show the quoted passage, title and date.",
+          "ja": "出典は、それが裏づける文ごとに付け、該当箇所の引用、題名、日付を見せます。"
+        },
+        "avoid": {
+          "en": "Do not list sources that do not contain the claim, or show links with no passage.",
+          "ja": "主張を含まない出典を並べたり、該当箇所のないリンクだけを出したりしないでください。"
+        },
+        "check": {
+          "en": "For each citation in 10 sample answers: the URL resolves (200) and the shown passage is found verbatim in the page text. Sentences without a source are marked or worded as unsourced. Citation chips are focusable links with a descriptive name, not only a number."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "ai-approval-undo",
+      "group": "ai",
+      "title": {
+        "en": "AI: approval and undo for agent actions",
+        "ja": "AI：エージェントの操作の承認と取り消し"
+      },
+      "summary": {
+        "en": "When an AI agent acts for someone, decide what needs a yes first and what can be undone later.",
+        "ja": "AIエージェントが代わりに操作するとき、何を事前に承認させ、何を後から取り消せるようにするかを決めます。"
+      },
+      "why": {
+        "en": "Ask first for actions that cannot be undone or that leave the app: pay, send, delete, publish. Let reversible steps run, with a log and undo. Do not ask before every step: people start approving without reading, and the prompt stops protecting them.",
+        "ja": "支払い、送信、削除、公開など、取り消せない操作や外部に出る操作は、先に承認を求めます。元に戻せる操作は進めさせ、記録と取り消しを用意します。毎回承認を求めてはいけません。読まずに承認するようになり、確認が役に立たなくなります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Anthropic reports approval fatigue in Claude Code, where users accept 93% of permission prompts.",
+            "ja": "Anthropicは、Claude Codeで許可の確認の93%が承認され、注意が薄れる「承認疲れ」が起きると報告しています。"
+          },
+          "url": "https://www.anthropic.com/engineering/claude-code-auto-mode",
+          "sourceTitle": "Claude Code auto mode",
+          "publisher": "Anthropic Engineering",
+          "date": "2026-03-25",
+          "quote": "approval fatigue, where people stop paying close attention to what they're approving",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Usage data shows experienced users approve less step by step and interrupt more.",
+            "ja": "利用データでは、慣れた人ほど一つずつの承認をやめ、見守って必要なときに止めるようになります。"
+          },
+          "url": "https://www.anthropic.com/research/measuring-agent-autonomy",
+          "sourceTitle": "Measuring AI agent autonomy in practice",
+          "publisher": "Anthropic",
+          "date": "2026-02-18",
+          "quote": "experienced users shift away from approving individual agent actions and toward monitoring and intervening when needed",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Microsoft's Magentic-UI routes irreversible or harmful actions to the user before running them.",
+            "ja": "MicrosoftのMagentic-UIは、取り消せない操作や害のありうる操作を、実行前に利用者へ回します。"
+          },
+          "url": "https://arxiv.org/pdf/2507.22358",
+          "sourceTitle": "Magentic-UI: Towards Human-in-the-loop Agentic Systems",
+          "publisher": "Microsoft Research (arXiv)",
+          "date": "2025-07",
+          "quote": "ensure that any irreversible or potentially harmful agent actions are reviewed by the human user before being executed",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Microsoft's guideline asks for easy editing and recovery when the AI is wrong.",
+            "ja": "Microsoftの指針は、AIが間違えたときに直したり戻したりしやすくするよう求めています。"
+          },
+          "url": "https://www.microsoft.com/en-us/haxtoolkit/guideline/support-efficient-correction/",
+          "sourceTitle": "Guideline 9: Support efficient correction",
+          "publisher": "Microsoft HAX Toolkit",
+          "date": "2021-04",
+          "quote": "Make it easy to edit, refine, or recover when the AI system is wrong.",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "The usage numbers are from one vendor and one coding tool. A 93% approval rate does not prove the approvals were careless. No controlled study was found on which approval design prevents the most harm; Magentic-UI's user study had 12 people.",
+        "ja": "利用データは1社の1つの開発ツールのものです。93%という承認率だけでは、不注意だったとは言い切れません。どの承認の形が被害を最も防ぐかを調べた比較実験は見つかりませんでした。Magentic-UIの利用者調査は12人です。"
+      },
+      "visual": {
+        "en": "An agent timeline of 6 steps: 'Read 12 emails', 'Draft reply' run by themselves with grey checks and an 'Undo' link; 'Send to 48 people' pauses in a #FFF4CE card showing recipients, the full text and the buttons 'Send to 48 people' and 'Edit'. A switch 'ask every time' floods the panel with 6 identical prompts."
+      },
+      "rule": {
+        "do": {
+          "en": "Gate irreversible and external actions with a preview of the exact effect; log everything else and make it undoable; keep Stop visible.",
+          "ja": "取り消せない操作や外部への操作は、実際の結果を見せて承認を取ります。それ以外は記録して取り消せるようにし、停止ボタンを常に見せます。"
+        },
+        "avoid": {
+          "en": "Do not ask for approval at every step, or show a prompt that says only 'Allow?'.",
+          "ja": "手順ごとに承認を求めたり、「許可しますか？」だけの確認を出したりしないでください。"
+        },
+        "check": {
+          "en": "Run the agent on a task that ends in a send, pay, delete or publish: no such request leaves before a click, and the prompt shows target, content and count. Reversible steps appear in a log with a working undo. A Stop control is visible for the whole run and halts further requests."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "ai-uncertainty",
+      "group": "ai",
+      "title": {
+        "en": "AI: showing uncertainty",
+        "ja": "AI：不確かさの伝え方"
+      },
+      "summary": {
+        "en": "Telling people when an AI answer may be wrong, in words, by marking parts, or with a score.",
+        "ja": "AIの答えが間違っているかもしれないことを、言葉、部分的な印、数値などで伝えます。"
+      },
+      "why": {
+        "en": "Use a plain first-person hedge or a mark on the doubtful part when the system has a real signal that it is unsure. Do not add the same disclaimer to every answer, or show a precise percentage you have not tested. A warning works only if it separates weak answers from strong ones.",
+        "ja": "システムが実際に不確かさを検知しているときに、「確実ではありませんが」のような一人称の言葉や、疑わしい部分への印を使います。すべての答えに同じ注意書きを付けたり、検証していない細かい割合を出したりしてはいけません。弱い答えと強い答えを区別できて、初めて役に立つからです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "With 404 people, first-person hedges reduced agreement with the AI and made people's own answers more accurate.",
+            "ja": "404人の実験では、一人称のためらい表現により、AIへの同調が減り、参加者の正答率が上がりました。"
+          },
+          "url": "https://arxiv.org/pdf/2405.00623",
+          "sourceTitle": "I'm Not Sure, But... (Kim et al.)",
+          "publisher": "FAccT 2024 (arXiv)",
+          "date": "2024-05",
+          "quote": "decrease participants’ confidence in the system and tendency to agree with the system’s answers, while increasing participants’ accuracy",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Impersonal wording such as 'It's not clear, but...' had no statistically significant effect.",
+            "ja": "「明確ではありませんが」のような一般的な言い方には、統計的に有意な効果がありませんでした。"
+          },
+          "url": "https://arxiv.org/pdf/2405.00623",
+          "sourceTitle": "I'm Not Sure, But... (Kim et al.)",
+          "publisher": "FAccT 2024 (arXiv)",
+          "date": "2024-05",
+          "quote": "these effects are weaker and not statistically significant",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "With 199 people, making them think first cut over-reliance more than explanations did, but people liked those designs least.",
+            "ja": "199人の実験では、先に自分で考えさせる設計が、説明を付けるより過信を減らしました。ただし評判は最も悪いものでした。"
+          },
+          "url": "https://arxiv.org/pdf/2102.09692",
+          "sourceTitle": "To Trust or to Think (Bucinca et al.)",
+          "publisher": "CSCW 2021 (arXiv)",
+          "date": "2021-02",
+          "quote": "cognitive forcing significantly reduced overreliance compared to the simple explainable AI approaches",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Google's PAIR guide says people read confidence numbers differently, so test the display early.",
+            "ja": "GoogleのPAIRガイドは、確信度の受け取り方は人によって違うため、早い段階で表示を試すよう勧めています。"
+          },
+          "url": "https://pair.withgoogle.com/chapter/explainability-trust/",
+          "sourceTitle": "Explainability + Trust",
+          "publisher": "Google PAIR Guidebook",
+          "date": null,
+          "quote": "it’s best to test different types of displays early in the product development process",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "The hedge study used one medical question task and a fictional search engine; effects may fade with daily use. Over-reliance fell but did not go away. A model's own statement of confidence is not proof that it is calibrated.",
+        "ja": "ためらい表現の実験は、医療の質問と架空の検索エンジンによるもので、日常的に使えば効果が薄れるかもしれません。過信は減りましたが、なくなってはいません。また、モデル自身が述べる確信度が正しいとは限りません。"
+      },
+      "visual": {
+        "en": "The same answer four ways: plain; 'I'm not sure, but...'; one phrase with a dotted #B26A00 underline and the note 'Could not confirm this date'; and '87.3% confident' crossed out with the caption 'Precise, but untested'."
+      },
+      "rule": {
+        "do": {
+          "en": "Mark the specific uncertain part in plain words, only when a real signal supports it, and say how to check.",
+          "ja": "実際の根拠があるときだけ、不確かな部分を特定して平易な言葉で示し、確かめ方を伝えます。"
+        },
+        "avoid": {
+          "en": "Do not use one standing disclaimer as the only warning, or unvalidated percentages.",
+          "ja": "常に出ている注意書きだけで済ませたり、検証していない割合を出したりしないでください。"
+        },
+        "check": {
+          "en": "Run 20 prompts, 10 answerable and 10 not answerable from the data. Uncertainty wording appears on most of the second set and few of the first; if it is on all or none, fail. Any percentage shown has a documented calibration test."
+        },
+        "level": "consider"
+      }
+    }
+  ],
+  "openQuestions": [
+    "Sidebar against top bar in a modern web app: no controlled comparison found; the five-item line is a design-system convention.",
+    "Command palettes: no published usability study found, only product guidance and GitHub's 2025 decision to pause removal.",
+    "Autosave against a Save button: no measured comparison found.",
+    "Optimistic updates: no user study and no named design system stating when to use them; the 1-3% failure figure is one author's estimate.",
+    "Streaming an AI answer against showing it whole: no controlled study found.",
+    "AI chat against an embedded control for the same feature: no head-to-head study found.",
+    "Hide, disable or explain when permission is missing: only guidance, and the guidance differs.",
+    "Toast duration: no study found that gives a safe number of seconds.",
+    "Skeleton screens: the 2018 ECCE paper (doi 10.1145/3232078.3232086) is paywalled and could not be opened; its sample size and p-values are quoted from a secondary review. Bill Chung's 2018 test, which favoured skeletons slightly, could not be opened either and is not cited as a claim.",
+    "Viget's article was read from a 2023 Internet Archive copy because the live page returned HTTP 429. Backs 1987 and Dufresne 2025 were read as abstracts in Crossref records, not in full.",
+    "Dashboard layout (what goes where on the screen): no primary source found; only chart choice is covered.",
+    "Multi-column form evidence comes from checkout forms; no study of dense business forms found.",
+    "Japanese-specific patterns (era years, furigana fields, full-width input): not covered by the sources used here."
+  ]
+}

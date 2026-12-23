@@ -48,6 +48,8 @@ async function page(url) {
   return text;
 }
 
+// API answers that change by the hour (star counts): a mismatch means time passed, not a wrong quote
+const LIVE = /^https:\/\/api\.github\.com\/repos\/[^/]+\/[^/]+$/;
 const byUrl = Map.groupBy(claims, (c) => c.url);
 const queue = [...byUrl];
 const out = [];
@@ -56,12 +58,12 @@ await Promise.all(Array.from({ length: 16 }, async () => {
     const [url, cs] = e;
     let text = null, err = null;
     try { text = norm(await page(url)); } catch (x) { err = x.message; }
-    for (const c of cs) out.push({ ...c, status: text === null ? 'unreachable' : text.includes(norm(c.quote)) ? 'found' : 'missing', err });
+    for (const c of cs) out.push({ ...c, status: text === null ? 'unreachable' : text.includes(norm(c.quote)) ? 'found' : LIVE.test(url) ? 'live' : 'missing', err });
   }
 }));
 out.sort((a, b) => (a.topic + a.id + a.n).localeCompare(b.topic + b.id + b.n));
 writeFileSync(new URL('quotes.json', cache), JSON.stringify(out, null, 1));
 const n = (s) => out.filter((o) => o.status === s).length;
-for (const o of out) if (o.status !== 'found') console.log(`${o.status}  ${o.topic}/${o.id}#${o.n}  ${o.url}  ${o.err ?? JSON.stringify(o.quote)}`);
-console.log(`${out.length} claims, ${byUrl.size} pages: ${n('found')} found, ${n('missing')} missing, ${n('unreachable')} unreachable`);
+for (const o of out) if (!['found', 'live'].includes(o.status)) console.log(`${o.status}  ${o.topic}/${o.id}#${o.n}  ${o.url}  ${o.err ?? JSON.stringify(o.quote)}`);
+console.log(`${out.length} claims, ${byUrl.size} pages: ${n('found')} found, ${n('live')} changed since, ${n('missing')} missing, ${n('unreachable')} unreachable`);
 process.exitCode = n('missing') ? 1 : 0;

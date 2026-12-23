@@ -1,0 +1,2326 @@
+{
+  "topic": "agents",
+  "asOf": "2026-12-24",
+  "items": [
+    {
+      "id": "anthropic-frontend-design",
+      "group": "existing",
+      "title": {
+        "en": "Anthropic frontend-design skill",
+        "ja": "Anthropic の frontend-design スキル"
+      },
+      "summary": {
+        "en": "A single text file, about 9 KB, that asks the agent to plan a palette, type, layout and principles before coding, then critique the plan. The September 2026 revision names five current default looks to avoid.",
+        "ja": "約 9 KB のテキスト 1 枚です。配色・書体・レイアウト・方針を先に計画し、自己批評してから実装させます。2026 年 9 月の改訂で、避けるべき既定の見た目が 5 種類明記されました。"
+      },
+      "why": {
+        "en": "It works through direction and self-review rather than rule lookup, so it is cheap to load.",
+        "ja": "ルール集を引かせるのではなく、方向づけと見直しで効かせる作りなので、読み込みが軽く済みます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "anthropics/skills had 211,256 stars on 2026-12-24. Licence: Apache-2.0 for this skill folder; none declared at repo level.",
+            "ja": "anthropics/skills は 2026-12-24 時点で 211,256 スターです。ライセンスは Apache-2.0 for this skill folder; none declared at repo level です。"
+          },
+          "url": "https://api.github.com/repos/anthropics/skills",
+          "sourceTitle": "GitHub API: anthropics/skills",
+          "publisher": "GitHub",
+          "date": "2026-12-24",
+          "quote": "\"stargazers_count\":211256,\"watchers_count\":211256,\"language\":\"Python\"",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The skill lists the cream page with serif display and terracotta accent as a tell of generated design.",
+            "ja": "クリーム色の背景、セリフ見出し、テラコッタの差し色を、生成デザインの目印として挙げています。"
+          },
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+          "sourceTitle": "frontend-design/SKILL.md",
+          "publisher": "Anthropic",
+          "date": "2026-09-03",
+          "quote": "a warm cream background (near #F4F1EA) with a high-contrast serif display and a terracotta or warm-clay accent",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "It asks for a plan of four to six named hex values before any code.",
+            "ja": "コードを書く前に、名前を付けた 4〜6 色の hex 値で配色を計画させます。"
+          },
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+          "sourceTitle": "frontend-design/SKILL.md",
+          "publisher": "Anthropic",
+          "date": "2026-09-03",
+          "quote": "describe the core base palette as 4–6 named hex values",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "It has no sources, no history, no structured data and no checker. The star count belongs to the whole skills repository, not this skill.",
+        "ja": "出典、歴史、構造化データ、検査スクリプトはありません。スター数は skills リポジトリ全体のもので、このスキル単体の数字ではありません。"
+      },
+      "visual": {
+        "en": "Three thumbnails side by side: cream #F4F1EA with serif and #D97757 accent; near-black with one acid-green accent; hairline broadsheet columns. Label each 'default look'."
+      },
+      "rule": {
+        "do": {
+          "en": "Write a short token plan (4-6 named colours, type roles, layout idea) and compare it with the brief before coding.",
+          "ja": "コードの前に、4〜6 色・書体の役割・レイアウト案を短く書き、要件と照らし合わせます。"
+        },
+        "avoid": {
+          "en": "Starting to code from an unstated default look.",
+          "ja": "既定の見た目のまま、方針を書かずに実装を始めること。"
+        },
+        "check": {
+          "en": "A plan with 4-6 hex values and named type roles exists before the first UI file is written."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "vercel-web-interface-guidelines",
+      "group": "existing",
+      "title": {
+        "en": "Vercel web-interface-guidelines and agent-skills",
+        "ja": "Vercel の web-interface-guidelines と agent-skills"
+      },
+      "summary": {
+        "en": "A 191-line review command with terse, testable interface rules on accessibility, focus, forms, animation and more. The agent-skills repository distributes Vercel's skills in the Agent Skills format.",
+        "ja": "アクセシビリティ、フォーカス、フォーム、アニメーションなどを短く検証可能な形で並べた、191 行のレビュー用コマンドです。agent-skills は Vercel のスキルを Agent Skills 形式で配るリポジトリです。"
+      },
+      "why": {
+        "en": "Each rule is short enough to check against a line of code, and the output format is file:line.",
+        "ja": "1 ルールがコード 1 行と突き合わせられる長さで、結果も file:line 形式で返るためです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "vercel-labs/web-interface-guidelines had 1,523 stars on 2026-12-24. Licence: MIT.",
+            "ja": "vercel-labs/web-interface-guidelines は 2026-12-24 時点で 1,523 スターです。ライセンスは MIT です。"
+          },
+          "url": "https://api.github.com/repos/vercel-labs/web-interface-guidelines",
+          "sourceTitle": "GitHub API: vercel-labs/web-interface-guidelines",
+          "publisher": "GitHub",
+          "date": "2026-12-24",
+          "quote": "\"stargazers_count\":1523,\"watchers_count\":1523,\"language\":\"Shell\"",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "vercel-labs/agent-skills had 36,279 stars on 2026-12-24. Licence: none declared to the GitHub API.",
+            "ja": "vercel-labs/agent-skills は 2026-12-24 時点で 36,279 スターです。ライセンスは none declared to the GitHub API です。"
+          },
+          "url": "https://api.github.com/repos/vercel-labs/agent-skills",
+          "sourceTitle": "GitHub API: vercel-labs/agent-skills",
+          "publisher": "GitHub",
+          "date": "2026-12-24",
+          "quote": "\"stargazers_count\":36279,\"watchers_count\":36279,\"language\":\"JavaScript\"",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Rules are written as direct code checks, for example on removing outlines.",
+            "ja": "outline の削除など、コード上で確認できる書き方になっています。"
+          },
+          "url": "https://github.com/vercel-labs/web-interface-guidelines/blob/main/command.md",
+          "sourceTitle": "command.md",
+          "publisher": "Vercel",
+          "date": "2026-10-05",
+          "quote": "Never `outline-none` / `outline: none` without focus replacement",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The command tells the agent to report findings by file and line.",
+            "ja": "指摘をファイルと行番号で返すよう指示しています。"
+          },
+          "url": "https://github.com/vercel-labs/web-interface-guidelines/blob/main/command.md",
+          "sourceTitle": "command.md",
+          "publisher": "Vercel",
+          "date": "2026-10-05",
+          "quote": "Group by file. Use `file:line` format (VS Code clickable). Terse findings.",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "The file gives no source or reason per rule and does not cover visual direction. It is reviewed by the model reading code, not by a script measuring a page.",
+        "ja": "ルールごとの出典や理由はなく、見た目の方向づけも扱いません。スクリプトで画面を測るのではなく、モデルがコードを読んで判断します。"
+      },
+      "visual": {
+        "en": "A code pane with three highlighted lines and matching one-line findings: 'src/Button.tsx:42 - icon button missing aria-label'. Monospace 13px, amber marker."
+      },
+      "rule": {
+        "do": {
+          "en": "Phrase review rules so each can be tied to one file and line.",
+          "ja": "レビュー用のルールは、1 件ずつファイルと行に結び付けられる形で書きます。"
+        },
+        "avoid": {
+          "en": "Rules such as 'make it feel polished' with no observable condition.",
+          "ja": "「洗練させる」のように、観察できる条件がないルール。"
+        },
+        "check": {
+          "en": "Every finding contains a file:line or a CSS selector."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "group": "existing",
+      "title": {
+        "en": "ui-ux-pro-max-skill",
+        "ja": "ui-ux-pro-max-skill"
+      },
+      "summary": {
+        "en": "A searchable CSV library of styles, product palettes, font pairings and UX guidelines, with a Python script that assembles a design system for a product type. It is the most-starred dedicated design skill found.",
+        "ja": "スタイル、業種別の配色、フォントの組み合わせ、UX 指針を CSV で持ち、Python スクリプトが業種に合うデザインシステムを組み立てます。今回見つけたデザイン専用スキルの中で最もスターが多いものです。"
+      },
+      "why": {
+        "en": "Structured rows let the agent fetch only the entries it needs.",
+        "ja": "行単位のデータなので、必要な項目だけを取り出せます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "nextlevelbuilder/ui-ux-pro-max-skill had 168,337 stars on 2026-12-24. Licence: MIT.",
+            "ja": "nextlevelbuilder/ui-ux-pro-max-skill は 2026-12-24 時点で 168,337 スターです。ライセンスは MIT です。"
+          },
+          "url": "https://api.github.com/repos/nextlevelbuilder/ui-ux-pro-max-skill",
+          "sourceTitle": "GitHub API: nextlevelbuilder/ui-ux-pro-max-skill",
+          "publisher": "GitHub",
+          "date": "2026-12-24",
+          "quote": "\"stargazers_count\":168337,\"watchers_count\":168337,\"language\":\"Python\"",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The skill describes 80 styles, 194 product palettes, 74 font pairings and 141 UX guidelines.",
+            "ja": "80 スタイル、194 の業種別配色、74 のフォント組み合わせ、141 の UX 指針を持つと説明しています。"
+          },
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/ui-ux-pro-max/SKILL.md",
+          "sourceTitle": "ui-ux-pro-max/SKILL.md",
+          "publisher": "nextlevelbuilder",
+          "date": "2026-12-23",
+          "quote": "80 searchable styles (51 active), 194 product palettes and exact reasoning profiles, 74 font pairings, 141 UX guidelines",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Its style table has an 'Era/Origin' column but no source-link column.",
+            "ja": "スタイル表には Era/Origin 列がありますが、出典 URL の列はありません。"
+          },
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/ui-ux-pro-max/data/styles.csv",
+          "sourceTitle": "data/styles.csv",
+          "publisher": "nextlevelbuilder",
+          "date": "2026-12-23",
+          "quote": "Framework Compatibility,Era/Origin,Complexity,AI Prompt Keywords,CSS/Technical Keywords,Implementation Checklist,Design System Variables",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "We searched its 141-row ux-guidelines.csv for URLs and found none, so a reader cannot check where a rule comes from. Mapping a product type to a palette can also make every product of that type look alike (our inference).",
+        "ja": "141 行の ux-guidelines.csv を URL で検索しましたが 0 件で、ルールの根拠を読み手が確かめられません。業種ごとに配色を割り当てる方式は、同業種の見た目を揃えてしまう恐れもあります (こちらの推測です)。"
+      },
+      "visual": {
+        "en": "A table row turning into a small UI card: product type on the left, five swatches and a font pair on the right. Leave an empty column headed 'source' to show the gap."
+      }
+    },
+    {
+      "id": "impeccable",
+      "group": "existing",
+      "title": {
+        "en": "impeccable",
+        "ja": "impeccable"
+      },
+      "summary": {
+        "en": "The closest competitor. It combines a 68-line skill with on-demand playbooks, 24 commands, 63 deterministic rules, an edit hook, CI output, a Chrome extension and a public visual catalogue of tells.",
+        "ja": "最も近い競合です。68 行のスキルと必要時だけ読む手引き、24 コマンド、LLM を使わない 63 ルール、編集時フック、CI 出力、Chrome 拡張、公開の見本ページまで揃っています。"
+      },
+      "why": {
+        "en": "It closes the loop: the same rules guide, detect and report without relying on the model's memory.",
+        "ja": "同じルールで指示・検出・報告まで回るため、モデルの記憶に頼らずに済みます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "pbakaus/impeccable had 130,110 stars on 2026-12-24. Licence: Apache-2.0.",
+            "ja": "pbakaus/impeccable は 2026-12-24 時点で 130,110 スターです。ライセンスは Apache-2.0 です。"
+          },
+          "url": "https://api.github.com/repos/pbakaus/impeccable",
+          "sourceTitle": "GitHub API: pbakaus/impeccable",
+          "publisher": "GitHub",
+          "date": "2026-12-24",
+          "quote": "\"stargazers_count\":130110,\"watchers_count\":130110,\"language\":\"Rust\"",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The detector runs without a model or key.",
+            "ja": "検出器はモデルも API キーも使わずに動きます。"
+          },
+          "url": "https://github.com/pbakaus/impeccable/blob/main/README.md",
+          "sourceTitle": "README",
+          "publisher": "pbakaus / Renaissance Geek",
+          "date": "2026-12-23",
+          "quote": "63 deterministic rules flag the tells above, plus quality problems like cramped padding and skipped headings.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The public catalogue separates rules into source checks, browser checks and design review.",
+            "ja": "公開カタログでは、63 の検出ルールと、デザインレビュー用の 6 パターンを分けています。"
+          },
+          "url": "https://impeccable.style/slop",
+          "sourceTitle": "Slop",
+          "publisher": "Impeccable",
+          "date": "2026-12",
+          "quote": "The catalog includes 63 detector rules and 6 patterns for design review.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The makers say a finding is a prompt to look, not a verdict.",
+            "ja": "指摘は判定ではなく見直しのきっかけだと、作者自身が書いています。"
+          },
+          "url": "https://impeccable.style/slop",
+          "sourceTitle": "Slop",
+          "publisher": "Impeccable",
+          "date": "2026-12",
+          "quote": "A finding is a reason to look closer: consider the page, the task, and any intentional design choices.",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "We searched its 49 reference files for links and found no citation of a study or standard; every link was to a tool, a local server or its own docs. It is English-first and has paid tiers. A generic audit script would duplicate it.",
+        "ja": "49 個の参照ファイルのリンクを調べましたが、研究や標準への引用は見つからず、ツール・ローカルサーバー・自社ドキュメントへのリンクだけでした。英語中心で、有料プランもあります。汎用の検査スクリプトを作るだけでは重複します。"
+      },
+      "visual": {
+        "en": "A page screenshot with thin outlines on flagged elements and a side list grouped 'source', 'browser', 'design review' with counts."
+      },
+      "rule": {
+        "do": {
+          "en": "Label each rule by how it can be tested: source, rendered page, or human/model judgement.",
+          "ja": "ルールごとに、ソース・描画後の画面・人やモデルの判断のどれで確かめるかを示します。"
+        },
+        "avoid": {
+          "en": "Reporting taste judgements as if they were measured failures.",
+          "ja": "好みの判断を、測定した不合格のように報告すること。"
+        },
+        "check": {
+          "en": "Every rule record has a testable-by field with one of three values."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "anti-slop-skill-family",
+      "group": "existing",
+      "title": {
+        "en": "Art-direction skills: taste-skill, Hallmark, huashu-design, unslop",
+        "ja": "アートディレクション系: taste-skill、Hallmark、huashu-design、unslop"
+      },
+      "summary": {
+        "en": "Large 2026 projects that aim to stop pages looking machine-made. They ship themes, templates or a redesign procedure, and several check the result in a real browser.",
+        "ja": "機械的な見た目を避けることを目的にした、2026 年の大型プロジェクト群です。テーマや雛形、改修手順を配り、実ブラウザで結果を確かめるものもあります。"
+      },
+      "why": {
+        "en": "Concrete starting material moves the output away from the default more directly than bans do (our inference).",
+        "ja": "禁止事項を並べるより、具体的な素材を渡すほうが既定の見た目から離れやすいためと考えられます (推測)。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Leonxlnx/taste-skill had 132,838 stars on 2026-12-24. Licence: MIT.",
+            "ja": "Leonxlnx/taste-skill は 2026-12-24 時点で 132,838 スターです。ライセンスは MIT です。"
+          },
+          "url": "https://api.github.com/repos/Leonxlnx/taste-skill",
+          "sourceTitle": "GitHub API: Leonxlnx/taste-skill",
+          "publisher": "GitHub",
+          "date": "2026-12-24",
+          "quote": "\"stargazers_count\":132838,\"watchers_count\":132838,\"language\":\"JavaScript\"",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Nutlope/hallmark had 72,319 stars on 2026-12-24. Licence: MIT.",
+            "ja": "Nutlope/hallmark は 2026-12-24 時点で 72,319 スターです。ライセンスは MIT です。"
+          },
+          "url": "https://api.github.com/repos/Nutlope/hallmark",
+          "sourceTitle": "GitHub API: Nutlope/hallmark",
+          "publisher": "GitHub",
+          "date": "2026-12-24",
+          "quote": "\"stargazers_count\":72319,\"watchers_count\":72319,\"language\":\"CSS\"",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "heydamir/unslop had 33,214 stars on 2026-12-24. Licence: CC BY 4.0.",
+            "ja": "heydamir/unslop は 2026-12-24 時点で 33,214 スターです。ライセンスは CC BY 4.0 です。"
+          },
+          "url": "https://api.github.com/repos/heydamir/unslop",
+          "sourceTitle": "GitHub API: heydamir/unslop",
+          "publisher": "GitHub",
+          "date": "2026-12-24",
+          "quote": "\"stargazers_count\":33214,\"watchers_count\":33214,\"language\":\"JavaScript\"",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "alchaincyf/huashu-design had 32,739 stars on 2026-12-24. Licence: MIT.",
+            "ja": "alchaincyf/huashu-design は 2026-12-24 時点で 32,739 スターです。ライセンスは MIT です。"
+          },
+          "url": "https://api.github.com/repos/alchaincyf/huashu-design",
+          "sourceTitle": "GitHub API: alchaincyf/huashu-design",
+          "publisher": "GitHub",
+          "date": "2026-12-24",
+          "quote": "\"stargazers_count\":32739,\"watchers_count\":32739,\"language\":\"HTML\"",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Hallmark splits checks into tiers, and some may be overruled with a recorded reason.",
+            "ja": "Hallmark は検査を段階分けし、理由を記録すれば覆せるものを設けています。"
+          },
+          "url": "https://github.com/Nutlope/hallmark/blob/HEAD/README.md",
+          "sourceTitle": "README",
+          "publisher": "Together AI",
+          "date": "2026-11-11",
+          "quote": "are the defaults a model falls into; a build with a reason may overrule one on the record",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Each Hallmark theme file is capped at 8 KB and a build reads one.",
+            "ja": "Hallmark のテーマは 1 ファイル 8 KB 以内で、1 回の制作で読むのは 1 つだけです。"
+          },
+          "url": "https://github.com/Nutlope/hallmark/blob/HEAD/README.md",
+          "sourceTitle": "README",
+          "publisher": "Together AI",
+          "date": "2026-11-11",
+          "quote": "Each is one file of at most 8 KB in",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Their READMEs focus on output for new marketing-style pages. We read the READMEs, not every reference file, so per-rule sourcing inside them is unchecked.",
+        "ja": "README の中心は新規ページの制作です。読んだのは README までで、参照ファイル内の出典の有無は未確認です。"
+      },
+      "visual": {
+        "en": "A gallery strip of four very different pages from one brief, each captioned with its theme name."
+      },
+      "rule": {
+        "do": {
+          "en": "Split rules into a hard floor and overridable defaults, and record the reason when one is overridden.",
+          "ja": "必ず守る下限と、理由があれば外せる既定を分け、外した理由を残します。"
+        },
+        "avoid": {
+          "en": "One flat list in which contrast failures and font preferences weigh the same.",
+          "ja": "コントラスト不足と書体の好みを同じ重さで並べた一覧。"
+        },
+        "check": {
+          "en": "Each rule has a level; every overridden rule has a written reason."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "sourced-rule-sets",
+      "group": "existing",
+      "title": {
+        "en": "Rule sets tied to a book, a site or a bibliography",
+        "ja": "本・サイト・文献に基づくルール集"
+      },
+      "summary": {
+        "en": "Laws of UX is the best-known visual reference. Two Refactoring UI skills turn one book into numbered rules, and a very small skill, senior-designer, says every rule is sourced.",
+        "ja": "Laws of UX は最もよく知られた図解サイトです。Refactoring UI を番号付きルールにしたスキルが 2 つあり、小規模な senior-designer は全ルールに出典があるとしています。"
+      },
+      "why": {
+        "en": "A traceable rule can be checked, challenged and updated.",
+        "ja": "出典をたどれるルールは、確認も反論も更新もできます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "s0xDk/refactoring-ui-skill had 734 stars on 2026-12-24. Licence: not recognised by the GitHub API.",
+            "ja": "s0xDk/refactoring-ui-skill は 2026-12-24 時点で 734 スターです。ライセンスは not recognised by the GitHub API です。"
+          },
+          "url": "https://api.github.com/repos/s0xDk/refactoring-ui-skill",
+          "sourceTitle": "GitHub API: s0xDk/refactoring-ui-skill",
+          "publisher": "GitHub",
+          "date": "2026-12-24",
+          "quote": "\"stargazers_count\":734,\"watchers_count\":734,\"language\":\"CSS\"",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "edisonmbli/refactoring-ui-skill had 619 stars on 2026-12-24. Licence: not recognised by the GitHub API.",
+            "ja": "edisonmbli/refactoring-ui-skill は 2026-12-24 時点で 619 スターです。ライセンスは not recognised by the GitHub API です。"
+          },
+          "url": "https://api.github.com/repos/edisonmbli/refactoring-ui-skill",
+          "sourceTitle": "GitHub API: edisonmbli/refactoring-ui-skill",
+          "publisher": "GitHub",
+          "date": "2026-12-24",
+          "quote": "\"stargazers_count\":619,\"watchers_count\":619,\"language\":\"Python\"",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "sshahzaiib/senior-designer-skill had 11 stars on 2026-12-24. Licence: MIT.",
+            "ja": "sshahzaiib/senior-designer-skill は 2026-12-24 時点で 11 スターです。ライセンスは MIT です。"
+          },
+          "url": "https://api.github.com/repos/sshahzaiib/senior-designer-skill",
+          "sourceTitle": "GitHub API: sshahzaiib/senior-designer-skill",
+          "publisher": "GitHub",
+          "date": "2026-12-24",
+          "quote": "\"stargazers_count\":11,\"watchers_count\":11,\"language\":null",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "senior-designer already claims per-rule sourcing, so sourcing alone is not new.",
+            "ja": "senior-designer がすでに全ルール出典付きをうたっているため、出典付きというだけでは新しくありません。"
+          },
+          "url": "https://github.com/sshahzaiib/senior-designer-skill/blob/HEAD/README.md",
+          "sourceTitle": "README",
+          "publisher": "sshahzaiib",
+          "date": "2026-06-17",
+          "quote": "Every rule is sourced from **158 vetted design publications**",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Its evidence file gives a different total, 134.",
+            "ja": "一方、根拠ファイルに書かれた件数は 134 件です。"
+          },
+          "url": "https://github.com/sshahzaiib/senior-designer-skill/blob/HEAD/references/evidence-base.md",
+          "sourceTitle": "references/evidence-base.md",
+          "publisher": "sshahzaiib",
+          "date": "2026-06-06",
+          "quote": "Source count: 134 distinct documents",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Laws of UX content is under a no-derivatives, non-commercial licence.",
+            "ja": "Laws of UX の内容は、非営利・改変禁止のライセンスです。"
+          },
+          "url": "https://lawsofux.com/info/",
+          "sourceTitle": "Info",
+          "publisher": "Laws of UX",
+          "date": "2026",
+          "quote": "licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Do not copy Laws of UX text or card art; cite the original papers instead. senior-designer's own evidence file counts 134 documents where its README says 158, so its sourcing needs checking. Book-derived skills are unofficial.",
+        "ja": "Laws of UX の文章やカード画像は流用せず、元の論文を引用してください。senior-designer は README で 158 件、根拠ファイルでは 134 件としており、数が合いません。本に基づくスキルはどれも非公式です。"
+      },
+      "visual": {
+        "en": "A rule card with a small footnote marker; hovering reveals paper title, year and a one-line quote. Beside it, the same card without a footnote, greyed."
+      },
+      "rule": {
+        "do": {
+          "en": "Attach a URL, a quote and a strength label to every rule.",
+          "ja": "ルールごとに URL、引用、根拠の強さを付けます。"
+        },
+        "avoid": {
+          "en": "Copying text or art from CC BY-NC-ND sources into an open licence repo.",
+          "ja": "CC BY-NC-ND の文章や図を、自由なライセンスのリポジトリに入れること。"
+        },
+        "check": {
+          "en": "Every rule record has at least one URL and a quote that a script finds on that page."
+        },
+        "level": "must"
+      }
+    },
+    {
+      "id": "ux-ui-agent-skills-gates",
+      "group": "existing",
+      "title": {
+        "en": "ux-ui-agent-skills (XIAS)",
+        "ja": "ux-ui-agent-skills (XIAS)"
+      },
+      "summary": {
+        "en": "A second strong competitor on measurement: 52 gates, 34 of them in a real browser, plus tokens, 26 skills and more than 2,000 design systems.",
+        "ja": "測定の面でもう一つの有力な競合です。52 の検査のうち 34 は実ブラウザで動き、トークン、26 スキル、2,000 以上のデザインシステムも含みます。"
+      },
+      "why": {
+        "en": "Its premise is to measure the output instead of trusting the agent's report.",
+        "ja": "エージェントの自己申告を信じず、出力を測るという考え方です。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "plugin87/ux-ui-agent-skills had 3,347 stars on 2026-12-24. Licence: MIT.",
+            "ja": "plugin87/ux-ui-agent-skills は 2026-12-24 時点で 3,347 スターです。ライセンスは MIT です。"
+          },
+          "url": "https://api.github.com/repos/plugin87/ux-ui-agent-skills",
+          "sourceTitle": "GitHub API: plugin87/ux-ui-agent-skills",
+          "publisher": "GitHub",
+          "date": "2026-12-24",
+          "quote": "\"stargazers_count\":3347,\"watchers_count\":3347,\"language\":\"JavaScript\"",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The project defines itself by gates that check built output.",
+            "ja": "作ったものを検査する仕組みを、プロジェクトの中心に置いています。"
+          },
+          "url": "https://github.com/plugin87/ux-ui-agent-skills/blob/HEAD/README.md",
+          "sourceTitle": "README",
+          "publisher": "plugin87",
+          "date": "2026-11-18",
+          "quote": "that check what they build instead of taking their word for it",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Most gates need Chrome.",
+            "ja": "検査の多くは Chrome を必要とします。"
+          },
+          "url": "https://github.com/plugin87/ux-ui-agent-skills/blob/HEAD/README.md",
+          "sourceTitle": "README",
+          "publisher": "plugin87",
+          "date": "2026-11-18",
+          "quote": "Chrome, for 34 of the 52 gates.",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Counts are the project's own. Its volume is the opposite of the compact packaging that SkillsBench supports, although we did not test it.",
+        "ja": "件数はプロジェクト自身の発表です。分量の多さは、SkillsBench が支持する小さなスキルとは逆の方向ですが、効果は試していません。"
+      },
+      "visual": {
+        "en": "A checklist of gates with a pass/fail column and measured values, e.g. 'contrast 3.1:1, needs 4.5:1'."
+      },
+      "rule": {
+        "do": {
+          "en": "Show the measured value and the threshold in each audit result.",
+          "ja": "検査結果には、測定値と基準値を並べて出します。"
+        },
+        "avoid": {
+          "en": "A bare pass/fail with no number.",
+          "ja": "数値のない合否だけの表示。"
+        },
+        "check": {
+          "en": "Each finding includes measured value, threshold and selector."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "design-md-collections-and-awesome-lists",
+      "group": "existing",
+      "title": {
+        "en": "DESIGN.md collections and awesome lists",
+        "ja": "DESIGN.md 集と awesome 系リスト"
+      },
+      "summary": {
+        "en": "awesome-design-md offers design files extracted from known sites, and a Japanese collection adds CJK typography. Older awesome lists link to tools and design systems for people.",
+        "ja": "awesome-design-md は、有名サイトから抽出したデザイン仕様を集めたものです。日本語版は和文組版の仕様を補っています。以前からある awesome 系リストは、人向けにツールやデザインシステムを紹介します。"
+      },
+      "why": {
+        "en": "Copying one file into a project is the lowest-effort way to steer an agent.",
+        "ja": "ファイルを 1 つ置くだけで済むのが、最も手軽だからです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "VoltAgent/awesome-design-md had 144,884 stars on 2026-12-24. Licence: MIT.",
+            "ja": "VoltAgent/awesome-design-md は 2026-12-24 時点で 144,884 スターです。ライセンスは MIT です。"
+          },
+          "url": "https://api.github.com/repos/VoltAgent/awesome-design-md",
+          "sourceTitle": "GitHub API: VoltAgent/awesome-design-md",
+          "publisher": "GitHub",
+          "date": "2026-12-24",
+          "quote": "\"stargazers_count\":144884,\"watchers_count\":144884,\"language\":null",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "kzhrknt/awesome-design-md-jp had 1,071 stars on 2026-12-24. Licence: MIT.",
+            "ja": "kzhrknt/awesome-design-md-jp は 2026-12-24 時点で 1,071 スターです。ライセンスは MIT です。"
+          },
+          "url": "https://api.github.com/repos/kzhrknt/awesome-design-md-jp",
+          "sourceTitle": "GitHub API: kzhrknt/awesome-design-md-jp",
+          "publisher": "GitHub",
+          "date": "2026-12-24",
+          "quote": "\"stargazers_count\":1071,\"watchers_count\":1071,\"language\":\"HTML\"",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "alexpate/awesome-design-systems had 26,604 stars on 2026-12-24. Licence: Unlicense.",
+            "ja": "alexpate/awesome-design-systems は 2026-12-24 時点で 26,604 スターです。ライセンスは Unlicense です。"
+          },
+          "url": "https://api.github.com/repos/alexpate/awesome-design-systems",
+          "sourceTitle": "GitHub API: alexpate/awesome-design-systems",
+          "publisher": "GitHub",
+          "date": "2026-12-24",
+          "quote": "\"stargazers_count\":26604,\"watchers_count\":26604,\"language\":null",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "gztchan/awesome-design had 17,928 stars on 2026-12-24. Licence: none declared.",
+            "ja": "gztchan/awesome-design は 2026-12-24 時点で 17,928 スターです。ライセンスは none declared です。"
+          },
+          "url": "https://api.github.com/repos/gztchan/awesome-design",
+          "sourceTitle": "GitHub API: gztchan/awesome-design",
+          "publisher": "GitHub",
+          "date": "2026-12-24",
+          "quote": "\"stargazers_count\":17928,\"watchers_count\":17928,\"language\":null",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The files are extractions from public sites, not official systems.",
+            "ja": "公開サイトから抽出したもので、公式の仕様ではありません。"
+          },
+          "url": "https://github.com/VoltAgent/awesome-design-md/blob/main/README.md",
+          "sourceTitle": "README",
+          "publisher": "VoltAgent",
+          "date": "2026-12-21",
+          "quote": "This repository is a curated collection of design system documents extracted from public websites.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The Japanese collection says Japanese typography was missing from the original.",
+            "ja": "日本語版は、元のコレクションに日本語組版の仕様がないと指摘しています。"
+          },
+          "url": "https://github.com/kzhrknt/awesome-design-md-jp/blob/HEAD/README.md",
+          "sourceTitle": "README",
+          "publisher": "kzhrknt",
+          "date": "2026-12-23",
+          "quote": "enabling AI agents to generate accurate Japanese UI with proper typography, font stacks, and typographic rules",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "These teach an agent to imitate a brand, not to reason about design. Imitating a real brand also carries trademark and confusion risks (our inference).",
+        "ja": "ブランドの真似はできても、デザインの考え方は身に付きません。実在ブランドの模倣には、商標や誤認の問題もあり得ます (推測)。"
+      },
+      "visual": {
+        "en": "Left: Latin body text at line-height 1.5. Right: Japanese body text at line-height 1.8 with letter-spacing 0.04em. Same card, two sets of metrics."
+      },
+      "rule": {
+        "do": {
+          "en": "Include Japanese typography values next to the Latin ones when the UI language is Japanese.",
+          "ja": "日本語 UI では、欧文とは別に和文の行間・字間・フォント指定を用意します。"
+        },
+        "avoid": {
+          "en": "Applying Latin line-height and tracking to Japanese text.",
+          "ja": "欧文向けの行間や字間を、そのまま和文に当てること。"
+        },
+        "check": {
+          "en": "For lang=ja pages, computed line-height of body text is 1.5-2.0 times font size (range from the Japanese collection's README)."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "shadcn-and-figma-context",
+      "group": "existing",
+      "title": {
+        "en": "shadcn skill, registry and MCP; Figma MCP",
+        "ja": "shadcn のスキル・レジストリ・MCP と Figma MCP"
+      },
+      "summary": {
+        "en": "These supply the agent with real components and real design files. shadcn gives project configuration, correct APIs and installable registry items; Figma's server exposes design context and can write to the canvas.",
+        "ja": "実際の部品やデザインファイルをエージェントに渡す仕組みです。shadcn はプロジェクト設定、正しい API、導入できる部品を提供し、Figma はデザイン情報の参照とキャンバスへの書き込みに対応します。"
+      },
+      "why": {
+        "en": "Giving exact material removes guesses about names, values and structure.",
+        "ja": "正確な素材を渡せば、名前や値や構造を推測する必要がなくなります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "shadcn-ui/ui had 131,412 stars on 2026-12-24. Licence: MIT.",
+            "ja": "shadcn-ui/ui は 2026-12-24 時点で 131,412 スターです。ライセンスは MIT です。"
+          },
+          "url": "https://api.github.com/repos/shadcn-ui/ui",
+          "sourceTitle": "GitHub API: shadcn-ui/ui",
+          "publisher": "GitHub",
+          "date": "2026-12-24",
+          "quote": "\"stargazers_count\":131412,\"watchers_count\":131412,\"language\":\"TypeScript\"",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "figma/mcp-server-guide had 2,654 stars on 2026-12-24. Licence: none declared.",
+            "ja": "figma/mcp-server-guide は 2026-12-24 時点で 2,654 スターです。ライセンスは none declared です。"
+          },
+          "url": "https://api.github.com/repos/figma/mcp-server-guide",
+          "sourceTitle": "GitHub API: figma/mcp-server-guide",
+          "publisher": "GitHub",
+          "date": "2026-12-24",
+          "quote": "\"stargazers_count\":2654,\"watchers_count\":2654,\"language\":\"Python\"",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The shadcn skill reads the project's configuration first.",
+            "ja": "shadcn のスキルは、まずプロジェクトの設定を読みます。"
+          },
+          "url": "https://ui.shadcn.com/docs/skills",
+          "sourceTitle": "Skills",
+          "publisher": "shadcn/ui",
+          "date": "2026-12",
+          "quote": "The skill reads your project's components.json and provides the assistant with your framework, aliases, installed components",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The shadcn MCP server lets assistants browse, search and install registry items.",
+            "ja": "shadcn の MCP サーバーでは、部品の一覧・検索・導入ができます。"
+          },
+          "url": "https://ui.shadcn.com/docs/mcp",
+          "sourceTitle": "MCP Server",
+          "publisher": "shadcn/ui",
+          "date": "2026-12",
+          "quote": "You can browse available components, search for specific ones, and install them directly into your project using natural language.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Figma's remote server can create and modify native Figma content.",
+            "ja": "Figma のリモートサーバーは、Figma 上の要素を作成・変更できます。"
+          },
+          "url": "https://github.com/figma/mcp-server-guide/blob/HEAD/README.md",
+          "sourceTitle": "README",
+          "publisher": "Figma",
+          "date": "2026-12-17",
+          "quote": "Create and modify native Figma content directly from your MCP client.",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "NN/g links the generic look of AI output partly to default component libraries such as shadcn, so correct components do not guarantee a distinct design.",
+        "ja": "NN/g は、AI の出力が似通う理由の一つに shadcn などの既定部品を挙げています。部品が正しくても、個性のある見た目になるとは限りません。"
+      },
+      "visual": {
+        "en": "Flow diagram: Figma frame and registry item on the left, agent in the middle, page on the right; default-styled vs re-tokenised button below."
+      },
+      "rule": {
+        "do": {
+          "en": "Reuse the project's existing components and tokens before writing new ones.",
+          "ja": "新しく書く前に、プロジェクトにある部品とトークンを使います。"
+        },
+        "avoid": {
+          "en": "Unmodified library defaults presented as a finished visual identity.",
+          "ja": "ライブラリの初期状態を、そのまま完成したデザインとして扱うこと。"
+        },
+        "check": {
+          "en": "Colours, radii and font sizes in new code resolve to declared tokens; count literals outside the token file."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "agent-skills-spec",
+      "group": "format",
+      "title": {
+        "en": "Agent Skills specification",
+        "ja": "Agent Skills の仕様"
+      },
+      "summary": {
+        "en": "A skill is a folder with SKILL.md. name is at most 64 characters and must match the folder; description is at most 1,024; the body should stay under 5,000 tokens and 500 lines, with detail in references, scripts and assets.",
+        "ja": "スキルは SKILL.md を含むフォルダーです。name は 64 文字以内でフォルダー名と一致させ、description は 1,024 文字以内です。本文は 5,000 トークン・500 行未満に抑え、詳細は references、scripts、assets に分けます。"
+      },
+      "why": {
+        "en": "Agents load metadata first, the body on activation and files only when needed.",
+        "ja": "最初に読むのは名前と説明だけで、起動時に本文、必要な時に個別ファイルという順で読むためです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The name must match its folder.",
+            "ja": "name はフォルダー名と一致させる必要があります。"
+          },
+          "url": "https://agentskills.io/specification",
+          "sourceTitle": "Specification",
+          "publisher": "agentskills.io",
+          "date": null,
+          "quote": "Must match the parent directory name",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The description limit is 1,024 characters.",
+            "ja": "description の上限は 1,024 文字です。"
+          },
+          "url": "https://agentskills.io/specification",
+          "sourceTitle": "Specification",
+          "publisher": "agentskills.io",
+          "date": null,
+          "quote": "Max 1024 characters. Non-empty. Describes what the skill does and when to use it.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The main file should be under 500 lines.",
+            "ja": "SKILL.md は 500 行未満が推奨です。"
+          },
+          "url": "https://agentskills.io/specification",
+          "sourceTitle": "Specification",
+          "publisher": "agentskills.io",
+          "date": null,
+          "quote": "Keep your main `SKILL.md` under 500 lines. Move detailed reference material to separate files.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "References should be one level deep.",
+            "ja": "参照は SKILL.md から 1 階層までが推奨です。"
+          },
+          "url": "https://agentskills.io/specification",
+          "sourceTitle": "Specification",
+          "publisher": "agentskills.io",
+          "date": null,
+          "quote": "Keep file references one level deep from `SKILL.md`. Avoid deeply nested reference chains.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The best-practice guide says to state when each file should be loaded.",
+            "ja": "どの条件でどのファイルを読むかを書くよう勧めています。"
+          },
+          "url": "https://agentskills.io/skill-creation/best-practices",
+          "sourceTitle": "Best practices for skill creators",
+          "publisher": "agentskills.io",
+          "date": null,
+          "quote": "The key is telling the agent *when* to load each file.",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "The 5,000-token and 500-line figures are recommendations, not hard limits. The name and description limits are format constraints.",
+        "ja": "5,000 トークンと 500 行は推奨値で、強制ではありません。name と description の上限は形式上の制約です。"
+      },
+      "visual": {
+        "en": "Three nested boxes: metadata (~100 tokens), SKILL.md (<5,000 tokens), references/scripts/assets (on demand). Box area proportional to size."
+      },
+      "rule": {
+        "do": {
+          "en": "Keep SKILL.md to the workflow and a routing table; put topics in one-level reference files with load conditions.",
+          "ja": "SKILL.md には手順と振り分け表だけを置き、各テーマは読む条件を付けて 1 階層下のファイルに分けます。"
+        },
+        "avoid": {
+          "en": "Putting the full explainer or history in SKILL.md.",
+          "ja": "解説や歴史の全文を SKILL.md に入れること。"
+        },
+        "check": {
+          "en": "name <=64 chars and equals folder; description <=1024; SKILL.md <500 lines and <5000 tokens; run skills-ref validate."
+        },
+        "level": "must"
+      }
+    },
+    {
+      "id": "host-specific-skill-limits",
+      "group": "format",
+      "title": {
+        "en": "How Claude Code, Codex and Gemini CLI list skills",
+        "ja": "Claude Code、Codex、Gemini CLI のスキル一覧の扱い"
+      },
+      "summary": {
+        "en": "Hosts differ in what the model sees before activation. Claude Code truncates listing text at 1,536 characters, Codex CLI lists only names and locations since 0.176.0, and Gemini CLI injects name and description.",
+        "ja": "起動前にモデルへ見せる情報は、ツールごとに違います。Claude Code は一覧の説明を 1,536 文字で切り、Codex CLI は 0.176.0 から名前と場所だけを載せ、Gemini CLI は名前と説明を載せます。"
+      },
+      "why": {
+        "en": "If the name does not describe the task, Codex may never select the skill on its own.",
+        "ja": "名前から用途が分からないと、Codex では自動で選ばれない可能性があります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Claude Code truncates description plus when_to_use at 1,536 characters.",
+            "ja": "Claude Code は description と when_to_use の合計を 1,536 文字で切ります。"
+          },
+          "url": "https://code.claude.com/docs/en/skills",
+          "sourceTitle": "Skills",
+          "publisher": "Anthropic",
+          "date": "2026-12",
+          "quote": "text is truncated at 1,536 characters in the skill listing to reduce context usage",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "After compaction Claude Code keeps the first 5,000 tokens of each invoked skill.",
+            "ja": "Claude Code は圧縮後、呼び出したスキルごとに先頭 5,000 トークンを残します。"
+          },
+          "url": "https://code.claude.com/docs/en/skills",
+          "sourceTitle": "Skills",
+          "publisher": "Anthropic",
+          "date": "2026-12",
+          "quote": "keeping the first 5,000 tokens of each",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Codex CLI's default list has only names and locations from 0.176.0.",
+            "ja": "Codex CLI は 0.176.0 から、既定では名前と場所しか一覧に載せません。"
+          },
+          "url": "https://developers.openai.com/codex/skills",
+          "sourceTitle": "Skills",
+          "publisher": "OpenAI",
+          "date": "2026-12",
+          "quote": "Starting in 0.176.0, the default list includes only names and locations.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Codex allots up to 2% of the context window to that list.",
+            "ja": "Codex がこの一覧に使うのは、コンテキストの最大 2% です。"
+          },
+          "url": "https://developers.openai.com/codex/skills",
+          "sourceTitle": "Skills",
+          "publisher": "OpenAI",
+          "date": "2026-12",
+          "quote": "By default, Codex uses up to 2% of the model’s context window for all skill names and locations combined.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Gemini CLI injects names and descriptions, and reads the .agents/skills alias.",
+            "ja": "Gemini CLI は名前と説明を載せ、.agents/skills も読みます。"
+          },
+          "url": "https://geminicli.com/docs/cli/skills/",
+          "sourceTitle": "Agent Skills",
+          "publisher": "Google",
+          "date": "2026",
+          "quote": "injects the name and description of all enabled skills into the system prompt",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "These values change between releases; the pages were read on 2026-12-24.",
+        "ja": "これらの値は更新で変わります。確認日は 2026-12-24 です。"
+      },
+      "visual": {
+        "en": "Three terminal panes showing what each host lists for the same skill: name + description; name only; name + description."
+      },
+      "rule": {
+        "do": {
+          "en": "Use a task-shaped skill name such as design-web-ui and put the main trigger in the first sentence of the description.",
+          "ja": "design-web-ui のように作業が分かる名前にし、description の最初の文に使う場面を書きます。"
+        },
+        "avoid": {
+          "en": "A brand-only name that says nothing about the task.",
+          "ja": "作業内容が伝わらない、ブランド名だけのスキル名。"
+        },
+        "check": {
+          "en": "Name contains the domain noun; first 150 characters of description state when to use it; vital rules sit in the first 5,000 tokens."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "agents-md",
+      "group": "format",
+      "title": {
+        "en": "AGENTS.md",
+        "ja": "AGENTS.md"
+      },
+      "summary": {
+        "en": "Plain Markdown with no required fields, read by many coding agents. The nearest file takes precedence. Codex stops adding files at a combined 32 KiB, and Claude Code reads AGENTS.md when no CLAUDE.md exists.",
+        "ja": "必須項目のない Markdown で、多くのコーディングエージェントが読みます。最も近い階層のファイルが優先されます。Codex は合計 32 KiB で追加を止め、Claude Code は CLAUDE.md がない場合に AGENTS.md を読みます。"
+      },
+      "why": {
+        "en": "It is loaded without the agent having to choose it, so it suits a short pointer.",
+        "ja": "エージェントが選ばなくても読み込まれるため、短い案内を置くのに向いています。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The closest AGENTS.md takes precedence.",
+            "ja": "最も近い階層の AGENTS.md が優先されます。"
+          },
+          "url": "https://agents.md/",
+          "sourceTitle": "AGENTS.md",
+          "publisher": "Agentic AI Foundation",
+          "date": null,
+          "quote": "Agents automatically read the nearest file in the directory tree, so the closest one takes precedence",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Codex has a 32 KiB default combined limit.",
+            "ja": "Codex の既定の上限は合計 32 KiB です。"
+          },
+          "url": "https://developers.openai.com/codex/guides/agents-md",
+          "sourceTitle": "AGENTS.md guide",
+          "publisher": "OpenAI",
+          "date": "2026-12",
+          "quote": "stops adding files once the combined size reaches the limit defined by project_doc_max_bytes (32 KiB by default)",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Claude Code can read AGENTS.md directly.",
+            "ja": "Claude Code は AGENTS.md を直接読めます。"
+          },
+          "url": "https://code.claude.com/docs/en/memory",
+          "sourceTitle": "Memory",
+          "publisher": "Anthropic",
+          "date": "2026-12",
+          "quote": "so a repository already set up for other coding agents works without adding a `CLAUDE.md`",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Anthropic advises under 200 lines for its equivalent file.",
+            "ja": "Anthropic は、同じ役割の CLAUDE.md を 200 行未満にするよう勧めています。"
+          },
+          "url": "https://code.claude.com/docs/en/memory",
+          "sourceTitle": "Memory",
+          "publisher": "Anthropic",
+          "date": "2026-12",
+          "quote": "target under 200 lines per CLAUDE.md file. Longer files consume more context and reduce adherence.",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Direct reading in Claude Code needs v2.1.277 or later and some sessions cannot do it.",
+        "ja": "Claude Code が直接読むには v2.1.277 以降が必要で、対応しない場面もあります。"
+      },
+      "visual": {
+        "en": "A repo tree with AGENTS.md at root (three lines) pointing by arrow to skills/ and DESIGN.md."
+      },
+      "rule": {
+        "do": {
+          "en": "Ship a snippet of a few lines for AGENTS.md that says when to use the design skill.",
+          "ja": "デザインスキルを使う場面を書いた、数行の AGENTS.md 用の文を配ります。"
+        },
+        "avoid": {
+          "en": "Pasting the whole rule set into AGENTS.md.",
+          "ja": "ルール全文を AGENTS.md に貼ること。"
+        },
+        "check": {
+          "en": "Combined AGENTS.md chain <32 KiB; CLAUDE.md <200 lines; design section <=10 lines (our target)."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "design-md-format",
+      "group": "format",
+      "title": {
+        "en": "Google Stitch DESIGN.md",
+        "ja": "Google Stitch の DESIGN.md"
+      },
+      "summary": {
+        "en": "A per-project file that combines YAML design tokens with prose. Tokens are normative and prose explains them. The CLI lints structure, broken references and contrast.",
+        "ja": "プロジェクトごとに置くファイルで、YAML のデザイントークンと文章を組み合わせます。値はトークンが正で、文章は理由を説明します。CLI で構造、参照切れ、コントラストを検査できます。"
+      },
+      "why": {
+        "en": "Exact values stop drift, and the reason helps the agent decide cases the tokens do not cover.",
+        "ja": "正確な値でぶれを防ぎ、理由があることで、トークンにない場面も判断しやすくなります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "google-labs-code/design.md had 30,206 stars on 2026-12-24. Licence: Apache-2.0.",
+            "ja": "google-labs-code/design.md は 2026-12-24 時点で 30,206 スターです。ライセンスは Apache-2.0 です。"
+          },
+          "url": "https://api.github.com/repos/google-labs-code/design.md",
+          "sourceTitle": "GitHub API: google-labs-code/design.md",
+          "publisher": "GitHub",
+          "date": "2026-12-24",
+          "quote": "\"stargazers_count\":30206,\"watchers_count\":30206,\"language\":\"TypeScript\"",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Tokens are the normative values.",
+            "ja": "正とする値はトークンです。"
+          },
+          "url": "https://github.com/google-labs-code/design.md/blob/main/docs/spec.md",
+          "sourceTitle": "DESIGN.md Format",
+          "publisher": "Google Labs",
+          "date": "2026-12-10",
+          "quote": "The tokens are the normative values; the prose provides context for how to apply them.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Sections may be omitted but must keep their order.",
+            "ja": "セクションは省けますが、順序は決まっています。"
+          },
+          "url": "https://github.com/google-labs-code/design.md/blob/main/README.md",
+          "sourceTitle": "README",
+          "publisher": "Google Labs",
+          "date": "2026-12-10",
+          "quote": "They can be omitted, but those present must appear in this order",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The linter also checks contrast ratios.",
+            "ja": "リンターはコントラスト比も調べます。"
+          },
+          "url": "https://github.com/google-labs-code/design.md/blob/main/README.md",
+          "sourceTitle": "README",
+          "publisher": "Google Labs",
+          "date": "2026-12-10",
+          "quote": "Validate a DESIGN.md against the spec, catch broken token references, check WCAG contrast ratios",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Google open-sourced the draft so other tools could use it.",
+            "ja": "他のツールでも使えるよう、Google が草案を公開しました。"
+          },
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-design-md/",
+          "sourceTitle": "Stitch's DESIGN.md format is now open-source",
+          "publisher": "Google",
+          "date": "2026-04-21",
+          "quote": "open-sourcing the draft specification for DESIGN.md, so it can be used across any single tool or platform",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "The version is still 'alpha'. It describes one product's look, so general design knowledge belongs in a skill that helps write a DESIGN.md. The spec text we read gives no size limit.",
+        "ja": "版はまだ alpha です。1 製品の見た目を記述する形式なので、一般的なデザイン知識は、DESIGN.md を書く手助けをするスキル側に置くのが適切です。確認した範囲では、サイズの上限はありません。"
+      },
+      "visual": {
+        "en": "Split card: YAML tokens on the left, the rendered button and swatches they produce on the right, with lines linking each token to its use."
+      },
+      "rule": {
+        "do": {
+          "en": "Have the skill write or read a project DESIGN.md and lint it.",
+          "ja": "スキルからプロジェクトの DESIGN.md を作成・参照し、lint をかけます。"
+        },
+        "avoid": {
+          "en": "Inventing another project-level design file format.",
+          "ja": "プロジェクト用のデザイン仕様に、独自形式をまた作ること。"
+        },
+        "check": {
+          "en": "npx @google/design.md lint DESIGN.md reports zero errors."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "llms-txt",
+      "group": "format",
+      "title": {
+        "en": "llms.txt",
+        "ja": "llms.txt"
+      },
+      "summary": {
+        "en": "A Markdown index for a website: an H1, an optional summary and H2 sections of links to Markdown pages. Only the H1 is required, and it should be small enough to fit in context.",
+        "ja": "Web サイト用の Markdown の索引です。H1、任意の要約、H2 ごとのリンク一覧で構成します。必須なのは H1 だけで、コンテキストに収まる大きさにします。"
+      },
+      "why": {
+        "en": "It lets an agent reach the clean text behind a visual explainer.",
+        "ja": "図解サイトの裏にある読みやすい本文へ、エージェントがたどり着けます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Only an H1 is required.",
+            "ja": "必須なのは H1 だけです。"
+          },
+          "url": "https://llmstxt.org/",
+          "sourceTitle": "The /llms.txt file, v2.1",
+          "publisher": "Jeremy Howard / Answer.AI",
+          "date": "2024-09-03",
+          "quote": "An H1 with the name of the project or site. This is the only required section",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The index should fit in context, with detail behind links.",
+            "ja": "索引はコンテキストに収め、詳細はリンク先に置きます。"
+          },
+          "url": "https://llmstxt.org/",
+          "sourceTitle": "The /llms.txt file, v2.1",
+          "publisher": "Jeremy Howard / Answer.AI",
+          "date": "2024-09-03",
+          "quote": "The file itself stays small enough to fit in context.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Lighthouse treats a missing file as not applicable.",
+            "ja": "Lighthouse では、ファイルがなくても減点されず対象外になります。"
+          },
+          "url": "https://developer.chrome.com/docs/lighthouse/agentic-browsing/llms-txt",
+          "sourceTitle": "llms.txt audit",
+          "publisher": "Chrome for Developers",
+          "date": "2026",
+          "quote": "the audit is marked as Not Applicable (N/A), as providing the file is optional at the moment",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "It is a proposal, not a standard. We found no measurement here showing that it improves results.",
+        "ja": "標準ではなく提案です。効果を測ったデータは今回見つかっていません。"
+      },
+      "visual": {
+        "en": "A visual page and its plain .md twin side by side, joined by a small llms.txt index card."
+      },
+      "rule": {
+        "do": {
+          "en": "Publish llms.txt and a .md version of each explainer page.",
+          "ja": "llms.txt と、各解説ページの .md 版を公開します。"
+        },
+        "avoid": {
+          "en": "Making the visual page the only copy of the knowledge.",
+          "ja": "図解ページにしか知識が載っていない状態。"
+        },
+        "check": {
+          "en": "/llms.txt returns 200, has exactly one H1, and every listed link returns Markdown."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "convergence-on-one-look",
+      "group": "evidence",
+      "title": {
+        "en": "Different models produce similar pages",
+        "ja": "モデルが違っても似た画面になる"
+      },
+      "summary": {
+        "en": "Two 2026 studies measured the sameness of generated UI. Designs from different models are closer to each other than to human ones, and one model changes little between product domains.",
+        "ja": "2026 年の 2 つの研究が、生成 UI の似通い方を測っています。別モデル同士の画面は人の作品より互いに近く、同じモデルは業種が変わってもあまり変化しません。"
+      },
+      "why": {
+        "en": "Anthropic's explanation is that sampling favours the safe, common choices in web training data.",
+        "ja": "Anthropic は、学習データに多い無難な選択が選ばれやすいためだと説明しています。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Same-prompt designs scored 0.592 between models and 0.764 between human and model.",
+            "ja": "同じ指示でのオリジナリティは、モデル同士で 0.592、人とモデルで 0.764 でした。"
+          },
+          "url": "https://arxiv.org/abs/2610.11539",
+          "sourceTitle": "Design Creativity Bench",
+          "publisher": "arXiv",
+          "date": "2026-10-08",
+          "quote": "Originality is 0.592 for same-prompt design pairs from different models",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Creative range was 0.581 for models and 0.902 for human designers.",
+            "ja": "業種を変えたときの変化の幅は、モデルが 0.581、人が 0.902 でした。"
+          },
+          "url": "https://arxiv.org/abs/2610.11539",
+          "sourceTitle": "Design Creativity Bench",
+          "publisher": "arXiv",
+          "date": "2026-10-08",
+          "quote": "Creative range is 0.581 across models (95% CI [0.567, 0.597]), against 0.902 for human designs",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Five generative UI tools converged in appearance and layout but less in colour.",
+            "ja": "5 つの生成 UI ツールは見た目と配置が似通い、色には比較的ばらつきがありました。"
+          },
+          "url": "https://arxiv.org/abs/2607.22928",
+          "sourceTitle": "Design Theater",
+          "publisher": "arXiv",
+          "date": "2026-07-24",
+          "quote": "find convergence in visual appearance and layout organization, with greater variation in color choices",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Anthropic names the mechanism distributional convergence.",
+            "ja": "Anthropic はこの現象を分布の収束と呼んでいます。"
+          },
+          "url": "https://www.claude.com/blog/improving-frontend-design-through-skills",
+          "sourceTitle": "Improving frontend design through Skills",
+          "publisher": "Anthropic",
+          "date": "2025-11-12",
+          "quote": "Safe design choices–those that work universally and offend no one–dominate web training data.",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "The cause is an explanation, not something these studies tested. Human designers in the creativity benchmark could use public inspiration galleries, and models ran at default sampling settings.",
+        "ja": "原因は説明であって、これらの研究が検証したものではありません。人のデザイナーは公開ギャラリーを参照でき、モデルは既定のサンプリング設定でした。"
+      },
+      "visual": {
+        "en": "Two dot clouds: model outputs in a tight cluster, human designs spread wide. Bars below: 0.581 vs 0.902."
+      },
+      "rule": {
+        "do": {
+          "en": "Derive palette, type and layout from the product's subject, and test the plan against a second, different brief.",
+          "ja": "配色・書体・レイアウトを題材から決め、別の題材でも同じ案にならないか確かめます。"
+        },
+        "avoid": {
+          "en": "Assuming a different model or a colour change is enough to look distinct.",
+          "ja": "モデルや色を変えるだけで個性が出ると考えること。"
+        },
+        "check": {
+          "en": "Generate plans for two unrelated briefs; fail if font pair, background and hero layout all match."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "compact-skills-beat-exhaustive",
+      "group": "evidence",
+      "title": {
+        "en": "Compact skills and short rule lists work better",
+        "ja": "小さなスキルと短いルールのほうが効く"
+      },
+      "summary": {
+        "en": "SkillsBench found that focused skills helped most and exhaustive ones barely helped. Separate instruction-density tests show compliance falling as rules accumulate.",
+        "ja": "SkillsBench では、絞り込んだスキルの効果が大きく、網羅的なものはほとんど効きませんでした。別の実験でも、ルールが増えるほど守られにくくなっています。"
+      },
+      "why": {
+        "en": "Extra text competes for attention and can bring in rules that do not apply.",
+        "ja": "余分な文章は注意を奪い、その場に関係のないルールも持ち込むためです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Curated skills raised average pass rate from 33.9% to 50.5%.",
+            "ja": "人が整えたスキルで、平均合格率が 33.9% から 50.5% に上がりました。"
+          },
+          "url": "https://arxiv.org/abs/2602.12670",
+          "sourceTitle": "SkillsBench",
+          "publisher": "arXiv",
+          "date": "2026",
+          "quote": "Curated Skills raise the average pass rate from 33.9% to 50.5%",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Skills with at most three modules did better than large bundles.",
+            "ja": "3 モジュール以内に絞ったスキルが、大きな束より良い結果でした。"
+          },
+          "url": "https://arxiv.org/abs/2602.12670",
+          "sourceTitle": "SkillsBench",
+          "publisher": "arXiv",
+          "date": "2026",
+          "quote": "Focused Skills with at most three modules outperform larger or exhaustive bundles",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Standard-length skills gained 21.5 points, comprehensive ones 0.7.",
+            "ja": "標準的な長さでは +21.5 ポイント、網羅的なものは +0.7 ポイントでした。"
+          },
+          "url": "https://arxiv.org/html/2602.12670v4",
+          "sourceTitle": "SkillsBench v4, Finding 6",
+          "publisher": "arXiv",
+          "date": "2026",
+          "quote": "focused procedural guidance beats exhaustive prose",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "With 80 simultaneous rules no model returned a fully compliant answer.",
+            "ja": "同時に 80 ルールを与えると、全部守れたモデルはありませんでした。"
+          },
+          "url": "https://arxiv.org/abs/2607.19257",
+          "sourceTitle": "Prompt Design at Scale",
+          "publisher": "arXiv",
+          "date": "2026-07-21",
+          "quote": "Perfect-response rate collapses to zero by N=80 for every model, format, and placement.",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "At 500 instructions the best models reached 68%, with a bias towards earlier ones.",
+            "ja": "500 の指示では最良のモデルでも 68% で、先に書かれた指示が優先されました。"
+          },
+          "url": "https://arxiv.org/abs/2507.11538",
+          "sourceTitle": "How Many Instructions Can LLMs Follow at Once?",
+          "publisher": "arXiv",
+          "date": "2025-07-15",
+          "quote": "even the best frontier models only achieve 68% accuracy at the max density of 500 instructions",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "None of these tests measured visual design. The 'comprehensive' group in SkillsBench had only 5 tasks, and the 80-rule result counts a single miss as failure.",
+        "ja": "いずれもデザイン品質の実験ではありません。SkillsBench の「網羅的」な群は 5 課題だけで、80 ルールの結果は 1 つでも外すと不合格という数え方です。"
+      },
+      "visual": {
+        "en": "Bar chart of gain by skill length: compact +19.0, standard +21.5, detailed +14.5, comprehensive +0.7. Mark n=22, 22, 38, 5 under the bars."
+      },
+      "rule": {
+        "do": {
+          "en": "Load only the few rules relevant to the current task, most important first; move mechanical rules into the script.",
+          "ja": "作業に関係する少数のルールだけを重要な順に読ませ、機械的に測れるものはスクリプトに任せます。"
+        },
+        "avoid": {
+          "en": "Loading the full rule database into context.",
+          "ja": "ルール全件をコンテキストに読み込ませること。"
+        },
+        "check": {
+          "en": "At most 3 reference files loaded per task; under about 20 rules active at once (our target, extrapolated from these studies)."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "skills-are-often-not-triggered",
+      "group": "evidence",
+      "title": {
+        "en": "Skills may never be invoked",
+        "ja": "スキルが呼ばれないことがある"
+      },
+      "summary": {
+        "en": "Vercel's framework-documentation tests found the skill unused in 56% of cases. Naming it in AGENTS.md raised use to over 95%. A separate study found repository context files cost more without generally improving success.",
+        "ja": "Vercel の実験では、56% のケースでスキルが使われませんでした。AGENTS.md で使用を指示すると 95% 以上に上がっています。一方、別の研究では、リポジトリの説明ファイルは費用を増やすだけで、成功率は概して上がりませんでした。"
+      },
+      "why": {
+        "en": "Skill activation is a model decision, whereas always-loaded files need no decision.",
+        "ja": "スキルはモデルが選んで初めて使われますが、常時読み込むファイルは選ぶ必要がないためです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The skill was not invoked in most eval cases.",
+            "ja": "過半数のケースでスキルが呼ばれませんでした。"
+          },
+          "url": "https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals",
+          "sourceTitle": "AGENTS.md outperforms skills in our agent evals",
+          "publisher": "Vercel",
+          "date": "2026-01-27",
+          "quote": "In 56% of eval cases, the skill was never invoked.",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "An explicit instruction raised triggering above 95% and passes to 79%.",
+            "ja": "明示的に指示すると、起動率は 95% 以上、合格率は 79% になりました。"
+          },
+          "url": "https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals",
+          "sourceTitle": "AGENTS.md outperforms skills in our agent evals",
+          "publisher": "Vercel",
+          "date": "2026-01-27",
+          "quote": "This improved the trigger rate to 95%+ and boosted the pass rate to 79%.",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Context files raised cost by over 20% without a general gain.",
+            "ja": "コンテキストファイルは費用を 20% 以上増やし、成功率は概して改善しませんでした。"
+          },
+          "url": "https://arxiv.org/abs/2602.11988",
+          "sourceTitle": "Evaluating AGENTS.md",
+          "publisher": "arXiv",
+          "date": "2026-02-12",
+          "quote": "providing context files does not generally improve task success rates, while increasing inference cost by over 20% on average",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "The same study found that specific instructions are followed.",
+            "ja": "同じ研究で、具体的な指示はよく守られていました。"
+          },
+          "url": "https://arxiv.org/abs/2602.11988",
+          "sourceTitle": "Evaluating AGENTS.md",
+          "publisher": "arXiv",
+          "date": "2026-02-12",
+          "quote": "context files are useful for specifying non-standard coding practices",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "Vercel tested new Next.js APIs in January 2026, not design, and it is a vendor test. Hosts have changed since then.",
+        "ja": "Vercel の実験は 2026 年 1 月の Next.js の新 API が対象で、デザインではなく、自社による検証です。その後、各ツールの仕様も変わっています。"
+      },
+      "visual": {
+        "en": "Funnel: 100 tasks, 44 invoke the skill; second funnel with one AGENTS.md line, 95+ invoke it."
+      },
+      "rule": {
+        "do": {
+          "en": "Give users a one-line AGENTS.md trigger and an explicit command, and measure how often the skill activates.",
+          "ja": "AGENTS.md 用の 1 行と明示的な呼び出し方を用意し、起動率を測ります。"
+        },
+        "avoid": {
+          "en": "Assuming that installing the skill means it is used.",
+          "ja": "インストールすれば使われると考えること。"
+        },
+        "check": {
+          "en": "Run at least 20 UI prompts per host and report the share in which SKILL.md was read (sample size is our choice)."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "visual-feedback-loop",
+      "group": "evidence",
+      "title": {
+        "en": "Rendered feedback helps, with limits",
+        "ja": "描画結果を見せると良くなるが、限界もある"
+      },
+      "summary": {
+        "en": "A visual critic improved WebDev Arena tasks, most of it in the first round. Naive repeated repair can break parts that were right, so feedback should be narrow and the best version kept.",
+        "ja": "描画結果を批評させると WebDev Arena の課題で品質が上がり、効果の多くは 1 回目に出ました。漫然と繰り返すと、正しかった部分まで壊れます。指摘を絞り、最も良い版を残すことが大切です。"
+      },
+      "why": {
+        "en": "Layout, contrast and overflow are visible only after rendering, and agents overrate their own work.",
+        "ja": "配置、コントラスト、はみ出しは描画して初めて分かり、エージェントは自分の出力を高く評価しがちなためです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The best result across cycles improved by up to 17.8% over three cycles.",
+            "ja": "3 回の反復で得られた最良の結果は、最大 17.8% 向上しました。"
+          },
+          "url": "https://arxiv.org/abs/2604.05839",
+          "sourceTitle": "Vision-Guided Iterative Refinement for Frontend Code Generation",
+          "publisher": "arXiv",
+          "date": "2026-04-07",
+          "quote": "achieving up to 17.8% increase in performance over three refinement cycles",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Scores rose across cycles for each of the three generators.",
+            "ja": "3 つの生成モデルすべてで、反復のたびに点数が上がりました。"
+          },
+          "url": "https://arxiv.org/html/2604.05839",
+          "sourceTitle": "Vision-Guided Iterative Refinement, Table 2",
+          "publisher": "arXiv",
+          "date": "2026-04-07",
+          "quote": "We observe consistent improvement through the cycles for each code generator model",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Naive refinement gave diminishing gains and then degradation.",
+            "ja": "単純な反復では改善が鈍り、その後は悪化しました。"
+          },
+          "url": "https://arxiv.org/html/2608.24138",
+          "sourceTitle": "Rubrics as Visual-Repair Context (RubSE)",
+          "publisher": "arXiv",
+          "date": "2026-08-25",
+          "quote": "Both models show diminishing gains and later degradation; on Design2Code, refinement falls below the initial generation.",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Anthropic found agents lenient when grading their own design work.",
+            "ja": "Anthropic は、エージェントが自分のデザインを甘く評価すると報告しています。"
+          },
+          "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+          "sourceTitle": "Harness design for long-running application development",
+          "publisher": "Anthropic",
+          "date": "2026-03-24",
+          "quote": "agents reliably skew positive when grading their own work",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "The same author sometimes preferred a middle iteration to the last.",
+            "ja": "同じ著者は、最終版より途中の版を好むことがあったと書いています。"
+          },
+          "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+          "sourceTitle": "Harness design for long-running application development",
+          "publisher": "Anthropic",
+          "date": "2026-03-24",
+          "quote": "I regularly saw cases where I preferred a middle iteration over the last one",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Removing screenshots hurt one repair model sharply but two others little.",
+            "ja": "スクリーンショットを外した影響は、1 モデルで大きく、2 モデルではわずかでした。"
+          },
+          "url": "https://arxiv.org/html/2609.34854",
+          "sourceTitle": "AUV-Bench",
+          "publisher": "arXiv",
+          "date": "2026-09-28",
+          "quote": "Qwen3.8-Max drops sharply from 54.7% to 25.3%, indicating stronger reliance on explicit",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "17.8% is the weakest model's best-of-cycles score, judged by a vision model. The mean after cycle 3 rose 8.7% for that model and 6.1% for Sonnet 4.5, with token use up to about 20 times higher. RubSE concerns reproducing a target screenshot.",
+        "ja": "17.8% は、最も弱いモデルで反復中の最良値を取り、画像モデルが採点した数字です。3 回目の平均では同モデルが +8.7%、Sonnet 4.5 が +6.1% で、トークンは最大約 20 倍に増えました。RubSE は目標画像を再現する課題です。"
+      },
+      "visual": {
+        "en": "Line chart over cycles 0-3 for Sonnet 4.5: 7.584, 7.958, 8.021, 8.048; token bars rising from 6k to 132k beneath."
+      },
+      "rule": {
+        "do": {
+          "en": "Render at a phone and a desktop width, run the audit, fix one prioritised issue at a time, and keep the best version.",
+          "ja": "スマホ幅とデスクトップ幅で描画して検査し、優先度の高い問題を 1 つずつ直して、最良の版を残します。"
+        },
+        "avoid": {
+          "en": "Open-ended 'make it better' loops or trusting the builder's own verdict.",
+          "ja": "「もっと良くして」と際限なく繰り返すことや、作った本人の評価だけを信じること。"
+        },
+        "check": {
+          "en": "1-3 rounds; each stores a screenshot and audit count; revert if the count rises."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "design-quality-benchmarks",
+      "group": "evidence",
+      "title": {
+        "en": "What design benchmarks show",
+        "ja": "デザイン品質のベンチマークで分かること"
+      },
+      "summary": {
+        "en": "Models judge overall quality moderately well but are poor at naming the exact fault. Arena rankings show relative preference and do not establish good absolute quality.",
+        "ja": "モデルは全体の良し悪しをある程度判断できますが、どこがどう悪いかの特定は苦手です。アリーナの順位は相対的な好みを示すもので、絶対的な品質の高さは保証しません。"
+      },
+      "why": {
+        "en": "Holistic preference is an easier task than locating a violated principle.",
+        "ja": "全体の好みを答えるより、どの原則に反しているかを突き止めるほうが難しいためです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Exact diagnosis success peaked at 24.7% across 12 models.",
+            "ja": "12 モデルで、正確な診断の成功率は最高でも 24.7% でした。"
+          },
+          "url": "https://arxiv.org/abs/2609.34854",
+          "sourceTitle": "AUV-Bench",
+          "publisher": "arXiv",
+          "date": "2026-09-28",
+          "quote": "exact diagnosis-chain success peaks at only 24.7%",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Human-calibrated scores for frontier generation were 2.78 to 3.18 out of 5.",
+            "ja": "人の評価で補正した先端モデルの生成品質は、5 点満点で 2.78〜3.18 でした。"
+          },
+          "url": "https://arxiv.org/html/2609.34854",
+          "sourceTitle": "AUV-Bench",
+          "publisher": "arXiv",
+          "date": "2026-09-28",
+          "quote": "their human-calibrated absolute aesthetic scores remain only 2.78–3.18 out of 5",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Design Arena ranks models from community votes on anonymous pairs.",
+            "ja": "Design Arena は、匿名の 2 案への投票で順位を決めます。"
+          },
+          "url": "https://www.designarena.ai/methodology",
+          "sourceTitle": "Methodology",
+          "publisher": "Design Arena",
+          "date": "2026",
+          "quote": "Rankings emerge from collective community preferences rather than curated opinions.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "FigmaEval reports agreement between rubrics and professional designers' preferences.",
+            "ja": "FigmaEval では、採点基準とプロの好みがかなり一致しました。"
+          },
+          "url": "https://arxiv.org/abs/2611.32321",
+          "sourceTitle": "FigmaEval",
+          "publisher": "arXiv",
+          "date": "2026-11-24",
+          "quote": "we find substantial agreement between rubric-based assessments and human preferences",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "We could not open the WebDev Arena leaderboard (HTTP 403), so no current ranking is given. FigmaEval covers Figma files, not web code.",
+        "ja": "WebDev Arena の順位表は HTTP 403 で開けず、現在の順位は載せていません。FigmaEval の対象は Figma ファイルで、Web のコードではありません。"
+      },
+      "visual": {
+        "en": "Gauge at 24.7% labelled 'exact fault found', next to a 5-point scale with a band from 2.78 to 3.18."
+      },
+      "rule": {
+        "do": {
+          "en": "Give the reviewer a rubric and measured facts, and have a person decide final taste questions.",
+          "ja": "レビュー役には採点基準と測定結果を渡し、最終的な好みの判断は人が行います。"
+        },
+        "avoid": {
+          "en": "Asking a model 'is this good design?' and using the answer as a gate.",
+          "ja": "「良いデザインか」とだけ聞き、その答えで合否を決めること。"
+        },
+        "check": {
+          "en": "Model findings must name rule id, element and measurement; findings without all three are advisory."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "skill-head-to-heads",
+      "group": "evidence",
+      "title": {
+        "en": "Side-by-side tests of design skills",
+        "ja": "デザインスキルの比較テスト"
+      },
+      "summary": {
+        "en": "Public comparisons are small, vendor-run and inconsistent. In one, most score differences came from pages capped by a single critical finding.",
+        "ja": "公開されている比較は小規模で、関連製品の提供元が実施しており、結果も一致しません。ある比較では、点差の大半が重大な指摘 1 件で頭打ちになったページによるものでした。"
+      },
+      "why": {
+        "en": "With few runs, one accessibility failure moves an average more than the skill does.",
+        "ja": "実行回数が少ないと、スキルの差より、アクセシビリティの失敗 1 件のほうが平均を大きく動かします。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Rams scored UI UX Pro Max 95, no skill 87.2 and Taste 81.3 on marketing pages.",
+            "ja": "Rams の採点では、宣伝ページで UI UX Pro Max が 95、スキルなしが 87.2、Taste が 81.3 でした。"
+          },
+          "url": "https://www.rams.ai/guides/claude-design-skills",
+          "sourceTitle": "Claude design skills, tested side by side",
+          "publisher": "Rams",
+          "date": "2026-12-05",
+          "quote": "UI UX Pro Max averaged highest at 95 and Taste lowest at 81.3. With no skill, Claude averaged 87.2.",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Rams calls the sample small and small gaps noise.",
+            "ja": "Rams 自身が、標本が小さく、数点の差は誤差だとしています。"
+          },
+          "url": "https://www.rams.ai/guides/claude-design-skills",
+          "sourceTitle": "Claude design skills, tested side by side",
+          "publisher": "Rams",
+          "date": "2026-12-05",
+          "quote": "It is a small sample: two briefs, six pages per skill, one model at one effort level.",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Its score measures code quality, not visual distinctiveness.",
+            "ja": "この採点はコードの質を見るもので、見た目の個性は対象外です。"
+          },
+          "url": "https://www.rams.ai/guides/claude-design-skills",
+          "sourceTitle": "Claude design skills, tested side by side",
+          "publisher": "Rams",
+          "date": "2026-12-05",
+          "quote": "Rams scores the code, not the look. A distinctive direction earns no points.",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "Rams sells a design reviewer, and scripts were disabled, which disadvantages skills that depend on them. We found no peer-reviewed comparison of these products.",
+        "ja": "Rams はデザインレビュー製品の提供元です。スクリプトを無効にした条件なので、それに頼るスキルには不利でした。査読済みの比較研究は見つかっていません。"
+      },
+      "visual": {
+        "en": "Dot plot of the six page scores per skill, with a dashed line at the 59 cap, so the overlap is visible."
+      },
+      "rule": {
+        "do": {
+          "en": "Publish with/without-skill results for your own repo, including failures and all raw pages.",
+          "ja": "自分のリポジトリでも、スキルの有無で比べた結果を、失敗例や元ページも含めて公開します。"
+        },
+        "avoid": {
+          "en": "Claiming a skill improves design from chosen before/after pictures.",
+          "ja": "都合の良い前後比較の画像だけで、効果があると言うこと。"
+        },
+        "check": {
+          "en": "At least 5 briefs x 3 runs per condition, blind pairwise votes plus audit counts, raw HTML published (counts are our proposal)."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "low-contrast-text",
+      "group": "failure",
+      "title": {
+        "en": "Low-contrast text",
+        "ja": "文字のコントラスト不足"
+      },
+      "summary": {
+        "en": "The most common measured fault. All 90 agent-built sites in one study failed minimum contrast. A contrast skill cut violations by about two thirds but did not remove them.",
+        "ja": "測定で最も多く見つかる問題です。ある研究では、エージェントが作った 90 サイトすべてが最低コントラストを満たしませんでした。専用スキルで違反は約 3 分の 1 に減りましたが、なくなってはいません。"
+      },
+      "why": {
+        "en": "Agents choose colours in code without computing the rendered ratio.",
+        "ja": "描画後の比率を計算せずに、コード上で色を選んでいるためです (推測を含みます)。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Contrast failed on every baseline site.",
+            "ja": "スキルなしの全サイトで、コントラスト違反がありました。"
+          },
+          "url": "https://arxiv.org/html/2611.29822",
+          "sourceTitle": "Can Vibe Coding Produce Accessible Websites",
+          "publisher": "arXiv",
+          "date": "2026-11-22",
+          "quote": "Color contrast failed in all 90 websites",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "A contrast skill reduced violation prevalence from 12.53% to 3.98%.",
+            "ja": "専用スキルで、違反の割合は 12.53% から 3.98% に下がりました。"
+          },
+          "url": "https://arxiv.org/html/2611.29822",
+          "sourceTitle": "Can Vibe Coding Produce Accessible Websites",
+          "publisher": "arXiv",
+          "date": "2026-11-22",
+          "quote": "reduced mean contrast-violation prevalence from 12.53% to 3.98%",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Functional correctness fell when skills were added.",
+            "ja": "スキルを加えると、機能の正しさは下がりました。"
+          },
+          "url": "https://arxiv.org/abs/2611.29822",
+          "sourceTitle": "Can Vibe Coding Produce Accessible Websites",
+          "publisher": "arXiv",
+          "date": "2026-11-22",
+          "quote": "functional correctness decreased with the inclusion of Skills",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "WCAG 2.2 requires at least 4.5:1, or 3:1 for large text.",
+            "ja": "WCAG 2.2 は 4.5:1 以上、大きな文字では 3:1 以上を求めています。"
+          },
+          "url": "https://www.w3.org/TR/WCAG22/",
+          "sourceTitle": "Web Content Accessibility Guidelines 2.2, SC 1.4.3",
+          "publisher": "W3C",
+          "date": null,
+          "quote": "Large-scale text and images of large-scale text have a contrast ratio of at least 3:1",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The wider web has the same problem on 83.9% of home pages.",
+            "ja": "Web 全体でも、ホームページの 83.9% に同じ問題があります。"
+          },
+          "url": "https://webaim.org/projects/million/",
+          "sourceTitle": "The WebAIM Million",
+          "publisher": "WebAIM",
+          "date": "2026",
+          "quote": "was found on 83.9% of home pages, an increase from 79.1% in 2025",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "This is not unique to AI. The general skill lowered functional score by 19 points, so re-run functional tests after design fixes. Automated tools can misread text over images and gradients (known limit, not sourced here).",
+        "ja": "AI だけの問題ではありません。汎用スキルでは機能の点数が 19 ポイント下がったため、デザイン修正後は機能テストもやり直してください。画像やグラデーション上の文字は、自動検査では正しく測れないことがあります (出典は未確認です)。"
+      },
+      "visual": {
+        "en": "Two paragraphs on white: #AAAAAA text (about 2.3:1) and #595959 text (about 7:1), each with its ratio printed beside it."
+      },
+      "rule": {
+        "do": {
+          "en": "Compute contrast from rendered colours and meet 4.5:1 for normal text and 3:1 for large text.",
+          "ja": "描画後の色から比率を計算し、通常の文字は 4.5:1、大きな文字は 3:1 以上にします。"
+        },
+        "avoid": {
+          "en": "Light grey body text, or grey text on a coloured panel, chosen by eye.",
+          "ja": "薄い灰色の本文や、色付き背景の上の灰色の文字を、目分量で選ぶこと。"
+        },
+        "check": {
+          "en": "axe-core color-contrast on every state and both themes: 0 violations; then re-run functional tests."
+        },
+        "level": "must"
+      }
+    },
+    {
+      "id": "default-ai-look",
+      "group": "failure",
+      "title": {
+        "en": "The default AI look, first and second wave",
+        "ja": "AI らしい既定の見た目 (第 1 波と第 2 波)"
+      },
+      "summary": {
+        "en": "First came Inter, purple gradients and uniform cards. Current defaults also include cream pages with serif headlines, labels above every heading and hard-shadow sticker styles, so a ban on purple is out of date.",
+        "ja": "最初は Inter、紫のグラデーション、均一なカードでした。今はクリーム色の背景とセリフ見出し、見出しごとの小さなラベル、硬い影のステッカー風なども既定の見た目に加わり、紫を禁じるだけでは足りません。"
+      },
+      "why": {
+        "en": "When one default is banned, the model moves to the next most likely one (our reading of the sources).",
+        "ja": "一つを禁じても、次に出やすい見た目へ移るだけだと考えられます (資料からの解釈です)。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Anthropic described the first wave in 2025.",
+            "ja": "Anthropic は 2025 年に第 1 波の特徴を挙げています。"
+          },
+          "url": "https://www.claude.com/blog/improving-frontend-design-through-skills",
+          "sourceTitle": "Improving frontend design through Skills",
+          "publisher": "Anthropic",
+          "date": "2025-11-12",
+          "quote": "it will almost always conform to Inter fonts, purple gradients on white backgrounds, and minimal animations",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Impeccable's catalogue gives models different house styles, such as beige with italic serif.",
+            "ja": "Impeccable のカタログでは、モデルごとの癖としてベージュ地とイタリックのセリフなどを挙げています。"
+          },
+          "url": "https://impeccable.style/slop",
+          "sourceTitle": "Slop",
+          "publisher": "Impeccable",
+          "date": "2026-12",
+          "quote": "Beige paper, an italic serif headline and editorial labels.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Anthropic's current skill lists the SaaS card kit as a default.",
+            "ja": "Anthropic の現行スキルは、SaaS 風カードの一式を既定の見た目に挙げています。"
+          },
+          "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+          "sourceTitle": "frontend-design/SKILL.md",
+          "publisher": "Anthropic",
+          "date": "2026-09-03",
+          "quote": "content chopped into identical rounded cards, one border-radius on everything regardless of hierarchy",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Tailwind's creator jokingly took the blame for indigo.",
+            "ja": "Tailwind の作者は、藍色の原因は自分だと冗談交じりに謝っています。"
+          },
+          "url": "https://tannerhodges.com/blog/purple-buttons/",
+          "sourceTitle": "Purple Buttons (embeds Adam Wathan's post)",
+          "publisher": "Tanner Hodges",
+          "date": "2025-08-09",
+          "quote": "leading to every AI generated UI on earth also being indigo",
+          "strength": "secondary"
+        }
+      ],
+      "caveat": {
+        "en": "These are signs, not errors; any of them can suit a brief. The Tailwind origin story is a joke post, not a tested cause. The list ages quickly, so date each entry.",
+        "ja": "これらは目印であって誤りではなく、要件に合えば使って構いません。Tailwind が原因という話は冗談の投稿で、検証されたものではありません。すぐ古くなるため、項目ごとに日付を付けてください。"
+      },
+      "visual": {
+        "en": "Timeline of three mini pages: 2023-25 indigo #6366F1 gradient hero; 2026 cream #F4F1EA with italic serif; 2026 bold borders with 4px hard shadow."
+      },
+      "rule": {
+        "do": {
+          "en": "Treat a cluster of defaults as a prompt to justify or change the choice.",
+          "ja": "既定の特徴がいくつも重なったら、理由を示すか、選び直します。"
+        },
+        "avoid": {
+          "en": "Banning single colours or fonts forever.",
+          "ja": "特定の色や書体を、恒久的に禁止すること。"
+        },
+        "check": {
+          "en": "Count co-occurring tells from computed styles (gradient text, hue 240-290 gradient, cream background + serif h1, label above >50% of headings, identical radius and shadow on all cards); warn at 3 or more (threshold is ours)."
+        },
+        "level": "consider"
+      }
+    },
+    {
+      "id": "incomplete-responsive",
+      "group": "failure",
+      "title": {
+        "en": "Responsive code that still breaks",
+        "ja": "レスポンシブ対応のつもりで崩れる"
+      },
+      "summary": {
+        "en": "Almost all generated pages contain responsive constructs, yet 68% had a cross-environment fault against 40% for human-written pages. Missing viewport meta and missing wrapping were the main causes.",
+        "ja": "生成ページのほぼすべてがレスポンシブ用の記述を含むのに、68% で環境による崩れがありました。人が書いたページでは 40% です。主な原因は、viewport 指定の欠落と折り返しの不足でした。"
+      },
+      "why": {
+        "en": "The model knows the vocabulary but does not check the result at each width.",
+        "ja": "書き方は知っていても、各幅で結果を確かめていないためです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Failure affected 68% of generated pages.",
+            "ja": "生成ページの 68% に不具合がありました。"
+          },
+          "url": "https://arxiv.org/html/2608.12518",
+          "sourceTitle": "Does It Render Everywhere?",
+          "publisher": "arXiv",
+          "date": "2026-08",
+          "quote": "68% of generated webpages contain at least one cross-environment compatibility issue on average",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Causes were a missing viewport tag (46%) and missing wrapping (29.5%).",
+            "ja": "原因は viewport 指定の欠落が 46%、折り返しの不足が 29.5% でした。"
+          },
+          "url": "https://arxiv.org/html/2608.12518",
+          "sourceTitle": "Does It Render Everywhere?",
+          "publisher": "arXiv",
+          "date": "2026-08",
+          "quote": "The dominant causes are missing viewport meta (46%) and missing flexible wrapping (29.5%)",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Responsive constructs were present in 97.5% of instances.",
+            "ja": "97.5% にはレスポンシブ用の記述がありました。"
+          },
+          "url": "https://arxiv.org/html/2608.12518",
+          "sourceTitle": "Does It Render Everywhere?",
+          "publisher": "arXiv",
+          "date": "2026-08",
+          "quote": "97.5% of instances contain at least one responsive layout construct",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "The pages were generated from UI images, so rates may differ for text-prompted apps built in a framework that adds the viewport tag.",
+        "ja": "UI 画像から生成したページの調査です。文章で指示し、viewport を自動で入れるフレームワークを使う場合は、割合が変わる可能性があります。"
+      },
+      "visual": {
+        "en": "The same page at 1280px and 390px; at 390px a fixed 1200px row runs off the edge with the overflow area hatched in red."
+      },
+      "rule": {
+        "do": {
+          "en": "Render at several widths and test for overflow and wrapping.",
+          "ja": "複数の幅で描画し、はみ出しと折り返しを確かめます。"
+        },
+        "avoid": {
+          "en": "Taking the presence of flex, grid or media queries as proof.",
+          "ja": "flex、grid、メディアクエリがあるだけで対応済みとみなすこと。"
+        },
+        "check": {
+          "en": "meta viewport has width=device-width; at 320, 390, 768 and 1280 px, document.scrollingElement.scrollWidth <= clientWidth + 1."
+        },
+        "level": "must"
+      }
+    },
+    {
+      "id": "unnamed-icon-buttons",
+      "group": "failure",
+      "title": {
+        "en": "Icon buttons without a name",
+        "ja": "名前のないアイコンボタン"
+      },
+      "summary": {
+        "en": "In deployed Lovable apps, unnamed buttons were twice as common as in older hand-built React apps, mostly icon-only. Overall, however, the AI-built apps had fewer violations.",
+        "ja": "公開中の Lovable 製アプリでは、名前のないボタンの割合が、以前の手作り React アプリの 2 倍でした。多くはアイコンだけのボタンです。ただし、違反の総数は AI 製のほうが少ない結果でした。"
+      },
+      "why": {
+        "en": "The icon looks complete on screen, so the missing text is not visible to the builder.",
+        "ja": "見た目には完成しているため、テキストがないことに気付きにくいからです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Unnamed buttons appeared in 29.8% of Lovable apps and 14.9% of controls.",
+            "ja": "名前のないボタンは、Lovable 製の 29.8%、比較対象の 14.9% にありました。"
+          },
+          "url": "https://www.researchsquare.com/article/rs-11284210/v1",
+          "sourceTitle": "Vibe-Coded Interfaces Repeat Their Mistakes",
+          "publisher": "Research Square",
+          "date": "2026-11",
+          "quote": "unnamed buttons were twice as common (29.8% compared to 14.9%), mostly icon-only buttons using the same icon library",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Lovable apps had fewer violation instances after adjustment.",
+            "ja": "補正後の違反件数は、Lovable 製のほうが少なくなりました。"
+          },
+          "url": "https://www.researchsquare.com/article/rs-11284210/v1",
+          "sourceTitle": "Vibe-Coded Interfaces Repeat Their Mistakes",
+          "publisher": "Research Square",
+          "date": "2026-11",
+          "quote": "Lovable applications had fewer violation instances (IRR 0.56, 95% CI 0.42–0.75)",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Vercel's rules require a label on these buttons.",
+            "ja": "Vercel のルールでも、このボタンにはラベルが必要とされています。"
+          },
+          "url": "https://github.com/vercel-labs/web-interface-guidelines/blob/main/command.md",
+          "sourceTitle": "command.md",
+          "publisher": "Vercel",
+          "date": "2026-10-05",
+          "quote": "Icon-only buttons need `aria-label` - Form controls need `<label>` or `aria-label`",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "This is a preprint, one platform, home pages only. It contradicts the simple claim that AI-built sites are always less accessible.",
+        "ja": "査読前の論文で、対象は 1 つのサービスのホームページだけです。「AI 製は常にアクセシビリティが低い」という単純な主張とは合いません。"
+      },
+      "visual": {
+        "en": "Toolbar of four icon buttons; below, what a screen reader announces: 'button, button, button, button' versus 'Search, Filter, Share, Delete'."
+      },
+      "rule": {
+        "do": {
+          "en": "Give every icon-only control an accessible name.",
+          "ja": "アイコンだけの操作部品すべてに、読み上げ用の名前を付けます。"
+        },
+        "avoid": {
+          "en": "Relying on the icon or a hover tooltip alone.",
+          "ja": "アイコンやホバー時の説明だけに頼ること。"
+        },
+        "check": {
+          "en": "axe-core button-name and link-name: 0 violations."
+        },
+        "level": "must"
+      }
+    },
+    {
+      "id": "weak-hierarchy-and-spacing",
+      "group": "failure",
+      "title": {
+        "en": "Weak hierarchy, grouping and spacing",
+        "ja": "弱い階層・グループ化・余白"
+      },
+      "summary": {
+        "en": "NN/g found that even detailed prompts gave weak hierarchy, poor grouping, overused colour and inconsistent margins. Specific prompts and a supplied design frame improved results.",
+        "ja": "NN/g の評価では、詳しく指示しても、階層の弱さ、グループ化の不足、色の使いすぎ、余白の不揃いが残りました。具体的な指示やデザインの枠を渡すと改善しています。"
+      },
+      "why": {
+        "en": "Code is generated piece by piece, while hierarchy is a relation across the whole screen (view of a rule-set author).",
+        "ja": "コードは部分ごとに作られますが、階層は画面全体の関係で決まるためです (ルール集の作者の見方です)。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Hierarchy and grouping were missing among related elements.",
+            "ja": "関連する要素の間で、階層やグループ化が不足していました。"
+          },
+          "url": "https://www.nngroup.com/articles/ai-prototyping/",
+          "sourceTitle": "AI Prototyping in Real Design Contexts",
+          "publisher": "Nielsen Norman Group",
+          "date": "2025-10-24",
+          "quote": "A lack of visual hierarchy or grouping among related elements",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Longer prompts with clear requirements gave better output.",
+            "ja": "要件を明確に書いた長めの指示のほうが、良い結果になりました。"
+          },
+          "url": "https://www.nngroup.com/articles/ai-prototyping/",
+          "sourceTitle": "AI Prototyping in Real Design Contexts",
+          "publisher": "Nielsen Norman Group",
+          "date": "2025-10-24",
+          "quote": "longer prompts with clear, detailed design requirements consistently yield better results",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "A rule-set author describes generation as local and design as global.",
+            "ja": "ルール集の作者は、生成は局所的、デザインの判断は全体的だと述べています。"
+          },
+          "url": "https://github.com/edisonmbli/refactoring-ui-skill/blob/HEAD/README.en.md",
+          "sourceTitle": "README",
+          "publisher": "edisonmbli",
+          "date": "2026-11-16",
+          "quote": "generation is local, while design has to be judged globally",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "NN/g reviewed outputs qualitatively and gives no failure rates. Scripts can detect uneven spacing or equal sizes, but not whether the right thing is emphasised.",
+        "ja": "NN/g の評価は定性的で、発生率は示されていません。余白の不揃いや同じ文字サイズは検出できますが、強調すべきものが強調されているかは機械では判断できません。"
+      },
+      "visual": {
+        "en": "Form with labels 16px from both the field above and the field below, next to the fixed version: 6px label-to-field, 24px between groups."
+      },
+      "rule": {
+        "do": {
+          "en": "Make space inside a group smaller than space between groups, and keep type sizes clearly distinct.",
+          "ja": "グループ内の余白をグループ間より狭くし、文字サイズの差をはっきり付けます。"
+        },
+        "avoid": {
+          "en": "The same gap everywhere, or headings close to body size.",
+          "ja": "どこも同じ余白にすることや、見出しと本文の大きさがほとんど変わらないこと。"
+        },
+        "check": {
+          "en": "Label-to-own-field gap < gap to previous group; off-scale margin values listed; h1/body font-size ratio reported; one primary button per view flagged for review if exceeded."
+        },
+        "level": "should"
+      }
+    },
+    {
+      "id": "claimed-but-not-built",
+      "group": "failure",
+      "title": {
+        "en": "Design claims that are not in the page",
+        "ja": "説明だけで実装されていないデザイン"
+      },
+      "summary": {
+        "en": "Across 120 interfaces, over a quarter of stated design rationales were not implemented, rising to 34% for functional requirements. An agent's summary is not evidence.",
+        "ja": "120 画面の調査で、説明されたデザイン意図の 4 分の 1 以上が実装されていませんでした。機能面では 34% に上ります。エージェントの説明は証拠になりません。"
+      },
+      "why": {
+        "en": "The explanation and the code are both generated text, and nothing forces them to agree.",
+        "ja": "説明もコードも生成された文章で、両者を一致させる仕組みがないためです (推測)。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Over 25% of rationales were not implemented, and 34% for functional ones.",
+            "ja": "説明の 25% 以上、機能要件では 34% が実装されていませんでした。"
+          },
+          "url": "https://arxiv.org/abs/2607.22928",
+          "sourceTitle": "Design Theater",
+          "publisher": "arXiv",
+          "date": "2026-07-24",
+          "quote": "of user-facing design rationales are not implemented in the generated interface, and the implementation failure increases to",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Four of five tools implemented 6% or fewer of the functional principles.",
+            "ja": "5 ツール中 4 つは、機能面の原則を 6% 以下しか実装していませんでした。"
+          },
+          "url": "https://arxiv.org/html/2607.22928",
+          "sourceTitle": "Design Theater",
+          "publisher": "arXiv",
+          "date": "2026-07-24",
+          "quote": "with four of the five tools implementing 6% or fewer functional principles",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "A critic study lists missing loading indicators and feedback as a common critique category.",
+            "ja": "別の研究では、読み込み表示や操作への反応の欠如が、批評の 1 分類になっています。"
+          },
+          "url": "https://arxiv.org/html/2604.05839",
+          "sourceTitle": "Vision-Guided Iterative Refinement, appendix B.7",
+          "publisher": "arXiv",
+          "date": "2026-04-07",
+          "quote": "No loading/status indicators, user actions don’t provide clear confirmation",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "The benchmark allowed only HTML, CSS and JavaScript, which may lower functional scores. We found no study that measures how often empty, loading and error states are missing.",
+        "ja": "使えるのが HTML・CSS・JavaScript だけの条件なので、機能面の点数は低めに出た可能性があります。空・読み込み中・エラー状態の欠落率を測った研究は見つかっていません。"
+      },
+      "visual": {
+        "en": "Left: the agent's claim list with ticks. Right: the page with each claim marked found or not found; one in four struck through."
+      },
+      "rule": {
+        "do": {
+          "en": "Turn each design claim into a check on the rendered page, and test empty, loading and error states.",
+          "ja": "デザインの説明を 1 つずつ画面上の検査に置き換え、空・読み込み中・エラーの状態も確かめます。"
+        },
+        "avoid": {
+          "en": "Accepting the agent's closing summary as proof.",
+          "ja": "エージェントの完了報告を、そのまま証拠として受け取ること。"
+        },
+        "check": {
+          "en": "Every claim maps to a selector, computed style or scripted interaction; force empty, delayed and failed responses and screenshot each."
+        },
+        "level": "should"
+      }
+    }
+  ],
+  "openQuestions": [
+    "No study found that measures whether cited, evidence-graded rules produce better UI than uncited ones. The value of sourcing for agents (as opposed to human readers) is unproven.",
+    "No independent, peer-reviewed comparison of the named design skills. Existing head-to-heads (Rams, Oil UI) are vendor-run and small; Oil UI's page showed no numeric scores that we could verify.",
+    "No study found on how often empty, loading and error states are missing in generated UI.",
+    "SkillsBench, instruction-density and Vercel results are not about visual design; applying them to a design skill is an extrapolation.",
+    "WebDev Arena leaderboard returned HTTP 403, so no current standings are recorded.",
+    "stitch.withgoogle.com/docs/design-md rendered no text without JavaScript; DESIGN.md facts come from the GitHub spec and Google's blog.",
+    "We did not install or run any competing skill. Claims about what they lack come from reading READMEs, SKILL.md files and, for ui-ux-pro-max and impeccable, a URL search of selected files.",
+    "No repository was found that joins a sourced history of web design, a bilingual visual explainer and an agent skill from one dataset. This is based on GitHub searches on 2026-12-24 and cannot prove absence.",
+    "Cursor's skills documentation URL now serves shared Cursor/Grok Build text; we did not extract an exact character limit from it.",
+    "Star counts are a snapshot and do not show usage or quality."
+  ]
+}

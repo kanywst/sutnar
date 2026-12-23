@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import Item from '../components/Item.astro';
+import '../styles/demos.css';
+import { load, byGroup } from '../lib/data.mjs';
+import copy from '../lib/sections.mjs';
+const { lang, section, demos } = Astro.props as { lang: 'en' | 'ja'; section: string; demos: any };
+const c = copy[section], d = load(section);
+const groups = byGroup(d.items).sort((a, b) => Object.keys(c.groups).indexOf(a[0]) - Object.keys(c.groups).indexOf(b[0]));
+---
+<Base lang={lang} section={section} title={c.title[lang]} description={c.intro[lang]}>
+  <header class="band">
+    <h1>{c.h1[lang]}</h1>
+    <p>{c.intro[lang]}</p>
+    <nav class="jump" aria-label={lang === 'ja' ? 'このページの区分' : 'On this page'}>{groups.map(([g]) => <a href={'#' + g}>{c.groups[g][lang]}</a>)}</nav>
+  </header>
+  {groups.map(([g, items]) => (
+    <section class="group" id={g}>
+      <h2>{c.groups[g][lang]}</h2>
+      {c.groups[g].lead && <p class="lead">{c.groups[g].lead[lang]}</p>}
+      {items.map((item) => <Item item={item} lang={lang} demo={demos[item.id]} chart={g !== 'platform'} />)}
+    </section>
+  ))}
+</Base>
