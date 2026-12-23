@@ -12,7 +12,8 @@
     "quotes": "node scripts/verify-quotes.mjs",
     "agent": "node scripts/build-agent.mjs",
     "agent:check": "node scripts/build-agent.mjs --check",
-    "e2e": "node tests/e2e.mjs"
+    "e2e": "node tests/e2e.mjs",
+    "test": "node tests/audit.test.mjs && node tests/e2e.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.8",
@@ -24,5 +25,9 @@
     "@astrojs/check": "^0.9.12",
     "playwright": "^1.66.0",
     "typescript": "^6.0.3"
+  },
+  "overrides": {
+    "css-what": "^8.1.0",
+    "domutils": "^4.1.0"
   }
 }
