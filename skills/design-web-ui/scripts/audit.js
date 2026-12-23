@@ -90,7 +90,8 @@
     if (block && s.display !== 'inline') {
       const lh = s.lineHeight === 'normal' ? px * 1.2 : parseFloat(s.lineHeight), lines = lineCount(el, lh);
       if (lines >= 3 && !el.querySelector('p,ul,ol,div,table')) {
-        const isJa = cjk.test(full), per = full.length / lines, lim = isJa ? 40 : 80;
+        const isJa = cjk.test(full), per = (isJa ? [...full].reduce((n, c) => n + (c < '\u0300' ? 0.5 : 1), 0) : full.length) / lines, // in Japanese text two Latin letters fill one square
+          lim = isJa ? 40 : 80;
         if (per > lim * 1.05) add('line-length', 'warn', 'Lines are longer than the WCAG SC 1.4.8 ceiling (80 characters, 40 for CJK).', el, `about ${Math.round(per)} characters per line`);
         if (lh / px < (isJa ? 1.5 : 1.4)) add('line-height', 'warn', 'Lines of running text are set tight (under 1.4, or 1.5 for Japanese).', el, (lh / px).toFixed(2));
         if (s.textAlign === 'center') add('centred-paragraph', 'warn', 'A paragraph of three lines or more is centred.', el, lines + ' lines');
