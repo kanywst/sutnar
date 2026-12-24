@@ -24,11 +24,17 @@ Photo: unknown photographer, *Světozor* 5/1934, public domain, via [Wikimedia C
 
 | Page | What you can do there |
 | --- | --- |
-| [History](https://kanywst.github.io/sutnar/) | Switch one inbox between 22 years of style. The HTML never changes, only the CSS. |
-| [Principles](https://kanywst.github.io/sutnar/principles/) | Break 36 rules and fix them again, including the famous ones that failed the check. |
+| [History](https://kanywst.github.io/sutnar/) | Switch one inbox between 22 years of style, then ask one question by ten company rulebooks. The HTML never changes, only the CSS. |
+| [Principles](https://kanywst.github.io/sutnar/principles/) | See one order screen through 20 ways of thinking, from Bauhaus to calm technology. Then break 36 rules and fix them again. |
 | [Patterns](https://kanywst.github.io/sutnar/patterns/) | Compare 30 choices side by side: sidebar or top bar, dialog or page, skeleton or spinner. |
-| [2026](https://kanywst.github.io/sutnar/now/) | See which trends have adoption numbers, what browsers support and what the law asks for. |
+| [2026](https://kanywst.github.io/sutnar/now/) | Pick from 22 looks, 14 layouts and 32 features of current products, see them on one app, and copy the brief. Trends, browser support and the law are below. |
 | [Agents](https://kanywst.github.io/sutnar/agents/) | Get the skill, and run its audit on the page you are reading. |
+
+## "Make it like this"
+
+[<img src="docs/picker.png" alt="The picker: a sample order app on the left, tiles for 22 looks on the right" width="100%">](https://kanywst.github.io/sutnar/now/#make)
+
+Pick a look, a layout and the features you want on the [2026 page](https://kanywst.github.io/sutnar/now/#make). The sample app changes as you pick. **Copy the brief** gives you text to paste into an agent, and the address keeps your choice so you can share it.
 
 ## Use it with an AI agent
 
@@ -46,9 +52,11 @@ Agents that read the web can start at [`llms.txt`](https://kanywst.github.io/sut
 
 ## How the notes are kept honest
 
-There are 156 notes with 594 claims in [`research/`](research). Every claim has a URL and a word-for-word quote, and every note is written in English and Japanese. Where the evidence is weak or disputed, the note says so. `npm run quotes` opens the cited pages and checks that the quotes are still there.
+There are 258 notes with 928 claims in [`research/`](research). Every claim has a URL and a word-for-word quote, and every note is written in English and Japanese. Where the evidence is weak or disputed, the note says so. `npm run quotes` opens the cited pages and checks that the quotes are still there.
 
 The site, the skill's reference files, the JSON and `llms.txt` are all built from those files, so fix a fact in `research/` and nowhere else. [`research/SCHEMA.md`](research/SCHEMA.md) describes the format.
+
+The notes age, so a [weekly check](.github/workflows/weekly.yml) looks for changed quotes, new browser support, dates that have come and notes that are due for a review. It keeps one issue open while there is something to do. [`docs/updating.md`](docs/updating.md) says how to work through it.
 
 ## Work on it
 

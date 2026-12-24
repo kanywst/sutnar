@@ -1,0 +1,21 @@
+---
+// Real screenshots of one project over the years, with the same button row as the demos.
+import { base } from '../lib/i18n.mjs';
+const { item, lang } = Astro.props as { item: any; lang: 'en' | 'ja' };
+const ja = lang === 'ja', shots = item.shots;
+---
+<div class="demo shots" data-demo={item.id} data-state={`y${shots[0].year}`}>
+  <div class="set" role="group" aria-label={item.title[lang]}>
+    {shots.map((s: any, i: number) => <button type="button" data-set={`y${s.year}`} aria-pressed={i === 0 ? 'true' : 'false'}>{s.year}</button>)}
+  </div>
+  {shots.map((s: any) => (
+    <figure data-year={`y${s.year}`}>
+      <img src={base + s.src} width={s.width} height={s.height} alt={s.alt[lang]} loading="lazy" decoding="async" />
+      <figcaption>
+        {s.firstScreen && <p><b>{ja ? '最初に見せるもの: ' : 'Shown first: '}</b>{s.firstScreen[lang]}</p>}
+        <p>{s.note[lang]}</p>
+        <p class="credit"><a href={s.source}>{s.version || s.year}</a>, {s.author}, <a href={s.licenseUrl}>{s.license}</a></p>
+      </figcaption>
+    </figure>
+  ))}
+</div>

@@ -29,6 +29,12 @@ Each file is `research/<topic>.json`: `{"topic": "...", "asOf": "2026-12-24", "i
 }
 ```
 
+Extra fields
+
+- Catalogue notes (`looks`, `anatomy`): `brief` (en, ja: what to tell an agent), `fits` and `unfit` (en, ja), `examples` (`name`, `url`, `seen`, `what`), `aliases`, `trend` (`rising`, `steady`, `fading` or `unknown`; needs a claim unless unknown). `looks` also has `tokens`, which become the CSS variables in `src/lib/looks.mjs`. `anatomy` also has `cost`, `costNote` and `pairs` (ids that go together), and every id must be drawn in `src/lib/layouts.mjs` or `src/lib/features.mjs`.
+- `thinking`: `question`, `people`, `read`, `brief`, and a screen in `src/lib/thinking.mjs` with the same id.
+- `oss`, `oss-apps`: `shots` (`year`, `src` under `public/`, `width`, `height`, `alt`, `note`, `firstScreen`, `version`, `source`, `author`, `license`, `licenseUrl`).
+
 Rules
 
 - Never write from memory: every claim has a URL you opened and a quote that is really on that page. Cannot find a source: leave the claim out and note it in `openQuestions`.

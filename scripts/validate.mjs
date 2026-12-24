@@ -39,5 +39,8 @@ const skill = readFileSync(new URL('skills/design-web-ui/SKILL.md', root), 'utf8
 const desc = skill.match(/^description: (.+)$/m)[1];
 say(desc.length <= 1024, `skill description is ${desc.length} characters, limit 1024`); say(skill.split('\n').length < 500, 'SKILL.md is over 500 lines'); say(skill.length / 4 < 5000, 'SKILL.md is over 5,000 tokens');
 for (const r of skill.match(/references\/[\w-]+\.md/g)) say(readdirSync(new URL('skills/design-web-ui/references/', root)).includes(r.split('/')[1]), `SKILL.md points at a missing ${r}`);
+const readme = readFileSync(new URL('README.md', root), 'utf8');
+say(readme.includes(`${seen.size} notes with ${claims.toLocaleString('en')} claims`), `README.md should say ${seen.size} notes with ${claims.toLocaleString('en')} claims`);
+for (const [t, m, w] of [['looks', '', 'looks'], ['anatomy', 'layout', 'layouts'], ['anatomy', 'feature', 'features'], ['thinking', '', 'ways of thinking']]) { const c = all[t].filter((i) => !m || i.group === m).length; say(readme.includes(`${c} ${w}`), `README.md should say ${c} ${w}`); }
 if (bad.length) { console.error(bad.join('\n')); process.exit(1); }
 console.log(`${seen.size} notes, ${claims} claims, ${eras.length} eras, ${Object.keys({ ...principles, ...patterns, ...now }).length} demos: ok`);
