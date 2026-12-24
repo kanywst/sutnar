@@ -75,11 +75,16 @@ const oss = async () => {
   const p = await open(''), r = await p.evaluate(async () => { const wrong = []; let n = 0; for (const d of document.querySelectorAll('.shots')) for (const b of d.querySelectorAll('[data-set]')) { b.click(); n++; const v = [...d.querySelectorAll('figure')].filter((f) => getComputedStyle(f).display !== 'none'); const img = v[0]?.querySelector('img'); if (img) { img.loading = 'eager'; await img.decode().catch(() => {}); } if (v.length !== 1 || v[0].dataset.year !== b.dataset.set || !img.naturalWidth) wrong.push(d.dataset.demo + b.dataset.set); } return { n, wrong }; });
   ok(`${r.n} open source screenshots, one shown at a time`, r.n >= 75 && !r.wrong.length, r);
 };
+const fallback = async () => {
+  const wide = [];
+  await Promise.all(['', 'ja/', 'now/', 'ja/now/', 'principles/', 'patterns/', 'agents/'].map(async (u) => { const p = await browser.newPage({ viewport: { width: 320, height: 800 } }); await p.route(/\.woff2?/, (r) => r.abort()); await p.goto(B + u, { waitUntil: 'load' }); const w = await p.evaluate(() => document.documentElement.scrollWidth); if (w > 320) wide.push(u + w); await p.close(); }));
+  ok('nothing sticks out at 320 before the fonts arrive', !wide.length, wide);
+};
 const audit = async () => {
   const page = await open('agents/'); await page.click('#run');
   const t = await page.locator('#out').innerText(); ok('the audit button reports counts', /^fail 0, warn \d+, look \d+/.test(t), t.slice(0, 120));
 };
-const results = await Promise.allSettled([...pages, eras(), ...demos, thinking(), make(), oss(), audit()]);
+const results = await Promise.allSettled([...pages, eras(), ...demos, thinking(), make(), oss(), fallback(), audit()]);
 results.filter((r) => r.status === 'rejected').forEach((r) => ok('run', false, r.reason.message));
 const ids = {}; 
 const dead = (await Promise.all([...new Set([...links].map((l) => l.split('#')[0]))].map(async (u) => { const r = await fetch(u); ids[u] = await r.text(); return r.ok ? null : u; }))).filter(Boolean);

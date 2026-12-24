@@ -49,7 +49,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .src blockquote { margin: .3rem 0; color: var(--quiet); overflow-wrap: anywhere; } .src .where { overflow-wrap: anywhere; }
 
 .demo { align-self: start; background: var(--field); position: sticky; top: 1rem; }
-.demo .set { display: flex; } .demo .set button { flex: 1; border: 0; background: none; min-height: 44px; font-weight: 700; } .demo .set button[aria-pressed="true"] { background: var(--sec); color: var(--on-sec); } .demo .set button:hover:not([aria-pressed="true"]) { text-decoration: underline; }
+.demo .set { display: flex; } .demo .set button { flex: 1; padding-inline: min(.7rem, 1.6vw); border: 0; background: none; min-height: 44px; font-weight: 700; } .demo .set button[aria-pressed="true"] { background: var(--sec); color: var(--on-sec); } .demo .set button:hover:not([aria-pressed="true"]) { text-decoration: underline; }
 .demo .set button:focus-visible { outline-offset: -5px; outline-color: currentColor; box-shadow: none; }
 .demo .view { padding: 2rem; min-height: 15rem; display: grid; place-content: center stretch; color-scheme: light; color: #111; overflow: hidden; }
 
