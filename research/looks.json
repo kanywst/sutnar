@@ -581,6 +581,15 @@
           }
         },
         {
+          "name": "Whiteboard",
+          "url": "https://whiteboard.build/",
+          "seen": "2026-12-25",
+          "what": {
+            "en": "A code review tool launched in December 2026. IBM Plex Mono throughout, a title written like a man page, whiteboard(1), and a tmux-style bar at the bottom as the navigation. The product shown inside uses an ordinary sans and serif.",
+            "ja": "2026年12月に公開されたコードレビューツールです。全体が IBM Plex Mono で、見出しは man ページ風の whiteboard(1)、画面下の tmux 風のバーがナビゲーションになっています。中で見せている製品の画面には、普通のサンセリフ体とセリフ体を使っています。"
+          }
+        },
+        {
           "name": "Plain Text Sports",
           "url": "https://plaintextsports.com/",
           "seen": "2026-12-24",

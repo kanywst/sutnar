@@ -68,7 +68,7 @@ Monospace text, square boxes and no decoration, with pictures made of characters
 - Check: Border radius is 0 everywhere, at most 2 font sizes in the app shell, prose line length 60 to 75 characters.
 - But: Long prose in monospace is slow to read, and to other audiences it can look unfinished. The count comes from one gallery reviewing its own 422 sites, so it shows where the look sits, not whether it is growing.
 - Also called: monospace, TUI look, ASCII art, dither, pixel font, 等幅フォント
-- Seen in: [PlanetScale](https://planetscale.com/), [turbopuffer](https://turbopuffer.com/), [Ghostty](https://ghostty.org/), [OpenCode](https://opencode.ai/), [Plain Text Sports](https://plaintextsports.com/)
+- Seen in: [PlanetScale](https://planetscale.com/), [turbopuffer](https://turbopuffer.com/), [Ghostty](https://ghostty.org/), [OpenCode](https://opencode.ai/), [Whiteboard](https://whiteboard.build/), [Plain Text Sports](https://plaintextsports.com/)
 - Sources: [BestSaaSWebDesigns](https://bestsaaswebdesigns.com/blog/design-styles), [Vercel](https://vercel.com/blog/introducing-geist-pixel)
 
 ## Blueprint grid lines (look-blueprint-grid)
