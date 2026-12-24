@@ -1,7 +1,7 @@
 .stage { background: var(--sec); color: #fff; }
-.lede { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1.4rem; padding: 1.1rem 1.5rem .9rem; } .lede h1 { font-size: 1.7rem; } .lede p { font-size: 1.05rem; }
+.lede { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1.4rem; padding: 1.1rem 1.5rem .9rem; } .lede h1 { font-size: 1.7rem; } .lede p { font-size: 1.0625rem; }
 .stage .body { display: grid; grid-template-columns: 17.5rem minmax(0, 1fr); gap: 1.75rem; padding: 0 1.5rem 1.5rem; max-width: 100rem; }
-.cap .yr { font-size: 6.2rem; font-weight: 900; line-height: .82; letter-spacing: -.06em; margin: .3rem 0 1.3rem -.04em; font-variant-numeric: tabular-nums; } .cap h2 { font-size: 1.55rem; margin-bottom: .7rem; } .cap p { font-size: 1rem; }
+.cap .yr { font-size: 6.2rem; font-weight: 900; line-height: .82; letter-spacing: -.06em; margin: .3rem 0 1.3rem -.04em; font-variant-numeric: tabular-nums; } .cap h2 { font-size: 1.6rem; margin-bottom: .7rem; } .cap p { font-size: 1rem; }
 .screen { overflow: hidden; container-type: inline-size; aspect-ratio: 960 / 600; width: 100%; max-height: calc(100vh - 17rem); min-height: 22rem; background: #fff; }
 .screen .app { transform: scale(var(--k, .9)); transform-origin: 0 0; }
 .ruler { display: flex; background: #000; overflow-x: auto; scrollbar-width: none; position: relative; }

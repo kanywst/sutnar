@@ -53,6 +53,9 @@ const thinking = async () => {
   const p = await open('principles/'), seen = new Set(); const n = await p.locator('#thinking .co-row button').count();
   for (let i = 0; i < n; i++) { await p.locator('#thinking .co-row button').nth(i).click(); seen.add((await p.locator('#thinking .co-stage').screenshot()).toString('base64')); }
   ok(`${n} ways of thinking, each screen looks different`, n === 21 && seen.size === n, seen.size);
+  await p.locator('#thinking .co-row button').nth(3).click(); const shown = () => p.evaluate(() => ['.th', '.who'].map((q) => [...document.querySelectorAll('#thinking ' + q)].filter((e) => !e.hidden).map((e) => e.dataset.i).join()).join('|'));
+  await p.click('.co-cmp'); const on = await shown(); await p.click('.co-cmp'); const off = await shown();
+  ok('the original can be put next to the idea and taken away', on === '0|3' && off === '3|3', { on, off });
   const small = await open('ja/principles/', 390);
   ok('the screen starts at its left edge on a phone', await small.evaluate(() => { const s = document.querySelector('#thinking .co-stage'), t = s.querySelector('.th:not([hidden])'); return Math.abs(t.getBoundingClientRect().left - s.getBoundingClientRect().left) < 1; }));
 };

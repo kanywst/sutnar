@@ -3,13 +3,13 @@
 import '../styles/exhibit.css';
 import Item from './Item.astro';
 interface Entry { key: string; label: string; sub?: string; big: string; title: string; text: string; html: string; alt: string; note?: any }
-const { id, heading, lead, pick, entries, first = 0, lang, kind, more } = Astro.props as { id: string; heading: string; lead: string; pick: string; entries: Entry[]; first?: number; lang: 'en' | 'ja'; kind: string; more: string };
+const { id, heading, lead, pick, entries, first = 0, lang, kind, more, compare } = Astro.props as { id: string; heading: string; lead: string; pick: string; entries: Entry[]; first?: number; lang: 'en' | 'ja'; kind: string; more: string; compare?: string };
 ---
 <section class="group exhibit" id={id} data-exhibit={kind}>
   <h2>{heading}</h2>
   <p class="lead">{lead}</p>
   <div class="co">
-    <div>{entries.map((e, i) => <div class="who" data-i={i} hidden={i !== first}><p class="big">{e.big}</p><h3>{e.title}</h3><p>{e.text}</p></div>)}</div>
+    <div>{entries.map((e, i) => <div class="who" data-i={i} hidden={i !== first}><p class="big">{e.big}</p><h3>{e.title}</h3><p>{e.text}</p></div>)}{compare && <button type="button" class="co-cmp" aria-pressed="false">{compare}</button>}</div>
     <div class="co-stage" data-audit-ignore>{entries.map((e, i) => <div class={kind} data-co={e.key} data-i={i} hidden={i !== first} role="img" aria-label={e.alt} set:html={e.html} />)}</div>
   </div>
   <div class="co-row" role="group" aria-label={pick}>
@@ -23,7 +23,13 @@ const { id, heading, lead, pick, entries, first = 0, lang, kind, more } = Astro.
     const buttons = [...root.querySelectorAll<HTMLButtonElement>('.co-row button')], stage = root.querySelector<HTMLElement>('.co-stage')!;
     const fit = () => stage.style.setProperty('--k', String(Math.max(stage.clientWidth / 960, 0.62)));
     new ResizeObserver(fit).observe(stage); fit();
+    const cmp = root.querySelector<HTMLButtonElement>('.co-cmp');
+    let now = buttons.findIndex((b) => b.getAttribute('aria-pressed') === 'true');
+    // the first entry is the starting screen: put it on the stage and leave the caption alone
+    const before = (on: boolean) => { cmp?.setAttribute('aria-pressed', String(on)); stage.querySelectorAll<HTMLElement>('[data-i]').forEach((e) => { e.hidden = e.dataset.i !== String(on ? 0 : now); }); };
+    cmp?.addEventListener('click', () => before(cmp.getAttribute('aria-pressed') !== 'true'));
     const show = (i: number) => {
+      now = i; if (cmp) { cmp.setAttribute('aria-pressed', 'false'); cmp.hidden = i === 0; }
       buttons.forEach((b, n) => b.setAttribute('aria-pressed', String(n === i)));
       root.querySelectorAll<HTMLElement>('[data-i]:not(button)').forEach((e) => { e.hidden = e.dataset.i !== String(i); });
     };
