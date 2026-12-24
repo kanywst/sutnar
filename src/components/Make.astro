@@ -26,7 +26,7 @@ const KINDS: [string, string, string[]][] = [
   ['Speed and settings', '速さと設定', ['optimistic', 'offline-sync', 'try-first', 'passkey', 'theme-switch', 'usage-meter']],
   ['With AI', 'AIと', ['ai-inline', 'ai-side-chat', 'ai-plan', 'ai-activity-log', 'ai-sources', 'ai-generated-ui', 'model-picker', 'voice-input', 'connectors']],
 ];
-const TREND: Record<string, string> = { rising: t('rising', '増えている'), fading: t('fading', '減っている') };
+const TREND: Record<string, string> = { rising: t('trending', '流行中'), fading: t('fading', '下火') };
 const all = [...looks.items, ...an.items];
 const data = Object.fromEntries(all.map((i) => [i.id, { n: i.title[lang], b: i.brief[lang], s: i.summary[lang] }]));
 const first = { look: 'look-warm-paper', layout: 'layout-list-detail' };
@@ -34,7 +34,7 @@ const words = { what: t('Build this web app: ', '作るWebアプリ: '), blank: 
 ---
 <section class="group make" id="make" data-first={JSON.stringify(first)}>
   <h2>{t('Say “make it like this”', '「こういう感じで」を選ぶ')}</h2>
-  <p class="lead">{t(`${looks.items.length} looks, ${lay.length} layouts and ${feat.length} features found in current products. Pick some, see them on one app, then copy the brief for your agent.`, `いまの製品から集めた見た目${looks.items.length}種、画面の組み方${lay.length}種、機能${feat.length}種です。選ぶと同じアプリに反映され、エージェントに渡す指示文ができます。`)}</p>
+  <p class="lead">{t(`${looks.items.length} looks, ${lay.length} layouts and ${feat.length} features found in current products. Pick some, see them on a sample app (orders at a coffee roastery), then copy the brief for your agent.`, `いまの製品から集めた見た目${looks.items.length}種、画面の組み方${lay.length}種、機能${feat.length}種です。選ぶと見本アプリ（コーヒー焙煎所の注文管理）に反映され、エージェントに渡す指示文ができます。`)}</p>
   <div class="mk-grid">
     <div class="mk-stage">
       <div class="mk-view" data-audit-ignore><div class="px" role="img" aria-label={t('Preview of the sample app', '見本アプリの表示')}>{lay.map((i) => <div class="lay" data-lay={i.id} hidden={i.id !== first.layout} set:html={L[lk(i.id)]} />)}{feat.map((i) => <div data-feat={i.id} hidden set:html={F[key(i.id)]} />)}</div></div>
@@ -77,7 +77,7 @@ const words = { what: t('Build this web app: ', '作るWebアプリ: '), blank: 
     if (!ids.includes(last)) last = shown || look;
     qa('[data-note]').forEach((e) => { e.hidden = e.dataset.note !== last; });
     q('.mk-now').textContent = ids.map((i) => d[i].n).join(document.documentElement.lang === 'ja' ? '、' : ', ');
-    q('.mk-sum').textContent = d[last].n + (document.documentElement.lang === 'ja' ? '：' : ': ') + d[last].s;
+    q('.mk-sum').textContent = d[last].s;
     pre.textContent = [w.what + (what.value.trim() || w.blank), ...ids.map((i) => `${w[i.split('-')[0]]}: ${d[i].n}\n${d[i].b}`), w.end.replace('{ids}', ids.join(', '))].join('\n\n');
     copy.textContent = w.copy;
     if (save) history.replaceState(null, '', '#make=' + ids.join(','));

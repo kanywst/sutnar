@@ -5,7 +5,7 @@ import '../styles/demos.css';
 import { load, byGroup } from '../lib/data.mjs';
 import copy from '../lib/sections.mjs';
 const { lang, section, demos } = Astro.props as { lang: 'en' | 'ja'; section: string; demos: any };
-const extra = ({ principles: { id: 'thinking', en: 'Ways of thinking', ja: '考え方' }, now: { id: 'make', en: 'Make it like this', ja: 'こういう感じで' } } as Record<string, any>)[section];
+const extra = ({ principles: { id: 'thinking', en: 'Ways of thinking', ja: '考え方' }, now: { id: 'make', en: 'Pick a look', ja: '見た目と機能を選ぶ' } } as Record<string, any>)[section];
 const c = copy[section], d = load(section);
 const month = new Date(d.asOf).toLocaleDateString(lang === 'ja' ? 'ja-JP' : 'en-GB', { year: 'numeric', month: 'long', timeZone: 'UTC' });
 const groups = byGroup(d.items).sort((a, b) => Object.keys(c.groups).indexOf(a[0]) - Object.keys(c.groups).indexOf(b[0]));
