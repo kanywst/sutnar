@@ -41,6 +41,7 @@ A brief copied from the picker at <https://kanywst.github.io/sutnar/now/#make> a
 | The design feels arbitrary, or you need a second opinion on a draft | `references/ways-of-thinking.md` |
 | Confirming a delete, button order, how platforms differ | `references/platform-rulebooks.md` |
 | The front page of a library, tool or open source project | `references/open-source-sites.md` |
+| Redesigning an app that already has users | `references/open-source-apps.md` |
 | "Make it look like 1996 / Windows 8 / iOS 7" | `references/eras.md` (long: search it for the year and read that section) |
 
 ## The floor

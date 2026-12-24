@@ -70,7 +70,7 @@ const make = async () => {
 };
 const oss = async () => {
   const p = await open(''), r = await p.evaluate(async () => { const wrong = []; let n = 0; for (const d of document.querySelectorAll('.shots')) for (const b of d.querySelectorAll('[data-set]')) { b.click(); n++; const v = [...d.querySelectorAll('figure')].filter((f) => getComputedStyle(f).display !== 'none'); const img = v[0]?.querySelector('img'); if (img) { img.loading = 'eager'; await img.decode().catch(() => {}); } if (v.length !== 1 || v[0].dataset.year !== b.dataset.set || !img.naturalWidth) wrong.push(d.dataset.demo + b.dataset.set); } return { n, wrong }; });
-  ok(`${r.n} open source screenshots, one shown at a time`, r.n >= 39 && !r.wrong.length, r);
+  ok(`${r.n} open source screenshots, one shown at a time`, r.n >= 75 && !r.wrong.length, r);
 };
 const audit = async () => {
   const page = await open('agents/'); await page.click('#run');

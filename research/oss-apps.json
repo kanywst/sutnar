@@ -1,0 +1,1614 @@
+{
+ "topic": "oss-apps",
+ "asOf": "2026-12-24",
+ "items": [
+  {
+   "id": "ossapp-wordpress",
+   "group": "oss-app",
+   "title": {
+    "en": "WordPress admin",
+    "ja": "WordPressの管理画面"
+   },
+   "period": {
+    "start": 2008,
+    "end": null
+   },
+   "summary": {
+    "en": "The menu started as tabs along the top, moved to a left sidebar in 2.7, then turned dark and flat in 3.8. Version 7.0 kept that skeleton and changed the colours and finish.",
+    "ja": "メニューは上部のタブで始まり、2.7で左のサイドバーに移り、3.8で濃い色の平らな見た目になりました。7.0は骨組みを残したまま、色と仕上げを変えています。"
+   },
+   "why": {
+    "en": "Two redesigns in one year came from user feedback on clutter. The 3.8 look was built as a separate plugin, MP6, to fix weak contrast and small type. The block editor of 5.0 met resistance, and the old editor stayed available as a plugin.",
+    "ja": "2008年の2度の刷新は、画面がごちゃごちゃしているという利用者の声が出発点でした。3.8の見た目は、弱いコントラストと小さな文字を直すため、MP6という別のプラグインとして先に作られました。5.0のブロックエディターには反発があり、旧エディターはプラグインとして残りました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "WordPress 2.5 was described as the first big step for its interface since 1.5.",
+      "ja": "2.5の発表は、画面の刷新を1.5以来の大きな一歩と説明しました。"
+     },
+     "url": "https://wordpress.org/news/2008/03/wordpress-25-brecker/",
+     "sourceTitle": "WordPress 2.5",
+     "publisher": "WordPress.org",
+     "date": "2008-03-29",
+     "quote": "we’ve taken the first major step forward in the WordPress interface since version 1.5",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The left menu of 2.7 arrived as the second major redesign of the same year.",
+      "ja": "左メニューになった2.7は、同じ年で2度目の大きな刷新でした。"
+     },
+     "url": "https://wordpress.org/news/2008/12/coltrane/",
+     "sourceTitle": "WordPress 2.7 \"Coltrane\"",
+     "publisher": "WordPress.org",
+     "date": "2008-12-11",
+     "quote": "this was our second major redesign of WordPress this year",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The proposal for 3.8 listed low contrast and poor readability among the problems to fix.",
+      "ja": "3.8に向けた提案は、直すべき点としてコントラストの低さと読みにくさを挙げました。"
+     },
+     "url": "https://make.wordpress.org/core/2013/10/23/mp6-3-8-proposal/",
+     "sourceTitle": "MP6: 3.8 Proposal",
+     "publisher": "Make WordPress Core",
+     "date": "2013-10-23",
+     "quote": "larger font sizes, crafted with better readability in mind",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Before 5.0 shipped, the project promised to support the old editor until the end of 2021.",
+      "ja": "5.0の公開前に、旧エディターを2021年末まで支えると約束しました。"
+     },
+     "url": "https://make.wordpress.org/core/2018/11/07/classic-editor-plugin-support-window/",
+     "sourceTitle": "Classic Editor Plugin Support Window",
+     "publisher": "Make WordPress Core",
+     "date": "2018-11-07",
+     "quote": "The Classic Editor plugin will be officially supported until December 31, 2021.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The promise was later extended: the plugin page now says 2024, or as long as needed.",
+      "ja": "約束は後に延び、プラグインのページは「2024年まで、または必要な限り」としています。"
+     },
+     "url": "https://wordpress.org/plugins/classic-editor/",
+     "sourceTitle": "Classic Editor",
+     "publisher": "WordPress.org",
+     "date": null,
+     "quote": "will be fully supported and maintained until 2024, or as long as is necessary",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "7.0 brought new colours and finish to the dashboard.",
+      "ja": "7.0はダッシュボードの配色と仕上げを新しくしました。"
+     },
+     "url": "https://wordpress.org/news/2026/05/armstrong/",
+     "sourceTitle": "WordPress 7.0 \"Armstrong\"",
+     "publisher": "WordPress.org",
+     "date": "2026-05-20",
+     "quote": "7.0 introduces a fully revitalized dashboard with a chic, modern new color scheme",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "The 2008 picture shows the post editor and the others show the dashboard, so compare the frame, not the content. Some pictures are in German or Japanese.",
+    "ja": "2008年の画像は投稿の編集画面で、ほかはダッシュボードです。中身ではなく枠組みを比べてください。ドイツ語版と日本語版の画像も混じっています。"
+   },
+   "visual": {
+    "en": "Year buttons above one real screenshot at a time. The thing to follow is the main menu: top tabs in 2008, left sidebar from 2010, dark sidebar from 2014.",
+    "ja": ""
+   },
+   "rule": {
+    "do": {
+     "en": "Try a large redesign as an opt-in version first, and keep the old way available for a stated period.",
+     "ja": "大きな刷新は、まず希望者だけの試用版として出し、古いやり方も期限を示して残します。"
+    },
+    "avoid": {
+     "en": "Moving the main menu twice in one year.",
+     "ja": "主要なメニューの位置を1年に2度動かすこと。"
+    },
+    "check": {
+     "en": "The release note names a way back to the old screen and an end date for it.",
+     "ja": ""
+    },
+    "level": "should"
+   },
+   "shots": [
+    {
+     "year": 2008,
+     "version": "WordPress 2.5",
+     "src": "oss-apps/wordpress/2008.webp",
+     "width": 1267,
+     "height": 898,
+     "alt": {
+      "en": "WordPress 2.5 post editor in German with a tab menu across the top",
+      "ja": "上部にタブ型のメニューが並ぶ、ドイツ語版WordPress 2.5の投稿画面"
+     },
+     "note": {
+      "en": "The main menu is a row of tabs at the top, and the publish box sits on the right.",
+      "ja": "主要なメニューは上部のタブで、公開の操作は右側の箱にあります。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:Admin_wordpress_v2.5_ger.jpg",
+     "author": "Seir; WordPress.org",
+     "license": "GPL",
+     "licenseUrl": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html"
+    },
+    {
+     "year": 2010,
+     "version": "WordPress 3.0.1",
+     "src": "oss-apps/wordpress/2010.webp",
+     "width": 1252,
+     "height": 952,
+     "alt": {
+      "en": "WordPress 3.0.1 dashboard with a light grey left sidebar and bevelled boxes",
+      "ja": "薄いグレーの左サイドバーと立体的な枠が並ぶWordPress 3.0.1のダッシュボード"
+     },
+     "note": {
+      "en": "The menu now runs down the left, and grey gradients mark every box and button.",
+      "ja": "メニューは左の縦並びになり、箱やボタンにはグレーのグラデーションが付いています。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:WordPress_Dashboard.png",
+     "author": "WordPress.org",
+     "license": "GPL-2.0-or-later",
+     "licenseUrl": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html"
+    },
+    {
+     "year": 2014,
+     "version": "WordPress 3.8",
+     "src": "oss-apps/wordpress/2014.webp",
+     "width": 1089,
+     "height": 651,
+     "alt": {
+      "en": "WordPress 3.8 dashboard in Japanese with a dark flat sidebar",
+      "ja": "濃い色で平らなサイドバーになった、日本語版WordPress 3.8のダッシュボード"
+     },
+     "note": {
+      "en": "The gradients are gone, the sidebar is dark, and the type is larger.",
+      "ja": "グラデーションが消え、サイドバーは濃い色になり、文字が大きくなりました。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:WordPress_Administration_38_ja.png",
+     "author": "ゆっかりーん",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "year": 2018,
+     "version": "WordPress 5.0",
+     "src": "oss-apps/wordpress/2018.webp",
+     "width": 1280,
+     "height": 681,
+     "alt": {
+      "en": "WordPress 5.0 dashboard announcing the new editor beside a panel offering the Classic Editor",
+      "ja": "新しいエディターの紹介と旧エディターの案内が並ぶWordPress 5.0のダッシュボード"
+     },
+     "note": {
+      "en": "The frame is unchanged. The welcome panel puts “Install the Classic Editor” next to the new editor.",
+      "ja": "枠組みは同じです。案内欄では、新しいエディターのすぐ隣に旧エディターの導入ボタンを置いています。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:WordPress_5.0_Dashboard.png",
+     "author": "Lunarshadow246; WordPress.org",
+     "license": "GPL",
+     "licenseUrl": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html"
+    },
+    {
+     "year": 2026,
+     "version": "WordPress 7.0",
+     "src": "oss-apps/wordpress/2026.webp",
+     "width": 1280,
+     "height": 853,
+     "alt": {
+      "en": "WordPress 7.0 dashboard with a near-black sidebar, brighter blue and rounded boxes",
+      "ja": "黒に近いサイドバー、明るい青、角丸の枠になったWordPress 7.0のダッシュボード"
+     },
+     "note": {
+      "en": "The layout is the one from 2014. The blue is brighter, the boxes have rounded corners, and the top bar has a command shortcut.",
+      "ja": "配置は2014年と同じです。青が明るくなり、枠は角丸になり、上部にコマンド呼び出しが付きました。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:WordPress_7.0_Dashboard.png",
+     "author": "WordPress Foundation",
+     "license": "GPL-2.0-or-later",
+     "licenseUrl": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html"
+    }
+   ]
+  },
+  {
+   "id": "ossapp-mediawiki",
+   "group": "oss-app",
+   "title": {
+    "en": "MediaWiki and Wikipedia",
+    "ja": "MediaWikiとWikipedia"
+   },
+   "period": {
+    "start": 2002,
+    "end": null
+   },
+   "summary": {
+    "en": "The default skin changed from plain links, to MonoBook in 2004, to Vector in 2010, to Vector 2022. Each step pulled reading, editing and personal links further apart, and the last one limited the text width.",
+    "ja": "標準の見た目は、リンクを並べただけの画面から、2004年のMonoBook、2010年のVector、そしてVector 2022へと変わりました。読む、編集する、個人用という操作が少しずつ分けられ、最後の刷新では本文の幅に上限が付きました。"
+   },
+   "why": {
+    "en": "The 2010 change came from a usability project meant to make editing easier for new people. The 2022 change came from years of research with readers. On the English Wikipedia, editors then opened a formal discussion to undo it.",
+    "ja": "2010年の変更は、初めての人でも編集しやすくするための使いやすさ改善の取り組みから生まれました。2022年版は、読者への数年にわたる調査をもとにしています。その後、英語版では、元に戻すかどうかを問う正式な議論を編集者が起こしました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "MonoBook was the default on Wikimedia sites from 2004 to 2010.",
+      "ja": "MonoBookは2004年から2010年まで、ウィキメディアのサイトの標準でした。"
+     },
+     "url": "https://www.mediawiki.org/wiki/Skin:MonoBook",
+     "sourceTitle": "Skin:MonoBook",
+     "publisher": "MediaWiki",
+     "date": null,
+     "quote": "It was the default skin for Wikimedia Foundation websites from MediaWiki 1.3 (2004) until MediaWiki 1.16 (2010).",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Before Vector became the default, 635,000 people had tried it as a beta.",
+      "ja": "Vectorは標準になる前に、63万5千人がベータ版として試していました。"
+     },
+     "url": "https://diff.wikimedia.org/2010/05/13/a-new-look-for-wikipedia/",
+     "sourceTitle": "A new look for Wikipedia",
+     "publisher": "Wikimedia Foundation",
+     "date": "2010-05-13",
+     "quote": "With a beta testing group of 635,000 people and an 83% user retention rate",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Even so, the narrow search box was reported at once and made half as wide again.",
+      "ja": "それでも検索欄が狭いという報告がすぐに届き、幅は1.5倍に広げられました。"
+     },
+     "url": "https://diff.wikimedia.org/2010/05/13/a-new-look-for-wikipedia/",
+     "sourceTitle": "A new look for Wikipedia",
+     "publisher": "Wikimedia Foundation",
+     "date": "2010-05-13",
+     "quote": "the new search function was disabled and the search field was increased by fifty percent",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "In the 2023 discussion a majority wanted the old skin back, but the closers found no consensus to roll back.",
+      "ja": "2023年の議論では数の上で「戻す」が多数でしたが、まとめ役は「差し戻す合意はない」と判断しました。"
+     },
+     "url": "https://en.wikipedia.org/wiki/Wikipedia:Requests_for_comment/Rollback_of_Vector_2022",
+     "sourceTitle": "Requests for comment/Rollback of Vector 2022",
+     "publisher": "English Wikipedia",
+     "date": "2023-03",
+     "quote": "we see no consensus to rollback the default skin on the English Wikipedia to Vector 2010",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The same discussion found rough consensus against the narrow text column as the default.",
+      "ja": "同じ議論は、本文の幅の制限を標準にしないことについて、おおまかな合意があると判断しました。"
+     },
+     "url": "https://en.wikipedia.org/wiki/Wikipedia:Requests_for_comment/Rollback_of_Vector_2022",
+     "sourceTitle": "Requests for comment/Rollback of Vector 2022",
+     "publisher": "English Wikipedia",
+     "date": "2023-03",
+     "quote": "rough consensus to make unlimited width the default",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "An earlier discussion had accepted the skin only if everyone, logged in or not, could set the page width.",
+      "ja": "その前の議論では、ログインの有無に関係なく幅を変えられることが、採用の条件でした。"
+     },
+     "url": "https://en.wikipedia.org/wiki/Wikipedia:Vector_2022",
+     "sourceTitle": "Wikipedia:Vector 2022",
+     "publisher": "English Wikipedia",
+     "date": null,
+     "quote": "the skin may be adopted provided that a way to configure the page width is available for logged-in and logged-out users",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "The 2011 picture is a test wiki with filler text, not Wikipedia. The 2002 picture was taken from an archived copy of the page.",
+    "ja": "2011年の画像は、仮の文章を入れた試験用のwikiで、Wikipediaそのものではありません。2002年の画像は、保存されていたページの複写から撮られています。"
+   },
+   "visual": {
+    "en": "Year buttons above one real screenshot at a time. Follow the search box (left column in 2007, top right in 2011, top centre in 2023) and the line length.",
+    "ja": ""
+   },
+   "rule": {
+    "do": {
+     "en": "Limit line length for reading, and give a width switch that works without an account.",
+     "ja": "読む画面では1行の長さに上限を設け、ログインしなくても使える幅の切り替えを付けます。"
+    },
+    "avoid": {
+     "en": "Treating a beta count as agreement from long-time users.",
+     "ja": "ベータ版の利用者数を、長年の利用者の同意とみなすこと。"
+    },
+    "check": {
+     "en": "Body text stays under about 80 characters a line at 1440px wide, and one visible control widens it without signing in.",
+     "ja": ""
+    },
+    "level": "should"
+   },
+   "shots": [
+    {
+     "year": 2002,
+     "version": "Standard skin, September 2002",
+     "src": "oss-apps/mediawiki/2002.webp",
+     "width": 1280,
+     "height": 723,
+     "alt": {
+      "en": "Wikipedia main page in 2002, blue text links on white with thin rules",
+      "ja": "白地に青い文字リンクと細い罫線が並ぶ2002年のWikipediaのメインページ"
+     },
+     "note": {
+      "en": "Almost everything is a text link, and the same links repeat at the top and on the left.",
+      "ja": "ほとんどが文字のリンクで、同じリンクが上と左に重複しています。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:English_Wikipedia_Main_Page_2002.png",
+     "author": "English Wikipedia editors",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "year": 2007,
+     "version": "MonoBook, May 2007",
+     "src": "oss-apps/mediawiki/2007.webp",
+     "width": 1253,
+     "height": 698,
+     "alt": {
+      "en": "Wikipedia main page in the MonoBook skin with small tabs and coloured boxes",
+      "ja": "小さなタブと色付きの枠がある、MonoBook時代のWikipediaのメインページ"
+     },
+     "note": {
+      "en": "Tabs above the page hold the article and editing actions, and search sits low in the left column.",
+      "ja": "記事と編集の操作はページ上のタブに集まり、検索欄は左の列の下のほうにあります。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:20070505_WP_mainpage.png",
+     "author": "Venu62",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "year": 2011,
+     "version": "Vector, uploaded March 2011",
+     "src": "oss-apps/mediawiki/2011.webp",
+     "width": 1280,
+     "height": 512,
+     "alt": {
+      "en": "MediaWiki test page in the Vector skin with filler text running the full width",
+      "ja": "仮の文章が横幅いっぱいに流れる、Vectorの試験ページ"
+     },
+     "note": {
+      "en": "Search has moved to the top right. The text still runs the full width of the window.",
+      "ja": "検索欄は右上に移りました。本文はまだ画面の幅いっぱいに広がっています。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:Dantman-Skin-vector.png",
+     "author": "Dantman; MediaWiki contributors",
+     "license": "GPL",
+     "licenseUrl": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html"
+    },
+    {
+     "year": 2023,
+     "version": "Vector 2022, January 2023",
+     "src": "oss-apps/mediawiki/2023.webp",
+     "width": 1280,
+     "height": 821,
+     "alt": {
+      "en": "Wikipedia platypus article in Vector 2022 with a contents list on the left and a narrow text column",
+      "ja": "左に目次、中央に幅の狭い本文がある、Vector 2022のカモノハシの記事"
+     },
+     "note": {
+      "en": "The contents list stays on the left, search is wide and central, and the text has a maximum width.",
+      "ja": "目次は左に置かれ、検索欄は広く中央寄りになり、本文の幅に上限が付いています。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:Platypus_article_on_Vector_2022.png",
+     "author": "AHollender (WMF); Wikipedia contributors",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
+  },
+  {
+   "id": "ossapp-jupyter",
+   "group": "oss-app",
+   "title": {
+    "en": "Jupyter Notebook",
+    "ja": "Jupyter Notebook"
+   },
+   "period": {
+    "start": 2011,
+    "end": null
+   },
+   "summary": {
+    "en": "The first IPython notebook had a control panel down the left. Within half a year the panel became a menu bar and an icon toolbar. That layout has lasted, even after Notebook 7 replaced the code underneath with JupyterLab parts.",
+    "ja": "最初のIPythonノートブックは、左に操作パネルがありました。半年ほどでパネルはメニューバーとアイコンのツールバーに置き換わりました。Notebook 7で土台がJupyterLabの部品に替わってからも、この配置は続いています。"
+   },
+   "why": {
+    "en": "The classic code base was hard to maintain next to JupyterLab, so version 7 rebuilt the notebook from the same parts. The team kept the one-document view because people relied on it, and kept the old interface alive as a package because extensions would break.",
+    "ja": "JupyterLabと並行して旧来のコードを保守するのは負担だったため、7は同じ部品で作り直されました。1つの文書に集中する画面は利用者が頼りにしていたので残し、拡張機能が動かなくなる人のために旧画面も別パッケージとして残しました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "Version 0.12 introduced the notebook in the browser.",
+      "ja": "0.12で、ブラウザーで動くノートブックが登場しました。"
+     },
+     "url": "https://ipython.readthedocs.io/en/stable/whatsnew/version0.12.html",
+     "sourceTitle": "0.12 Series",
+     "publisher": "IPython",
+     "date": "2011-12",
+     "quote": "An interactive browser-based Notebook with rich media support",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Version 0.13 dropped the left panel for a menu and a toolbar.",
+      "ja": "0.13は左のパネルをやめ、メニューとツールバーに替えました。"
+     },
+     "url": "https://ipython.readthedocs.io/en/stable/whatsnew/version0.13.html",
+     "sourceTitle": "0.13 Series",
+     "publisher": "IPython",
+     "date": "2012-06",
+     "quote": "left panel has been removed and was replaced by a real menu system and a toolbar with icons",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Version 2.0 split typing in a cell from moving between cells.",
+      "ja": "2.0は、セルに入力する状態とセルの間を移る状態を分けました。"
+     },
+     "url": "https://ipython.readthedocs.io/en/stable/whatsnew/version2.0.html",
+     "sourceTitle": "2.x Series",
+     "publisher": "IPython",
+     "date": "2014-04",
+     "quote": "The notebook has added separate Edit and Command modes",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The plan for version 7 said openly that old extensions would not work.",
+      "ja": "7の計画書は、従来の拡張機能がそのままでは動かないと明記しました。"
+     },
+     "url": "https://github.com/jupyter/enhancement-proposals/blob/master/79-notebook-v7/notebook-v7.md",
+     "sourceTitle": "JEP 79: Notebook v7",
+     "publisher": "Project Jupyter",
+     "date": null,
+     "quote": "existing extensions written for v6 will not work on v7 out of the box",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The same plan promised two years of security fixes for the old interface.",
+      "ja": "同じ計画書は、旧画面に2年間の安全上の修正を約束しました。"
+     },
+     "url": "https://github.com/jupyter/enhancement-proposals/blob/master/79-notebook-v7/notebook-v7.md",
+     "sourceTitle": "JEP 79: Notebook v7",
+     "publisher": "Project Jupyter",
+     "date": null,
+     "quote": "will also be maintained with critical security fixes for two years following the release of Notebook v7",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The announcement began with what stayed the same.",
+      "ja": "公開時の記事は、変わらない点から話を始めました。"
+     },
+     "url": "https://blog.jupyter.org/posts/2023/announcing-jupyter-notebook-7/",
+     "sourceTitle": "Announcing Jupyter Notebook 7",
+     "publisher": "Jupyter Blog",
+     "date": "2023-07-26",
+     "quote": "Notebook 7 still focuses on the document-centric user experience",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "The 2022 picture comes from the documentation of the version 7 pre-release, more than a year before it shipped. The browser around the 2012 and 2015 pages is not part of the app.",
+    "ja": "2022年の画像は7の開発中の資料のもので、正式な公開より1年以上前です。2012年と2015年の画像に写っているブラウザーの枠は、アプリの一部ではありません。"
+   },
+   "visual": {
+    "en": "Year buttons above one real screenshot at a time. Follow the controls: left panel in 2011, menu and toolbar from 2012, and the same order of menus in 2026.",
+    "ja": ""
+   },
+   "rule": {
+    "do": {
+     "en": "When replacing the code underneath, keep the layout people know, and say first what stays the same.",
+     "ja": "内部を作り直すときは慣れた配置を保ち、変わらない点を最初に伝えます。"
+    },
+    "avoid": {
+     "en": "Announcing a rewrite without a list of the extensions that will break.",
+     "ja": "動かなくなる拡張機能を示さずに、作り直しを発表すること。"
+    },
+    "check": {
+     "en": "The main menus appear in the same order before and after the rewrite, and the migration page names what breaks.",
+     "ja": ""
+    },
+    "level": "should"
+   },
+   "shots": [
+    {
+     "year": 2011,
+     "version": "IPython Notebook 0.12",
+     "src": "oss-apps/jupyter/2011.webp",
+     "width": 1280,
+     "height": 720,
+     "alt": {
+      "en": "IPython notebook in 2011 with a grey control panel on the left and a sound analysis on the right",
+      "ja": "左にグレーの操作パネル、右に音声の分析が表示された2011年のIPythonノートブック"
+     },
+     "note": {
+      "en": "Every action is a small button in the left panel, grouped as Notebook, Cell, Kernel and Help.",
+      "ja": "操作はすべて左のパネルの小さなボタンで、Notebook、Cell、Kernel、Helpに分かれています。"
+     },
+     "source": "https://github.com/ipython/ipython/commit/104bb9ffa9e326911bdb7a83fd79c58934bc0ff0",
+     "author": "Fernando Perez; IPython Development Team",
+     "license": "BSD-3-Clause",
+     "licenseUrl": "https://github.com/ipython/ipython/blob/main/LICENSE"
+    },
+    {
+     "year": 2012,
+     "version": "IPython Notebook 0.13",
+     "src": "oss-apps/jupyter/2012.webp",
+     "width": 1276,
+     "height": 1025,
+     "alt": {
+      "en": "The same notebook in 2012 with a menu bar and a row of icons above the document",
+      "ja": "文書の上にメニューバーとアイコンの列が付いた、2012年の同じノートブック"
+     },
+     "note": {
+      "en": "The panel has gone. A menu bar and one row of icons give the width back to the document.",
+      "ja": "パネルが消え、メニューバーと1列のアイコンになったので、文書が横幅を広く使えます。"
+     },
+     "source": "https://github.com/ipython/ipython/commit/6d16d4acae5c25deb6e13d9c46bf9d722fb5e204",
+     "author": "Fernando Perez; IPython Development Team",
+     "license": "BSD-3-Clause",
+     "licenseUrl": "https://github.com/ipython/ipython/blob/main/LICENSE"
+    },
+    {
+     "year": 2015,
+     "version": "Jupyter Notebook 4, December 2015",
+     "src": "oss-apps/jupyter/2015.webp",
+     "width": 1280,
+     "height": 905,
+     "alt": {
+      "en": "Jupyter Notebook in 2015 with a white page on grey and an orange logo",
+      "ja": "グレーの背景に白いページが載り、オレンジのロゴが付いた2015年のJupyter Notebook"
+     },
+     "note": {
+      "en": "The document is now a white sheet on grey, and the name and logo have changed to Jupyter.",
+      "ja": "文書はグレーの上の白い紙のような見た目になり、名前とロゴがJupyterに変わりました。"
+     },
+     "source": "https://github.com/jupyter/notebook/commit/3a8a5963ff8aeb7dc2ddd5c5f98eb16a19f83d32",
+     "author": "Carol Willing; Jupyter Development Team",
+     "license": "BSD-3-Clause",
+     "licenseUrl": "https://github.com/jupyter/notebook/blob/main/LICENSE"
+    },
+    {
+     "year": 2022,
+     "version": "Notebook 7 pre-release, March 2022",
+     "src": "oss-apps/jupyter/2022.webp",
+     "width": 1280,
+     "height": 720,
+     "alt": {
+      "en": "The same example notebook in the version 7 pre-release with thinner lines and a flatter toolbar",
+      "ja": "細い線と平らなツールバーになった、7の開発版の同じ例題ノートブック"
+     },
+     "note": {
+      "en": "The code underneath is JupyterLab’s, yet the menu, toolbar and white sheet are where they were.",
+      "ja": "土台はJupyterLabに替わりましたが、メニュー、ツールバー、白い紙の位置は変わっていません。"
+     },
+     "source": "https://github.com/jupyter/notebook/commit/f487ec8c7d9c2150bb8a18624f1dcdd30ebe376e",
+     "author": "Jeremy Tuloup; Jupyter Development Team",
+     "license": "BSD-3-Clause",
+     "licenseUrl": "https://github.com/jupyter/notebook/blob/main/LICENSE"
+    },
+    {
+     "year": 2026,
+     "version": "Notebook 7.7",
+     "src": "oss-apps/jupyter/2026.webp",
+     "width": 1280,
+     "height": 786,
+     "alt": {
+      "en": "Jupyter Notebook 7.7 with a help panel open below the document",
+      "ja": "文書の下にヘルプの欄が開いたJupyter Notebook 7.7"
+     },
+     "note": {
+      "en": "Help can open in a panel at the bottom, so the document stays in view.",
+      "ja": "ヘルプを下の欄に開けるので、文書を見たまま読めます。"
+     },
+     "source": "https://github.com/jupyter/notebook/commit/fbdd48f04b9c61560e75c73b359936012b447131",
+     "author": "Jeremy Tuloup; Jupyter Development Team",
+     "license": "BSD-3-Clause",
+     "licenseUrl": "https://github.com/jupyter/notebook/blob/main/LICENSE"
+    }
+   ]
+  },
+  {
+   "id": "ossapp-phpmyadmin",
+   "group": "oss-app",
+   "title": {
+    "en": "phpMyAdmin",
+    "ja": "phpMyAdmin"
+   },
+   "period": {
+    "start": 2005,
+    "end": null
+   },
+   "summary": {
+    "en": "The original look was plain blue links split into two browser frames. In 2011 a grey theme with drawn icons became the default. In 2013 version 4.0 removed the frames and turned the database list into a tree.",
+    "ja": "もともとは、2つのフレームに分かれた画面に青いリンクが並ぶだけでした。2011年にアイコン付きのグレーのテーマが標準になり、2013年の4.0ではフレームをやめて、データベースの一覧を木構造にしました。"
+   },
+   "why": {
+    "en": "Volunteers do the work, so big choices went to the users: the default theme was picked in a public survey. The tree made very large servers manageable, but some people with one small database found it slower.",
+    "ja": "開発の中心は有志なので、大きな判断は利用者に委ねられました。標準のテーマは公開アンケートで選ばれています。木構造は大きなサーバーの管理に向く一方、小さなデータベースだけを使う人からは遅くなったという声も出ました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "The survey behind the 2011 theme had 228 confirmed voters and a clear winner.",
+      "ja": "2011年のテーマを決めたアンケートには228人が参加し、結果ははっきりしていました。"
+     },
+     "url": "https://blog.cihar.com/archives/2011/03/01/phpmyadmin-theme-survey-results/",
+     "sourceTitle": "phpMyAdmin theme survey results",
+     "publisher": "Michal Čihař",
+     "date": "2011-03-01",
+     "quote": "The first question for default theme has quite clear winner",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The same voters asked for the old theme to stay in the download, and it did.",
+      "ja": "同じアンケートで旧テーマを残してほしいという声が多く、旧テーマも同梱され続けました。"
+     },
+     "url": "https://github.com/phpmyadmin/phpmyadmin/issues/6050",
+     "sourceTitle": "Delete old theme (issue 6050)",
+     "publisher": "phpMyAdmin",
+     "date": "2012-01",
+     "quote": "So we are inclined to keep the 'original' theme.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Version 4.0 removed the frames, added the tree and began to need JavaScript.",
+      "ja": "4.0はフレームをなくして木構造を入れ、JavaScriptを必須にしました。"
+     },
+     "url": "https://www.phpmyadmin.net/files/4.0.0/",
+     "sourceTitle": "phpMyAdmin 4.0.0",
+     "publisher": "phpMyAdmin",
+     "date": "2013-05-03",
+     "quote": "the HTML frames are gone and the navigation panel now presents a tree",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "One user counted up to five clicks where two had been enough.",
+      "ja": "ある利用者は、2クリックで済んだ操作に最大5クリックかかると報告しました。"
+     },
+     "url": "https://github.com/phpmyadmin/phpmyadmin/issues/6156",
+     "sourceTitle": "The new Navigation Tree has issues, is inconvenient (issue 6156)",
+     "publisher": "phpMyAdmin",
+     "date": "2013-09-08",
+     "quote": "Now I have to do up to 5 clicks, with about a half second AJAX load after each click",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Another asked for a dropped theme back, because colour blindness made it the readable one.",
+      "ja": "色の見え方に特性のある利用者は、見やすかった旧テーマを標準の配布に戻してほしいと求めました。"
+     },
+     "url": "https://github.com/phpmyadmin/phpmyadmin/issues/6091",
+     "sourceTitle": "Include Previous Themes As Part Of New Release (issue 6091)",
+     "publisher": "phpMyAdmin",
+     "date": "2012-07-30",
+     "quote": "Having a bit of color blindness, I've become attached to the Darkblue/Orange theme",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "The two complaints come from single users. The first one was partly answered in 4.0.6; the second was closed without a change. The 2023 picture shows another screen and a zoomed-in browser.",
+    "ja": "2つの不満は、それぞれ1人の利用者の声です。前者は4.0.6で一部が改善され、後者は変更のないまま閉じられました。2023年の画像は別の画面で、ブラウザーの拡大表示で撮られています。"
+   },
+   "visual": {
+    "en": "Year buttons above one real screenshot at a time. Follow the left column: a frame with a list in 2005, a grey list in 2011, a tree in 2018.",
+    "ja": ""
+   },
+   "rule": {
+    "do": {
+     "en": "Count the clicks for the most common task before and after a navigation change.",
+     "ja": "ナビゲーションを変える前後で、最もよくある作業のクリック数を数えます。"
+    },
+    "avoid": {
+     "en": "Removing the only theme that some people can read.",
+     "ja": "一部の人にとって唯一読めるテーマを取り除くこと。"
+    },
+    "check": {
+     "en": "Opening a table from the start page takes no more clicks than in the previous version, measured on a small and a large database list.",
+     "ja": ""
+    },
+    "level": "should"
+   },
+   "shots": [
+    {
+     "year": 2005,
+     "version": "phpMyAdmin 2.6.1-dev",
+     "src": "oss-apps/phpmyadmin/2005.webp",
+     "width": 960,
+     "height": 593,
+     "alt": {
+      "en": "phpMyAdmin 2.6 start page in German with a pale blue left frame and blue links",
+      "ja": "薄い青の左フレームと青いリンクが並ぶ、ドイツ語版phpMyAdmin 2.6の最初の画面"
+     },
+     "note": {
+      "en": "Two frames sit side by side: a list of databases on the left and plain links on the right.",
+      "ja": "左がデータベースの一覧、右がリンクの一覧という2つのフレームでできています。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:Screenshot_Phpmyadmin.png",
+     "author": "Crux; phpMyAdmin contributors",
+     "license": "GPL",
+     "licenseUrl": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html"
+    },
+    {
+     "year": 2009,
+     "version": "phpMyAdmin 3.1.3.1",
+     "src": "oss-apps/phpmyadmin/2009.webp",
+     "width": 1280,
+     "height": 639,
+     "alt": {
+      "en": "phpMyAdmin 3.1 start page with a row of small tabs and two columns of settings",
+      "ja": "小さなタブの列と2列の設定が並ぶphpMyAdmin 3.1の最初の画面"
+     },
+     "note": {
+      "en": "Links have become tabs across the top. Text is still very small and tightly packed.",
+      "ja": "リンクが上部のタブになりました。文字はまだとても小さく、詰まっています。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:PhpMyAdmin_screenshot.png",
+     "author": "phpMyAdmin contributors; uploaded by Sushiflinger",
+     "license": "GPL",
+     "licenseUrl": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html"
+    },
+    {
+     "year": 2011,
+     "version": "phpMyAdmin 3.4.2",
+     "src": "oss-apps/phpmyadmin/2011.webp",
+     "width": 960,
+     "height": 648,
+     "alt": {
+      "en": "phpMyAdmin 3.4 in Japanese with the grey pmahomme theme and rounded boxes",
+      "ja": "グレーのpmahommeテーマと角丸の枠になった、日本語版phpMyAdmin 3.4"
+     },
+     "note": {
+      "en": "The new default theme groups settings in titled boxes and gives each tab an icon.",
+      "ja": "新しい標準テーマは、設定を見出し付きの枠にまとめ、タブにアイコンを付けています。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:PhpMyAdmin-main-ja.png",
+     "author": "Roccivic",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "year": 2018,
+     "version": "phpMyAdmin 4.8.0-dev",
+     "src": "oss-apps/phpmyadmin/2018.webp",
+     "width": 1280,
+     "height": 886,
+     "alt": {
+      "en": "phpMyAdmin 4.8 in Catalan with a database tree on the left and a query console at the bottom",
+      "ja": "左にデータベースの木構造、下にクエリのコンソールがある、カタルーニャ語版phpMyAdmin 4.8"
+     },
+     "note": {
+      "en": "The list is now a tree that opens in place, with recent and favourite tables above it.",
+      "ja": "一覧はその場で開く木構造になり、上に最近使った表とお気に入りが付きました。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:PhpMyAdmin-main-ca.png",
+     "author": "Rbuj",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "year": 2023,
+     "version": "phpMyAdmin, June 2023",
+     "src": "oss-apps/phpmyadmin/2023.webp",
+     "width": 1280,
+     "height": 601,
+     "alt": {
+      "en": "phpMyAdmin in 2023 showing the page for creating a database",
+      "ja": "データベースの作成画面を表示した2023年のphpMyAdmin"
+     },
+     "note": {
+      "en": "Twelve years on, the theme chosen in the survey still looks much the same.",
+      "ja": "アンケートで選ばれたテーマは、12年たってもほとんど同じ姿です。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:PHPMyAdmin_new_db_(en).png",
+     "author": "Alexandru.munteanu98",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
+  },
+  {
+   "id": "ossapp-nextcloud",
+   "group": "oss-app",
+   "title": {
+    "en": "Nextcloud and ownCloud",
+    "ja": "NextcloudとownCloud"
+   },
+   "period": {
+    "start": 2013,
+    "end": null
+   },
+   "summary": {
+    "en": "The file list hardly moved in twelve years; the frame around it changed often. A dark bar became a blue one, version 25 put a background picture and rounded panels behind every app, and version 30 pulled the spacing back in.",
+    "ja": "12年の間、ファイルの一覧はほとんど変わらず、周りの枠が何度も変わりました。濃い色の帯は青い帯になり、25ではすべてのアプリの背後に背景画像と丸いパネルが付き、30では余白が詰められました。"
+   },
+   "why": {
+    "en": "Version 25 aimed at a personal, calm look. People who work in the app all day answered that the round corners cut off content and the margins wasted space. The thread stayed open for more than two years, until a designer closed it and pointed to the changes in version 30.",
+    "ja": "25は、自分好みにできる落ち着いた見た目を目指しました。一日中使う人たちからは、角丸で中身が欠け、余白が無駄だという声が届きます。議論は2年以上続き、最後は担当のデザイナーが30での変更を挙げて閉じました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "ownCloud 7 advertised a better interface and support for mobile browsers.",
+      "ja": "ownCloud 7は、画面の改善と携帯端末のブラウザーへの対応をうたいました。"
+     },
+     "url": "https://owncloud.com/news/owncloud-7-released/",
+     "sourceTitle": "ownCloud 7 Released With more Sharing And Control",
+     "publisher": "ownCloud",
+     "date": "2014-07-23",
+     "quote": "delivers an improved user interface and faster responses, while introducing mobile web browser support",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The 2022 redesign added personalisation to its three older principles.",
+      "ja": "2022年の刷新は、従来の3つの原則に「自分好みにする」を加えました。"
+     },
+     "url": "https://nextcloud.com/blog/announcing-nextcloud-hub-3-brand-new-design-and-photos-2-0-with-editor-and-ai/",
+     "sourceTitle": "Announcing Nextcloud Hub 3",
+     "publisher": "Nextcloud",
+     "date": "2022-09-30",
+     "quote": "For this refresh, we added a fourth: make it your own.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "A user asked for a way back, pointing at the space lost to round corners.",
+      "ja": "ある利用者は、角丸のために失われる場所を挙げ、以前の見た目に戻せるよう求めました。"
+     },
+     "url": "https://github.com/nextcloud/server/issues/34727",
+     "sourceTitle": "Allow more customization of the Nextcloud 25 UI theming to get back \"classic\" style (issue 34727)",
+     "publisher": "Nextcloud",
+     "date": "2022-10-21",
+     "quote": "there is no real usability benefit from removing usable space just to be able have rounded corners",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "In 2024 a member of the project itself wrote that the interface had too much white space.",
+      "ja": "2024年には、開発側の1人が、余白が多すぎると書きました。"
+     },
+     "url": "https://github.com/nextcloud/server/issues/45657",
+     "sourceTitle": "Make the interface more compact (issue 45657)",
+     "publisher": "Nextcloud",
+     "date": "2024-06-04",
+     "quote": "the usability of Nextcloud would improve if the UI was overall more compact",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The thread was closed after version 30 made corners less round and the layout tighter.",
+      "ja": "30で角の丸みと余白が減らされたあと、この議論は閉じられました。"
+     },
+     "url": "https://github.com/nextcloud/server/issues/34727",
+     "sourceTitle": "Allow more customization of the Nextcloud 25 UI theming to get back \"classic\" style (issue 34727)",
+     "publisher": "Nextcloud",
+     "date": "2025-01-29",
+     "quote": "it un-rounded the radii, and also made the interface significantly more compact",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "The first two pictures are ownCloud, the project Nextcloud split from in 2016. The 2022 picture is a promotional image that puts a phone in front of the web page. The 2025 picture uses one organisation’s own colours.",
+    "ja": "最初の2枚は、2016年にNextcloudが分かれる前のownCloudです。2022年の画像は、Web画面の手前にスマートフォンを重ねた宣伝用のものです。2025年の画像は、ある団体の配色になっています。"
+   },
+   "visual": {
+    "en": "Year buttons above one real screenshot at a time. Compare how many file rows fit, how round the corners are, and what the top bar holds.",
+    "ja": ""
+   },
+   "rule": {
+    "do": {
+     "en": "Keep a dense option for people who use the app all day, and test custom backgrounds behind icons and text.",
+     "ja": "一日中使う人のために密度の高い表示を残し、背景画像の上でアイコンと文字が読めるか試します。"
+    },
+    "avoid": {
+     "en": "Spending content space on decorative margins and corners.",
+     "ja": "飾りの余白や角丸のために、中身の場所を削ること。"
+    },
+    "check": {
+     "en": "At 1280x720 the main list shows at least as many rows as before the redesign, and icons over any background reach 3:1 contrast.",
+     "ja": ""
+    },
+    "level": "should"
+   },
+   "shots": [
+    {
+     "year": 2013,
+     "version": "ownCloud 4.5",
+     "src": "oss-apps/nextcloud/2013.webp",
+     "width": 960,
+     "height": 534,
+     "alt": {
+      "en": "ownCloud 4.5 file list in French with a dark blue bar and a grey app column",
+      "ja": "紺色の帯とグレーのアプリ列がある、フランス語版ownCloud 4.5のファイル一覧"
+     },
+     "note": {
+      "en": "Apps are listed in the left column, and sharing opens in a small box over the list.",
+      "ja": "アプリは左の列に並び、共有の設定は一覧の上に開く小さな箱で行います。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:Vue_de_fichiers_dans_ownCloud.png",
+     "author": "ownCloud contributors; uploaded by French Achilles Last Stand",
+     "license": "AGPL-3.0",
+     "licenseUrl": "https://www.gnu.org/licenses/agpl-3.0.html"
+    },
+    {
+     "year": 2014,
+     "version": "ownCloud 7",
+     "src": "oss-apps/nextcloud/2014.webp",
+     "width": 960,
+     "height": 522,
+     "alt": {
+      "en": "ownCloud 7 file list with shared views in the left column",
+      "ja": "左の列に共有別の表示が並ぶownCloud 7のファイル一覧"
+     },
+     "note": {
+      "en": "Apps moved into a menu in the top bar, which freed the left column for views of the files.",
+      "ja": "アプリは上の帯のメニューに移り、左の列はファイルの表示切り替えに使えるようになりました。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:OwnCloud_version_7_web_interface.png",
+     "author": "Wakeup12",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "year": 2018,
+     "version": "Nextcloud, September 2018",
+     "src": "oss-apps/nextcloud/2018.webp",
+     "width": 1280,
+     "height": 719,
+     "alt": {
+      "en": "Nextcloud file list in 2018 with a bright blue bar and large thumbnails",
+      "ja": "明るい青の帯と大きめのサムネイルがある2018年のNextcloudのファイル一覧"
+     },
+     "note": {
+      "en": "App icons sit directly in the blue bar, and the page below is almost all white.",
+      "ja": "アプリのアイコンが青い帯に直接並び、その下はほぼ白一色です。"
+     },
+     "source": "https://github.com/nextcloud/screenshots/commit/c450f18f616fb0a9c1d490716f41af837efe51ea",
+     "author": "Jos Poortvliet; Nextcloud",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "year": 2022,
+     "version": "Nextcloud 25 (Hub 3)",
+     "src": "oss-apps/nextcloud/2022.webp",
+     "width": 1280,
+     "height": 735,
+     "alt": {
+      "en": "Nextcloud 25 promotional image: file grid on a pale sky background with a phone in front",
+      "ja": "淡い空の背景にファイルが並び、手前にスマートフォンが重なるNextcloud 25の宣伝画像"
+     },
+     "note": {
+      "en": "A picture shows through behind the left column, and the content panel has round corners.",
+      "ja": "左の列の後ろに背景画像が透け、中身のパネルは角が丸くなっています。"
+     },
+     "source": "https://github.com/nextcloud/screenshots/commit/773fb21ef2df044e7a2bf55ebbf1a172d7e3fc7a",
+     "author": "Git’Fellow; Nextcloud",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "year": 2025,
+     "version": "Nextcloud 30.0.13",
+     "src": "oss-apps/nextcloud/2025.webp",
+     "width": 1280,
+     "height": 720,
+     "alt": {
+      "en": "Nextcloud 30 file list for Wikimedia CH with a tighter layout",
+      "ja": "余白を詰めた配置になった、Wikimedia CHのNextcloud 30のファイル一覧"
+     },
+     "note": {
+      "en": "Rows, buttons and margins are smaller, corners are less round, and filters sit above the list.",
+      "ja": "行、ボタン、余白が小さくなり、角の丸みが減り、一覧の上に絞り込みが付きました。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:Nextcloud_30.0.13_-_Files_-_Wikimedia_CH.png",
+     "author": "Valerio Bozzolan; Nextcloud",
+     "license": "AGPL-3.0",
+     "licenseUrl": "https://www.gnu.org/licenses/agpl-3.0.html"
+    }
+   ]
+  },
+  {
+   "id": "ossapp-gitlab",
+   "group": "oss-app",
+   "title": {
+    "en": "GitLab",
+    "ja": "GitLab"
+   },
+   "period": {
+    "start": 2013,
+    "end": null
+   },
+   "summary": {
+    "en": "Main navigation moved from tabs on top to a dark left strip, then to a coloured top bar with a grey left column. In 2023 everything went back into one left sidebar, and since 18.6 the page itself is split into panels.",
+    "ja": "主要なナビゲーションは、上のタブから左の濃い帯へ、さらに色付きの上の帯とグレーの左の列へと移りました。2023年にはすべてを左のサイドバー1本に戻し、18.6からは画面そのものがパネルに分かれています。"
+   },
+   "why": {
+    "en": "Features kept being added, and the menus grew with them. After users called the navigation confusing, the company tested several proposals, dropped them because they did not score well enough, and went back to interviews and diary studies before redesigning.",
+    "ja": "機能が増えるたびにメニューも伸びていきました。わかりにくいという声を受けて、同社はいくつかの案を試しましたが、評価が足りずに見送ります。そこで聞き取りと日記調査に戻り、設計し直しました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "The company says users described the old navigation as complex and confusing.",
+      "ja": "同社は、以前のナビゲーションが複雑でわかりにくいと利用者に言われていたと書いています。"
+     },
+     "url": "https://about.gitlab.com/blog/navigation-research-blog-post/",
+     "sourceTitle": "How we overhauled GitLab navigation",
+     "publisher": "GitLab",
+     "date": "2023-08-15",
+     "quote": "GitLab navigation was complex and confusing - that was the message we received from our users",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "A second post names the cause: the left sidebars had kept growing.",
+      "ja": "別の記事は原因として、左のサイドバーが伸び続けたことを挙げています。"
+     },
+     "url": "https://about.gitlab.com/blog/overhauling-the-navigation-is-like-building-a-dream-home/",
+     "sourceTitle": "How designing platform navigation is like building a dream home",
+     "publisher": "GitLab",
+     "date": "2023-05-15",
+     "quote": "The project and group left sidebars have been growing.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Version 16.0 let people switch the new navigation on for themselves first.",
+      "ja": "16.0では、まず利用者が自分で新しいナビゲーションに切り替える形にしました。"
+     },
+     "url": "https://docs.gitlab.com/releases/16/gitlab-16-0-released/",
+     "sourceTitle": "GitLab 16.0 release notes",
+     "publisher": "GitLab",
+     "date": "2023-05-22",
+     "quote": "turn on the New navigation toggle",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The same note announced the end of the old one from the start.",
+      "ja": "同じ告知で、旧版をいずれなくすことも最初から伝えています。"
+     },
+     "url": "https://docs.gitlab.com/releases/16/gitlab-16-0-released/",
+     "sourceTitle": "GitLab 16.0 release notes",
+     "publisher": "GitLab",
+     "date": "2023-05-22",
+     "quote": "with the final step being removal of the old navigation",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Panels arrived with version 18.6.",
+      "ja": "パネル型の配置は18.6で入りました。"
+     },
+     "url": "https://docs.gitlab.com/tutorials/left_sidebar/",
+     "sourceTitle": "Tutorial: Navigate the GitLab interface",
+     "publisher": "GitLab",
+     "date": null,
+     "quote": "GitLab interface changed to a panel-based layout in GitLab 18.6.",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "The account of the redesign is the company’s own. No picture here shows the 2023 sidebar whole, and the 2026 picture leaves out the menu because the documentation cropped it. The 2015, 2018 and 2021 pictures show public activity on GitLab’s own projects.",
+    "ja": "刷新の経緯は同社自身の説明です。2023年のサイドバー全体を写した画像はここにはなく、2026年の画像は公式資料で切り抜かれているためメニューが写っていません。2015年、2018年、2021年の画像には、GitLab自身の公開プロジェクトでの活動が写っています。"
+   },
+   "visual": {
+    "en": "Year buttons above one real screenshot at a time. Follow where the main menu sits: top tabs 2013, dark strip 2015, top bar plus left column 2018 and 2021.",
+    "ja": ""
+   },
+   "rule": {
+    "do": {
+     "en": "Ship a new menu behind a switch, gather comments in one public place, and give the order of steps.",
+     "ja": "新しいメニューは切り替え式で出し、意見を1か所の公開の場に集め、進める順番を示します。"
+    },
+    "avoid": {
+     "en": "Adding a menu entry for every new feature.",
+     "ja": "機能を足すたびにメニューの項目を増やすこと。"
+    },
+    "check": {
+     "en": "Top-level entries stay at 10 or fewer (our working limit, not from a source), and usage of the old and new menu is measured while both exist.",
+     "ja": ""
+    },
+    "level": "should"
+   },
+   "shots": [
+    {
+     "year": 2013,
+     "version": "GitLab demo, July 2013",
+     "src": "oss-apps/gitlab/2013.webp",
+     "width": 1280,
+     "height": 651,
+     "alt": {
+      "en": "GitLab dashboard in 2013 with tabs under a pale grey bar and an activity list",
+      "ja": "薄いグレーの帯の下にタブと活動の一覧がある2013年のGitLab"
+     },
+     "note": {
+      "en": "Five text tabs sit under a thin grey bar, and the rest is one activity list.",
+      "ja": "細いグレーの帯の下に5つのタブがあり、残りは活動の一覧だけです。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:Gitlab_screenshot.png",
+     "author": "The GitLab Team",
+     "license": "CC0 1.0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "year": 2015,
+     "version": "GitLab.com, December 2015",
+     "src": "oss-apps/gitlab/2015.webp",
+     "width": 1280,
+     "height": 618,
+     "alt": {
+      "en": "GitLab group page in 2015 with a narrow dark strip of icons on the left",
+      "ja": "左に細く濃いアイコンの帯がある2015年のGitLabのグループ画面"
+     },
+     "note": {
+      "en": "Navigation is a dark strip on the left. Folded up, it shows icons without words.",
+      "ja": "ナビゲーションは左の濃い帯です。畳むと文字がなく、アイコンだけになります。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:Gitlab_screenshot_december_2015.png",
+     "author": "YorickPeterse",
+     "license": "MIT",
+     "licenseUrl": "https://opensource.org/license/mit",
+     "method": {
+      "en": "Names and faces of contributors are covered.",
+      "ja": "開発者の名前と顔は塗りつぶしました。"
+     }
+    },
+    {
+     "year": 2018,
+     "version": "GitLab 11.0",
+     "src": "oss-apps/gitlab/2018.webp",
+     "width": 960,
+     "height": 761,
+     "alt": {
+      "en": "GitLab 11 project page with an indigo top bar and a pale icon column",
+      "ja": "紺色の上の帯と薄い色のアイコン列があるGitLab 11のプロジェクト画面"
+     },
+     "note": {
+      "en": "Places across the site moved to an indigo top bar; pages of this project stay in the left column.",
+      "ja": "サイト全体の移動先は紺色の上の帯に、このプロジェクト内の移動先は左の列に分かれました。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:GitLab_running_11.0_(2018-07).png",
+     "author": "Gabriel Mazetto",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "method": {
+      "en": "Names and faces of contributors are covered.",
+      "ja": "開発者の名前と顔は塗りつぶしました。"
+     }
+    },
+    {
+     "year": 2021,
+     "version": "GitLab 14.3 pre-release",
+     "src": "oss-apps/gitlab/2021.webp",
+     "width": 1280,
+     "height": 720,
+     "alt": {
+      "en": "GitLab 14 project page with a long left menu of eleven entries",
+      "ja": "項目が11個並ぶ長い左メニューがあるGitLab 14のプロジェクト画面"
+     },
+     "note": {
+      "en": "The left menu has grown to eleven entries, while the top bar has shrunk to one Menu button.",
+      "ja": "左のメニューは11項目に増え、上の帯はMenuボタン1つにまとめられました。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:GitLab_running_14.3.0-pre_(2021-08).png",
+     "author": "İsmail Arılık",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "method": {
+      "en": "Names and faces of contributors are covered.",
+      "ja": "開発者の名前と顔は塗りつぶしました。"
+     }
+    },
+    {
+     "year": 2026,
+     "version": "GitLab 18.11 documentation",
+     "src": "oss-apps/gitlab/2026.webp",
+     "width": 1230,
+     "height": 578,
+     "alt": {
+      "en": "GitLab in 2026 with a list panel on the left and one open item in a panel on the right",
+      "ja": "左に一覧、右に開いた1件が並ぶ、パネル型になった2026年のGitLab"
+     },
+     "note": {
+      "en": "An item opens in its own panel beside the list, so the list stays where it was.",
+      "ja": "項目は一覧の横のパネルに開くので、一覧の位置が失われません。"
+     },
+     "source": "https://gitlab.com/gitlab-org/gitlab/-/commit/2ab9f1d42fe65fa49351839f00f530019a6e04f0",
+     "author": "Suzanne Selhorn; GitLab",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
+  },
+  {
+   "id": "ossapp-jenkins",
+   "group": "oss-app",
+   "title": {
+    "en": "Jenkins",
+    "ja": "Jenkins"
+   },
+   "period": {
+    "start": 2013,
+    "end": null
+   },
+   "summary": {
+    "en": "The dashboard kept its table and coloured balls for more than a decade. A separate modern interface, Blue Ocean, came and stopped. The look finally changed when contributors rebuilt the original screens piece by piece from 2020 on.",
+    "ja": "ダッシュボードの表と色付きの玉は、10年以上そのままでした。別に作られた現代的な画面、Blue Oceanは登場したのち開発が止まりました。見た目がようやく変わったのは、2020年ごろから有志が元の画面を少しずつ作り直してからです。"
+   },
+   "why": {
+    "en": "Hundreds of plugins draw their own parts of the screen, so any change to the page could break someone’s work. That made a clean side project attractive in 2016 and a slow, compatible rebuild necessary in the end.",
+    "ja": "多数のプラグインが画面の一部を描いているため、ページを変えると誰かの仕組みが壊れかねません。だから2016年には新しい画面を別に作る案が魅力的に見え、最後には互換性を保ちながら少しずつ直す道が必要になりました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "In 2015 a contributor writing on the project’s own blog called the interface a liability.",
+      "ja": "2015年、開発に関わる1人が公式ブログで、画面を足かせだと認めました。"
+     },
+     "url": "https://www.jenkins.io/blog/2015/09/29/gui-improvements-on-the-horizon/",
+     "sourceTitle": "GUI improvements on the horizon",
+     "publisher": "Jenkins",
+     "date": "2015-09-29",
+     "quote": "even among we the Jenkins faithful, few of us look forward to using it",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Blue Ocean was offered in 2016 as an extra interface next to the classic one.",
+      "ja": "2016年のBlue Oceanは、従来の画面と並べて使う追加の画面として出されました。"
+     },
+     "url": "https://www.jenkins.io/blog/2016/05/26/introducing-blue-ocean/",
+     "sourceTitle": "Introducing Blue Ocean: a new user experience for Jenkins",
+     "publisher": "Jenkins",
+     "date": "2016-05-26",
+     "quote": "Jenkins users can install Blue Ocean side-by-side with the Jenkins Classic UI",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Its documentation now says it gets no more fixes or features.",
+      "ja": "現在の公式資料は、今後の修正も機能追加もないとしています。"
+     },
+     "url": "https://www.jenkins.io/doc/book/blueocean/getting-started/",
+     "sourceTitle": "Getting started with Blue Ocean",
+     "publisher": "Jenkins",
+     "date": null,
+     "quote": "It will not receive further security fixes or functionality updates.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "In 2020 forms were moved from HTML tables to divs, and plugin authors were asked to help.",
+      "ja": "2020年にフォームがHTMLの表からdivに移され、プラグインの作者に協力が呼びかけられました。"
+     },
+     "url": "https://www.jenkins.io/blog/2020/11/10/major-changes-in-weekly-releases/",
+     "sourceTitle": "Jenkins 2.264+: Major changes in the weekly release line",
+     "publisher": "Jenkins",
+     "date": "2020-11-10",
+     "quote": "because the user interface improvements require changes in plugins, we need your help",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The 2025 header joined the top bar and the breadcrumb and saved about 60 pixels a page.",
+      "ja": "2025年の新しいヘッダーは、上の帯とパンくずを1つにし、1ページあたり約60ピクセルを空けました。"
+     },
+     "url": "https://www.jenkins.io/blog/2025/07/24/redesigning-jenkins-part-two/",
+     "sourceTitle": "Redesigning Jenkins (Part Two)",
+     "publisher": "Jenkins",
+     "date": "2025-07-24",
+     "quote": "merges the traditional top bar and breadcrumb navigation into a single, streamlined component",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The same post says colour contrast was improved across the interface.",
+      "ja": "同じ記事は、画面全体で色のコントラストを改善したと述べています。"
+     },
+     "url": "https://www.jenkins.io/blog/2025/07/24/redesigning-jenkins-part-two/",
+     "sourceTitle": "Redesigning Jenkins (Part Two)",
+     "publisher": "Jenkins",
+     "date": "2025-07-24",
+     "quote": "We improved color contrast ratios across the interface",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "That plugins held the design back is our reading of the 2015, 2020 and 2025 posts together. The 2013 picture is a public server of another project, in German, with its own settings.",
+    "ja": "プラグインが刷新を遅らせたというのは、2015年、2020年、2025年の記事を合わせた本調査の読み方です。2013年の画像は、別のプロジェクトが公開していたドイツ語のサーバーです。"
+   },
+   "visual": {
+    "en": "Year buttons above one real screenshot at a time. Follow the job table: ruled lines and coloured balls in 2013, thin line icons and a single white card by 2023.",
+    "ja": ""
+   },
+   "rule": {
+    "do": {
+     "en": "Rebuild the screens people already use, one part at a time, and give plugin authors a migration guide.",
+     "ja": "今使われている画面を少しずつ作り直し、プラグインの作者に移行の手引きを渡します。"
+    },
+    "avoid": {
+     "en": "Launching a second interface that covers only part of the product.",
+     "ja": "製品の一部しか扱えない、2つ目の画面を出すこと。"
+    },
+    "check": {
+     "en": "Every task possible in the old screen can be finished in the new one without switching back; list the exceptions.",
+     "ja": ""
+    },
+    "level": "consider"
+   },
+   "shots": [
+    {
+     "year": 2013,
+     "version": "Jenkins, March 2013",
+     "src": "oss-apps/jenkins/2013.webp",
+     "width": 960,
+     "height": 440,
+     "alt": {
+      "en": "Jenkins dashboard in German with a blue bar, a ruled table and coloured balls",
+      "ja": "青い帯、罫線の表、色付きの玉がある、ドイツ語版Jenkinsのダッシュボード"
+     },
+     "note": {
+      "en": "Status is a coloured ball, health is a weather picture, and every cell has a border.",
+      "ja": "状態は色付きの玉、健全さは天気の絵で表され、すべてのマスに罫線があります。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:Jenkins_Home.png",
+     "author": "Yanniks",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "year": 2019,
+     "version": "Jenkins 2.157",
+     "src": "oss-apps/jenkins/2019.webp",
+     "width": 1280,
+     "height": 524,
+     "alt": {
+      "en": "Jenkins dashboard in 2019 with a black bar and wider spacing",
+      "ja": "黒い帯になり、間隔が広がった2019年のJenkinsのダッシュボード"
+     },
+     "note": {
+      "en": "The bar is black and the lines are lighter, but the balls, weather and links are the same.",
+      "ja": "帯は黒く、線は薄くなりましたが、玉も天気もリンクもそのままです。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:Jenkins_Home.png",
+     "author": "Yanniks; Serieznyi",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "year": 2023,
+     "version": "Jenkins, January 2023",
+     "src": "oss-apps/jenkins/2023.webp",
+     "width": 1280,
+     "height": 572,
+     "alt": {
+      "en": "Jenkins dashboard in 2023 with line icons, larger text and a rounded table",
+      "ja": "線のアイコン、大きめの文字、角丸の表になった2023年のJenkinsのダッシュボード"
+     },
+     "note": {
+      "en": "Pictures have become simple line icons, the text is larger, and each row has a run button.",
+      "ja": "絵は簡素な線のアイコンになり、文字が大きくなり、各行に実行ボタンが付きました。"
+     },
+     "source": "https://github.com/jenkins-infra/jenkins.io/commit/34e35d8a73859a90a5e9e8a597bbb2dc8f1806e7",
+     "author": "Bruno Verachten; Jenkins contributors",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "year": 2025,
+     "version": "Jenkins 2.516.1",
+     "src": "oss-apps/jenkins/2025.webp",
+     "width": 1267,
+     "height": 422,
+     "alt": {
+      "en": "Jenkins dashboard in 2025 with one white header holding a few icons",
+      "ja": "少数のアイコンだけの白いヘッダーになった2025年のJenkinsのダッシュボード"
+     },
+     "note": {
+      "en": "The black bar and the breadcrumb row are gone; one white header holds four icons.",
+      "ja": "黒い帯とパンくずの行が消え、白いヘッダー1本に4つのアイコンが並びます。"
+     },
+     "source": "https://github.com/jenkins-infra/jenkins.io/commit/5a108690592aebfa53906f51559b2c76bd84b238",
+     "author": "Kevin Martens; Jenkins contributors",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
+  },
+  {
+   "id": "ossapp-grafana",
+   "group": "oss-app",
+   "title": {
+    "en": "Grafana",
+    "ja": "Grafana"
+   },
+   "period": {
+    "start": 2016,
+    "end": null
+   },
+   "summary": {
+    "en": "Dark panels with bright lines stayed the signature. What changed is everything around them: rows gave way to a free grid in 5.0, and the menu grew from a logo button to a side strip to a full navigation with breadcrumbs and search.",
+    "ja": "濃い背景に明るい線という特徴は変わっていません。変わったのは周りです。5.0で行の区切りが自由なグリッドに替わり、メニューはロゴのボタンから、横の細い帯、パンくずと検索を備えたナビゲーションへと育ちました。"
+   },
+   "why": {
+    "en": "Version 5 answered people who wanted panels of different heights side by side. The later menu work followed the product, which had grown from charts into alerts, logs and incident tools that were hard to find.",
+    "ja": "5は、高さの違うパネルを並べたいという要望に応えました。その後のメニューの見直しは製品の広がりに合わせたものです。グラフだけだった製品に、通知、ログ、障害対応の道具が加わり、見つけにくくなっていました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "Version 5.0 made panels independent of rows.",
+      "ja": "5.0で、パネルは行に縛られなくなりました。"
+     },
+     "url": "https://github.com/grafana/grafana/blob/v5.4.3/docs/sources/guides/whats-new-in-v5.md",
+     "sourceTitle": "What's new in Grafana v5.0",
+     "publisher": "Grafana Labs",
+     "date": "2018-03",
+     "quote": "Panels are sized independently, so rows are no longer necessary to create layouts.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Rows stayed anyway, so that old dashboards would not break.",
+      "ja": "それでも行は残りました。古いダッシュボードを壊さないためです。"
+     },
+     "url": "https://github.com/grafana/grafana/issues/13327",
+     "sourceTitle": "Rows deprecated or not? (issue 13327)",
+     "publisher": "Grafana",
+     "date": "2018-09-19",
+     "quote": "they are there mostly for legacy reasons to not break old dashboards",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The light theme got a full rework because it had been neglected.",
+      "ja": "明るいテーマは、長く手が入っていなかったため作り直されました。"
+     },
+     "url": "https://github.com/grafana/grafana/blob/v5.4.3/docs/sources/guides/whats-new-in-v5.md",
+     "sourceTitle": "What's new in Grafana v5.0",
+     "publisher": "Grafana Labs",
+     "date": "2018-03",
+     "quote": "This theme has not seen a lot of love in recent years and we felt it was time to give it a major overhaul.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Version 9.5 grouped related tools in a redesigned menu.",
+      "ja": "9.5は、関連する道具をまとめた新しいメニューを入れました。"
+     },
+     "url": "https://grafana.com/docs/grafana/latest/whatsnew/whats-new-in-v9-5/",
+     "sourceTitle": "What's new in Grafana v9.5",
+     "publisher": "Grafana Labs",
+     "date": "2023",
+     "quote": "A redesigned navigation menu that groups related tools together for easy access.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The reason given was that added features must be easy to find to be useful.",
+      "ja": "理由は、足した機能は見つけやすくなければ役に立たないから、と説明されています。"
+     },
+     "url": "https://grafana.com/docs/grafana/latest/whatsnew/whats-new-in-v9-5/",
+     "sourceTitle": "What's new in Grafana v9.5",
+     "publisher": "Grafana Labs",
+     "date": "2023",
+     "quote": "the added functionality must be easily discoverable and navigable to be truly helpful",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "Dashboards are built by their owners, so the charts differ from picture to picture; compare only the frame. The 2016 picture does not name its version. Version 2.6 was the latest release at the time.",
+    "ja": "ダッシュボードは利用者が作るものなので、グラフの中身は画像ごとに違います。比べるのは枠だけにしてください。2016年の画像には版の表示がなく、当時の最新版は2.6でした。"
+   },
+   "visual": {
+    "en": "Year buttons above one real screenshot at a time. Follow the top left corner: logo and dashboard name in 2016, side strip in 2018, breadcrumbs in 2025.",
+    "ja": ""
+   },
+   "rule": {
+    "do": {
+     "en": "Keep old layouts working when the grid changes, and regroup the menu when the product gains a new kind of task.",
+     "ja": "グリッドを変えても古い配置が動くようにし、新しい種類の作業が加わったらメニューを組み直します。"
+    },
+    "avoid": {
+     "en": "Hiding the current location on pages three levels deep.",
+     "ja": "3階層目の画面で現在地を隠すこと。"
+    },
+    "check": {
+     "en": "A dashboard saved in the previous major version opens without overlapping panels, and every page shows its parent pages.",
+     "ja": ""
+    },
+    "level": "should"
+   },
+   "shots": [
+    {
+     "year": 2016,
+     "version": "Grafana, January 2016",
+     "src": "oss-apps/grafana/2016.webp",
+     "width": 1280,
+     "height": 825,
+     "alt": {
+      "en": "Grafana dashboard in 2016 with dark panels in even rows",
+      "ja": "濃い色のパネルが同じ高さの行に並ぶ2016年のGrafana"
+     },
+     "note": {
+      "en": "Panels in a row share one height, and the menu hides behind the logo.",
+      "ja": "同じ行のパネルは高さがそろい、メニューはロゴの後ろに隠れています。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:Grafana_dashboard_(2016).png",
+     "author": "Linux Screenshots",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+     "year": 2018,
+     "version": "Grafana 5, November 2018",
+     "src": "oss-apps/grafana/2018.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "Grafana demo dashboard in 2018 with a thin black strip on the left",
+      "ja": "左に細い黒の帯がある2018年のGrafanaのデモ用ダッシュボード"
+     },
+     "note": {
+      "en": "A thin strip on the left holds the menu, and dark gaps separate the panels.",
+      "ja": "左の細い帯がメニューになり、パネルは暗いすき間で区切られています。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:Grafana_screenshot_(2018).png",
+     "author": "Joel Kennedy; Grafana Labs",
+     "license": "Apache-2.0",
+     "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+     "year": 2025,
+     "version": "Grafana, June 2025",
+     "src": "oss-apps/grafana/2025.webp",
+     "width": 1280,
+     "height": 1025,
+     "alt": {
+      "en": "Grafana dashboard in 2025 with breadcrumbs, a search box and thin outlined panels",
+      "ja": "パンくず、検索欄、細い線で囲まれたパネルがある2025年のGrafana"
+     },
+     "note": {
+      "en": "Breadcrumbs show where you are, search sits in the top bar, and collapsible rows group the panels.",
+      "ja": "パンくずで現在地がわかり、検索は上の帯にあり、折りたためる行がパネルをまとめています。"
+     },
+     "source": "https://commons.wikimedia.org/wiki/File:Grafana_dashboard_for_MusicBrainz_RabbitMQ_screenshot.webp",
+     "author": "VulcanSphere; Grafana Labs; MetaBrainz Foundation",
+     "license": "AGPL-3.0",
+     "licenseUrl": "https://www.gnu.org/licenses/agpl-3.0.html"
+    }
+   ]
+  }
+ ],
+ "openQuestions": [
+  "Home Assistant was researched but left out: its older repository screenshots show the home or away status, and in one case the face, of a named private person.",
+  "Mastodon was left out because most freely licensed screenshots show posts by real people. Roundcube was left out because the usable screenshots show third-party messages.",
+  "No freely licensed full screenshot of GitLab's 2023 sidebar without other people's names was found.",
+  "The Grafana 2018 image is tagged on Wikimedia Commons as a free-software screenshot that is itself ineligible for copyright; the licence given here is that of Grafana 5 (Apache-2.0).",
+  "The exact release behind the Grafana 2016 and 2025, phpMyAdmin 2023 and Jenkins 2013 images is not shown in them; only their dates are known.",
+  "The upload date, March 2011, is the only date known for the MediaWiki Vector test page."
+ ]
+}

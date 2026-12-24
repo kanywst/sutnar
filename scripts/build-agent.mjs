@@ -6,7 +6,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync } from 'node
 import { eras } from '../src/lib/eras.mjs';
 const root = new URL('../', import.meta.url);
 const load = (t) => JSON.parse(readFileSync(new URL(`research/${t}.json`, root), 'utf8'));
-const topics = ['history-early', 'history-late', 'companies', 'oss', 'principles', 'thinking', 'patterns', 'now', 'looks', 'anatomy', 'agents'];
+const topics = ['history-early', 'history-late', 'companies', 'oss', 'oss-apps', 'principles', 'thinking', 'patterns', 'now', 'looks', 'anatomy', 'agents'];
 const d = Object.fromEntries(topics.map((t) => [t, load(t)]));
 const pick = (t, ...g) => d[t].items.filter((i) => g.includes(i.group));
 const links = (i) => [...new Map(i.claims.map((c) => [c.url, c])).values()].map((c) => `[${(c.publisher || c.sourceTitle || new URL(c.url).hostname).replace(/[[\]]/g, '')}](${c.url})`).join(', ');
@@ -50,6 +50,7 @@ const files = {
   'ways-of-thinking': doc('Ways of thinking about a design', 'Each one asks its own question of a screen. Use one or two when a design feels arbitrary, or to argue with a first draft.', d.thinking.items, entry),
   'platform-rulebooks': doc('Platform rulebooks compared', 'How ten published rulebooks from companies word, order and colour the same delete dialog.', d.companies.items),
   'open-source-sites': doc('How open source projects introduce themselves', 'What the front page of each project showed first, year by year, and why it changed. For a landing page of a tool or library.', d.oss.items, (i) => rule(i).replace('\n- Why:', '\n' + i.shots.map((s) => `- ${s.year}: ${s.firstScreen.en}. ${s.note.en}`).join('\n') + '\n- Why:')),
+  'open-source-apps': doc('How open source apps changed their screens', 'What moved in the interface of long-lived apps, version by version, and how users took it. For redesigning an app that already has users.', d['oss-apps'].items, (i) => rule(i).replace('\n- Why:', '\n' + i.shots.map((s) => `- ${s.year}: ${s.note.en}`).join('\n') + '\n- Why:')),
   eras: doc('How each era looked', 'Values for rebuilding a period look. Each entry says which values are documented and which are approximate.', eras, era),
 };
 const skill = new URL('skills/design-web-ui/references/', root);
