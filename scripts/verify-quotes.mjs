@@ -28,15 +28,26 @@ const strip = (h) => decode(decode(h.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/
 const norm = (s) => s.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
 
 // the Wayback Machine refuses bursts, so its pages go one at a time, 15 seconds apart
+// after this mark in a cached page comes its HTML, for the few quotes that are markup
+const SOURCE = '\n===== page source =====\n';
 let last = Promise.resolve();
 const turn = () => (last = last.then(() => new Promise((r) => setTimeout(r, 15000))));
+// it answers curl (HTTP/2) and turns Node's fetch away. After one 429, leave it alone for the rest of the run.
+let refused = false;
+function archived(url) {
+  if (refused) throw new Error('HTTP 429, stopped asking');
+  const out = execFileSync('curl', ['-sL', '-m', '60', '-A', 'quote-check (https://github.com/kanywst/sutnar)', '-w', '\n%{http_code} %{content_type}', url], { maxBuffer: 1 << 28 });
+  const cut = out.lastIndexOf('\n'), [, code, type] = out.subarray(cut + 1).toString().match(/^(\d+) ?(.*)$/);
+  if (code === '429') refused = true;
+  return new Response(+code === 200 ? out.subarray(0, cut) : null, { status: +code || 599, headers: { 'content-type': type || 'text/html' } });
+}
 async function page(url) {
   const key = new URL(createHash('sha1').update(url).digest('hex') + '.txt', cache);
   if (!fresh && existsSync(key)) return readFileSync(key, 'utf8');
   if (url.startsWith(ARCHIVE)) { if (!args.includes('--archive')) throw new Error('archive'); await turn(); }
   // Apple's docs are drawn by script; the text is in a JSON file next to them
   const real = url.replace(/^https:\/\/developer\.apple\.com\/(documentation|design)\/([^#?]+?)\/?$/, 'https://developer.apple.com/tutorials/data/$1/$2.json');
-  const r = await fetch(real, { signal: AbortSignal.timeout(60000), headers: { 'user-agent': 'Mozilla/5.0 (compatible; quote-check)', 'accept-language': 'en,ja;q=0.8', accept: 'text/html,application/pdf,*/*' } });
+  const r = url.startsWith(ARCHIVE) ? archived(url) : await fetch(real, { signal: AbortSignal.timeout(60000), headers: { 'user-agent': 'Mozilla/5.0 (compatible; quote-check)', 'accept-language': 'en,ja;q=0.8', accept: 'text/html,application/pdf,*/*' } });
   if (!r.ok) throw new Error('HTTP ' + r.status);
   if (+r.headers.get('content-length') > 1e8) { await r.body?.cancel(); throw new Error('over 100 MB, check by hand'); }
   const buf = Buffer.from(await r.arrayBuffer());
@@ -54,7 +65,7 @@ async function page(url) {
     // some sites answer 200 with a "prove you are human" page, more so to cloud machines; that says nothing about the quote
     if (/recaptcha\/challengepage|\/cdn-cgi\/challenge-platform\/h\/|_cf_chl_opt|<title>(Just a moment|Checking your browser|Attention Required)/i.test(raw.slice(0, 20000))) throw new Error('bot check');
     // the raw source is kept too: some sites ship the article as JSON inside a script tag
-    text = strip(raw) + '\n' + decode(raw.replace(/\\u([0-9a-f]{4})/gi, (_, h) => String.fromCharCode(parseInt(h, 16))).replace(/\\n/g, ' ').replace(/<[^>]+>/g, ''));
+    text = strip(raw) + '\n' + decode(raw.replace(/\\u([0-9a-f]{4})/gi, (_, h) => String.fromCharCode(parseInt(h, 16))).replace(/\\n/g, ' ').replace(/<[^>]+>/g, '')) + SOURCE + raw;
   }
   writeFileSync(key, text);
   return text;
@@ -72,7 +83,7 @@ await Promise.all(Array.from({ length: 16 }, async () => {
   for (let e; (e = queue.shift()); ) {
     const [url, cs] = e;
     let text = null, err = null;
-    try { text = norm(await page(url)); } catch (x) { err = x.message; }
+    try { const [t, src = ''] = (await page(url)).split(SOURCE); text = norm(t); if (cs.some((c) => c.quote.startsWith('<'))) text += norm(src); } catch (x) { err = x.message; }
     if (text !== null && SCRIPTED.test(url) && !cs.every((c) => text.includes(norm(c.quote)))) { text = null; err = 'drawn by script, check by hand'; }
     for (const c of cs) out.push({ ...c, status: text === null ? (err === 'archive' ? 'skipped' : 'unreachable') : text.includes(norm(c.quote)) ? 'found' : LIVE.test(url) ? 'live' : 'missing', err });
   }
