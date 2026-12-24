@@ -1,5 +1,5 @@
 {
-  "maxAgeDays": { "now": 35, "looks": 60, "anatomy": 60, "agents": 60, "patterns": 180, "principles": 365, "companies": 365, "history-early": 365, "history-late": 180 },
+  "maxAgeDays": { "now": 35, "looks": 60, "anatomy": 60, "agents": 60, "oss": 365, "oss-apps": 365, "thinking": 365, "patterns": 180, "principles": 365, "companies": 365, "history-early": 365, "history-late": 180 },
   "dates": [
     { "on": "2027-01-22", "topic": "now", "what": "EN 301 549: look for the Official Journal citation (item eaa)" },
     { "on": "2027-09-01", "topic": "now", "what": "JIS X 8341-3: a revision was expected around September or October 2027 (item jis-x-8341-3)" }

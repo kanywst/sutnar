@@ -1,0 +1,2141 @@
+{
+ "topic": "thinking",
+ "asOf": "2026-12-24",
+ "sample": {
+  "en": "A roastery's order list. Seven orders, each with a customer, beans, a state and a total; a \"New order\" button; a sales chart; one notification.",
+  "ja": "コーヒー焙煎所の注文一覧です。注文は7件で、それぞれに顧客、豆、状態、合計があります。ほかに「新規注文」ボタン、売上グラフ、通知が1件あります。"
+ },
+ "items": [
+  {
+   "id": "think-bauhaus",
+   "group": "school",
+   "title": {
+    "en": "Bauhaus: learn the material, then make parts that repeat",
+    "ja": "バウハウス：素材を学び、繰り返し使える形にする"
+   },
+   "period": {
+    "start": 1919,
+    "end": 1933
+   },
+   "people": [
+    "Walter Gropius",
+    "Johannes Itten",
+    "László Moholy-Nagy",
+    "Hannes Meyer"
+   ],
+   "question": {
+    "en": "What is this made of, and could it be made well many times?",
+    "ja": "これは何でできていて、何度でも同じ質で作れますか。"
+   },
+   "summary": {
+    "en": "Study materials, form and colour by making things, then use that knowledge to design useful objects. In its later years the school aimed at models that industry could produce.",
+    "ja": "手を動かして素材、形、色を学び、その知識で役に立つものを設計します。後期には、工業で生産できる原型を作ることを目標にしました。"
+   },
+   "why": {
+    "en": "Art schools kept fine art apart from making. The Bauhaus put artists and craftsmen in the same workshops, and later connected them to machine production.",
+    "ja": "当時の美術学校では、美術とものづくりが分かれていました。バウハウスは芸術家と職人を同じ工房に置き、のちに機械生産とも結びつけました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "The 1919 manifesto asked for a reform of artistic work, not for a new style.",
+      "ja": "1919年の宣言が求めたのは新しい様式ではなく、芸術の仕事のやり方の改革でした。"
+     },
+     "url": "https://www.bauhaus.de/en/discover/article/14-years-of-bauhaus/",
+     "sourceTitle": "14 Years of Bauhaus: A Chronology From Its Founding in 1919 to Its Closure in 1933",
+     "publisher": "Bauhaus-Archiv Berlin",
+     "date": null,
+     "quote": "Gropius does not demand a new style or a new form of art",
+     "strength": "secondary"
+    },
+    {
+     "text": {
+      "en": "Every student began with a compulsory half-year course before entering a workshop.",
+      "ja": "学生は全員、工房に入る前に半年間の予備課程を必修で受けました。"
+     },
+     "url": "https://www.getty.edu/research/exhibitions_events/exhibitions/bauhaus/new_artist/history/principles_curriculum/",
+     "sourceTitle": "Bauhaus: Building the New Artist, Principles and Curriculum",
+     "publisher": "Getty Research Institute",
+     "date": null,
+     "quote": "all students in their first semester enrolled in the compulsory, half-year Preliminary Course",
+     "strength": "secondary"
+    },
+    {
+     "text": {
+      "en": "Around 1923 the school turned from craft towards industry, under the motto \"art and technology, a new unity\".",
+      "ja": "1923年ごろ、学校は「芸術と技術、新しい統一」を掲げ、手工芸から工業へ重心を移しました。"
+     },
+     "url": "https://www.bauhaus.de/en/discover/article/14-years-of-bauhaus/",
+     "sourceTitle": "14 Years of Bauhaus: A Chronology From Its Founding in 1919 to Its Closure in 1933",
+     "publisher": "Bauhaus-Archiv Berlin",
+     "date": null,
+     "quote": "recognizing industry as the defining force of the age",
+     "strength": "secondary"
+    }
+   ],
+   "caveat": {
+    "en": "It is often reduced to red, blue and yellow shapes. The aims changed between 1919 and 1933: craft first, then industry, then social need under Hannes Meyer. Copying the look skips what was taught. Turning this into web components is our reading, not a Bauhaus rule.",
+    "ja": "赤、青、黄の図形だけで語られがちです。実際には1919年から1933年の間に、手工芸、工業、マイヤー校長時代の社会的な必要へと目標が変わりました。見た目をまねても、教えられていた内容には届きません。Webの部品に当てはめるのは、このページの解釈です。"
+   },
+   "visual": {
+    "en": "Rebuild the screen from four parts only: text, button, state mark, row. The \"New order\" button, the row action and the notification action become the same button in the same height (40px). Card shadows, gradients and the decorative header image are removed. Browser material is used as it is: a real table, real buttons, system focus rings. The seven orders and the chart stay. No primary-colour circles are added.",
+    "ja": "文字、ボタン、状態の印、行の4つの部品だけで画面を組み直します。「新規注文」、行の操作、通知の操作は、同じ高さ（40px）の同じボタンにします。カードの影、グラデーション、飾りのヘッダー画像は外します。本物のtable、本物のbutton、標準のフォーカスリングなど、ブラウザの素材をそのまま使います。7件の注文とグラフは残します。三原色の円は足しません。"
+   },
+   "rule": {
+    "level": "consider",
+    "do": {
+     "en": "Learn what the browser gives you, then define a small set of parts and build the whole screen from them.",
+     "ja": "ブラウザがもともと持つ機能を知ったうえで、少数の部品を決め、画面全体をその部品で作ります。"
+    },
+    "avoid": {
+     "en": "Using primary-coloured circles and triangles as decoration and calling it Bauhaus.",
+     "ja": "三原色の丸や三角を飾りに使い、それをバウハウスと呼ぶこと。"
+    },
+    "check": {
+     "en": "List every button, badge and panel on the screen. Each must be drawn from one shared set of parts, and each part must have a written job. Count parts used once: expect 0 or a reason.",
+     "ja": "画面のボタン、バッジ、パネルを書き出します。どれも共通の部品から作られていて、部品ごとに役割が書けることを確かめます。1か所でしか使わない部品は0個、または理由を説明できるものだけにします。"
+    }
+   },
+   "brief": {
+    "en": "Build this screen from a small set of reusable parts made from native HTML elements. Give each part one job, use the same part wherever that job appears, and remove decoration that has no job.",
+    "ja": "ネイティブのHTML要素で作った少数の再利用部品だけで、この画面を組んでください。部品ごとに役割を一つに決め、同じ役割には必ず同じ部品を使い、役割のない装飾は外してください。"
+   },
+   "read": {
+    "title": "Principles and Curriculum (Bauhaus: Building the New Artist)",
+    "author": "Getty Research Institute",
+    "year": 2019,
+    "url": "https://www.getty.edu/research/exhibitions_events/exhibitions/bauhaus/new_artist/history/principles_curriculum/"
+   }
+  },
+  {
+   "id": "think-swiss-typography",
+   "group": "school",
+   "title": {
+    "en": "New Typography and Swiss style: order the page with type",
+    "ja": "新しいタイポグラフィとスイス・スタイル：文字で秩序を作る"
+   },
+   "period": {
+    "start": 1928,
+    "end": null
+   },
+   "people": [
+    "Jan Tschichold",
+    "Josef Müller-Brockmann"
+   ],
+   "question": {
+    "en": "Does the layout follow the order in which people need to read?",
+    "ja": "読む順番どおりの配置になっていますか。"
+   },
+   "summary": {
+    "en": "The content decides the layout. Size, weight, empty space and a grid show what matters, without ornament.",
+    "ja": "配置は内容から決めます。飾りを使わず、文字の大きさ、太さ、余白、グリッドで重要さを示します。"
+   },
+   "why": {
+    "en": "Printed matter was multiplying and competing for attention. Centred, ornamented layouts put appearance before the logical order of the text.",
+    "ja": "印刷物が急に増え、互いに注意を奪い合っていました。中央揃えと飾りの多い組み方では、文章の論理的な順序よりも見た目が優先されていました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "Tschichold put clarity, not beauty, at the centre of the New Typography in 1928.",
+      "ja": "チヒョルトは1928年に、新しいタイポグラフィの本質を美しさではなく明快さに置きました。"
+     },
+     "url": "https://openlab.citytech.cuny.edu/langecomd3504fa2019/files/2018/10/Tschichold_NewTypo.pdf",
+     "sourceTitle": "The New Typography (1928), excerpt in Graphic Design Theory",
+     "publisher": "Jan Tschichold / course copy at City Tech, CUNY",
+     "date": null,
+     "quote": "The essence of the New Typography is clarity.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "He preferred asymmetric layouts because the order of the content decides the arrangement.",
+      "ja": "内容の順序が配置を決めるという考えから、左右非対称の組み方を選びました。"
+     },
+     "url": "https://openlab.citytech.cuny.edu/langecomd3504fa2019/files/2018/10/Tschichold_NewTypo.pdf",
+     "sourceTitle": "The New Typography (1928), excerpt in Graphic Design Theory",
+     "publisher": "Jan Tschichold / course copy at City Tech, CUNY",
+     "date": null,
+     "quote": "Asymmetry is the rhythmic expression of functional design.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "By the 1950s Swiss Style worked with grids and removed personal expression.",
+      "ja": "1950年代のスイス・スタイルは、グリッドを使い、個人的な表現を取り除こうとしました。"
+     },
+     "url": "https://www.eyemagazine.com/feature/article/reputations-josef-muller-brockmann",
+     "sourceTitle": "Reputations: Josef Müller-Brockmann",
+     "publisher": "Eye magazine no. 19",
+     "date": "1995",
+     "quote": "sought a universal graphic expression through a grid-based design purged of extraneous illustration and subjective feeling",
+     "strength": "secondary"
+    },
+    {
+     "text": {
+      "en": "Tschichold himself later returned to classical typography.",
+      "ja": "チヒョルト自身は、後年になって古典的なタイポグラフィに戻りました。"
+     },
+     "url": "https://openlab.citytech.cuny.edu/langecomd3504fa2019/files/2018/10/Tschichold_NewTypo.pdf",
+     "sourceTitle": "The New Typography (1928), excerpt in Graphic Design Theory",
+     "publisher": "Jan Tschichold / course copy at City Tech, CUNY",
+     "date": null,
+     "quote": "During the latter part of his life he turned back to the classical typography of his early training.",
+     "strength": "secondary"
+    }
+   ],
+   "caveat": {
+    "en": "Swiss style grew after the New Typography and is not the same movement; they are joined here because both let the structure of the text decide. \"Objective\" design is still a choice made by someone. A grid does not make a page clear by itself.",
+    "ja": "スイス・スタイルは新しいタイポグラフィの後に育ったもので、同じ運動ではありません。文章の構造から決めるという点が共通するため、ここではまとめました。「客観的」なデザインも、誰かが選んだものです。グリッドを引くだけで明快になるわけではありません。"
+   },
+   "visual": {
+    "en": "Set the whole screen in one sans-serif family with three sizes: 32px title, 16px rows, 13px column labels. Remove card boxes, icons and coloured backgrounds. Put everything on a 12-column grid with one strong left edge shared by title, labels and customer names; totals share the right edge. The title sits top left with a wide empty column beside it, not centred. The chart loses its frame and starts on the same left edge. All seven orders and all functions stay.",
+    "ja": "画面全体をサンセリフ1書体、3サイズ（見出し32px、行16px、列名13px）で組みます。カードの枠、アイコン、色付きの背景は外します。12列のグリッドに載せ、見出し、列名、顧客名の左端を1本の線にそろえ、合計は右端にそろえます。見出しは中央ではなく左上に置き、横の列は空けておきます。グラフの枠も外し、同じ左端から始めます。7件の注文と機能はすべて残ります。"
+   },
+   "rule": {
+    "level": "should",
+    "do": {
+     "en": "Order the content first, then show that order with size, weight, position and one shared grid.",
+     "ja": "先に内容の順序を決め、それを大きさ、太さ、位置、一つの共通グリッドで示します。"
+    },
+    "avoid": {
+     "en": "Centring everything, or adding boxes and icons where type and space already show the structure.",
+     "ja": "すべてを中央揃えにすること。文字と余白で構造が伝わる場所に、枠やアイコンを足すこと。"
+    },
+    "check": {
+     "en": "Collect the left edges of all text blocks: expect 4 or fewer distinct x positions at desktop width. Count distinct font sizes: expect 3 or fewer on this screen. Both numbers are working limits, not findings.",
+     "ja": "文字のかたまりの左端のx座標を集め、デスクトップ幅で4種類以下にします。文字サイズは、この画面では3種類以下にします。どちらも作業上の目安で、研究結果ではありません。"
+    }
+   },
+   "brief": {
+    "en": "Lay this screen out from its reading order. Use one type family, at most three sizes, left-aligned text on one shared grid, and white space in place of boxes and ornament.",
+    "ja": "読む順番をもとに、この画面を組んでください。書体は1種類、サイズは3つまでとし、文字は共通のグリッドで左にそろえ、枠や飾りの代わりに余白で区切ってください。"
+   },
+   "read": {
+    "title": "Reputations: Josef Müller-Brockmann",
+    "author": "Yvonne Schwemer-Scheddin",
+    "year": 1995,
+    "url": "https://www.eyemagazine.com/feature/article/reputations-josef-muller-brockmann"
+   }
+  },
+  {
+   "id": "think-rams",
+   "group": "school",
+   "title": {
+    "en": "Dieter Rams: as little design as possible",
+    "ja": "ディーター・ラムス：できるだけ少なくデザインする"
+   },
+   "period": {
+    "start": 1975,
+    "end": 2002
+   },
+   "people": [
+    "Dieter Rams"
+   ],
+   "question": {
+    "en": "What can go without making the task harder?",
+    "ja": "作業を難しくせずに、何をなくせますか。"
+   },
+   "summary": {
+    "en": "Good design makes a product useful and understandable, stays in the background, is honest and lasts. It keeps the essential and drops the rest.",
+    "ja": "良いデザインは製品を役立つもの、わかりやすいものにし、控えめで、正直で、長持ちします。本質だけを残し、ほかは省きます。"
+   },
+   "why": {
+    "en": "Rams was answering a market full of loud products made to be replaced, and he needed a shared basis for judging the work of the Braun design team.",
+    "ja": "目立つだけですぐ買い替えられる製品が市場にあふれていました。ブラウンのデザイン部門で、仕事を判断する共通の基準も必要でした。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "Rams says his ten principles are not beyond dispute, because ideas of good design keep changing.",
+      "ja": "ラムスは、良いデザインの考え方は変わり続けるので、10か条は絶対のものではないと述べています。"
+     },
+     "url": "https://rams-foundation.org/foundation/design-comprehension/theses/",
+     "sourceTitle": "10 Principles for Good Design, 2002 version",
+     "publisher": "rams foundation",
+     "date": null,
+     "quote": "they are not intended to be, nor can they be, regarded as incontrovertible",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The tenth principle asks for concentration on the essential.",
+      "ja": "10番目の原則は、本質的な部分への集中を求めています。"
+     },
+     "url": "https://rams-foundation.org/foundation/design-comprehension/theses/",
+     "sourceTitle": "10 Principles for Good Design, 2002 version",
+     "publisher": "rams foundation",
+     "date": null,
+     "quote": "it concentrates on the essential aspects, and the products are not burdened with non-essentials",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Six principles in 1983 became ten in a 1985 lecture.",
+      "ja": "1983年には6か条だったものが、1985年の講演で10か条になりました。"
+     },
+     "url": "https://docomomojournal.com/index.php/journal/article/download/134/348/353",
+     "sourceTitle": "Dieter Rams: Ethics and Modern Philosophy. What Legacy Today?",
+     "publisher": "docomomo Journal 46",
+     "date": "2012-01",
+     "quote": "specifically formulated his then ten principles in a lecture during the 1985 ICSID Congress in Washington",
+     "strength": "secondary"
+    }
+   ],
+   "caveat": {
+    "en": "There is no single original wording. The list grew over years, and English versions differ. It was written for physical products. \"Less\" is often used to excuse hidden functions, which breaks his own principle that a product should be understandable.",
+    "ja": "決まった一つの原文があるわけではありません。数年かけて増え、英語の文言にも複数の版があります。もともとは工業製品のための原則です。「少なく」を理由に機能を隠すと、「わかりやすくする」という彼自身の原則に反します。"
+   },
+   "visual": {
+    "en": "Remove the greeting line, the card shadows, the icons in front of column names and the second \"New order\" button. Reduce the five state colours to one neutral tone, with a colour only for \"late\". The sales chart keeps its line, its last value and a label; the grid and legend go. \"New order\" stays visible with its text label; it does not become a bare plus sign. Nothing moves behind a menu.",
+    "ja": "あいさつ文、カードの影、列名の前のアイコン、2つ目の「新規注文」ボタンを外します。5色あった状態の色は無彩色1つに減らし、「遅延」にだけ色を使います。売上グラフは線、最新の値、ラベルだけを残し、目盛り線と凡例は外します。「新規注文」は文字のまま見える場所に残し、プラス記号だけにはしません。機能をメニューの奥に移すこともしません。"
+   },
+   "rule": {
+    "level": "should",
+    "do": {
+     "en": "Remove what serves no task, and keep every remaining control visible and named.",
+     "ja": "どの作業にも役立たない要素を外し、残した操作は見えるように、名前を付けて置きます。"
+    },
+    "avoid": {
+     "en": "Hiding functions in menus or unlabelled icons to make the screen look simpler.",
+     "ja": "すっきり見せるために、機能をメニューや名前のないアイコンに隠すこと。"
+    },
+    "check": {
+     "en": "For each visible element, write the task it serves. Remove it in a copy and try the three commonest tasks. If none gets harder, it should go.",
+     "ja": "見えている要素ごとに、役立っている作業を書きます。複製した画面からその要素を外し、よくある作業を3つ試します。どれも難しくならなければ外します。"
+    }
+   },
+   "brief": {
+    "en": "Remove every element that serves no user task. Keep the remaining controls visible and labelled. Use one accent, only where something needs attention.",
+    "ja": "ユーザーの作業に役立たない要素をすべて外してください。残した操作は、ラベル付きで見える状態にしてください。強調色は1色だけにし、注意が必要な場所にのみ使ってください。"
+   },
+   "read": {
+    "title": "10 Principles for Good Design, 2002 version",
+    "author": "Dieter Rams",
+    "year": 2002,
+    "url": "https://rams-foundation.org/foundation/design-comprehension/theses/"
+   }
+  },
+  {
+   "id": "think-data-ink",
+   "group": "school",
+   "title": {
+    "en": "Tufte: spend the ink on the data",
+    "ja": "タフティ：インクはデータに使う"
+   },
+   "period": {
+    "start": 1983,
+    "end": null
+   },
+   "people": [
+    "Edward Tufte"
+   ],
+   "question": {
+    "en": "Which marks carry data, and which are only there to look like a chart?",
+    "ja": "データを伝えている線はどれで、グラフらしく見せているだけの線はどれですか。"
+   },
+   "summary": {
+    "en": "Give most of a graphic to the data and erase marks that add no information. Small, dense graphics can sit beside words and numbers.",
+    "ja": "図の大部分をデータに使い、情報を増やさない線は消します。小さく密度の高い図は、文字や数字の隣に置けます。"
+   },
+   "why": {
+    "en": "Statistical graphics were often decorated or drawn in ways that distorted the numbers, and used much space for few values.",
+    "ja": "統計グラフには、飾りが多いもの、数値をゆがめて見せるもの、少ない値に大きな場所を使うものが多くありました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "Tufte defines the sparkline as a graphic the size of a word.",
+      "ja": "タフティは、単語ほどの大きさの図をスパークラインと定義しています。"
+     },
+     "url": "https://www.edwardtufte.com/notebook/sparkline-theory-and-practice-edward-tufte/",
+     "sourceTitle": "Sparkline theory and practice",
+     "publisher": "Edward Tufte",
+     "date": "2004-05-27",
+     "quote": "A sparkline is a small intense, simple, word-sized graphic with typographic resolution.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "He sums up the idea as the most data with the least design.",
+      "ja": "データを最大に、デザインを最小に、とまとめています。"
+     },
+     "url": "https://www.edwardtufte.com/notebook/sparkline-theory-and-practice-edward-tufte/",
+     "sourceTitle": "Sparkline theory and practice",
+     "publisher": "Edward Tufte",
+     "date": "2004-05-27",
+     "quote": "General idea = max[data], min[design].",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "In a CHI 2010 experiment, embellished charts were described as accurately as plain ones and were remembered better after two to three weeks.",
+      "ja": "CHI 2010の実験では、飾りのあるグラフも内容の説明の正確さは変わらず、2〜3週間後にはより多く思い出されました。"
+     },
+     "url": "https://sites.stat.columbia.edu/gelman/communication/Bateman2010.pdf",
+     "sourceTitle": "Useful Junk? The Effects of Visual Embellishment on Comprehension and Memorability of Charts",
+     "publisher": "Bateman et al., CHI 2010",
+     "date": "2010-04",
+     "quote": "their recall after a two-to-three-week gap was significantly better",
+     "strength": "study"
+    }
+   ],
+   "caveat": {
+    "en": "This is expert judgement, not a tested law. The CHI 2010 study was small and compared chart illustrations by one designer, so it does not prove decoration is good either. Remove so many marks that scale is lost and the chart stops being readable.",
+    "ja": "これは専門家の判断で、検証された法則ではありません。CHI 2010の実験も、一人のデザイナーの図を使った小規模なものなので、飾りが良いと証明したわけではありません。線を消しすぎると、大きさの目安がなくなり読めなくなります。"
+   },
+   "visual": {
+    "en": "Replace the 320px-high sales chart with a 96 by 20px line beside the words \"Sales, last 30 days\" and the latest total. Mark only the last point. Remove its frame, grid lines, area fill and legend. In the table, remove vertical rules and zebra stripes, keep one hairline under the header, right-align totals with tabular figures, and add a 60px sparkline of past orders to each customer. A link opens the full chart with axis values. The seven orders become easier to compare; none is removed.",
+    "ja": "高さ320pxの売上グラフを、「直近30日の売上」という文字と最新の合計の隣に置く、幅96px、高さ20pxの線に替えます。印を付けるのは最後の点だけです。枠、目盛り線、塗り、凡例は外します。表は縦線としま模様を外し、見出し行の下に細い線を1本だけ残し、合計は等幅数字で右にそろえます。顧客ごとに、過去の注文を示す幅60pxの線も添えます。軸の値がある大きなグラフは、リンク先で見られるようにします。7件の注文は減らしません。"
+   },
+   "rule": {
+    "level": "should",
+    "do": {
+     "en": "Remove chart marks that carry no data, label values directly, and place small graphics next to the numbers they explain.",
+     "ja": "データを伝えない線を外し、値は図に直接書き、小さな図を関連する数字の隣に置きます。"
+    },
+    "avoid": {
+     "en": "Adding 3D, gradients, a legend for one series, or a large chart that shows only a few values.",
+     "ja": "立体表現やグラデーションを付けること。系列が1つなのに凡例を出すこと。わずかな値に大きなグラフを使うこと。"
+    },
+    "check": {
+     "en": "In the chart, list each mark that is not data: frame, grid line, fill, legend, shadow. For each, state what a reader loses without it. Every number shown must match the data and the axis baseline must be stated.",
+     "ja": "グラフの中で、データではない要素（枠、目盛り線、塗り、凡例、影）を書き出し、外すと何が読めなくなるかを答えます。表示する数値はデータと一致させ、軸の基準値も示します。"
+    }
+   },
+   "brief": {
+    "en": "In every chart and table, remove marks that carry no data. Label values directly, align numbers for comparison, and use small inline charts next to the figure they explain. Keep a stated scale or baseline.",
+    "ja": "グラフと表から、データを伝えていない線や塗りを外してください。値は直接書き、数字は比べやすくそろえ、小さなグラフを関連する数値の隣に置いてください。尺度か基準値は必ず示してください。"
+   },
+   "read": {
+    "title": "Sparkline theory and practice",
+    "author": "Edward Tufte",
+    "year": 2004,
+    "url": "https://www.edwardtufte.com/notebook/sparkline-theory-and-practice-edward-tufte/"
+   }
+  },
+  {
+   "id": "think-information-design",
+   "group": "school",
+   "title": {
+    "en": "Sutnar: guide the eye through information",
+    "ja": "ストナル：情報の中で目を案内する"
+   },
+   "period": {
+    "start": 1941,
+    "end": 1960
+   },
+   "people": [
+    "Ladislav Sutnar"
+   ],
+   "question": {
+    "en": "Can someone find one fact here without reading the rest?",
+    "ja": "ほかを読まずに、一つの事実を見つけられますか。"
+   },
+   "summary": {
+    "en": "Turn large amounts of information into parts that can be found quickly. Signs, contrast, size and position lead the reader from overview to detail.",
+    "ja": "大量の情報を、すぐ見つけられる単位に分けます。記号、対比、大きさ、位置を使って、概要から詳細へ読み手を導きます。"
+   },
+   "why": {
+    "en": "American industry produced huge product catalogues that engineers and buyers had to search quickly. Sutnar's team reorganised them so that readers could skim.",
+    "ja": "アメリカの産業界には膨大な製品カタログがあり、技術者や購買担当者は急いで探す必要がありました。ストナルたちは、拾い読みできるように構成し直しました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "His catalogue pages used contrast to lead the reader from one level of information to the next.",
+      "ja": "カタログのページでは対比を使い、読み手を情報の次の段階へ導きました。"
+     },
+     "url": "https://www.getty.edu/research/collections/static/pdf/Sutnar.Combined.pdf",
+     "sourceTitle": "Finding aid for the Ladislav Sutnar papers",
+     "publisher": "Getty Research Institute",
+     "date": null,
+     "quote": "clearly moved the reader from one level of information to the next",
+     "strength": "secondary"
+    },
+    {
+     "text": {
+      "en": "At Sweet's Catalog Service, from 1941 to 1960, he developed navigation devices for very large catalogues.",
+      "ja": "1941年から1960年までのSweet's Catalog Serviceの仕事で、膨大なカタログの中を移動するための仕組みを作りました。"
+     },
+     "url": "https://www.eyemagazine.com/feature/article/sutnar",
+     "sourceTitle": "[Sutnar]",
+     "publisher": "Steven Heller, Eye magazine no. 13",
+     "date": "1994-06",
+     "quote": "typographic and iconographic navigational tools that allowed users to traverse seas of data efficiently",
+     "strength": "secondary"
+    },
+    {
+     "text": {
+      "en": "In his own words, continuity needs both interest and simplicity.",
+      "ja": "本人の言葉では、視覚的な連続性には、目を引くことと単純さの両方が必要です。"
+     },
+     "url": "https://www.eyemagazine.com/feature/article/sutnar",
+     "sourceTitle": "[Sutnar]",
+     "publisher": "Steven Heller, Eye magazine no. 13",
+     "date": "1994-06",
+     "quote": "visual continuity implies the use of visual interest and simplicity",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "He is widely credited with the parentheses around US area codes. The Getty dates that work for Bell to 1964, and Eye notes that Bell never credited him, so the credit rests on later accounts. His use of italics for body text was hard to follow at first.",
+    "ja": "アメリカの市外局番を囲む丸かっこの考案者としてよく紹介されます。ゲティ研究所はベルの仕事を1964年としていますが、Eye誌によるとベルは彼の名を示しませんでした。この功績は後年の記述に基づきます。本文をイタリックで組む工夫は、最初は読みにくいものでした。"
+   },
+   "visual": {
+    "en": "Add a strip above the table: three large numerals with short labels, \"2 late\", \"3 to roast\", \"2 ready\". Each jumps to its group. Group the seven rows under those headings with a small fixed mark (a filled square, a half square, an outline) that is repeated in the strip. Set the order number in parentheses and lighter weight, so the customer name is read first. Move the notification into the \"late\" group, next to the order it is about. The chart moves to the end as reference. No order data is removed.",
+    "ja": "表の上に帯を置き、「遅延 2」「焙煎待ち 3」「出荷可 2」を大きな数字と短い名前で示します。押すと、そのまとまりへ移動します。7行を同じ見出しで分け、塗りの四角、半分の四角、枠だけの四角という印を、帯と見出しの両方に付けます。注文番号は丸かっこに入れて細くし、顧客名が先に目に入るようにします。通知は「遅延」の該当する注文の横へ移します。グラフは参考情報として最後に置きます。注文のデータは減らしません。"
+   },
+   "rule": {
+    "level": "should",
+    "do": {
+     "en": "Give the screen clear levels, overview, group and detail, and mark each level the same way everywhere.",
+     "ja": "概要、まとまり、詳細という段階を作り、段階ごとに同じ印を画面全体で使います。"
+    },
+    "avoid": {
+     "en": "A flat list in which every field has the same weight.",
+     "ja": "すべての項目が同じ強さで並ぶ、段階のない一覧を作ること。"
+    },
+    "check": {
+     "en": "Ask someone for one fact, such as the total of the third order. They should find it without reading more than one row and one column. In code, each level (section, group, field) has its own consistent heading or mark.",
+     "ja": "「3番目の注文の合計は」のように、事実を一つ尋ねます。1行と1列を読むだけで見つかれば合格です。コードでは、章、まとまり、項目の各段階に、決まった見出しや印を付けます。"
+    }
+   },
+   "brief": {
+    "en": "Give this screen three levels: a short overview, named groups, and details. Repeat the same mark in the overview and in the group it leads to, and make any single fact findable without reading the rest.",
+    "ja": "この画面を、短い概要、名前の付いたまとまり、詳細の3段階にしてください。概要と、その先のまとまりには同じ印を付け、ほかを読まなくても一つの事実を見つけられるようにしてください。"
+   },
+   "read": {
+    "title": "[Sutnar]",
+    "author": "Steven Heller",
+    "year": 1994,
+    "url": "https://www.eyemagazine.com/feature/article/sutnar"
+   }
+  },
+  {
+   "id": "think-mingei",
+   "group": "school",
+   "title": {
+    "en": "Mingei: ordinary things that work every day",
+    "ja": "民藝：毎日使う、ふつうの道具"
+   },
+   "period": {
+    "start": 1925,
+    "end": null
+   },
+   "people": [
+    "Yanagi Sōetsu",
+    "Hamada Shōji",
+    "Kawai Kanjirō"
+   ],
+   "question": {
+    "en": "Would this still be good to use on the thousandth day?",
+    "ja": "千日目に使っても、使いやすいですか。"
+   },
+   "summary": {
+    "en": "Things made for daily use, in quantity, at a low price, by makers who do not sign them, can have a healthy beauty. The beauty comes with the use.",
+    "ja": "日々の用のために、数多く、安く、名を出さない作り手によって作られた品にも、健やかな美しさがあるという考えです。美しさは使うことと切り離せません。"
+   },
+   "why": {
+    "en": "Craft in the 1920s was dominated by ornate pieces for display, while industrial goods were replacing local handwork. Yanagi and his friends pointed to the everyday tools nobody praised.",
+    "ja": "1920年代の工芸は飾りの多い鑑賞用の作品が中心で、一方では工業製品が各地の手仕事に取って代わりつつありました。柳たちは、誰も褒めなかった日用の道具に目を向けました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "In 1925 Yanagi, Hamada and Kawai coined the word mingei for everyday crafts made by unknown makers.",
+      "ja": "1925年、柳、濱田、河井らが、無名の職人による日用品を指して「民藝」という言葉を作りました。"
+     },
+     "url": "https://mingeikan.or.jp/about/history/",
+     "sourceTitle": "沿革",
+     "publisher": "日本民藝館",
+     "date": null,
+     "quote": "無名の職人達が作った民衆的工芸品を「民藝」と名付けた",
+     "strength": "secondary"
+    },
+    {
+     "text": {
+      "en": "The association lists practicality first: the thing was made to be used, not to be looked at.",
+      "ja": "日本民藝協会は特性の最初に実用性を挙げ、鑑賞のためではなく使うために作られたものと説明しています。"
+     },
+     "url": "https://www.nihon-mingeikyoukai.jp/about/purpose/",
+     "sourceTitle": "「民藝」の趣旨―手仕事への愛情",
+     "publisher": "日本民藝協会",
+     "date": null,
+     "quote": "鑑賞するためにつくられたものではなく、なんらかの実用性を供えたものである",
+     "strength": "secondary"
+    },
+    {
+     "text": {
+      "en": "Low price is another of the listed qualities.",
+      "ja": "誰でも買える安さも、特性の一つに挙げられています。"
+     },
+     "url": "https://www.nihon-mingeikyoukai.jp/about/purpose/",
+     "sourceTitle": "「民藝」の趣旨―手仕事への愛情",
+     "publisher": "日本民藝協会",
+     "date": null,
+     "quote": "誰もが買い求められる程に値段が安いものである",
+     "strength": "secondary"
+    },
+    {
+     "text": {
+      "en": "The popular phrase \"yo no bi\" has reportedly not been found so far in Yanagi's own writing.",
+      "ja": "よく知られた「用の美」という言葉は、柳自身の文章からは今のところ見つかっていないとされます。"
+     },
+     "url": "https://note.com/room831/n/n3ec85979d36a",
+     "sourceTitle": "「用即美」の「即」",
+     "publisher": "中村将大",
+     "date": "2024-03-24",
+     "quote": "柳宗悦自身の文章からは「用の美」ということばは（いまのところ）みつけられないとのこと",
+     "strength": "secondary"
+    }
+   ],
+   "caveat": {
+    "en": "Yanagi wrote about handmade objects, so applying this to software is an analogy made here. The makers were unnamed, but the choice of what counted as beautiful was made by known collectors. The nine qualities listed are a summary by the association.",
+    "ja": "柳が論じたのは手仕事の品で、ソフトウェアに当てはめるのはこのページの見立てです。作り手は無名でも、何を美しいとするかを選んだのは名の知られた収集家でした。9つの特性は、日本民藝協会によるまとめです。"
+   },
+   "visual": {
+    "en": "Remove the logo banner, the greeting and the animated chart. Use the plain parts of the browser: a real table, a native select for state, a native date field, system fonts, visible borders. Rows are 48px high and the state control is large enough to hit with a wet thumb. \"New order\" remembers the last customer and beans. The chart becomes a small table of seven daily totals. It should look like a tool on the workbench: nothing is signed, nothing asks to be admired.",
+    "ja": "ロゴの帯、あいさつ文、動くグラフを外します。本物のtable、状態を選ぶ標準のselect、標準の日付入力、システムフォント、見える枠線など、ブラウザのふつうの部品を使います。行の高さは48pxにし、状態の操作は濡れた親指でも押せる大きさにします。「新規注文」は前回の顧客と豆を覚えておきます。グラフは日ごとの合計を7つ並べた小さな表にします。作業台の道具のように、名前も見せ場もない画面です。"
+   },
+   "rule": {
+    "level": "consider",
+    "do": {
+     "en": "Use standard, sturdy parts and spend the effort on the task that is repeated every day.",
+     "ja": "標準の丈夫な部品を使い、毎日繰り返す作業に手間をかけます。"
+    },
+    "avoid": {
+     "en": "Showpiece widgets, and rough paper textures used as a sign of craft.",
+     "ja": "見せ場のための独自部品を作ること。手仕事らしさを出すために和紙の質感を貼ること。"
+    },
+    "check": {
+     "en": "Count custom widgets that replace a native element (select, date, checkbox, dialog): expect 0 without a written reason. Do the daily task ten times in a row and note what becomes tiresome.",
+     "ja": "select、日付入力、チェックボックス、dialogを独自部品に置き換えた数を数え、理由を書けるもの以外は0にします。毎日の作業を続けて10回行い、わずらわしくなる箇所を書き出します。"
+    }
+   },
+   "brief": {
+    "en": "Design this screen as an everyday tool. Use native controls, system fonts and generous hit areas, remember the last values entered, and remove anything meant to impress on first sight.",
+    "ja": "この画面を毎日使う道具として設計してください。標準の部品、システムフォント、押しやすい大きさを使い、前回の入力値を覚えておき、第一印象のためだけの要素は外してください。"
+   },
+   "read": {
+    "title": "「民藝」の趣旨―手仕事への愛情",
+    "author": "日本民藝協会",
+    "year": null,
+    "url": "https://www.nihon-mingeikyoukai.jp/about/purpose/"
+   }
+  },
+  {
+   "id": "think-emptiness",
+   "group": "school",
+   "title": {
+    "en": "Hara Kenya: leave room for the user",
+    "ja": "原研哉：使う人のための余地を残す"
+   },
+   "period": {
+    "start": 2003,
+    "end": null
+   },
+   "people": [
+    "Hara Kenya"
+   ],
+   "question": {
+    "en": "What have we decided that the user could decide?",
+    "ja": "使う人が決められることまで、作り手が決めていませんか。"
+   },
+   "summary": {
+    "en": "Simple design removes what is unnecessary for a purpose. Empty design leaves the meaning and the use open, so that different people can fill it in their own way.",
+    "ja": "シンプルは、目的に対して不要なものを削ります。エンプティは、意味や使い方を開いておき、人がそれぞれのやり方で満たせるようにします。"
+   },
+   "why": {
+    "en": "Hara needed to explain why MUJI products that look plain are not the same as European functional minimalism.",
+    "ja": "無印良品の簡素さが、ヨーロッパの機能的なミニマリズムとどう違うのかを説明する必要がありました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "Hara says \"empty\" looks like \"simple\" but differs at the root.",
+      "ja": "原は、emptyはシンプルと似て見えても根本が違うと述べています。"
+     },
+     "url": "https://wasedalinks.com/interview/345/",
+     "sourceTitle": "【インタビュー】二項を通じて見える世界｜グラフィックデザイナー 原研哉",
+     "publisher": "WASEDA LINKS",
+     "date": "2020-11-07",
+     "quote": "emptyはシンプルと似ているように見えますが根本的なところは違います",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "He describes an aesthetic in which a thing with nothing in it calls up more imagination.",
+      "ja": "何もないもののほうが想像力を呼び起こす、という美意識を説明しています。"
+     },
+     "url": "https://wasedalinks.com/interview/345/",
+     "sourceTitle": "【インタビュー】二項を通じて見える世界｜グラフィックデザイナー 原研哉",
+     "publisher": "WASEDA LINKS",
+     "date": "2020-11-07",
+     "quote": "何も無いもののほうが想像力を呼び起こす力があると考えました",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "He also says that a garden cleaned too perfectly looks artificial.",
+      "ja": "完璧に掃除しすぎた庭は人工的に見える、とも述べています。"
+     },
+     "url": "https://wasedalinks.com/interview/345/",
+     "sourceTitle": "【インタビュー】二項を通じて見える世界｜グラフィックデザイナー 原研哉",
+     "publisher": "WASEDA LINKS",
+     "date": "2020-11-07",
+     "quote": "完璧に掃除しすぎた庭は人工的でダサい",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "Hara's history, which traces this to fifteenth-century Kyoto, is his own account and not a settled one. It is not proof that Japanese people prefer blank screens. A blank screen with no cue is simply hard to use. The start year here is approximate and marks his book Designing Design.",
+    "ja": "室町後期の京都に源流を置く説明は原自身の見方で、定説ではありません。日本人が何もない画面を好むという証拠でもありません。手がかりのない空白は、ただ使いにくいだけです。開始年は著書『デザインのデザイン』の時期に合わせたおおよその目安です。"
+   },
+   "visual": {
+    "en": "Remove the fixed grouping, the coloured states and the preset chart. Show the seven orders as plain rows with one free-text note field each, in which the roaster can write anything: \"call first\", \"for the wedding\". Column order, sort and row height are set by the user and remembered. Where the chart was, a quiet space holds one line of text: \"Pin something here\", with a button. The customer, beans, state and total stay readable, and \"New order\" stays visible.",
+    "ja": "決められたグループ分け、状態の色、用意済みのグラフを外します。7件の注文は無地の行にし、それぞれに自由に書けるメモ欄を1つ付けます。「先に電話」「結婚式用」など、焙煎士が何を書いてもかまいません。列の順番、並べ替え、行の高さは使う人が決め、画面が覚えます。グラフがあった場所は静かに空け、「ここに表示するものを選ぶ」という1行とボタンだけを置きます。顧客、豆、状態、合計は読めるままにし、「新規注文」も見える位置に残します。"
+   },
+   "rule": {
+    "level": "consider",
+    "do": {
+     "en": "Keep the frame plain and let people add their own notes, order and grouping.",
+     "ja": "枠組みは無地に保ち、メモ、順番、まとめ方を使う人が加えられるようにします。"
+    },
+    "avoid": {
+     "en": "Treating emptiness as a look: large blank areas with faint grey text and no cue to act.",
+     "ja": "空白を見た目として扱い、薄い灰色の文字と手がかりのない余白を広げること。"
+    },
+    "check": {
+     "en": "List each choice the screen makes for the user: default sort, visible columns, chart period, wording of labels. For each, check that the user can change it or that there is a stated reason. No empty area may be left without a visible way to act.",
+     "ja": "並び順、見える列、グラフの期間、ラベルの言葉など、画面が先に決めていることを書き出します。利用者が変えられるか、理由を説明できるかを確かめます。操作の手がかりがない空白は残しません。"
+    }
+   },
+   "brief": {
+    "en": "Keep the structure of this screen neutral and let the user complete it: free notes, their own column order and sorting, optional panels. Remember their choices. Every empty area must show in text what can be done there.",
+    "ja": "この画面の構造は中立に保ち、使う人が仕上げられるようにしてください。自由なメモ、列順と並べ替えの変更、任意のパネルを用意し、選んだ内容を覚えておいてください。空の場所には、何ができるかを文字で示してください。"
+   },
+   "read": {
+    "title": "二項を通じて見える世界",
+    "author": "原研哉（WASEDA LINKS インタビュー）",
+    "year": 2020,
+    "url": "https://wasedalinks.com/interview/345/"
+   }
+  },
+  {
+   "id": "think-postmodern",
+   "group": "school",
+   "title": {
+    "en": "Postmodern and anti-grid: question the rule",
+    "ja": "ポストモダンと反グリッド：規則を疑う"
+   },
+   "period": {
+    "start": 1970,
+    "end": 1990
+   },
+   "people": [
+    "Wolfgang Weingart",
+    "April Greiman",
+    "Ettore Sottsass"
+   ],
+   "question": {
+    "en": "Which rule here do we follow only out of habit?",
+    "ja": "習慣だけで守っている規則はどれですか。"
+   },
+   "summary": {
+    "en": "Clarity and neutrality are choices, not laws. Layers, quotation, ornament and broken grids can carry meaning too.",
+    "ja": "明快さや中立さは法則ではなく、選択の一つです。重なり、引用、装飾、崩したグリッドも意味を伝えられます。"
+   },
+   "why": {
+    "en": "By the 1970s modernist order had become the standard look of institutions. Designers in Basel, California and Milan wanted room for history, humour and a personal voice.",
+    "ja": "1970年代には、モダニズムの秩序が組織の標準的な見た目になっていました。バーゼル、カリフォルニア、ミラノのデザイナーたちは、歴史、ユーモア、個人の声を入れる余地を求めました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "The V&A names complexity and contradiction as its key principles.",
+      "ja": "V&A博物館は、複雑さと矛盾を主要な原則に挙げています。"
+     },
+     "url": "https://www.vam.ac.uk/articles/what-is-postmodernism",
+     "sourceTitle": "What is Postmodernism?",
+     "publisher": "Victoria and Albert Museum",
+     "date": "2024-04-17",
+     "quote": "Postmodernism's key principles were complexity and contradiction",
+     "strength": "secondary"
+    },
+    {
+     "text": {
+      "en": "Weingart began from Swiss typography and then broke it open.",
+      "ja": "ヴァインガルトは、スイスのタイポグラフィから出発し、それを解体したと語っています。"
+     },
+     "url": "https://www.eyemagazine.com/feature/article/reputations-wolfgang-weingart",
+     "sourceTitle": "Reputations: Wolfgang Weingart",
+     "publisher": "Eye magazine no. 4",
+     "date": "1991-06",
+     "quote": "I took ‘Swiss typography’ as my starting point, but then I blew it apart",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "He says he never set out to create a style.",
+      "ja": "様式を作るつもりはなかったとも述べています。"
+     },
+     "url": "https://www.eyemagazine.com/feature/article/reputations-wolfgang-weingart",
+     "sourceTitle": "Reputations: Wolfgang Weingart",
+     "publisher": "Eye magazine no. 4",
+     "date": "1991-06",
+     "quote": "I never intended to create a ‘style’",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "It later became the preferred look of the corporate culture it had mocked.",
+      "ja": "のちに、かつて皮肉った企業文化に好まれる様式となり、勢いを失いました。"
+     },
+     "url": "https://www.vam.ac.uk/articles/what-is-postmodernism",
+     "sourceTitle": "What is Postmodernism?",
+     "publisher": "Victoria and Albert Museum",
+     "date": "2024-04-17",
+     "quote": "Postmodernism collapsed under the weight of its own success",
+     "strength": "secondary"
+    }
+   ],
+   "caveat": {
+    "en": "Heller's 1993 essay asks whether much of this was only a stylish conceit. The movement was mostly posters, magazines and furniture, not tools used all day. On a work screen it suits one moment, not the table.",
+    "ja": "ヘラーは1993年の論考で、その多くが流行の趣向にすぎないのではないかと問いました。中心はポスター、雑誌、家具で、一日中使う道具ではありません。業務画面では表全体ではなく、一か所にだけ使うのが向いています。"
+   },
+   "visual": {
+    "en": "Leave the seven-row table straight and readable. Break one thing above it: the title \"ORDERS\" is set at 160px, cut by the right edge, with today's bean label scanned and laid across it at 6 degrees. The chart bars are drawn as stacked coffee sacks of different patterns, each with its number printed on it. \"New order\" sits on a patterned yellow block that ignores the grid. Remove the neutral page header. Decorative layers are aria-hidden, no text is covered, and controls keep their place in the tab order.",
+    "ja": "7行の表はまっすぐ読めるまま残し、その上の一か所だけを崩します。見出し「ORDERS」を160pxで組んで右端で切り、今日の豆のラベルをスキャンして6度傾けて重ねます。グラフの棒は柄の違うコーヒー袋を積んだ形にし、それぞれに数値を印字します。「新規注文」は、グリッドを無視した柄入りの黄色い面に載せます。無難なページヘッダーは外します。飾りの層はaria-hiddenにし、文字は隠さず、操作のタブ順も変えません。"
+   },
+   "rule": {
+    "level": "consider",
+    "do": {
+     "en": "Break one rule on purpose, in one place, and be able to say what it expresses.",
+     "ja": "規則を一つ、一か所だけ意図して破り、何を表すのかを説明できるようにします。"
+    },
+    "avoid": {
+     "en": "Breaking alignment, contrast and reading order everywhere at once.",
+     "ja": "整列、コントラスト、読む順番を画面全体で同時に崩すこと。"
+    },
+    "check": {
+     "en": "Name the one rule that is broken and the reason. Then run the normal checks: text contrast at least 4.5:1, focus order follows reading order, no text is covered at 320px and at 200% zoom.",
+     "ja": "破った規則を一つと、その理由を書きます。そのうえで通常の検査をします。文字のコントラスト4.5:1以上、読む順番どおりのフォーカス、幅320pxと拡大200%で文字が隠れないことを確かめます。"
+    }
+   },
+   "brief": {
+    "en": "Choose one convention this screen follows only out of habit and break it once, in the header or an empty area, to express what is particular about this product. Keep the working parts aligned, readable and operable by keyboard.",
+    "ja": "この画面が習慣だけで守っている決まりを一つ選び、ヘッダーか空いた場所で一度だけ破って、この製品らしさを表してください。作業に使う部分は、整列、読みやすさ、キーボード操作を保ってください。"
+   },
+   "read": {
+    "title": "Cult of the ugly",
+    "author": "Steven Heller",
+    "year": 1993,
+    "url": "https://www.eyemagazine.com/feature/article/cult-of-the-ugly"
+   }
+  },
+  {
+   "id": "think-human-centred",
+   "group": "method",
+   "title": {
+    "en": "Human-centred design: start from people, task and place",
+    "ja": "人間中心設計：人、作業、場所から始める"
+   },
+   "period": {
+    "start": 1986,
+    "end": null
+   },
+   "people": [
+    "Don Norman",
+    "ISO/TC 159/SC 4"
+   ],
+   "question": {
+    "en": "Who uses this, to do what, and where are they standing?",
+    "ja": "誰が、何をするために、どんな場所で使いますか。"
+   },
+   "summary": {
+    "en": "Base decisions on a real understanding of users, their tasks and their surroundings. Involve them, test with them, and repeat.",
+    "ja": "利用者、作業、環境への具体的な理解をもとに決めます。利用者に関わってもらい、試し、繰り返します。"
+   },
+   "why": {
+    "en": "Interactive systems were built around the machine and handed over finished, so problems of use appeared only after release.",
+    "ja": "対話型システムは機械の都合で作られ、完成してから渡されていました。使いにくさは、公開後になって初めて見つかりました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "The first of six principles is an explicit understanding of users, tasks and environments.",
+      "ja": "6つの原則の最初は、利用者、作業、環境を明確に理解することです。"
+     },
+     "url": "https://www.nist.gov/itl/iad/human-centered-technologies/human-factors-human-centered-design",
+     "sourceTitle": "Human Centered Design (HCD)",
+     "publisher": "NIST",
+     "date": "2021-04-12",
+     "quote": "The design is based upon an explicit understanding of users, tasks, and environments.",
+     "strength": "secondary"
+    },
+    {
+     "text": {
+      "en": "Evaluation with users drives and refines the design.",
+      "ja": "利用者の視点での評価が、設計を進め、磨きます。"
+     },
+     "url": "https://www.nist.gov/itl/iad/human-centered-technologies/human-factors-human-centered-design",
+     "sourceTitle": "Human Centered Design (HCD)",
+     "publisher": "NIST",
+     "date": "2021-04-12",
+     "quote": "The design is driven and refined by user-centered evaluation.",
+     "strength": "secondary"
+    },
+    {
+     "text": {
+      "en": "Norman himself argued in 2005 that designing for the activity is better than designing for a described user.",
+      "ja": "ノーマン自身が2005年に、利用者像よりも活動を中心に設計するほうがよいと論じました。"
+     },
+     "url": "https://jnd.org/human-centered-design-considered-harmful/",
+     "sourceTitle": "Human-Centered Design Considered Harmful",
+     "publisher": "Don Norman",
+     "date": "2005-07",
+     "quote": "Activity-Centered Design is superior.",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "ISO 9241-210 describes a process; it does not say what a good screen looks like. ISO's own page could not be opened, so the principles are cited through NIST, which quotes the 2010 edition and labels the list \"ISO 9241-110\". The current edition is from 2019. Listening to users is not the same as adding every request.",
+    "ja": "ISO 9241-210が示すのは進め方で、良い画面の形ではありません。ISOのページは開けなかったため、原則はNISTのページから引用しました。NISTは2010年版を引用し、一覧の番号を「ISO 9241-110」と書いています。現行は2019年版です。利用者の声を聞くことは、要望をすべて足すことではありません。"
+   },
+   "visual": {
+    "en": "First the question changes: we watch the roaster for a morning. They stand two metres from a tablet, wearing gloves, and ask only \"what do I roast next?\" So the screen opens on the three orders waiting for roasting, 72px rows, bean name at 28px, one large \"Roasted\" button per row. Totals and the sales chart move to a separate view for the owner. The notification becomes a line inside the order it concerns. \"New order\" stays, smaller, because orders are mostly entered at the office desk. If observation shows something else, the screen changes.",
+    "ja": "まず問いを変え、焙煎士の朝の仕事を観察します。手袋をしてタブレットから2メートル離れて立ち、知りたいのは「次に何を焼くか」だけだとわかったとします。画面は焙煎待ちの3件から始め、行の高さは72px、豆の名前は28px、各行に大きな「焙煎済み」ボタンを1つ置きます。合計と売上グラフは、店主用の別の画面に移します。通知は該当する注文の中の1行にします。注文の入力は主に事務机で行うため、「新規注文」は小さくして残します。観察の結果が違えば、画面も変わります。"
+   },
+   "rule": {
+    "level": "should",
+    "do": {
+     "en": "Observe the real task and place first, write down what you saw, and test the screen with the same people.",
+     "ja": "先に実際の作業と場所を観察して記録し、同じ人たちで画面を試します。"
+    },
+    "avoid": {
+     "en": "Designing for \"the user\" without having watched anyone do the task.",
+     "ja": "誰の作業も見ないまま、漠然とした「ユーザー」に向けて設計すること。"
+    },
+    "check": {
+     "en": "Write one sentence each for user, task and place of use, with the date and source of the observation. Test with real users before release and record what changed because of it.",
+     "ja": "利用者、作業、使う場所を一文ずつ書き、いつ、どう観察したかを添えます。公開前に実際の利用者で試し、その結果で変えた点を記録します。"
+    }
+   },
+   "brief": {
+    "en": "Before designing, state who uses this screen, what task they are doing and in what surroundings, and mark which of these are assumptions. Put that task first, move other people's tasks elsewhere, and list what to test with real users.",
+    "ja": "設計の前に、この画面を誰が、何の作業のために、どんな環境で使うかを書き、仮定の部分に印を付けてください。その作業を最初に置き、別の人の作業は別の場所へ移し、実際の利用者で確かめる項目を挙げてください。"
+   },
+   "read": {
+    "title": "Human-Centered Design Considered Harmful",
+    "author": "Don Norman",
+    "year": 2005,
+    "url": "https://jnd.org/human-centered-design-considered-harmful/"
+   }
+  },
+  {
+   "id": "think-gulfs",
+   "group": "method",
+   "title": {
+    "en": "Norman: what can I do, and what just happened?",
+    "ja": "ノーマン：何ができて、何が起きたのか"
+   },
+   "period": {
+    "start": 1986,
+    "end": null
+   },
+   "people": [
+    "Don Norman",
+    "Edwin Hutchins",
+    "James Hollan"
+   ],
+   "question": {
+    "en": "Can people see what to do, and see that it worked?",
+    "ja": "できることと、できたことの両方が見えますか。"
+   },
+   "summary": {
+    "en": "People must bridge two gaps: working out how to act, and working out what state things are in. Visible cues bridge the first and feedback bridges the second.",
+    "ja": "人は二つの隔たりを越える必要があります。どう操作するかと、今どうなっているかです。前者は見える手がかりが、後者はフィードバックが橋になります。"
+   },
+   "why": {
+    "en": "People blamed themselves for doors, stoves and software that gave no hint of how to use them or whether an action had worked.",
+    "ja": "使い方も結果も示さないドア、コンロ、ソフトウェアに対して、人は自分が悪いと思っていました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "The gulfs of execution and evaluation were named in 1986.",
+      "ja": "実行の淵と評価の淵は、1986年に名付けられました。"
+     },
+     "url": "https://www.nngroup.com/articles/two-ux-gulfs-evaluation-execution/",
+     "sourceTitle": "The Two UX Gulfs: Evaluation and Execution",
+     "publisher": "Nielsen Norman Group",
+     "date": "2018-03-11",
+     "quote": "were invented in 1986 by Ed Hutchins, Jim Hollan, and Don Norman",
+     "strength": "expert"
+    },
+    {
+     "text": {
+      "en": "The gulf of evaluation is the difficulty of understanding what state the system is in.",
+      "ja": "評価の淵とは、システムの状態を理解する難しさのことです。"
+     },
+     "url": "https://www.nngroup.com/articles/two-ux-gulfs-evaluation-execution/",
+     "sourceTitle": "The Two UX Gulfs: Evaluation and Execution",
+     "publisher": "Nielsen Norman Group",
+     "date": "2018-03-11",
+     "quote": "Understanding the state of the system",
+     "strength": "expert"
+    },
+    {
+     "text": {
+      "en": "Norman says he should have written \"perceived affordance\".",
+      "ja": "ノーマンは「知覚されたアフォーダンス」と書くべきだったと述べています。"
+     },
+     "url": "https://jnd.org/affordances-and-design/",
+     "sourceTitle": "Affordances and Design",
+     "publisher": "Don Norman",
+     "date": null,
+     "quote": "we care much more about what the user perceives than what is actually true",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "He later used \"signifier\" for a signal that people can interpret.",
+      "ja": "のちに、人が意味を読み取れる手がかりを「シグニファイア」と呼びました。"
+     },
+     "url": "https://jnd.org/signifiers-not-affordances/",
+     "sourceTitle": "Signifiers, not affordances",
+     "publisher": "Don Norman",
+     "date": "2008-11-17",
+     "quote": "some signal in the physical or social world that can be interpreted meaningfully",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "\"Affordance\" is the word most often misused. An affordance is what a person can do with a thing, whether or not it shows. The cue you draw is a signifier. \"Add an affordance to the button\" usually means \"add a signifier\".",
+    "ja": "最も誤用されやすい言葉が「アフォーダンス」です。これは人が物に対してできることを指し、見えるかどうかは問いません。画面に描く手がかりはシグニファイアです。「ボタンにアフォーダンスを付ける」は、たいてい「シグニファイアを付ける」の意味です。"
+   },
+   "visual": {
+    "en": "Before: the state \"Roasting\" is plain coloured text that happens to be clickable. After: it is a bordered button reading \"Roasting\" with a down arrow, so the action can be seen. After choosing \"Shipped\", the row stays where it is for five seconds, shows \"Shipped 14:02, Undo\", and the header count changes from \"3 to ship\" to \"2 to ship\". The notification says which order changed and who changed it. The chart gets \"Updated 14:02\". Layout, colours and all seven orders stay the same.",
+    "ja": "変更前は、「焙煎中」がただの色付き文字で、実は押せるという状態です。変更後は、下向き矢印の付いた枠のあるボタンにし、操作できることを見せます。「発送済み」を選ぶと、行は5秒間その場に残り、「14:02 発送済み、元に戻す」と表示し、見出しの件数が「発送待ち 3」から「発送待ち 2」に変わります。通知には、どの注文を誰が変えたかを書きます。グラフには「14:02 更新」と添えます。配置、色、7件の注文は変えません。"
+   },
+   "rule": {
+    "level": "should",
+    "do": {
+     "en": "Show how to act before the action, and show the new state in words after it.",
+     "ja": "操作の前には方法を、操作の後には新しい状態を言葉で見せます。"
+    },
+    "avoid": {
+     "en": "Actions that appear only on hover, and changes that happen without any visible result.",
+     "ja": "ホバーしないと現れない操作を置くこと。見える結果のないまま状態を変えること。"
+    },
+    "check": {
+     "en": "For each action: name the visible cue before it, and the visible result after it. Both must exist in text or shape, not only on hover. After changing a state, a person looking away and back must be able to say what happened.",
+     "ja": "操作ごとに、前に見える手がかりと、後に見える結果を答えます。どちらもホバー時だけでなく、文字か形で示します。状態を変えた後、目を離して戻った人が、何が起きたかを言えれば合格です。"
+    }
+   },
+   "brief": {
+    "en": "For every action on this screen, add a visible cue that it can be done and a visible, worded result after it is done. Show the current state and when it last changed. Do not rely on hover or colour alone.",
+    "ja": "この画面のすべての操作に、できることを示す見える手がかりと、実行後の結果を伝える言葉を付けてください。現在の状態と最終更新の時刻も示してください。ホバーや色だけに頼らないでください。"
+   },
+   "read": {
+    "title": "Affordances and Design",
+    "author": "Don Norman",
+    "year": null,
+    "url": "https://jnd.org/affordances-and-design/"
+   }
+  },
+  {
+   "id": "think-diverge-converge",
+   "group": "method",
+   "title": {
+    "en": "Design thinking: compare several answers, then choose",
+    "ja": "デザイン思考：いくつか作り、比べて選ぶ"
+   },
+   "period": {
+    "start": 1990,
+    "end": null
+   },
+   "people": [
+    "Tim Brown",
+    "David Kelley",
+    "Richard Eisermann",
+    "Steven Dow",
+    "Natasha Iskander"
+   ],
+   "question": {
+    "en": "Is this the right problem, and what are two other answers?",
+    "ja": "解くべき問題は合っていますか。ほかの答えを二つ出せますか。"
+   },
+   "summary": {
+    "en": "Open up before you narrow down, twice: first on what the problem is, then on how to solve it. Make several rough versions, get critique, choose, and repeat.",
+    "ja": "広げてから絞ることを二度行います。一度目は問題そのもの、二度目は解決策です。粗い案をいくつか作り、批評を受け、選び、繰り返します。"
+   },
+   "why": {
+    "en": "Teams tend to polish the first idea. A visible process gives non-designers a way to question the brief and take part.",
+    "ja": "チームは最初の案を磨き続けがちです。手順を見える形にすると、デザイナー以外の人も前提を問い、参加できます。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "IDEO defines design thinking as joining human need, technology and business.",
+      "ja": "IDEOはデザイン思考を、人のニーズ、技術、事業の条件を統合するものと定義しています。"
+     },
+     "url": "https://designthinking.ideo.com/",
+     "sourceTitle": "Design Thinking",
+     "publisher": "IDEO",
+     "date": null,
+     "quote": "integrates the needs of people, the possibilities of technology, and the requirements for business success",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "In the Double Diamond, the first half is for understanding the problem.",
+      "ja": "ダブルダイヤモンドの前半は、問題を思い込みではなく理解するためのものです。"
+     },
+     "url": "https://www.designcouncil.org.uk/resources/the-double-diamond/",
+     "sourceTitle": "The Double Diamond",
+     "publisher": "Design Council",
+     "date": null,
+     "quote": "The first diamond helps people understand, rather than simply assume, what the problem is.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "In an experiment, making several versions before feedback gave better results than refining one.",
+      "ja": "ある実験では、複数案を作ってから意見を受けるほうが、一案を直し続けるより良い結果になりました。"
+     },
+     "url": "https://hci.stanford.edu/publications/2010/parallel-prototyping/ParallelPrototyping2010.pdf",
+     "sourceTitle": "Parallel Prototyping Leads to Better Design Results, More Divergence, and Increased Self-Efficacy",
+     "publisher": "Dow et al., ACM TOCHI 17(4)",
+     "date": "2010-12",
+     "quote": "ads created in the Parallel condition significantly outperformed those from the Serial condition",
+     "strength": "study"
+    },
+    {
+     "text": {
+      "en": "Critics call the shallow version \"innovation theater\".",
+      "ja": "形だけの実践は「イノベーション劇場」と批判されています。"
+     },
+     "url": "https://www.technologyreview.com/2023/02/09/1067821/design-thinking-retrospective-what-went-wrong/",
+     "sourceTitle": "Design thinking was supposed to fix the world. Where did it go wrong?",
+     "publisher": "MIT Technology Review",
+     "date": "2023-02-09",
+     "quote": "checking a series of boxes without implementing meaningful shifts",
+     "strength": "secondary"
+    }
+   ],
+   "caveat": {
+    "en": "The evidence is uneven. The parallel prototyping study tested web advertisements made by novices, not whole products. Critics say workshops stop before implementation and put the designer above the people served. The Design Council itself quotes the view that the diamond is \"not an instruction manual\".",
+    "ja": "証拠にはむらがあります。並行プロトタイピングの実験で試したのは、経験の浅い人が作ったWeb広告で、製品全体ではありません。実装の前に終わる、対象となる人よりデザイナーを上に置く、という批判もあります。デザインカウンシル自身も、ダブルダイヤモンドは手順書ではないという言葉を紹介しています。"
+   },
+   "visual": {
+    "en": "Do not change the screen yet; put three versions of it side by side at 360px each. A: a table sorted by due time. B: three columns by state, with the seven orders as cards. C: a single \"next order\" view with the other six in a short list. All use the same seven orders, the same type and grey only, so the structure is compared. Under each: one line on what it helps and one on what it makes worse. Then choose one and delete the others. The chart and the notification appear only in the versions where they help the task.",
+    "ja": "すぐに画面を直さず、3つの案を幅360pxで並べます。Aは期限順の表、Bは状態ごとの3列に7件をカードで置く案、Cは「次の注文」を大きく見せ、残り6件を短い一覧にする案です。どれも同じ7件、同じ書体、無彩色で作り、構造だけを比べられるようにします。それぞれの下に、良くなる点と悪くなる点を1行ずつ書きます。一つを選び、残りは消します。グラフと通知は、作業の助けになる案にだけ入れます。"
+   },
+   "rule": {
+    "level": "should",
+    "do": {
+     "en": "Make at least three structurally different versions before refining, and judge them against a written goal.",
+     "ja": "磨く前に構造の違う案を3つ以上作り、書いておいた目標に照らして選びます。"
+    },
+    "avoid": {
+     "en": "Polishing the first idea, or holding a workshop whose result nobody will build.",
+     "ja": "最初の案だけを磨くこと。誰も実装しないワークショップで終えること。"
+    },
+    "check": {
+     "en": "Show at least three versions that differ in structure, not colour. Each has a written idea and a stated weakness. Record which was chosen, by what evidence, and when the shipped screen will be reviewed.",
+     "ja": "色ではなく構造が違う案を3つ以上出します。それぞれに狙いと弱点を書きます。選んだ案、根拠、公開後に見直す日を記録します。"
+    }
+   },
+   "brief": {
+    "en": "Before refining anything, restate the problem in one sentence and produce three versions of this screen that differ in structure. Use the same real content in each, note one strength and one weakness, recommend one, and say how to test it.",
+    "ja": "磨き込む前に、問題を一文で書き直し、構造の異なる案を3つ作ってください。どの案にも同じ実データを使い、長所と短所を一つずつ書き、推奨案とその確かめ方を示してください。"
+   },
+   "read": {
+    "title": "Design thinking was supposed to fix the world. Where did it go wrong?",
+    "author": "Rebecca Ackermann",
+    "year": 2023,
+    "url": "https://www.technologyreview.com/2023/02/09/1067821/design-thinking-retrospective-what-went-wrong/"
+   }
+  },
+  {
+   "id": "think-goals-and-jobs",
+   "group": "method",
+   "title": {
+    "en": "Personas and jobs: design for a goal",
+    "ja": "ペルソナとジョブ：目標のために設計する"
+   },
+   "period": {
+    "start": 1998,
+    "end": null
+   },
+   "people": [
+    "Alan Cooper",
+    "Clayton Christensen",
+    "Alan Klement"
+   ],
+   "question": {
+    "en": "What is the person trying to get done, and why now?",
+    "ja": "その人は何を済ませたいのですか。なぜ今なのですか。"
+   },
+   "summary": {
+    "en": "Features follow from a goal. One way describes a specific person and what they want; the other describes the situation and the progress wanted, whoever the person is.",
+    "ja": "機能は目標から決まります。一つは特定の人とその望みを描く方法、もう一つは人物を問わず、状況と得たい進歩を描く方法です。"
+   },
+   "why": {
+    "en": "Teams argued about \"the user\", a figure who stretched to fit any feature. A named goal gives a reason to leave things out.",
+    "ja": "チームの言う「ユーザー」は、どんな機能にも合わせて形を変える存在でした。目標に名前を付けると、作らないものを決める根拠になります。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "Goal-directed design names one specific user and works from that person's goals.",
+      "ja": "ゴールダイレクテッドデザインは、特定の一人を定め、その人の目標から考えます。"
+     },
+     "url": "https://www.dubberly.com/articles/alan-cooper-and-the-goal-directed-design-process.html",
+     "sourceTitle": "Alan Cooper and the Goal Directed Design Process",
+     "publisher": "Hugh Dubberly",
+     "date": "2001-03-01",
+     "quote": "Define one specific user for your product; then invent a persona",
+     "strength": "secondary"
+    },
+    {
+     "text": {
+      "en": "Jobs to be done looks at the progress people want in a given situation.",
+      "ja": "ジョブ理論は、特定の状況で人が得たい進歩に注目します。"
+     },
+     "url": "https://www.christenseninstitute.org/theory/jobs-to-be-done/",
+     "sourceTitle": "Jobs to Be Done Theory",
+     "publisher": "Christensen Institute",
+     "date": null,
+     "quote": "the progress they’re trying to make as they strive toward a goal or aspiration within particular circumstances",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Job story supporters object that attributes of a person do not explain why they act.",
+      "ja": "ジョブストーリーの支持者は、人物の属性では行動の理由を説明できないと批判しています。"
+     },
+     "url": "https://www.intercom.com/blog/using-job-stories-design-features-ui-ux",
+     "sourceTitle": "Designing features using Job Stories",
+     "publisher": "Alan Klement, Intercom",
+     "date": "2013-12-23",
+     "quote": "Personas are imaginary customers defined by attributes that don’t acknowledge causality.",
+     "strength": "expert"
+    },
+    {
+     "text": {
+      "en": "Chapman and Milham argue that a persona cannot be verified.",
+      "ja": "ChapmanとMilhamは、ペルソナの正しさは検証が難しいと論じています。"
+     },
+     "url": "https://cnchapman.wordpress.com/wp-content/uploads/2007/03/chapman-milham-personas-hfes2006-0139-0330.pdf",
+     "sourceTitle": "The Personas' New Clothes: Methodological and Practical Arguments against a Popular Method",
+     "publisher": "Chapman & Milham, HFES 2006",
+     "date": "2006-10",
+     "quote": "it is difficult or impossible to verify that personas are accurate",
+     "strength": "expert"
+    }
+   ],
+   "caveat": {
+    "en": "Personas made in a meeting from guesses only give opinions a face. Jobs to be done has several schools and rests mostly on cases told by its authors; we found no controlled comparison with other methods. The two can be used together.",
+    "ja": "会議で推測から作ったペルソナは、意見に顔を付けただけになります。ジョブ理論には複数の流派があり、根拠の多くは提唱者が語る事例です。ほかの方法と比べた統制実験は見つかりませんでした。二つは併用できます。"
+   },
+   "visual": {
+    "en": "Write the goal at the top of the working file: \"When the 15:00 courier is near, I want to know what is ready, so nothing is left behind.\" Retitle the screen from \"Orders\" to \"Leaving at 15:00\". Sort by courier time. Show four orders for today first and fold the three later ones under \"Tomorrow\". Replace the state colours with one question per row, \"Packed?\", and a checkbox. The total column goes to the order page, and the sales chart leaves this screen, since neither helps with the courier. \"New order\" stays in the corner. The notification appears only if an order for 15:00 is at risk.",
+    "ja": "作業ファイルの先頭に目標を書きます。「15時の集荷が近いとき、何が出せるかを知りたい。そうすれば積み残しがなくなる」。画面名を「注文」から「15時に出すもの」に変えます。集荷時刻の順に並べ、今日の4件を先に見せ、残り3件は「明日」にたたみます。状態の色は、行ごとの「梱包した？」という問いとチェックボックスに替えます。合計の列は注文ページへ移し、売上グラフはこの画面から外します。どちらも集荷の役に立たないからです。「新規注文」は隅に残します。通知は、15時の注文が間に合わないときだけ出します。"
+   },
+   "rule": {
+    "level": "should",
+    "do": {
+     "en": "Write the situation, action and result in one sentence, and keep only what serves it.",
+     "ja": "状況、行動、結果を一文で書き、その文に役立つものだけを残します。"
+    },
+    "avoid": {
+     "en": "Personas filled with age, hobbies and a stock photo but no goal and no source.",
+     "ja": "年齢、趣味、素材写真ばかりで、目標も根拠もないペルソナを作ること。"
+    },
+    "check": {
+     "en": "Write: \"When [situation], I want to [act], so I can [result].\" Every main element must serve that sentence. Mark each persona fact with its source: interview, data or guess.",
+     "ja": "「〔状況〕のとき、〔行動〕したい。そうすれば〔結果〕になる」と書きます。主な要素はすべて、この文に役立つものにします。ペルソナの内容には、取材、データ、推測のどれかを書き添えます。"
+    }
+   },
+   "brief": {
+    "en": "State the main job of this screen as \"When..., I want to..., so I can...\". Name the screen after that job, order the content by it, and move out everything that does not serve it. Mark guesses as guesses.",
+    "ja": "この画面の主な仕事を「〜のとき、〜したい。そうすれば〜」の形で書いてください。その仕事を画面名にし、順番もそれに合わせ、役立たないものは別の場所へ移してください。推測は推測と明記してください。"
+   },
+   "read": {
+    "title": "Alan Cooper and the Goal Directed Design Process",
+    "author": "Hugh Dubberly",
+    "year": 2001,
+    "url": "https://www.dubberly.com/articles/alan-cooper-and-the-goal-directed-design-process.html"
+   }
+  },
+  {
+   "id": "think-participatory",
+   "group": "method",
+   "title": {
+    "en": "Participatory design: decide with the people who use it",
+    "ja": "参加型デザイン：使う人と一緒に決める"
+   },
+   "period": {
+    "start": 1971,
+    "end": null
+   },
+   "people": [
+    "Kristen Nygaard",
+    "Pelle Ehn",
+    "Susanne Bødker",
+    "Morten Kyng"
+   ],
+   "question": {
+    "en": "Who has to live with this screen, and what did they decide?",
+    "ja": "この画面と日々付き合うのは誰で、その人は何を決めましたか。"
+   },
+   "summary": {
+    "en": "People whose work will change have a right to shape the change. They share the decisions, and do not only answer questions.",
+    "ja": "仕事が変わる人には、その変化に関わる権利があります。質問に答えるだけでなく、決定にも加わります。"
+   },
+   "why": {
+    "en": "Workplace computers of the 1970s could take away skill and tighten control. Researchers in Norway, Denmark and Sweden worked with unions to propose alternatives.",
+    "ja": "1970年代の職場のコンピューターは、技能を奪い、管理を強めるおそれがありました。ノルウェー、デンマーク、スウェーデンの研究者は、組合とともに別の案を考えました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "It began as a way for workers and unions to influence computers brought in by management.",
+      "ja": "経営側が導入するコンピューターに対して、労働者と組合が影響力を持つための方法として始まりました。"
+     },
+     "url": "https://csethics.nd.edu/assets/503108/bodker_kyng_2018_participatory_design_that_matters.pdf",
+     "sourceTitle": "Participatory Design that Matters: Facing the Big Issues",
+     "publisher": "Bødker & Kyng, ACM TOCHI 25(1)",
+     "date": "2018-02",
+     "quote": "It was developed as a tool to help workers and their unions influence the changes",
+     "strength": "secondary"
+    },
+    {
+     "text": {
+      "en": "The Scandinavian tradition dates from the early 1970s.",
+      "ja": "北欧の協同設計の伝統は1970年代初めに始まります。"
+     },
+     "url": "https://csethics.nd.edu/assets/503108/bodker_kyng_2018_participatory_design_that_matters.pdf",
+     "sourceTitle": "Participatory Design that Matters: Facing the Big Issues",
+     "publisher": "Bødker & Kyng, ACM TOCHI 25(1)",
+     "date": "2018-02",
+     "quote": "Cooperative design in the Scandinavian tradition began in the early 1970s",
+     "strength": "secondary"
+    },
+    {
+     "text": {
+      "en": "Two researchers from its early years warn that participation can become a burden with little return.",
+      "ja": "初期から携わる研究者2人は、参加が見返りの少ない負担になりうると警告しています。"
+     },
+     "url": "https://csethics.nd.edu/assets/503108/bodker_kyng_2018_participatory_design_that_matters.pdf",
+     "sourceTitle": "Participatory Design that Matters: Facing the Big Issues",
+     "publisher": "Bødker & Kyng, ACM TOCHI 25(1)",
+     "date": "2018-02",
+     "quote": "they get too much of it while they also get too little out of the effort",
+     "strength": "expert"
+    }
+   ],
+   "caveat": {
+    "en": "It is often reduced to a sticky-note session. The early projects were about power, not only method. Even the well-known Utopia project failed to bring a working product to market. The people in the room may not speak for those outside it.",
+    "ja": "付箋を貼る会に縮めて理解されがちです。初期のプロジェクトが扱ったのは、手法だけでなく力関係でした。よく知られたUtopiaプロジェクトも、実用の製品を世に出すことはできませんでした。その場にいる人が、いない人の声を代表できるとも限りません。"
+   },
+   "visual": {
+    "en": "Sit with the two roasters and the packer and print the seven rows on paper strips. They reorder them. Suppose the packer renames \"Processing\" to \"On the rack\", the word used in the shop, and the roasters ask to drop the \"time per order\" figure because it reads as surveillance. The screen changes: state names are theirs, that figure is removed from the chart and the chart shows beans used instead. A \"This is wrong\" link on each row sends a note to the maker. \"New order\" and the totals stay. A dated line at the foot says who decided what.",
+    "ja": "焙煎士2人と梱包担当の人と一緒に座り、7件の注文を紙の短冊にして並べ替えてもらいます。たとえば梱包担当は、「処理中」を店で使う言葉の「棚にある」に変えます。焙煎士は、監視のように感じるため「1件あたりの時間」を外してほしいと言います。その結果、状態名は本人たちの言葉になり、グラフからその数値が消え、代わりに使った豆の量を示します。各行には「ここが違う」というリンクを付け、作り手に知らせられるようにします。「新規注文」と合計は残します。画面の下には、誰が何を決めたかを日付とともに書きます。"
+   },
+   "rule": {
+    "level": "consider",
+    "do": {
+     "en": "Give the people who will use the screen a real decision, and show them what became of it.",
+     "ja": "使う人に実際の決定を任せ、その結果がどうなったかを伝えます。"
+    },
+    "avoid": {
+     "en": "Asking for opinions after the design is fixed, or recording staff activity without their agreement.",
+     "ja": "設計が決まった後で意見だけを聞くこと。働く人の同意なしに活動を記録すること。"
+    },
+    "check": {
+     "en": "Name one decision that users made and that the team would have made differently. If there is none, it was consultation, not participation. Record who was paid for their time.",
+     "ja": "利用者が決めたことで、チームだけなら違う結論にした点を一つ挙げます。一つもなければ、それは参加ではなく意見聴取です。時間に対する報酬を誰に払ったかも記録します。"
+    }
+   },
+   "brief": {
+    "en": "List the decisions on this screen that affect the people who work with it: names, order, what is measured about them. Leave those open as questions for them, use their own words for labels, and add a way to report that something is wrong.",
+    "ja": "この画面のうち、使って働く人に影響する決定（名称、順番、その人について測る数値）を挙げてください。それらは本人たちへの質問として残し、ラベルには現場の言葉を使い、間違いを知らせる手段を付けてください。"
+   },
+   "read": {
+    "title": "Participatory Design that Matters: Facing the Big Issues",
+    "author": "Susanne Bødker and Morten Kyng",
+    "year": 2018,
+    "url": "https://csethics.nd.edu/assets/503108/bodker_kyng_2018_participatory_design_that_matters.pdf"
+   }
+  },
+  {
+   "id": "think-object-oriented-ui",
+   "group": "method",
+   "title": {
+    "en": "Object-oriented UI: things first, actions second",
+    "ja": "オブジェクト指向UI：先に対象、次に操作"
+   },
+   "period": {
+    "start": 1987,
+    "end": null
+   },
+   "people": [
+    "Ueno Manabu",
+    "Sophia V. Prater"
+   ],
+   "question": {
+    "en": "What are the things here, and can I touch them directly?",
+    "ja": "ここにある「もの」は何で、それに直接触れますか。"
+   },
+   "summary": {
+    "en": "Build the interface around the things people think about, such as orders, customers and beans. People choose a thing, then what to do with it.",
+    "ja": "注文、顧客、豆など、人が考える対象を中心に画面を作ります。人は先に対象を選び、次に何をするかを選びます。"
+   },
+   "why": {
+    "en": "Business software is often a menu of tasks, one screen per procedure. People must choose a task before seeing the thing they came for.",
+    "ja": "業務ソフトは作業名のメニューになり、手順ごとに画面が増えがちです。目当てのものを見る前に、作業を選ばなければなりません。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "In an object-based UI the person picks the thing first and the action second.",
+      "ja": "オブジェクトベースのUIでは、先に対象を選び、次に操作を選びます。"
+     },
+     "url": "https://www.sociomedia.co.jp/7279",
+     "sourceTitle": "OOUI – オブジェクトベースのUIモデリング",
+     "publisher": "上野学、ソシオメディア",
+     "date": "2016-12-08",
+     "quote": "ユーザーはまず対象のオブジェクト（写真）を選び、それからアクションを選びます",
+     "strength": "expert"
+    },
+    {
+     "text": {
+      "en": "Apple's 1987 guidelines already gave noun-then-verb as the general form.",
+      "ja": "アップルの1987年のガイドラインは、すでに「名詞、次に動詞」を操作の基本形としていました。"
+     },
+     "url": "https://andymatuschak.org/files/papers/Apple%20Human%20Interface%20Guidelines%201987.pdf",
+     "sourceTitle": "Human Interface Guidelines: The Apple Desktop Interface",
+     "publisher": "Apple Computer",
+     "date": "1987",
+     "quote": "The general form of user actions is noun-then-verb",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Prater finds the objects by marking the nouns in the brief.",
+      "ja": "Praterは、要件の文章にある名詞に印を付けてオブジェクトを見つけます。"
+     },
+     "url": "https://alistapart.com/article/object-oriented-ux/",
+     "sourceTitle": "Object-Oriented UX",
+     "publisher": "Sophia V. Prater, A List Apart",
+     "date": "2015-10-20",
+     "quote": "To extract the objects, we basically highlight the nouns.",
+     "strength": "expert"
+    },
+    {
+     "text": {
+      "en": "Ueno reports that screens usually fall to between a fifth and a twentieth; this is his consulting experience, not a study.",
+      "ja": "上野は画面数が通常5分の1から20分の1に減ると述べています。調査ではなく実務経験に基づく数字です。"
+     },
+     "url": "https://www.sociomedia.co.jp/7279",
+     "sourceTitle": "OOUI – オブジェクトベースのUIモデリング",
+     "publisher": "上野学、ソシオメディア",
+     "date": "2016-12-08",
+     "quote": "通常、画面数は5〜20分の1に減ります",
+     "strength": "expert"
+    }
+   ],
+   "caveat": {
+    "en": "Ueno calls the change close to a silver bullet, which is his opinion. Some work really is a fixed procedure, such as a payment or an application form, and a step-by-step screen suits it. Drawing database tables as screens is not the same as finding the user's objects.",
+    "ja": "上野はこの転換を「銀の弾丸」と言えるほど強力だと述べていますが、これは本人の見解です。支払いや申請のように決まった手順の作業には、一歩ずつ進む画面が合います。データベースの表をそのまま画面にすることとも違います。"
+   },
+   "visual": {
+    "en": "Replace the menu \"Register order / Change status / Search customer / View report\" with \"Orders / Customers / Beans\". In the table, the customer name and the bean name become links to that customer and that bean. Selecting a row opens the order beside the list, with its actions, \"Mark roasted\", \"Print label\", \"Cancel\", on the order itself. The chart moves onto the bean page, as sales of that bean. The notification links to the order it is about. \"New order\" stays above the Orders list and also appears on a customer, already filled in. The seven rows stay.",
+    "ja": "メニューの「注文登録／状態変更／顧客検索／集計表示」を、「注文／顧客／豆」に置き換えます。表の顧客名と豆の名前は、それぞれのページへのリンクにします。行を選ぶと一覧の隣に注文が開き、「焙煎済みにする」「ラベルを印刷」「取り消す」という操作は、その注文の上に置きます。グラフは豆のページに移し、その豆の売上として見せます。通知は該当する注文へリンクします。「新規注文」は注文一覧の上に残し、顧客のページにも置いて顧客名を入力済みにします。7行は残します。"
+   },
+   "rule": {
+    "level": "should",
+    "do": {
+     "en": "Name screens after things, show the things first, and attach actions to them.",
+     "ja": "画面には対象の名前を付け、対象を先に見せ、操作をそこに付けます。"
+    },
+    "avoid": {
+     "en": "A menu of verbs that asks what to do before showing anything to do it to.",
+     "ja": "対象を見せる前に作業を選ばせる、動詞だけのメニューを作ること。"
+    },
+    "check": {
+     "en": "List the main navigation labels: they should be nouns the user uses (Orders, Customers, Beans). From any object, its related objects are one click away. Count screens named after a verb: each needs a reason.",
+     "ja": "主なナビゲーションの名前を書き出し、注文、顧客、豆など、使う人の名詞になっているか確かめます。どの対象からも、関連する対象へ1クリックで移れるようにします。動詞の名前が付いた画面には、理由を求めます。"
+    }
+   },
+   "brief": {
+    "en": "List the nouns users care about in this app and make them the navigation. Show a list and a detail view for each, link related objects to each other, and place actions on the object they affect. Use step-by-step screens only for fixed procedures.",
+    "ja": "このアプリで利用者が気にする名詞を挙げ、それをナビゲーションにしてください。対象ごとに一覧と詳細を用意し、関連する対象どうしをつなぎ、操作は影響する対象の上に置いてください。段階的な画面は、手順が決まった作業だけに使ってください。"
+   },
+   "read": {
+    "title": "OOUI – オブジェクトベースのUIモデリング",
+    "author": "上野学",
+    "year": 2016,
+    "url": "https://www.sociomedia.co.jp/7279"
+   }
+  },
+  {
+   "id": "think-inclusive",
+   "group": "stance",
+   "title": {
+    "en": "Inclusive design: ask who is shut out",
+    "ja": "インクルーシブデザイン：誰が締め出されているか"
+   },
+   "period": {
+    "start": 1997,
+    "end": null
+   },
+   "people": [
+    "Ronald Mace",
+    "Jutta Treviranus",
+    "Kat Holmes"
+   ],
+   "question": {
+    "en": "Who cannot use this screen today?",
+    "ja": "今、この画面を使えないのは誰ですか。"
+   },
+   "summary": {
+    "en": "People differ in ability, language, age and situation. Universal design seeks one design that works for as many as possible; inclusive design adds that people may need different ways to do the same thing.",
+    "ja": "人は能力、言語、年齢、状況がそれぞれ違います。ユニバーサルデザインは、できるだけ多くの人に使える一つの設計を目指します。インクルーシブデザインは、同じことをする別々の方法も必要だと考えます。"
+   },
+   "why": {
+    "en": "Designing for an average person shuts out everyone far from the average, and adding a special version later sets them apart.",
+    "ja": "平均的な人を想定すると、平均から遠い人が締め出されます。後から特別版を足すと、その人たちを分け隔てることになります。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "The first of the seven principles of 1997 is equitable use.",
+      "ja": "1997年の7原則の最初は、公平に使えることです。"
+     },
+     "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+     "sourceTitle": "The 7 Principles",
+     "publisher": "Centre for Excellence in Universal Design",
+     "date": null,
+     "quote": "The design is useful and marketable to people with diverse abilities.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Inclusive design considers many forms of human difference, not only disability.",
+      "ja": "インクルーシブデザインは、障害だけでなく、言語、文化、年齢などさまざまな違いを考えます。"
+     },
+     "url": "https://idrc.ocadu.ca/about/philosophy/",
+     "sourceTitle": "Philosophy",
+     "publisher": "Inclusive Design Research Centre, OCAD University",
+     "date": null,
+     "quote": "full range of human diversity with respect to ability, language, culture, gender, age and other forms of human difference",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "At each round the team asks who is still missing.",
+      "ja": "繰り返しのたびに、まだ誰が抜けているかを問います。"
+     },
+     "url": "https://idrc.ocadu.ca/about/philosophy/",
+     "sourceTitle": "Philosophy",
+     "publisher": "Inclusive Design Research Centre, OCAD University",
+     "date": null,
+     "quote": "who is still missing?",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Microsoft's version starts from recognising exclusion.",
+      "ja": "マイクロソフトの考え方は、排除に気づくことから始まります。"
+     },
+     "url": "https://inclusive.microsoft.design/",
+     "sourceTitle": "Microsoft Inclusive Design",
+     "publisher": "Microsoft",
+     "date": null,
+     "quote": "Exclusion happens when we solve problems using our own biases.",
+     "strength": "expert"
+    }
+   ],
+   "caveat": {
+    "en": "No single design fits everyone, and the two terms are often used as if they meant the same. Passing an automated check does not show that people can use the screen. \"Solving for one helps everyone\" is a useful motive, but it is not always true.",
+    "ja": "すべての人に合う一つの設計はなく、この二つの言葉はよく混同されます。自動検査に通っても、人が使えるとは限りません。「一人のための解決がみんなに役立つ」という考えは動機になりますが、いつも成り立つわけではありません。"
+   },
+   "visual": {
+    "en": "Each state gets a word and a shape beside its colour: \"Late\" with a filled triangle. The drag handle for reordering gets \"Move up\" and \"Move down\" buttons as well. Row controls grow from 20px to 44px. The table keeps real headers, and at 320px each order becomes a labelled block. The chart gets a sentence, \"Sales rose from 12 to 18 orders this week\", and a link to its table. The notification stays until dismissed and is announced politely. A language switch keeps the same order open. The seven orders, the order of content and \"New order\" stay the same for everyone; there is no separate accessible version.",
+    "ja": "状態には、色に加えて言葉と形を付けます。「遅延」なら塗りの三角です。ドラッグの並べ替えには、「上へ」「下へ」ボタンも用意します。行の操作は20pxから44pxに広げます。表には本物の見出しセルを使い、幅320pxでは注文ごとに項目名付きのまとまりにします。グラフには「今週の注文は12件から18件に増えました」という文と、数値の表へのリンクを付けます。通知は閉じるまで残し、読み上げにも穏やかに伝えます。言語を切り替えても、同じ注文を開いたままにします。7件の注文、内容の順番、「新規注文」は全員に同じものを見せ、別のアクセシブル版は作りません。"
+   },
+   "rule": {
+    "level": "must",
+    "do": {
+     "en": "Offer more than one way to perceive and operate everything, inside the same screen.",
+     "ja": "同じ画面の中で、見つけ方と操作の方法を二つ以上用意します。"
+    },
+    "avoid": {
+     "en": "A separate accessible version, or an overlay added after the design is finished.",
+     "ja": "別のアクセシブル版を作ること。完成後に補助ツールをかぶせて済ませること。"
+    },
+    "check": {
+     "en": "Complete \"find the late order and mark it roasted\" four ways: keyboard only, screen reader, 200% zoom at 320px wide, and with one hand. Then run WCAG 2.2 AA checks. Any way that fails is a defect.",
+     "ja": "「遅れている注文を見つけ、焙煎済みにする」を4通りで行います。キーボードだけ、スクリーンリーダー、幅320pxで拡大200%、片手です。続けてWCAG 2.2のAAを検査します。一つでもできなければ不具合として扱います。"
+    }
+   },
+   "brief": {
+    "en": "Meet WCAG 2.2 AA. Make every task on this screen possible by keyboard, touch and screen reader, at 320px width and 200% zoom. Pair colour with text and shape, give drag actions a button alternative, and list who may still be shut out.",
+    "ja": "WCAG 2.2のAAを満たしてください。この画面のすべての作業を、キーボード、タッチ、スクリーンリーダー、幅320px、拡大200%でできるようにしてください。色には文字と形を添え、ドラッグにはボタンの代替を用意し、まだ使えない可能性がある人を挙げてください。"
+   },
+   "read": {
+    "title": "The 7 Principles of Universal Design",
+    "author": "Center for Universal Design, NC State University",
+    "year": 1997,
+    "url": "https://universaldesign.ie/about-universal-design/the-7-principles"
+   }
+  },
+  {
+   "id": "think-calm-technology",
+   "group": "stance",
+   "title": {
+    "en": "Calm technology: inform without interrupting",
+    "ja": "カームテクノロジー：邪魔せずに知らせる"
+   },
+   "period": {
+    "start": 1996,
+    "end": null
+   },
+   "people": [
+    "Mark Weiser",
+    "John Seely Brown",
+    "Amber Case"
+   ],
+   "question": {
+    "en": "Does this need my attention now, or can it wait at the edge?",
+    "ja": "今すぐ注意が必要ですか。それとも端で待てますか。"
+   },
+   "summary": {
+    "en": "Technology should inform without demanding focus. Most information can stay at the edge of attention and come to the centre when it is needed.",
+    "ja": "技術は、集中を求めずに知らせるべきだという考えです。ほとんどの情報は注意の端に置いておき、必要なときに中心へ来ればよいとします。"
+   },
+   "why": {
+    "en": "Weiser and Brown saw computers becoming numerous and expected pagers, email and news to compete for attention without rest.",
+    "ja": "WeiserとBrownは、身の回りのコンピューターが増え、ポケベル、メール、ニュースが絶えず注意を奪い合うようになると考えました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "Calm technology moves between the edge and the centre of attention.",
+      "ja": "穏やかな技術は、注意の周辺と中心の間を無理なく行き来します。"
+     },
+     "url": "https://calmtech.com/papers/coming-age-calm-technology",
+     "sourceTitle": "The Coming Age of Calm Technology",
+     "publisher": "Mark Weiser and John Seely Brown, Xerox PARC",
+     "date": "1996-10-05",
+     "quote": "A calm technology will move easily from the periphery of our attention, to the center, and back.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Things at the edge can inform without overloading us.",
+      "ja": "周辺にあるものは、負担をかけずに情報を伝えられます。"
+     },
+     "url": "https://calmtech.com/papers/coming-age-calm-technology",
+     "sourceTitle": "The Coming Age of Calm Technology",
+     "publisher": "Mark Weiser and John Seely Brown, Xerox PARC",
+     "date": "1996-10-05",
+     "quote": "the periphery is informing without overburdening",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "In a two-week study of 221 people, reported inattention was higher in the week with phone alerts on.",
+      "ja": "221人が参加した2週間の実験では、通知をオンにした週に、不注意の自己報告が多くなりました。"
+     },
+     "url": "https://interruptions.net/literature/Kushlev-CHI16.pdf",
+     "sourceTitle": "\"Silence Your Phones\": Smartphone Notifications Increase Inattention and Hyperactivity Symptoms",
+     "publisher": "Kushlev et al., CHI 2016",
+     "date": "2016-05",
+     "quote": "Participants reported higher levels of inattention and hyperactivity when alerts were on",
+     "strength": "study"
+    }
+   ],
+   "caveat": {
+    "en": "Calm is not the same as quiet: hiding a fault is not calm, and a late order still needs an alarm. The alert study used self-reports about phones, not work screens.",
+    "ja": "穏やかさは、黙っていることではありません。異常を隠すのは穏やかではなく、遅れた注文にはやはり警告が必要です。通知の実験は、業務画面ではなくスマートフォンについての自己報告に基づきます。"
+   },
+   "visual": {
+    "en": "Remove the pop-up notification, the red badge and the live-moving chart. In their place, a 28px line at the bottom edge says \"2 new orders since 13:40\" in grey and changes without motion. New rows join the list only when the person presses that line, so the seven rows do not jump. The chart is a still, small line at the edge. One case moves to the centre: if an order will miss the courier, its row turns dark, moves to the top, and stays until handled. \"New order\" stays as it is. No sound, no blinking.",
+    "ja": "ポップアップの通知、赤いバッジ、動き続けるグラフを外します。代わりに、画面の下端に高さ28pxの行を置き、「13:40以降の新しい注文 2件」と灰色で示し、動きなしで更新します。新しい行は、そこを押したときだけ一覧に加わるので、7行が急にずれることはありません。グラフは端に置いた動かない小さな線にします。中心に出すのは一つの場合だけです。集荷に間に合わない注文は、行を濃い色にして一番上へ移し、対応するまで残します。「新規注文」はそのままです。音も点滅も使いません。"
+   },
+   "rule": {
+    "level": "should",
+    "do": {
+     "en": "Rank messages by how soon someone must act, and give only the urgent ones the centre.",
+     "ja": "どれだけ早く対応が必要かで知らせを分け、急ぐものだけを中心に出します。"
+    },
+    "avoid": {
+     "en": "Toasts for things that need no action, and rows that move while someone is reading them.",
+     "ja": "対応のいらないことをトーストで知らせること。読んでいる最中に行を動かすこと。"
+    },
+    "check": {
+     "en": "List every interruption: toast, badge, sound, modal, animation. For each, answer: must someone act within minutes? If not, it may not move, make a sound or cover content. Count modal interruptions in a normal hour: expect 0.",
+     "ja": "トースト、バッジ、音、モーダル、動きなど、割り込みをすべて書き出します。数分以内に誰かが動く必要がなければ、動かさず、鳴らさず、内容にかぶせません。通常の1時間に出るモーダルの割り込みは0回を目標にします。"
+    }
+   },
+   "brief": {
+    "en": "List every notification, badge and moving element on this screen. Keep an interruption only if someone must act within minutes. Show the rest as still, worded status at the edge, and never move content while it is being read.",
+    "ja": "この画面の通知、バッジ、動く要素をすべて挙げてください。割り込みは、数分以内に対応が必要なものだけに残してください。残りは端に動かない文字で示し、読んでいる最中の内容を動かさないでください。"
+   },
+   "read": {
+    "title": "The Coming Age of Calm Technology",
+    "author": "Mark Weiser and John Seely Brown",
+    "year": 1996,
+    "url": "https://calmtech.com/papers/coming-age-calm-technology"
+   }
+  },
+  {
+   "id": "think-progressive-enhancement",
+   "group": "stance",
+   "title": {
+    "en": "Progressive enhancement: make the core work first",
+    "ja": "プログレッシブエンハンスメント：まず中核を動かす"
+   },
+   "period": {
+    "start": 2003,
+    "end": null
+   },
+   "people": [
+    "Steven Champeon",
+    "Nick Finck",
+    "Jeremy Keith",
+    "John Allsopp"
+   ],
+   "question": {
+    "en": "What still works when something fails?",
+    "ja": "何かが壊れたとき、何がまだ使えますか。"
+   },
+   "summary": {
+    "en": "Find the core task, make it work with plain HTML, then add style and script as improvements. When a layer fails, the layer below still works.",
+    "ja": "中核となる作業を見つけ、まず素のHTMLで動かし、その上に見た目とスクリプトを改善として重ねます。上の層が壊れても、下の層は動きます。"
+   },
+   "why": {
+    "en": "Web pages run on devices and networks the maker does not control. Earlier practice built for the newest browser and patched the rest.",
+    "ja": "Webページは、作り手が管理できない機器と回線の上で動きます。以前は最新のブラウザに合わせて作り、残りは後から補っていました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "The 2003 talk that named it says to build for the least capable devices first.",
+      "ja": "この名前を示した2003年の講演は、能力の低い機器のために先に作るよう述べています。"
+     },
+     "url": "https://hesketh.com/publications/inclusive_web_design_for_the_future/",
+     "sourceTitle": "Inclusive Web Design For the Future with Progressive Enhancement",
+     "publisher": "Steven Champeon and Nick Finck, SXSW",
+     "date": "2003-03-11",
+     "quote": "PE builds documents for the least capable or differently capable devices first",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "It promises core functions to everyone, not every function.",
+      "ja": "全員に約束するのは中核の機能で、すべての機能ではありません。"
+     },
+     "url": "https://resilientwebdesign.com/chapter5/",
+     "sourceTitle": "Resilient Web Design, chapter 5",
+     "publisher": "Jeremy Keith",
+     "date": null,
+     "quote": "Progressive enhancement means providing core functionality to everyone.",
+     "strength": "expert"
+    },
+    {
+     "text": {
+      "en": "The UK service manual requires government services to work this way.",
+      "ja": "英国政府のサービスマニュアルは、政府サービスにこの作り方を求めています。"
+     },
+     "url": "https://www.gov.uk/service-manual/technology/using-progressive-enhancement",
+     "sourceTitle": "Building a robust frontend using progressive enhancement",
+     "publisher": "GOV.UK Service Manual",
+     "date": "2024-09-27",
+     "quote": "you should make your page work with HTML first",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "In 2013, GOV.UK found that most visits without JavaScript were not from people who had turned it off.",
+      "ja": "2013年のGOV.UKの調査では、JavaScriptが動かなかった人のうち、自分で無効にしていた人は一部だけでした。"
+     },
+     "url": "https://gds.blog.gov.uk/2013/10/21/how-many-people-are-missing-out-on-javascript-enhancement/",
+     "sourceTitle": "How many people are missing out on JavaScript enhancement?",
+     "publisher": "Government Digital Service",
+     "date": "2013-10-21",
+     "quote": "the proportion of people that have explicitly disabled JavaScript or use a browser that doesn't support JavaScript, only makes up a small slice",
+     "strength": "study"
+    }
+   ],
+   "caveat": {
+    "en": "It is often misread as \"everything must work without JavaScript\". Some products, such as a drawing tool, have a core that needs script. The GOV.UK figure of about 1 in 93 is from 2013 and one site; it should not be used as a current rate.",
+    "ja": "「すべてがJavaScriptなしで動かなければならない」と誤解されがちです。描画ツールのように、中核にスクリプトが必要な製品もあります。GOV.UKの約93人に1人という数字は2013年の一つのサイトの値で、今の割合としては使えません。"
+   },
+   "visual": {
+    "en": "Show the screen in three layers. Layer 1, HTML only: a heading, a table of seven orders, a form with a \"New order\" submit button, and the sales figures as a short table. Layer 2, CSS: the table is aligned, states get shapes, narrow screens get blocks. Layer 3, script: filtering without reload, the chart drawn from that same table, a live notification. Changes from the sample: loading placeholders for text go, \"New order\" is a real link or form, a failed update says \"Could not save. Kept on this device.\" and keeps the text. With everything loaded it looks almost the same as before.",
+    "ja": "画面を3つの層で見せます。第1層はHTMLだけです。見出し、7件の注文の表、「新規注文」の送信ボタンがあるフォーム、売上の小さな表を置きます。第2層はCSSです。表をそろえ、状態に形を付け、狭い画面では項目名付きのまとまりにします。第3層はスクリプトです。再読み込みなしの絞り込み、同じ表から描くグラフ、即時の通知を加えます。元の画面から変わるのは次の点です。文字の読み込み中の仮表示をなくし、「新規注文」を本物のリンクかフォームにし、更新に失敗したら「保存できませんでした。この端末に残しています」と示して入力を残します。すべて読み込めたときの見た目は、ほとんど変わりません。"
+   },
+   "rule": {
+    "level": "should",
+    "do": {
+     "en": "Name the core task, build it with HTML and a server response, then add each improvement so that it can fail safely.",
+     "ja": "中核の作業を決め、HTMLとサーバーの応答で作り、改善は失敗しても困らない形で重ねます。"
+    },
+    "avoid": {
+     "en": "A blank page while scripts load, and buttons that do nothing until a framework has started.",
+     "ja": "スクリプトの読み込み中に白紙の画面を見せること。フレームワークが起動するまで反応しないボタンを置くこと。"
+    },
+    "check": {
+     "en": "Block all scripts and load the page: the seven orders are readable and \"New order\" can be sent. Then block CSS: the order of content still makes sense. Then go offline after loading: typed text is not lost.",
+     "ja": "スクリプトをすべて止めて開き、7件の注文が読め、「新規注文」を送信できることを確かめます。次にCSSを止めても、内容の順番が通じるかを見ます。最後に、読み込み後に通信を切っても、入力した文字が消えないことを確かめます。"
+    }
+   },
+   "brief": {
+    "en": "Make the core task of this screen work with server-rendered HTML, real links and real forms. Add CSS, then script, as layers that can each fail without losing content or typed input. Test with scripts blocked.",
+    "ja": "この画面の中核の作業を、サーバーで生成したHTML、本物のリンク、本物のフォームで動くようにしてください。CSS、スクリプトの順に層として重ね、どれが失敗しても内容と入力が失われないようにしてください。スクリプトを止めた状態でも試してください。"
+   },
+   "read": {
+    "title": "Resilient Web Design",
+    "author": "Jeremy Keith",
+    "year": 2016,
+    "url": "https://resilientwebdesign.com/"
+   }
+  },
+  {
+   "id": "think-honest-design",
+   "group": "stance",
+   "title": {
+    "en": "Honest design: no tricks",
+    "ja": "誠実なデザイン：だまさない"
+   },
+   "period": {
+    "start": 2010,
+    "end": null
+   },
+   "people": [
+    "Harry Brignull",
+    "Jamie Luguri",
+    "Lior Strahilevitz"
+   ],
+   "question": {
+    "en": "Would people still choose this if they fully understood it?",
+    "ja": "十分に理解しても、人はこれを選びますか。"
+   },
+   "summary": {
+    "en": "An interface shapes decisions. It should help people make the choice they would make with full information, even when that earns less.",
+    "ja": "画面は人の判断に影響します。利益が減る場合でも、十分な情報があれば選ぶはずの選択を助けるべきだという考えです。"
+   },
+   "why": {
+    "en": "Measured growth rewards designs that push people into subscriptions, consent and purchases they would refuse if asked plainly.",
+    "ja": "数値で成長を追うと、普通に尋ねれば断られるような登録、同意、購入へ人を押し込む設計が評価されてしまいます。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "In a large experiment, aggressive dark patterns made people almost four times as likely to sign up for a dubious service.",
+      "ja": "大規模な実験で、強引なダークパターンにさらされた人は、疑わしいサービスに登録する割合が約4倍になりました。"
+     },
+     "url": "https://chicagounbound.uchicago.edu/public_law_and_legal_theory/782/",
+     "sourceTitle": "Shining a Light on Dark Patterns",
+     "publisher": "Luguri & Strahilevitz, University of Chicago",
+     "date": "2021",
+     "quote": "users in the aggressive dark pattern condition were almost four times as likely to subscribe",
+     "strength": "study"
+    },
+    {
+     "text": {
+      "en": "Mild versions raised sign-ups without provoking a backlash, so complaints alone will not reveal them.",
+      "ja": "穏やかなものは反発を招かずに登録を増やしました。苦情の数だけでは見つけられません。"
+     },
+     "url": "https://chicagounbound.uchicago.edu/public_law_and_legal_theory/782/",
+     "sourceTitle": "Shining a Light on Dark Patterns",
+     "publisher": "Luguri & Strahilevitz, University of Chicago",
+     "date": "2021",
+     "quote": "mild dark patterns did not",
+     "strength": "study"
+    },
+    {
+     "text": {
+      "en": "Article 25 of the EU Digital Services Act forbids online platforms to design interfaces that deceive or manipulate.",
+      "ja": "EUデジタルサービス法の第25条は、人を欺いたり操ったりする画面設計をオンラインプラットフォームに禁じています。"
+     },
+     "url": "https://www.eu-digital-services-act.com/Digital_Services_Act_Article_25.html",
+     "sourceTitle": "Digital Services Act, Article 25 (unofficial copy)",
+     "publisher": "eu-digital-services-act.com",
+     "date": null,
+     "quote": "deceives or manipulates the recipients of their service",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "A public list, started in 2010, names the common types, such as trick wording.",
+      "ja": "2010年に始まった公開リストが、紛らわしい言い回しなどの種類を整理しています。"
+     },
+     "url": "https://deceptive.design/types/",
+     "sourceTitle": "Types of deceptive pattern",
+     "publisher": "Deceptive Patterns Initiative",
+     "date": null,
+     "quote": "The user is misled into taking an action, due to the presentation of confusing or misleading language.",
+     "strength": "expert"
+    }
+   ],
+   "caveat": {
+    "en": "Not every persuasive design is a trick, and the border is debated. Article 25 covers online platforms, not every website, and other laws cover other cases. This is design guidance, not legal advice.",
+    "ja": "説得力のある設計がすべて不正なわけではなく、境界には議論があります。第25条の対象はオンラインプラットフォームで、すべてのWebサイトではありません。ほかの場面には別の法律があります。これは設計の指針で、法的助言ではありません。"
+   },
+   "visual": {
+    "en": "Suppose the sample contains these: a notification \"3 roasters near you upgraded today! Don't fall behind\", a bright \"Yes, boost my sales\" button over a faint \"No, I like losing money\", and a chart whose axis starts at 90% so that growth looks steep. Change them. The notification says \"The Pro plan costs 1,200 yen a month. It adds label printing.\" The two buttons are the same size: \"See Pro\" and \"Not now\", and \"Not now\" is remembered. The chart axis starts at zero. The total column shows shipping and tax before the last step. \"Cancel order\" sits next to \"Edit order\", with the same number of steps. The seven orders do not change.",
+    "ja": "元の画面に、次のものがあるとします。「近くの焙煎所3軒が今日アップグレード！遅れないで」という通知、鮮やかな「はい、売上を伸ばす」と薄い「いいえ、損したい」というボタン、軸が90%から始まり伸びが急に見えるグラフです。これらを変えます。通知は「Proプランは月1,200円です。ラベル印刷が使えます」とします。ボタンは同じ大きさの「Proを見る」と「今はしない」にし、断ったことを覚えておきます。グラフの軸は0から始めます。合計には、最後の手順より前に送料と税を示します。「注文を取り消す」は「注文を編集」の隣に置き、手順の数も同じにします。7件の注文は変わりません。"
+   },
+   "rule": {
+    "level": "must",
+    "do": {
+     "en": "State cost and consequence before the choice, and make refusing as easy as accepting.",
+     "ja": "選ぶ前に費用と結果を示し、断ることを承諾と同じくらい簡単にします。"
+    },
+    "avoid": {
+     "en": "False urgency, shaming words on the decline button, preselected extras and hidden ways to cancel.",
+     "ja": "偽の緊急性をあおること。断るボタンで恥をかかせること。追加項目を最初から選んでおくこと。解約の方法を隠すこと。"
+    },
+    "check": {
+     "en": "Count the steps to start and to stop: stopping takes no more. Accept and decline have equal size and contrast. Every claim of scarcity or time comes from real data. No option is preselected against the user.",
+     "ja": "始める手順と、やめる手順の数を数え、やめるほうを多くしません。承諾と拒否のボタンは同じ大きさとコントラストにします。残り数や期限の表示は実データに基づかせます。利用者に不利な項目を、最初から選んでおきません。"
+    }
+   },
+   "brief": {
+    "en": "Check this screen for false urgency, shaming, preselected options, hidden costs, distorted charts and hard cancellation, and remove them. Give accept and decline equal weight, show the full cost first, and make stopping take no more steps than starting.",
+    "ja": "この画面に、偽の緊急性、恥をかかせる言葉、選択済みの項目、隠れた費用、誇張したグラフ、難しい解約がないか調べ、あれば取り除いてください。承諾と拒否を同じ強さで示し、総額を先に見せ、やめる手順を始める手順より多くしないでください。"
+   },
+   "read": {
+    "title": "Shining a Light on Dark Patterns",
+    "author": "Jamie Luguri and Lior Jacob Strahilevitz",
+    "year": 2021,
+    "url": "https://chicagounbound.uchicago.edu/public_law_and_legal_theory/782/"
+   }
+  },
+  {
+   "id": "think-content-first",
+   "group": "stance",
+   "title": {
+    "en": "Content first: words and structure before looks",
+    "ja": "コンテンツファースト：見た目より先に言葉と構造"
+   },
+   "period": {
+    "start": 2008,
+    "end": null
+   },
+   "people": [
+    "Jeffrey Zeldman",
+    "Richard Saul Wurman",
+    "Peter Morville",
+    "Louis Rosenfeld"
+   ],
+   "question": {
+    "en": "If this were only text, would it make sense?",
+    "ja": "文字だけにしても、意味が通じますか。"
+   },
+   "summary": {
+    "en": "Collect the real words and data, name them, group them and put them in order. Only then choose a layout.",
+    "ja": "実際の言葉とデータを集め、名前を付け、まとめ、順番を決めます。レイアウトを選ぶのはその後です。"
+   },
+   "why": {
+    "en": "Layouts filled with sample text look finished and break when real names, empty values and errors arrive.",
+    "ja": "仮の文章を流し込んだレイアウトは完成して見えますが、実際の名前、空の値、エラーが入ると崩れます。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "Zeldman wrote in 2008 that design without content is only decoration.",
+      "ja": "Zeldmanは2008年に、内容のないデザインは装飾にすぎないと書きました。"
+     },
+     "url": "https://zeldman.com/2008/05/06/content-precedes-design/",
+     "sourceTitle": "Content precedes design",
+     "publisher": "Jeffrey Zeldman",
+     "date": "2008-05-06",
+     "quote": "Design in the absence of content is not design",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Information architecture is deciding how to arrange parts so that they can be understood.",
+      "ja": "情報アーキテクチャは、理解できるように部分の並べ方を決める仕事です。"
+     },
+     "url": "https://www.iainstitute.org/what-is-ia",
+     "sourceTitle": "What is Information Architecture?",
+     "publisher": "Information Architecture Institute",
+     "date": null,
+     "quote": "the practice of deciding how to arrange the parts of something to be understandable",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "NN/g separates the structure from the navigation that shows it.",
+      "ja": "NN/gは、構造そのものと、それを見せるナビゲーションを区別しています。"
+     },
+     "url": "https://www.nngroup.com/articles/ia-vs-navigation/",
+     "sourceTitle": "The Difference Between Information Architecture (IA) and Navigation",
+     "publisher": "Nielsen Norman Group",
+     "date": "2014-06-22",
+     "quote": "IA is the information backbone of the site; navigation refers to those elements in the UI",
+     "strength": "expert"
+    }
+   ],
+   "caveat": {
+    "en": "You rarely have the final content on day one, and layout can show you what content is missing. Work with real samples and go back and forth. \"Content first\" does not mean the text can never be edited.",
+    "ja": "初日に最終的な内容がそろうことはまれで、レイアウトから足りない内容に気づくこともあります。実際の見本を使い、行き来しながら進めます。内容を先にするとは、文章を後から直さないという意味ではありません。"
+   },
+   "visual": {
+    "en": "Start from a text file, not a mockup: \"Two orders are late. Next courier 15:00.\" then the orders in the order they matter. The title \"Dashboard\" becomes \"Orders for Thursday\". \"Status: PROC\" becomes \"Roasting since 10:20\". \"Total\" becomes \"Total, tax included\". The notification \"Update available\" becomes \"Kita Café changed order 1042 to 2 kg\". The sales chart has no question to answer here, so it is cut down to a sentence: \"18 orders this week, 6 more than last week\". Real cases are added: a 34-letter customer name, an order with no total yet. The button keeps its words. Then the layout is drawn around this text.",
+    "ja": "モックアップではなく、テキストファイルから始めます。「2件が遅れています。次の集荷は15:00」、続けて注文を大事な順に書きます。画面名の「ダッシュボード」は「木曜日の注文」に、「状態：PROC」は「10:20から焙煎中」に、「合計」は「合計（税込）」にします。通知の「更新があります」は「喫茶キタが注文1042を2kgに変更しました」とします。売上グラフはここで答える問いがないので、「今週は18件、先週より6件多い」という一文に縮めます。34文字の顧客名や、合計がまだ決まっていない注文など、実際の例も入れます。ボタンの文言は変えません。レイアウトは、この文章に合わせて描きます。"
+   },
+   "rule": {
+    "level": "should",
+    "do": {
+     "en": "Write the screen as plain text with real data first, then design the layout around it.",
+     "ja": "まず実データを使って画面を文章で書き、それに合わせてレイアウトを作ります。"
+    },
+    "avoid": {
+     "en": "Lorem ipsum, identical short names, and layouts that need the text to fit them.",
+     "ja": "ダミーの文章や同じ長さの短い名前で済ませること。レイアウトに合わせて文章を削らせること。"
+    },
+    "check": {
+     "en": "Read the page as plain text, top to bottom: it must make sense and answer the first question first. Fill it with the longest real name, a zero, a missing value and 200 rows. No placeholder text remains.",
+     "ja": "ページを上から順に文字だけで読み、意味が通じ、最初の疑問に最初に答えていることを確かめます。実在する最も長い名前、0、欠けた値、200行も入れて試します。仮の文章は残しません。"
+    }
+   },
+   "brief": {
+    "en": "First write this screen as plain text in reading order, using real data and the words users use, including a very long value, an empty value and an error. Agree on names and groups, then design the layout around that text.",
+    "ja": "まず、この画面を読む順番どおりの文章で書いてください。実データと利用者の言葉を使い、とても長い値、空の値、エラーも含めてください。名前とまとまりを決めてから、その文章に合わせてレイアウトを作ってください。"
+   },
+   "read": {
+    "title": "The Difference Between Information Architecture (IA) and Navigation",
+    "author": "Jen Cardello",
+    "year": 2014,
+    "url": "https://www.nngroup.com/articles/ia-vs-navigation/"
+   }
+  },
+  {
+   "id": "think-systems",
+   "group": "stance",
+   "title": {
+    "en": "Think in systems: decide once, reuse everywhere",
+    "ja": "システムで考える：一度決めて、どこでも使う"
+   },
+   "period": {
+    "start": 2013,
+    "end": null
+   },
+   "people": [
+    "Brad Frost",
+    "Ben Callahan"
+   ],
+   "question": {
+    "en": "Is this a one-off, or a decision we will need again?",
+    "ja": "これは一度きりですか。それとも、また必要になる決定ですか。"
+   },
+   "summary": {
+    "en": "A screen is one arrangement of shared decisions: names, tokens, components and rules for using them. Improve the decision and every screen improves.",
+    "ja": "画面は、名前、トークン、部品、使い方の規則という共通の決定を並べた一例です。決定を良くすれば、すべての画面が良くなります。"
+   },
+   "why": {
+    "en": "The same product had to work on many screen sizes and be built by many people. Designing page by page produced dozens of slightly different buttons.",
+    "ja": "同じ製品を多くの画面サイズに対応させ、大勢で作る必要が生まれました。ページごとに設計すると、少しずつ違うボタンが何十個もできました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "Frost argues for making systems instead of single pages.",
+      "ja": "Frostは、個々のページではなくシステムを作るよう勧めています。"
+     },
+     "url": "https://atomicdesign.bradfrost.com/chapter-1/",
+     "sourceTitle": "Atomic Design, chapter 1: Designing Systems",
+     "publisher": "Brad Frost",
+     "date": null,
+     "quote": "Create design systems, not pages",
+     "strength": "expert"
+    },
+    {
+     "text": {
+      "en": "Atomic design is a way to see the whole and the parts at the same time, not a sequence of steps.",
+      "ja": "アトミックデザインは、全体と部分を同時に見るための考え方で、順番に進める手順ではありません。"
+     },
+     "url": "https://atomicdesign.bradfrost.com/chapter-2/",
+     "sourceTitle": "Atomic Design, chapter 2: Atomic Design Methodology",
+     "publisher": "Brad Frost",
+     "date": null,
+     "quote": "a mental model to help us think of our user interfaces as both a cohesive whole and a collection of parts at the same time",
+     "strength": "expert"
+    },
+    {
+     "text": {
+      "en": "Callahan, who builds them, says the system does not create consistency; the culture does.",
+      "ja": "実際に作ってきたCallahanは、一貫性を生むのはシステムではなく組織の文化だと述べています。"
+     },
+     "url": "https://alistapart.com/article/selling-design-systems/",
+     "sourceTitle": "The Never-Ending Job of Selling Design Systems",
+     "publisher": "Ben Callahan, A List Apart",
+     "date": "2021-02-11",
+     "quote": "a design system will not make your product more consistent",
+     "strength": "expert"
+    }
+   ],
+   "caveat": {
+    "en": "A small product does not need a large system, and a library nobody maintains becomes another source of difference. Build it from parts you already use twice. The atoms and molecules are a metaphor, not required folder names.",
+    "ja": "小さな製品に大きなシステムは必要ありません。手入れされない部品集は、かえって違いを増やします。すでに2回使っている部品から始めます。原子や分子はたとえで、フォルダ名の決まりではありません。"
+   },
+   "visual": {
+    "en": "Draw the outline of every part on the screen and name it: Button, StateLabel, OrderRow, Notice, Figure. The three button styles become one with two variants. The state label in the table, the notification and the chart key become the same StateLabel component. Seven colours become four named roles (surface, text, line, attention). Next to the list, show OrderRow in its other states: loading, empty, error, selected, very long name. At normal size the screen changes little: the seven orders, chart and \"New order\" stay. Change the token \"attention\" once and the late row, the notice and the chart mark all change together.",
+    "ja": "画面のすべての部品に輪郭を描き、Button、StateLabel、OrderRow、Notice、Figureと名前を付けます。3種類あったボタンは、2つのバリエーションを持つ1つの部品にします。表の状態、通知、グラフの凡例は、同じStateLabelにします。7色は、surface、text、line、attentionという4つの役割名にまとめます。一覧の隣には、OrderRowの別の状態（読み込み中、空、エラー、選択中、とても長い名前）を並べます。画面自体の見た目はあまり変わらず、7件の注文、グラフ、「新規注文」は残ります。attentionの値を一度変えると、遅延の行、通知、グラフの印がまとめて変わります。"
+   },
+   "rule": {
+    "level": "should",
+    "do": {
+     "en": "When a decision appears a second time, name it, give it one source and define its states.",
+     "ja": "同じ決定が2回目に出てきたら、名前を付け、出どころを一つにし、状態を定義します。"
+    },
+    "avoid": {
+     "en": "A large component library built before any screen, and one-off values copied between files.",
+     "ja": "画面を一つも作らないうちに大きな部品集を作ること。一度きりの値をファイル間で写すこと。"
+    },
+    "check": {
+     "en": "Search the code for raw colour, size and radius values outside the token file: expect 0. For each component, list its states (default, hover, focus, disabled, loading, empty, error). A decision that appears in two places must have one source.",
+     "ja": "トークンのファイル以外に、色、サイズ、角丸の生の値がないか検索し、0件にします。部品ごとに、通常、ホバー、フォーカス、無効、読み込み中、空、エラーの状態を書き出します。2か所に現れる決定は、出どころを一つにします。"
+    }
+   },
+   "brief": {
+    "en": "Treat this screen as one use of a system. Extract repeated values into named tokens and repeated parts into components with all their states: loading, empty, error, focus, disabled. Reuse existing parts before adding new ones, and explain any one-off.",
+    "ja": "この画面を、システムの一つの使用例として扱ってください。繰り返す値は名前付きのトークンに、繰り返す部品は読み込み中、空、エラー、フォーカス、無効の状態を備えたコンポーネントにまとめてください。新しく作る前に既存の部品を使い、一度きりのものには理由を書いてください。"
+   },
+   "read": {
+    "title": "Atomic Design",
+    "author": "Brad Frost",
+    "year": 2016,
+    "url": "https://atomicdesign.bradfrost.com/"
+   }
+  }
+ ],
+ "openQuestions": [
+  "The exact numbers in the visuals and most numbers in the checks (row heights, counts of sizes or edges) are working choices for this one screen, not findings from the sources.",
+  "ISO 9241-210: iso.org refused the request. The principles are cited through NIST, which is based on the 2010 edition. The wording of the 2019 edition was not checked.",
+  "Tschichold (1928) is quoted from a course copy of an anthology excerpt in English translation, not from the book.",
+  "Müller-Brockmann: the often quoted line that the grid is an aid, not a guarantee, was found only on secondary pages and is not used.",
+  "Tufte: the data-ink wording comes from his own notebook page, not from The Visual Display of Quantitative Information (1983), whose text is not online.",
+  "Sutnar: his own books were not available online. Two of three claims rest on the Getty finding aid and on Heller; the area code parentheses are credited to him by later accounts only.",
+  "Mingei: Yanagi's own text was not opened. The nine qualities are the Japan Folk Crafts Association's summary. The statement that he did not use the phrase 用の美 is second-hand, from a blog citing Takaki Takao's book.",
+  "Hara: muji.com and muji.net did not respond, so his own MUJI texts are not cited. The start year 2003 is approximate and not sourced here.",
+  "April Greiman and Ettore Sottsass are named as people but no claim about them was sourced.",
+  "Human-centred design, period start 1986: this is the year the gulfs were named, used as an approximate start. Design thinking 1990 stands for \"the 1990s\". Goal-directed design 1998 and systems 2013 are approximate.",
+  "Christensen, Harvard Business Review 2016, and Brown, Harvard Business Review 2008, are paywalled; institute and company pages are cited instead. Cooper's own essay on the origin of personas was blocked, so his method is cited through Dubberly (2001).",
+  "Jobs to be done: no controlled study comparing it with other methods was found.",
+  "Digital Services Act: eur-lex.europa.eu returned an empty page, so Article 25 is quoted from an unofficial copy.",
+  "Sustainable web design was left out as its own item: the W3C guidelines are a draft note, emission models describe themselves as imprecise, and the visible change overlaps with progressive enhancement and Tufte.",
+  "Susan Kare and Jef Raskin were left out: the Stanford interviews give history, but no clear rule by them that changes this screen beyond object-oriented UI and the signifiers note."
+ ]
+}

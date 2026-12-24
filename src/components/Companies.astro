@@ -1,39 +1,21 @@
 ---
 import '../styles/companies.css';
+import Exhibit from './Exhibit.astro';
 import Item from './Item.astro';
 import D from '../lib/dialogs.mjs';
 import { load } from '../lib/data.mjs';
 const { lang } = Astro.props as { lang: 'en' | 'ja' };
-const ja = lang === 'ja', t = (en: string, j: string) => (ja ? j : en);
-const all = load('companies').items, rules = all.filter((i) => (D as any)[i.id]), before = all.filter((i) => i.group === 'before-screens');
-const first = 1;
-const year = (r: any) => (r.period.end ? r.period.start : t('Now', '現行'));
+const ja = lang === 'ja', t = (en: string, j: string) => (ja ? j : en), dialogs = D as any;
+const all = load('companies').items;
+const entries = all.filter((i) => dialogs[i.id]).map((r) => {
+  const year = r.period.end ? String(r.period.start) : t('Now', '現行'), name = dialogs[r.id].name;
+  return { key: r.id, label: name, sub: year, big: year, title: r.title[lang], text: r.summary[lang], html: dialogs[r.id].html(t), alt: t(`The delete question in the style of ${name}`, `${name} 流の削除の確認`), note: r };
+});
 ---
-<section class="group" id="companies">
-  <h2>{t('One question, ten rulebooks', '同じ質問を、10冊のルールブックで')}</h2>
-  <p class="lead">{t('Each of these firms published how to ask “delete this file?”. Watch where Delete sits and which button Enter presses.', 'どの会社も「このファイルを削除しますか」の聞き方を公開しています。削除ボタンの位置と、Enterで押されるボタンの違いを見てください。')}</p>
-  <div class="co" data-exhibit>
-    <div>
-      {rules.map((r, i) => <div class="who" data-i={i} hidden={i !== first}><p class="yr">{year(r)}</p><h3>{r.title[lang]}</h3><p>{r.summary[lang]}</p></div>)}
-    </div>
-    <div class="co-stage" data-audit-ignore>{rules.map((r, i) => <div class="dg" data-co={r.id} data-i={i} hidden={i !== first} role="img" aria-label={t(`The delete question in the style of ${(D as any)[r.id].name}`, `${(D as any)[r.id].name} 流の削除の確認`)} set:html={(D as any)[r.id].html(t)} />)}</div>
-  </div>
-  <div class="co-row" role="group" aria-label={t('Pick a rulebook', 'ルールブックを選ぶ')}>
-    {rules.map((r, i) => <button type="button" data-i={i} aria-pressed={i === first ? 'true' : 'false'}>{(D as any)[r.id].name}<span>{year(r)}</span></button>)}
-  </div>
-  <div class="co-notes">{rules.map((r, i) => <div data-i={i} hidden={i !== first}><Item item={{ ...r, title: { [lang]: t('Why, and what to borrow', 'その理由と、使えるところ') }, summary: { [lang]: '' } }} lang={lang} /></div>)}</div>
+<Exhibit id="companies" kind="dg" lang={lang} entries={entries} first={1}
+  heading={t('One question, ten rulebooks', '同じ質問を、10冊のルールブックで')}
+  lead={t('Each of these firms published how to ask “delete this file?”. Watch where Delete sits and which button Enter presses.', 'どの会社も「このファイルを削除しますか」の聞き方を公開しています。削除ボタンの位置と、Enterで押されるボタンの違いを見てください。')}
+  pick={t('Pick a rulebook', 'ルールブックを選ぶ')} more={t('Why, and what to borrow', 'その理由と、使えるところ')}>
   <h2 class="sub2">{t('Before screens', '画面が生まれる前')}</h2>
-  {before.map((n) => <Item item={{ ...n, title: { [lang]: `${n.title[lang]} (${n.period.start}${ja ? '〜' : '–'}${n.period.end ?? t('now', '')})` } }} lang={lang} />)}
-</section>
-<script>
-  const root = document.getElementById('companies')!;
-  const buttons = [...root.querySelectorAll<HTMLButtonElement>('.co-row button')];
-  const show = (i: number) => {
-    buttons.forEach((b, n) => b.setAttribute('aria-pressed', String(n === i)));
-    root.querySelectorAll<HTMLElement>('[data-i]:not(button)').forEach((e) => { e.hidden = e.dataset.i !== String(i); });
-  };
-  buttons.forEach((b, i) => {
-    b.addEventListener('click', () => show(i));
-    b.addEventListener('keydown', (e) => { const n = i + ({ ArrowRight: 1, ArrowLeft: -1 }[e.key] ?? 0); if (n !== i && buttons[n]) { e.preventDefault(); show(n); buttons[n].focus(); } });
-  });
-</script>
+  {all.filter((i) => i.group === 'before-screens').map((n) => <Item item={{ ...n, title: { [lang]: `${n.title[lang]} (${n.period.start}${ja ? '〜' : '–'}${n.period.end ?? t('now', '')})` } }} lang={lang} />)}
+</Exhibit>

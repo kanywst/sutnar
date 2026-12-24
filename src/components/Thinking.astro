@@ -1,0 +1,18 @@
+---
+import '../styles/thinking.css';
+import Exhibit from './Exhibit.astro';
+import { screens } from '../lib/thinking.mjs';
+import { load } from '../lib/data.mjs';
+const { lang } = Astro.props as { lang: 'en' | 'ja' };
+const ja = lang === 'ja', t = (en: string, j: string) => (ja ? j : en);
+const d = load('thinking') as any, html = screens(t) as Record<string, string>;
+const short = (s: string) => s.split(/[:：]/)[0];
+const entries = [
+  { key: 'original', label: t('As it was', '元の画面'), big: t('A roastery’s order screen, before anyone thought about it', '何も考えずに作った、焙煎所の注文画面'), title: '', text: t('Seven orders, one button, a chart and a notification. Every version here starts from this one.', '注文7件、ボタン1つ、グラフ、通知。ほかの画面はすべてここから変えています。'), html: html.original, alt: t('The original order screen', '元の注文画面') },
+  ...d.items.map((i: any) => ({ key: i.id, label: short(i.title[lang]), big: i.question[lang], title: i.title[lang], text: i.summary[lang], html: html[i.id], alt: t(`The order screen after: ${i.title.en}`, `「${i.title.ja}」で変えた注文画面`), note: i })),
+];
+---
+<Exhibit id="thinking" kind="th" lang={lang} entries={entries} first={entries.findIndex((e) => e.key === 'think-information-design')}
+  heading={t('Twenty ways to think about one screen', '1つの画面を、20の考え方で')}
+  lead={t('Each way of thinking asks its own question. Pick one and see what it does to the same order screen.', '考え方ごとに、画面への問いが違います。選ぶと、同じ注文画面がどう変わるかが見えます。')}
+  pick={t('Pick a way of thinking', '考え方を選ぶ')} more={t('Where it comes from, and how to use it', '生まれた背景と、使い方')} />
