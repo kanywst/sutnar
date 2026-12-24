@@ -68,11 +68,15 @@ const make = async () => {
   ok('a shared link restores the choice and writes the brief', r.on === 'look-terminal-mono,layout-board,feature-undo' && r.note === 'feature-undo' && r.brief.includes('feature-undo') && r.brief.length > 400, r);
   await q.fill('#mk-what', '読書記録アプリ'); ok('what you type is in the brief', (await q.locator('.mk-brief pre').innerText()).includes('読書記録アプリ'));
 };
+const oss = async () => {
+  const p = await open(''), r = await p.evaluate(async () => { const wrong = []; let n = 0; for (const d of document.querySelectorAll('.shots')) for (const b of d.querySelectorAll('[data-set]')) { b.click(); n++; const v = [...d.querySelectorAll('figure')].filter((f) => getComputedStyle(f).display !== 'none'); const img = v[0]?.querySelector('img'); if (img) { img.loading = 'eager'; await img.decode().catch(() => {}); } if (v.length !== 1 || v[0].dataset.year !== b.dataset.set || !img.naturalWidth) wrong.push(d.dataset.demo + b.dataset.set); } return { n, wrong }; });
+  ok(`${r.n} open source screenshots, one shown at a time`, r.n >= 39 && !r.wrong.length, r);
+};
 const audit = async () => {
   const page = await open('agents/'); await page.click('#run');
   const t = await page.locator('#out').innerText(); ok('the audit button reports counts', /^fail 0, warn \d+, look \d+/.test(t), t.slice(0, 120));
 };
-const results = await Promise.allSettled([...pages, eras(), ...demos, thinking(), make(), audit()]);
+const results = await Promise.allSettled([...pages, eras(), ...demos, thinking(), make(), oss(), audit()]);
 results.filter((r) => r.status === 'rejected').forEach((r) => ok('run', false, r.reason.message));
 const ids = {}; 
 const dead = (await Promise.all([...new Set([...links].map((l) => l.split('#')[0]))].map(async (u) => { const r = await fetch(u); ids[u] = await r.text(); return r.ok ? null : u; }))).filter(Boolean);

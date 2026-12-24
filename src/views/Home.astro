@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Sources from '../components/Sources.astro';
 import Item from '../components/Item.astro';
+import Oss from '../components/Oss.astro';
 import Companies from '../components/Companies.astro';
 import '../styles/eras.css';
 import '../styles/home.css';
@@ -58,6 +59,8 @@ const app = appHtml(lang);
   </section>
 
   <Companies lang={lang} />
+
+  <Oss lang={lang} />
 
   <section class="group" id="underneath">
     <h2>{ja ? '見た目の裏で変わったこと' : 'What changed underneath'}</h2>

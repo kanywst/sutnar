@@ -1,0 +1,1993 @@
+{
+ "topic": "oss",
+ "asOf": "2026-12-24",
+ "items": [
+  {
+   "id": "oss-react",
+   "group": "oss-site",
+   "title": {
+    "en": "React: from \"download\" to \"learn\"",
+    "ja": "React: 「ダウンロード」から「学ぶ」へ"
+   },
+   "period": {
+    "start": 2013,
+    "end": null
+   },
+   "summary": {
+    "en": "In 2013 the first screen was a name, one line and a button to download a file. By 2018 the download button was gone, and in 2026 the two buttons are \"Learn React\" and \"API Reference\".",
+    "ja": "2013年の最初の画面は、名前と1行の説明、そしてファイルをダウンロードするボタンでした。2018年にはダウンロードのボタンが消え、2026年のボタンは「Learn React」と「API Reference」の2つです。"
+   },
+   "why": {
+    "en": "The site became the documentation. New readers had been learning React twice, once with classes and once with Hooks, so the 2023 site was rebuilt around one course. Package managers replacing file downloads is our inference for the lost button.",
+    "ja": "サイトの中心がドキュメントに移ったためです。以前の読者はクラスとHooksで二度学ぶ必要があり、2023年のサイトは1本の学習コースを軸に作り直されました。ダウンロードのボタンが消えたのはパッケージマネージャーが普及したため、というのは本調査の推測です。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "In 2023 the team moved to react.dev and rewrote the home page to say why React is useful today.",
+      "ja": "2023年にreact.devへ移り、いまReactを使う理由が伝わるようにトップページを書き直しました。"
+     },
+     "url": "https://react.dev/blog/2023/03/16/introducing-react-dev",
+     "sourceTitle": "Introducing react.dev",
+     "publisher": "React",
+     "date": "2023-03-16",
+     "quote": "We’ve refreshed the React homepage to reflect why we think React is a great way to create user interfaces today",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The rebuild answered a teaching problem: people had to learn React twice.",
+      "ja": "作り直しの理由は教え方の問題でした。読者がReactを二度学ぶことになっていたのです。"
+     },
+     "url": "https://react.dev/blog/2023/03/16/introducing-react-dev",
+     "sourceTitle": "Introducing react.dev",
+     "publisher": "React",
+     "date": "2023-03-16",
+     "quote": "New readers had to learn React twice: once with class components and then once again with Hooks.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The home page was proposed in public as a pull request that asked for comments.",
+      "ja": "新しいトップページは、意見を求めるプルリクエストとして公開の場で提案されました。"
+     },
+     "url": "https://github.com/reactjs/react.dev/pull/5501",
+     "sourceTitle": "[Beta] Homepage (#5501)",
+     "publisher": "GitHub, reactjs/react.dev",
+     "date": "2023-03-16",
+     "quote": "RFC - adds a more traditional homepage with a topbar nav.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "A Redux maintainer described the September 2017 site as a Gatsby rebuild of the old Jekyll site, with live editors on the front page.",
+      "ja": "2017年9月のサイトは、Jekyll製の旧サイトをGatsbyで作り直したもので、トップページにその場で動くエディターがあると、Reduxのメンテナーが説明しています。"
+     },
+     "url": "https://news.ycombinator.com/item?id=15366522",
+     "sourceTitle": "New React website (comment by acemarke)",
+     "publisher": "Hacker News",
+     "date": "2017-09-29",
+     "quote": "has a bunch of nice tweaks and improvements overall, like the live component editors on the front page",
+     "strength": "secondary"
+    }
+   ],
+   "caveat": {
+    "en": "React had company money and full-time writers. A small project cannot copy the 2023 site, but it can copy the order: say what it is, then where to start.",
+    "ja": "Reactには企業の資金と専任の書き手がいます。小さなプロジェクトが2023年のサイトをそのまままねることはできませんが、「何であるか」の次に「どこから始めるか」を置く順番はまねられます。"
+   },
+   "visual": {
+    "en": "Flip through the shots in one frame, oldest first, with the firstScreen label above the picture.",
+    "ja": ""
+   },
+   "rule": {
+    "do": {
+     "en": "Make the main button the first step a new user really takes today.",
+     "ja": "主ボタンは、いまの新しい利用者が実際に最初に行う操作にします。"
+    },
+    "avoid": {
+     "en": "Keeping a download button after most people install another way.",
+     "ja": "多くの人が別の方法で導入するようになった後も、ダウンロードのボタンを残すこと。"
+    },
+    "check": {
+     "en": "Compare the main button with the first step in the getting-started guide; they should lead to the same place."
+    },
+    "level": "should"
+   },
+   "shots": [
+    {
+     "year": 2013,
+     "version": "v0.3.1",
+     "src": "oss/react/2013.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "Dark header with the word React, the line \"A JavaScript library for building user interfaces\" and two red buttons",
+      "ja": "暗い帯にReactの文字と「A JavaScript library for building user interfaces」の1行、赤いボタンが2つ並ぶ画面"
+     },
+     "firstScreen": {
+      "en": "One-line pitch and a download button",
+      "ja": "1行の説明とダウンロード"
+     },
+     "note": {
+      "en": "One of the two equal buttons downloads version 0.3.1, and a code sample starts right below the three benefits.",
+      "ja": "同じ大きさの2つのボタンの片方がバージョン0.3.1のダウンロードで、3つの利点のすぐ下からコード例が始まります。"
+     },
+     "source": "https://github.com/facebook/react/commit/1d628ef20751f2be85df738fa17e5de47b9f89a2",
+     "method": {
+      "en": "Static HTML at this commit, opened locally with Chromium at 1280px wide.",
+      "ja": "このコミットの静的HTMLを手元で開き、Chromiumで幅1280pxで撮影しました。"
+     },
+     "author": "Meta (Facebook) and React contributors",
+     "license": "Apache License 2.0",
+     "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+     "year": 2015,
+     "version": "v0.13.1",
+     "src": "oss/react/2015.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "The same dark header with Get Started and Download React v0.13.1; three columns titled Just the UI, Virtual DOM and Data Flow",
+      "ja": "同じ暗い帯にGet StartedとDownload React v0.13.1、下にJust the UI、Virtual DOM、Data Flowの3列"
+     },
+     "firstScreen": {
+      "en": "One-line pitch and a download button",
+      "ja": "1行の説明とダウンロード"
+     },
+     "note": {
+      "en": "The layout is the same, but the three benefits now name mechanisms such as the virtual DOM.",
+      "ja": "配置は同じですが、3つの利点が「Virtual DOM」などの仕組みの名前に変わりました。"
+     },
+     "source": "https://arquivo.pt/noFrame/replay/20150410020726/http://facebook.github.io/react/",
+     "method": {
+      "en": "Taken with Chromium at 1280px wide from the copy archived by Arquivo.pt on 2015-04-10.",
+      "ja": "Arquivo.pt(ポルトガルのウェブアーカイブ)が2015-04-10に保存した版を、Chromiumで幅1280pxで撮影しました。"
+     },
+     "author": "Meta (Facebook) and React contributors",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "year": 2018,
+     "version": "v16.3.2",
+     "src": "oss/react/2018.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "Dark blue header with a large faint React logo, a cyan Get Started button and a Take the Tutorial link",
+      "ja": "濃紺の帯に薄く大きなReactのロゴ、水色のGet StartedボタンとTake the Tutorialのリンク"
+     },
+     "firstScreen": {
+      "en": "One-line pitch, then a tutorial",
+      "ja": "1行の説明とチュートリアル"
+     },
+     "note": {
+      "en": "The download button is gone; its place is taken by a tutorial link, and search sits in the header.",
+      "ja": "ダウンロードのボタンがなくなり、代わりにチュートリアルへのリンクが入りました。ヘッダーには検索があります。"
+     },
+     "source": "https://arquivo.pt/noFrame/replay/20180418055812/https://reactjs.org/",
+     "method": {
+      "en": "Taken with Chromium at 1280px wide from the copy archived by Arquivo.pt on 2018-04-18.",
+      "ja": "Arquivo.pt(ポルトガルのウェブアーカイブ)が2018-04-18に保存した版を、Chromiumで幅1280pxで撮影しました。"
+     },
+     "author": "Meta (Facebook) and React contributors",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "year": 2026,
+     "version": "v19.3",
+     "src": "oss/react/2026.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "White page with the React logo, the line \"The library for web and native user interfaces\" and buttons Learn React and API Reference",
+      "ja": "白い背景にReactのロゴと「The library for web and native user interfaces」、Learn ReactとAPI Referenceのボタン"
+     },
+     "firstScreen": {
+      "en": "Logo, one line, learn or look up",
+      "ja": "ロゴと1行、学ぶか調べるか"
+     },
+     "note": {
+      "en": "The pitch now says \"web and native\", and the two buttons separate learners from people who look things up.",
+      "ja": "説明が「webとネイティブ」に広がり、2つのボタンが「学ぶ人」と「調べる人」を分けています。"
+     },
+     "source": "https://react.dev/",
+     "method": {
+      "en": "Taken from the live site with Chromium at 1280px wide on 24 December 2026.",
+      "ja": "2026年12月24日に、公開中のサイトをChromiumで幅1280pxで撮影しました。"
+     },
+     "author": "Meta (Facebook) and React contributors",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "id": "oss-vue",
+   "group": "oss-site",
+   "title": {
+    "en": "Vue.js: sponsors move above the fold",
+    "ja": "Vue.js: スポンサーが最初の画面に上がる"
+   },
+   "period": {
+    "start": 2015,
+    "end": null
+   },
+   "summary": {
+    "en": "The first screen began as a logo, a tagline and an install button. In 2017 it became a slogan with sponsor logos at the bottom, and by 2020 one sponsor stood right under the buttons. In 2026 that slot is empty and says so.",
+    "ja": "最初の画面は、ロゴと説明とインストールのボタンだけでした。2017年にはスローガンの下にスポンサーのロゴが並び、2020年には1社のロゴがボタンのすぐ下に入ります。2026年はその枠が空いていて、募集中と書かれています。"
+   },
+   "why": {
+    "en": "Vue has no parent company. Its author went full time in 2016, and the project lives on sponsors, so the best place on the page became something to offer them.",
+    "ja": "Vueには親会社がありません。作者は2016年に専業になり、開発はスポンサーに支えられています。そのため、ページで一番目立つ場所がスポンサーへの見返りになりました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "The author says he has worked on Vue full time since 2016 with community money.",
+      "ja": "作者は、2016年から専業でVueに取り組み、いまはコミュニティーの資金で成り立っていると書いています。"
+     },
+     "url": "https://github.com/readme/stories/evan-you",
+     "sourceTitle": "Evan You",
+     "publisher": "The ReadME Project, GitHub",
+     "date": null,
+     "quote": "I committed to Vue full-time in 2016--it’s now fully funded by the community.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "A commit in November 2017 moved one sponsor into the first screen on purpose.",
+      "ja": "2017年11月のコミットで、1社のスポンサーを意図して最初の画面に上げています。"
+     },
+     "url": "https://github.com/vuejs/v2.vuejs.org/commit/89b9c0fec8061585ec0f78c009c2ed10cb0cdf08",
+     "sourceTitle": "update sponsors: lift stdlib above the fold",
+     "publisher": "GitHub, vuejs/v2.vuejs.org",
+     "date": "2017-11-07",
+     "quote": "update sponsors: lift stdlib above the fold",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "That place is now a listed benefit for a single sponsor.",
+      "ja": "その場所は、いまでは1社限定の特典として明記されています。"
+     },
+     "url": "https://vuejs.org/sponsor/",
+     "sourceTitle": "Become a Vue.js Sponsor",
+     "publisher": "Vue.js",
+     "date": null,
+     "quote": "Above the fold logo placement on the front page of vuejs.org.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "In 2022 the main documentation was reworked along with the switch to Vue 3.",
+      "ja": "2022年には、Vue 3を標準にするのに合わせて、主要なドキュメントも作り直されました。"
+     },
+     "url": "https://blog.vuejs.org/posts/vue-3-as-the-new-default",
+     "sourceTitle": "Vue 3 as the New Default",
+     "publisher": "The Vue Point",
+     "date": "2022-01-20",
+     "quote": "We also completely reworked the main documentation.",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "A sponsor logo in the first screen can look like part of the product. Vue labels it \"Special Sponsor\", and that label is what makes it acceptable.",
+    "ja": "最初の画面にあるスポンサーのロゴは、製品の一部に見えることがあります。Vueは「Special Sponsor」と書き添えていて、この表示があるから誤解を避けられています。"
+   },
+   "visual": {
+    "en": "Flip through the shots in one frame, oldest first, with the firstScreen label above the picture.",
+    "ja": ""
+   },
+   "rule": {
+    "do": {
+     "en": "Label sponsors as sponsors, and keep what the project is and how to start above them.",
+     "ja": "スポンサーにはスポンサーと書き添え、何のプロジェクトか、どう始めるかをその上に置きます。"
+    },
+    "avoid": {
+     "en": "Showing a paid logo without a label next to the main buttons.",
+     "ja": "有料のロゴを、表示なしで主ボタンの隣に置くこと。"
+    },
+    "check": {
+     "en": "Every paid logo has a visible word such as Sponsor within the same block, and the main button comes before it in the DOM."
+    },
+    "level": "should"
+   },
+   "shots": [
+    {
+     "year": 2015,
+     "version": "v0.11.10",
+     "src": "oss/vue/2015.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "White page with the green V logo, Vue.js, MVVM Made Simple, and buttons Get Vue.js v0.11.10 and Source on GitHub",
+      "ja": "白い背景に緑のVのロゴ、Vue.js、MVVM Made Simple、Get Vue.js v0.11.10とSource on GitHubのボタン"
+     },
+     "firstScreen": {
+      "en": "Logo, tagline, install button",
+      "ja": "ロゴ、短い説明、入手ボタン"
+     },
+     "note": {
+      "en": "Nothing but the project: the tagline \"MVVM Made Simple\" and a button for one exact version.",
+      "ja": "プロジェクトのことだけが書かれています。「MVVM Made Simple」という短い説明と、特定のバージョンを入手するボタンです。"
+     },
+     "source": "https://011.vuejs.org/",
+     "method": {
+      "en": "Taken on 24 December 2026 from the old version that Vue still hosts. Share counters are current, not from 2015.",
+      "ja": "2026年12月24日に、Vueが公開し続けている旧版を撮影しました。共有ボタンの数字は2015年のものではありません。"
+     },
+     "author": "Evan You and Vue.js contributors",
+     "license": "MIT",
+     "licenseUrl": "https://github.com/vuejs/v2.vuejs.org/blob/master/LICENSE"
+    },
+    {
+     "year": 2017,
+     "version": "v2.x",
+     "src": "oss/vue/2017.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "Logo beside The Progressive JavaScript Framework, three benefits, and a grey band titled Proudly sponsored by",
+      "ja": "ロゴの横にThe Progressive JavaScript Framework、3つの利点、その下にProudly sponsored byと書かれた灰色の帯"
+     },
+     "firstScreen": {
+      "en": "Slogan, benefits, sponsor band",
+      "ja": "スローガン、利点、スポンサーの帯"
+     },
+     "note": {
+      "en": "The slogan \"The Progressive JavaScript Framework\" arrives, and sponsor logos fill the lower edge. One logo did not load in the archive.",
+      "ja": "「The Progressive JavaScript Framework」というスローガンが登場し、画面の下端にスポンサーのロゴが並びます。ロゴの1つはアーカイブに残っていませんでした。"
+     },
+     "source": "https://arquivo.pt/noFrame/replay/20170606181031/https://vuejs.org/",
+     "method": {
+      "en": "Taken with Chromium at 1280px wide from the copy archived by Arquivo.pt on 2017-06-06.",
+      "ja": "Arquivo.pt(ポルトガルのウェブアーカイブ)が2017-06-06に保存した版を、Chromiumで幅1280pxで撮影しました。"
+     },
+     "author": "Evan You and Vue.js contributors",
+     "license": "MIT",
+     "licenseUrl": "https://github.com/vuejs/v2.vuejs.org/blob/master/LICENSE"
+    },
+    {
+     "year": 2020,
+     "version": "v2.x",
+     "src": "oss/vue/2020.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "The same slogan with three buttons, then Special Sponsor with the Standard Library logo above the three benefits",
+      "ja": "同じスローガンと3つのボタン、その下にSpecial SponsorとしてStandard Libraryのロゴ、さらに下に3つの利点"
+     },
+     "firstScreen": {
+      "en": "Slogan, video, one sponsor",
+      "ja": "スローガン、動画、スポンサー1社"
+     },
+     "note": {
+      "en": "One sponsor now stands between the buttons and the benefits, and the first button opens a \"Why Vue.js?\" video.",
+      "ja": "ボタンと利点の間に1社のスポンサーが入りました。先頭のボタンは「Why Vue.js?」の動画を開きます。"
+     },
+     "source": "https://arquivo.pt/noFrame/replay/20200112222024/https://vuejs.org/",
+     "method": {
+      "en": "Taken with Chromium at 1280px wide from the copy archived by Arquivo.pt on 2020-01-12.",
+      "ja": "Arquivo.pt(ポルトガルのウェブアーカイブ)が2020-01-12に保存した版を、Chromiumで幅1280pxで撮影しました。"
+     },
+     "author": "Evan You and Vue.js contributors",
+     "license": "MIT",
+     "licenseUrl": "https://github.com/vuejs/v2.vuejs.org/blob/master/LICENSE"
+    },
+    {
+     "year": 2026,
+     "version": "v3.x",
+     "src": "oss/vue/2026.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "Large centred slogan with Progressive in a green to blue gradient, four buttons, and a line saying the Special Sponsor slot is vacant",
+      "ja": "中央に大きなスローガン。Progressiveだけが緑から青のグラデーションです。ボタンが4つと、Special Sponsorの枠が空いているという1行"
+     },
+     "firstScreen": {
+      "en": "Large slogan, then a vacant sponsor slot",
+      "ja": "大きなスローガンと、空いたスポンサー枠"
+     },
+     "note": {
+      "en": "The logo is gone, the slogan fills the width, and one of four buttons is about security updates for the older Vue 2.",
+      "ja": "ロゴの絵が消え、スローガンが横幅いっぱいになりました。4つのボタンの1つは、旧版Vue 2のセキュリティー更新の案内です。"
+     },
+     "source": "https://vuejs.org/",
+     "method": {
+      "en": "Taken from the live site with Chromium at 1280px wide on 24 December 2026.",
+      "ja": "2026年12月24日に、公開中のサイトをChromiumで幅1280pxで撮影しました。"
+     },
+     "author": "Evan You and Vue documentation contributors",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "id": "oss-node",
+   "group": "oss-site",
+   "title": {
+    "en": "Node.js: code, then logos, then downloads, then code again",
+    "ja": "Node.js: コードから企業ロゴ、ダウンロード、そしてまたコードへ"
+   },
+   "period": {
+    "start": 2009,
+    "end": null
+   },
+   "summary": {
+    "en": "The 2009 page opened with ten lines of server code. The 2012 page showed four large companies, the 2018 page was two download buttons, and the 2026 page puts a tabbed code sample back beside the download button.",
+    "ja": "2009年のページは、10行ほどのサーバーのコードで始まりました。2012年は大企業4社の声、2018年は2つのダウンロードボタンが中心です。2026年には、ダウンロードの隣にタブ付きのコード例が戻ってきました。"
+   },
+   "why": {
+    "en": "Each version spoke to a new reader: hackers first, then companies, then millions who only wanted the file. The volunteer team replaced the third design because it was stale and its templates were hard to extend.",
+    "ja": "読者が変わるたびに、画面も変わりました。最初は技術者、次に企業、その次はファイルだけが欲しい大勢の人です。ボランティアのチームは、デザインが古くなり、テンプレートの拡張も難しくなったため、3つ目の画面を作り直しました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "The team dates the plain download-and-docs home page to late 2011 and kept that idea for over twelve years.",
+      "ja": "チームによると、ダウンロードとドキュメント中心の実用的なトップページは2011年の終わりに生まれ、12年以上続きました。"
+     },
+     "url": "https://nodejs.org/en/blog/announcements/diving-into-the-nodejs-website-redesign",
+     "sourceTitle": "Diving into the Node.js Website Redesign",
+     "publisher": "Node.js",
+     "date": null,
+     "quote": "A design resembling the utilitarian download and docs homepage first appeared in late 2011.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "A first redesign on a separate domain and repository failed.",
+      "ja": "別のドメインと別のリポジトリーで始めた最初の作り直しは、うまくいきませんでした。"
+     },
+     "url": "https://nodejs.org/en/blog/announcements/diving-into-the-nodejs-website-redesign",
+     "sourceTitle": "Diving into the Node.js Website Redesign",
+     "publisher": "Node.js",
+     "date": null,
+     "quote": "this codebase was not where the community or contributors were",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The foundation paid a designer, and contributors built the result.",
+      "ja": "デザイナーの費用は財団が支援し、実装は貢献者が進めました。"
+     },
+     "url": "https://nodejs.org/en/blog/announcements/diving-into-the-nodejs-website-redesign",
+     "sourceTitle": "Diving into the Node.js Website Redesign",
+     "publisher": "Node.js",
+     "date": null,
+     "quote": "The OpenJS Foundation was kind enough to help fund our redesign with designer Hayden Bleasel.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The technology was swapped first, with the look left unchanged.",
+      "ja": "先に技術だけを入れ替え、見た目は変えませんでした。"
+     },
+     "url": "https://nodejs.org/en/blog/announcements/diving-into-the-nodejs-website-redesign",
+     "sourceTitle": "Diving into the Node.js Website Redesign",
+     "publisher": "Node.js",
+     "date": null,
+     "quote": "the look and feel, content, and authoring experience would remain unchanged",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "The redesign also reset all translations, which had covered almost 20 languages. The team calls that a hard decision.",
+    "ja": "この作り直しでは、約20言語あった翻訳がすべてリセットされました。チームは難しい決断だったと書いています。"
+   },
+   "visual": {
+    "en": "Flip through the shots in one frame, oldest first, with the firstScreen label above the picture.",
+    "ja": ""
+   },
+   "rule": {
+    "do": {
+     "en": "Change the platform and the look in separate steps, in the repository where contributors already work.",
+     "ja": "基盤の入れ替えと見た目の変更を分け、貢献者がすでにいるリポジトリーで進めます。"
+    },
+    "avoid": {
+     "en": "Starting the new site in a separate repository that nobody visits.",
+     "ja": "誰も見ていない別のリポジトリーで新しいサイトを始めること。"
+    },
+    "check": {
+     "en": "The platform change ships as its own release with no visual difference in screenshots."
+    },
+    "level": "should"
+   },
+   "shots": [
+    {
+     "year": 2009,
+     "version": "September 2009",
+     "src": "oss/node/2009.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "Dark plain page titled Node with a side list of links and a short web server program in coloured code",
+      "ja": "暗い無地のページにNodeの見出し、左にリンクの一覧、色分けされた短いWebサーバーのプログラム"
+     },
+     "firstScreen": {
+      "en": "A working code sample",
+      "ja": "動くコード例"
+     },
+     "note": {
+      "en": "After the line \"Evented I/O for V8 javascript\", the whole pitch is a server you can copy and run.",
+      "ja": "「Evented I/O for V8 javascript」の1行の後は、写して動かせるサーバーのコードがそのまま説明になっています。"
+     },
+     "source": "https://github.com/nodejs/node-v0.x-archive/commit/cfffa0bdd8545224ffb17c7011471f28b6df70e8",
+     "method": {
+      "en": "Static HTML at this commit, opened locally with Chromium at 1280px wide.",
+      "ja": "このコミットの静的HTMLを手元で開き、Chromiumで幅1280pxで撮影しました。"
+     },
+     "author": "Ryan Dahl and Node.js contributors",
+     "license": "MIT",
+     "licenseUrl": "https://github.com/nodejs/node-v0.x-archive/blob/master/LICENSE"
+    },
+    {
+     "year": 2012,
+     "version": "v0.6.x",
+     "src": "oss/node/2012.webp",
+     "width": 1280,
+     "height": 670,
+     "alt": {
+      "en": "Olive page with the green node logo, a paragraph, Download and Docs buttons, and quotes under the logos of Microsoft, eBay, LinkedIn and Yahoo",
+      "ja": "オリーブ色のページに緑のnodeのロゴ、説明文、DownloadとDocsのボタン、Microsoft、eBay、LinkedIn、Yahooのロゴと利用者の声"
+     },
+     "firstScreen": {
+      "en": "Pitch, download, company quotes",
+      "ja": "説明、ダウンロード、企業の声"
+     },
+     "note": {
+      "en": "The code has moved below the fold; four company logos with quotes take its place.",
+      "ja": "コードは画面の外に下がり、代わりに企業4社のロゴと声が入りました。"
+     },
+     "source": "https://github.com/nodejs/node-v0.x-archive/commit/831c8199f66fee18c68fcc56c96767cca5591e61",
+     "method": {
+      "en": "Static HTML at this commit, opened locally with Chromium at 1280px wide. Cropped to 670px high to leave out a photo of a speaker lower down.",
+      "ja": "このコミットの静的HTMLを手元で開き、Chromiumで幅1280pxで撮影しました。下部にある講演者の写真を除くため、高さ670pxで切り取っています。"
+     },
+     "author": "Joyent and Node.js contributors",
+     "license": "MIT",
+     "licenseUrl": "https://github.com/nodejs/node-v0.x-archive/blob/master/LICENSE"
+    },
+    {
+     "year": 2018,
+     "version": "v8 LTS / v10",
+     "src": "oss/node/2018.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "White page with one sentence and two green buttons, 8.11.3 LTS and 10.6.0 Current",
+      "ja": "白いページに1文と、緑のボタンが2つ。8.11.3 LTSと10.6.0 Current"
+     },
+     "firstScreen": {
+      "en": "Two download buttons",
+      "ja": "2つのダウンロードボタン"
+     },
+     "note": {
+      "en": "The page detects the system and offers two versions; \"Recommended For Most Users\" makes the choice for you.",
+      "ja": "使っているOSを判別して2つの版を出します。「Recommended For Most Users」の一言で、どちらを選ぶか迷いません。"
+     },
+     "source": "https://arquivo.pt/noFrame/replay/20180716195528/https://nodejs.org/en/",
+     "method": {
+      "en": "Taken with Chromium at 1280px wide from the copy archived by Arquivo.pt on 2018-07-16. One event banner image is missing.",
+      "ja": "Arquivo.pt(ポルトガルのウェブアーカイブ)が2018-07-16に保存した版を、Chromiumで幅1280pxで撮影しました。イベントの告知画像が1つ欠けています。"
+     },
+     "author": "Node.js Website contributors",
+     "license": "MIT",
+     "licenseUrl": "https://github.com/nodejs/nodejs.org/blob/main/LICENSE"
+    },
+    {
+     "year": 2026,
+     "version": "v26 LTS",
+     "src": "oss/node/2026.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "Run JavaScript Everywhere on the left with a green Get Node.js button, a tabbed code sample on the right, and small partner logos",
+      "ja": "左にRun JavaScript Everywhereと緑のGet Node.jsボタン、右にタブ付きのコード例、下に小さなパートナーのロゴ"
+     },
+     "firstScreen": {
+      "en": "Slogan, download, code sample",
+      "ja": "スローガン、ダウンロード、コード例"
+     },
+     "note": {
+      "en": "Code is back in the first screen, and below the download button sits a link to security support for old versions.",
+      "ja": "コードが最初の画面に戻りました。ダウンロードの下には、古い版のセキュリティーサポートへの案内があります。"
+     },
+     "source": "https://nodejs.org/en",
+     "method": {
+      "en": "Taken from the live site with Chromium at 1280px wide on 24 December 2026.",
+      "ja": "2026年12月24日に、公開中のサイトをChromiumで幅1280pxで撮影しました。"
+     },
+     "author": "Node.js Website contributors",
+     "license": "MIT",
+     "licenseUrl": "https://github.com/nodejs/nodejs.org/blob/main/LICENSE"
+    }
+   ]
+  },
+  {
+   "id": "oss-rust",
+   "group": "oss-site",
+   "title": {
+    "en": "Rust: a feature list becomes a promise, and people object",
+    "ja": "Rust: 機能の一覧から約束へ、そして起きた反発"
+   },
+   "period": {
+    "start": 2011,
+    "end": null
+   },
+   "summary": {
+    "en": "The first page was a table of language features. By 2018 it had an install button and an editable program beside a list of terms. The December 2018 redesign removed the code from the first screen and put \"Why Rust?\" there instead.",
+    "ja": "最初のページは言語機能の表でした。2018年には、用語の一覧の横に、導入ボタンと書き換えられるプログラムが並びます。2018年12月の刷新で最初の画面からコードが消え、「Why Rust?」が入りました。"
+   },
+   "why": {
+    "en": "The core team wanted people beyond systems programmers. A list such as \"zero-cost abstractions\" told them what Rust has, not what they could do with it.",
+    "ja": "コアチームは、システムプログラマー以外の人にも届けたいと考えていました。「ゼロコスト抽象化」のような一覧は、Rustに何があるかは伝えても、何ができるかは伝えていませんでした。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "The team said the old feature list left readers unsure what to use Rust for.",
+      "ja": "以前の機能一覧では、何に使えばよいのか伝わらないと、チームは説明しました。"
+     },
+     "url": "https://blog.rust-lang.org/2018/11/29/a-new-look-for-rust-lang-org/",
+     "sourceTitle": "A new look for rust-lang.org",
+     "publisher": "Rust Blog",
+     "date": "2018-11-29",
+     "quote": "Rust seems neat, but I don’t know what I would actually use it for.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The beta was announced on 29 November 2018, one week before the planned launch.",
+      "ja": "ベータ版の公開は2018年11月29日で、予定した公開日の1週間前でした。"
+     },
+     "url": "https://blog.rust-lang.org/2018/11/29/a-new-look-for-rust-lang-org/",
+     "sourceTitle": "A new look for rust-lang.org",
+     "publisher": "Rust Blog",
+     "date": "2018-11-29",
+     "quote": "We’d like to ship this new site on December 6, with the release of Rust 2018.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The core team later wrote that the release was contested and hard on the people who built it.",
+      "ja": "コアチームは後に、公開時に論争があり、作った人たちにも負担が大きかったと振り返りました。"
+     },
+     "url": "https://blog.rust-lang.org/inside-rust/2020/05/26/website-retrospective/",
+     "sourceTitle": "A retrospective on the 2018 rust-lang.org redesign",
+     "publisher": "Inside Rust Blog",
+     "date": "2020-05-26",
+     "quote": "there was some controversy when it was released, and the project itself was difficult and draining for those involved",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Its main regret about process: feedback was squeezed into the last two weeks.",
+      "ja": "進め方の大きな反省は、意見を集める時期が最後の2週間に集中したことです。"
+     },
+     "url": "https://blog.rust-lang.org/inside-rust/2020/05/26/website-retrospective/",
+     "sourceTitle": "A retrospective on the 2018 rust-lang.org redesign",
+     "publisher": "Inside Rust Blog",
+     "date": "2020-05-26",
+     "quote": "if it had been collected during the whole project, rather than being compressed into the final two weeks",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Part of the reaction crossed the line into harassment of the developers.",
+      "ja": "反発の一部は、開発者への嫌がらせにまで発展しました。"
+     },
+     "url": "https://blog.rust-lang.org/inside-rust/2020/05/26/website-retrospective/",
+     "sourceTitle": "A retrospective on the 2018 rust-lang.org redesign",
+     "publisher": "Inside Rust Blog",
+     "date": "2020-05-26",
+     "quote": "this became harassment of the website developers",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "The new design stayed. The 2026 page has the same structure as the 2019 one, with a reworded slogan and slightly different colours, so the protest changed how the team works more than how the page looks. The retrospective is the core team's own account.",
+    "ja": "新しいデザインは残りました。2026年のページは2019年と同じ構成で、スローガンの言い回しと色が少し変わった程度です。反発が変えたのは、見た目よりも進め方でした。なお、振り返りの記事はコアチーム自身の説明です。"
+   },
+   "visual": {
+    "en": "Flip through the shots in one frame, oldest first, with the firstScreen label above the picture.",
+    "ja": ""
+   },
+   "rule": {
+    "do": {
+     "en": "Publish the goals and constraints first, and ask for feedback long before the launch date.",
+     "ja": "目的と制約を先に公開し、公開日よりずっと前から意見を集めます。"
+    },
+    "avoid": {
+     "en": "Showing a finished redesign to the community one week before it ships.",
+     "ja": "完成した新デザインを、公開の1週間前に初めて見せること。"
+    },
+    "check": {
+     "en": "There is a public page that states goals and constraints, dated before the first mock-up."
+    },
+    "level": "should"
+   },
+   "shots": [
+    {
+     "year": 2011,
+     "version": "before 0.1",
+     "src": "oss/rust/2011.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "Rust gear logo, the words a safe, concurrent, practical language, two paragraphs and a table of language features",
+      "ja": "歯車のロゴとa safe, concurrent, practical languageの文字、2段落の説明、言語機能の表"
+     },
+     "firstScreen": {
+      "en": "A table of language features",
+      "ja": "言語機能の表"
+     },
+     "note": {
+      "en": "Thirteen rows from \"Compilation model\" to \"License\" come before any code or download.",
+      "ja": "「Compilation model」から「License」まで13行の表が、コードや入手方法より先に来ます。"
+     },
+     "source": "https://github.com/rust-lang/prev.rust-lang.org/commit/61275f1dbca0e1a524f16d8cf741bf47c56ea287",
+     "method": {
+      "en": "Static HTML at this commit, opened locally with Chromium at 1280px wide. The \"Fork me on GitHub\" ribbon image no longer loads.",
+      "ja": "このコミットの静的HTMLを手元で開き、Chromiumで幅1280pxで撮影しました。右上の「Fork me on GitHub」の画像は、もう読み込めません。"
+     },
+     "author": "The Rust Project contributors",
+     "license": "MIT",
+     "licenseUrl": "https://github.com/rust-lang/prev.rust-lang.org/blob/master/LICENSE-MIT"
+    },
+    {
+     "year": 2018,
+     "version": "1.27.1",
+     "src": "oss/rust/2018.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "One bold sentence about speed, segfaults and thread safety, a blue Install Rust 1.27.1 button, a list of nine features and a code box with a Run button",
+      "ja": "速度とメモリー安全とスレッド安全を述べる1文、青いInstall Rust 1.27.1のボタン、9つの機能の一覧、Runボタン付きのコード"
+     },
+     "firstScreen": {
+      "en": "Pitch, install button, runnable code",
+      "ja": "説明、導入ボタン、実行できるコード"
+     },
+     "note": {
+      "en": "The code box says it is editable and runnable, and it greets you in many languages.",
+      "ja": "コード欄はその場で書き換えて実行でき、いろいろな言語であいさつを表示します。"
+     },
+     "source": "https://arquivo.pt/noFrame/replay/20180718080451/https://www.rust-lang.org/en-US/",
+     "method": {
+      "en": "Taken with Chromium at 1280px wide from the copy archived by Arquivo.pt on 2018-07-18. Some web fonts are missing.",
+      "ja": "Arquivo.pt(ポルトガルのウェブアーカイブ)が2018-07-18に保存した版を、Chromiumで幅1280pxで撮影しました。一部のWebフォントが欠けています。"
+     },
+     "author": "The Rust Project contributors",
+     "license": "MIT",
+     "licenseUrl": "https://github.com/rust-lang/prev.rust-lang.org/blob/master/LICENSE-MIT"
+    },
+    {
+     "year": 2019,
+     "version": "1.32.0",
+     "src": "oss/rust/2019.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "Heavy slab-serif Rust title, Empowering everyone to build reliable and efficient software, a yellow Get Started button, a red banner and a green Why Rust? section",
+      "ja": "極太のRustの文字、Empowering everyone to build reliable and efficient software、黄色いGet Startedボタン、赤い告知の帯、緑のWhy Rust?の区画"
+     },
+     "firstScreen": {
+      "en": "Slogan, start button, \"Why Rust?\"",
+      "ja": "スローガン、開始ボタン、「Why Rust?」"
+     },
+     "note": {
+      "en": "The code sample is gone from the first screen; three words, Performance, Reliability and Productivity, replace the feature list.",
+      "ja": "最初の画面からコード例が消え、機能の一覧はPerformance、Reliability、Productivityの3語に置き換わりました。"
+     },
+     "source": "https://arquivo.pt/noFrame/replay/20190126055857/https://www.rust-lang.org/",
+     "method": {
+      "en": "Taken with Chromium at 1280px wide from the copy archived by Arquivo.pt on 2019-01-26. Some web fonts are missing.",
+      "ja": "Arquivo.pt(ポルトガルのウェブアーカイブ)が2019-01-26に保存した版を、Chromiumで幅1280pxで撮影しました。一部のWebフォントが欠けています。"
+     },
+     "author": "The Rust Project contributors",
+     "license": "MIT",
+     "licenseUrl": "https://github.com/rust-lang/www.rust-lang.org/blob/main/LICENSE-MIT"
+    },
+    {
+     "year": 2026,
+     "version": "1.101.0",
+     "src": "oss/rust/2026.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "The same layout as 2019 with a wider yellow button, a deeper green section and a language selector",
+      "ja": "2019年と同じ配置で、黄色いボタンが広がり、緑が濃くなり、言語の選択欄が付いた画面"
+     },
+     "firstScreen": {
+      "en": "Slogan, start button, \"Why Rust?\"",
+      "ja": "スローガン、開始ボタン、「Why Rust?」"
+     },
+     "note": {
+      "en": "Seven years later the order is unchanged; the header has gained Playground, Funding and a language menu.",
+      "ja": "7年たっても並び順は同じです。ヘッダーにはPlayground、Funding、言語の切り替えが増えました。"
+     },
+     "source": "https://rust-lang.org/",
+     "method": {
+      "en": "Taken from the live site with Chromium at 1280px wide on 24 December 2026.",
+      "ja": "2026年12月24日に、公開中のサイトをChromiumで幅1280pxで撮影しました。"
+     },
+     "author": "The Rust Project contributors",
+     "license": "MIT",
+     "licenseUrl": "https://github.com/rust-lang/www.rust-lang.org/blob/main/LICENSE-MIT"
+    }
+   ]
+  },
+  {
+   "id": "oss-bootstrap",
+   "group": "oss-site",
+   "title": {
+    "en": "Bootstrap: from a copied link tag to a button for agents",
+    "ja": "Bootstrap: linkタグのコピーからエージェント用ボタンへ"
+   },
+   "period": {
+    "start": 2011,
+    "end": null
+   },
+   "summary": {
+    "en": "How to install is the constant; its form changes. In 2011 it was a link tag to paste, in 2013 a download, in 2024 an npm command. In 2026 a \"For Agents\" menu stands beside the npm command.",
+    "ja": "導入方法を最初に見せる点は変わらず、その形だけが変わってきました。2011年は貼り付けるlinkタグ、2013年はダウンロード、2024年はnpmのコマンドです。2026年には、npmのコマンドの隣に「For Agents」メニューが並びました。"
+   },
+   "why": {
+    "en": "Bootstrap has redrawn its home page with most major releases, so each page shows how people of that time added a library to a project.",
+    "ja": "Bootstrapは大きな版が出るたびにトップページを作り直してきました。そのため、各時代の人がライブラリーをどう導入していたかが、そのまま画面に表れています。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "In 2022 the home page was rewritten to show more of the features.",
+      "ja": "2022年に、機能をもっと見せるためにトップページが書き直されました。"
+     },
+     "url": "https://blog.getbootstrap.com/2022/05/13/bootstrap-5-2-0-beta/",
+     "sourceTitle": "Bootstrap 5.2.0 beta",
+     "publisher": "Bootstrap Blog",
+     "date": "2022-05-13",
+     "quote": "We’ve rewritten our entire homepage to better show off all the awesome features of Bootstrap.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "In July 2026 version 6 replaced that page with a much simpler one.",
+      "ja": "2026年7月、バージョン6でトップページはずっと簡素なものになりました。"
+     },
+     "url": "https://github.com/twbs/bootstrap/pull/42672",
+     "sourceTitle": "v6: Simple homepage (#42672)",
+     "publisher": "GitHub, twbs/bootstrap",
+     "date": "2026-07-14",
+     "quote": "Simplified homepage with commented out blog post link that will share all the relevant details on v6 changes and plans.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "In August 2026 a menu for AI agents was added next to the install command.",
+      "ja": "2026年8月には、導入コマンドの隣にAIエージェント用のメニューが加わりました。"
+     },
+     "url": "https://github.com/twbs/bootstrap/pull/42853",
+     "sourceTitle": "Add a For Agents menu to the homepage (#42853)",
+     "publisher": "GitHub, twbs/bootstrap",
+     "date": "2026-08-20",
+     "quote": "Add a homepage For Agents menu that copies",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The first page came out of Twitter; the project was a style guide for internal tools before its release.",
+      "ja": "最初のページはTwitterの名で公開されました。公開前は、社内ツールのスタイルガイドとして使われていました。"
+     },
+     "url": "https://getbootstrap.com/docs/5.3/about/overview/",
+     "sourceTitle": "About Bootstrap",
+     "publisher": "Bootstrap",
+     "date": null,
+     "quote": "It served as the style guide for internal tools development at the company for over a year before its public release",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "Versions 3 and 5.0 are not shown. The agent menu is from an alpha release and may change before version 6 is final.",
+    "ja": "バージョン3と5.0は載せていません。エージェント用のメニューはアルファ版の画面なので、正式版までに変わる可能性があります。"
+   },
+   "visual": {
+    "en": "Flip through the shots in one frame, oldest first, with the firstScreen label above the picture.",
+    "ja": ""
+   },
+   "rule": {
+    "do": {
+     "en": "Put the exact install step in the first screen, ready to copy, in the form people use now.",
+     "ja": "いま使われている形の導入手順を、そのままコピーできる状態で最初の画面に置きます。"
+    },
+    "avoid": {
+     "en": "Making people open a second page to find the install command.",
+     "ja": "導入コマンドを見つけるために、別のページを開かせること。"
+    },
+    "check": {
+     "en": "At 1280x800 the install command is visible without scrolling and has a copy button that works from the keyboard."
+    },
+    "level": "should"
+   },
+   "shots": [
+    {
+     "year": 2011,
+     "version": "v1.0.0",
+     "src": "oss/bootstrap/2011.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "Blue header titled Twitter Bootstrap over three boxes: Hotlink the CSS, Use it with Less, Fork on GitHub; grid documentation starts below",
+      "ja": "青い帯にTwitter Bootstrapの見出し、下にHotlink the CSS、Use it with Less、Fork on GitHubの3つの箱、その下からグリッドの説明"
+     },
+     "firstScreen": {
+      "en": "Company name, then a link tag to copy",
+      "ja": "企業名と、コピーするlinkタグ"
+     },
+     "note": {
+      "en": "The home page is the documentation: the grid section begins on the first screen.",
+      "ja": "トップページがそのままドキュメントです。最初の画面の中でグリッドの説明が始まります。"
+     },
+     "source": "https://getbootstrap.com/1.0.0/",
+     "method": {
+      "en": "Taken on 24 December 2026 from the old version that Bootstrap still hosts, with the ad network blocked.",
+      "ja": "2026年12月24日に、Bootstrapが公開し続けている旧版を、広告を読み込まない設定で撮影しました。"
+     },
+     "author": "Mark Otto, Jacob Thornton and Twitter",
+     "license": "Apache License 2.0",
+     "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+     "year": 2013,
+     "version": "v2.3.2",
+     "src": "oss/bootstrap/2013.webp",
+     "width": 1280,
+     "height": 655,
+     "alt": {
+      "en": "Dark purple header with a very large Bootstrap title, one sentence and a blue Download Bootstrap button",
+      "ja": "濃い紫の帯に非常に大きなBootstrapの文字、1文の説明、青いDownload Bootstrapのボタン"
+     },
+     "firstScreen": {
+      "en": "Big name, one sentence, download",
+      "ja": "大きな名前、1文、ダウンロード"
+     },
+     "note": {
+      "en": "Twitter has left the title, the documentation has moved to its own pages, and one button remains.",
+      "ja": "見出しからTwitterの名が消え、ドキュメントは別ページに移り、ボタンは1つだけになりました。"
+     },
+     "source": "https://getbootstrap.com/2.3.2/",
+     "method": {
+      "en": "Taken on 24 December 2026 from the old version that Bootstrap still hosts, with the ad network blocked. Cropped to 655px high to leave out an end-of-life notice that was added later.",
+      "ja": "2026年12月24日に、Bootstrapが公開し続けている旧版を、広告を読み込まない設定で撮影しました。後から足されたサポート終了の告知を除くため、高さ655pxで切り取っています。"
+     },
+     "author": "Mark Otto, Jacob Thornton and Twitter",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+     "year": 2018,
+     "version": "v4.0.0",
+     "src": "oss/bootstrap/2018.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "White page with text and two outlined buttons on the left and a large stack of purple B tiles on the right",
+      "ja": "白いページの左に説明と枠線だけのボタンが2つ、右に紫のBのタイルが重なった大きな絵"
+     },
+     "firstScreen": {
+      "en": "Pitch, two buttons, illustration",
+      "ja": "説明、2つのボタン、イラスト"
+     },
+     "note": {
+      "en": "\"Get started\" comes before \"Download\", and Premium Themes appears at the lower edge.",
+      "ja": "「Get started」が「Download」より先に来ます。画面の下端には、Premium Themesの案内が見えます。"
+     },
+     "source": "https://arquivo.pt/noFrame/replay/20180406172151/https://getbootstrap.com/",
+     "method": {
+      "en": "Taken with Chromium at 1280px wide from the copy archived by Arquivo.pt on 2018-04-06.",
+      "ja": "Arquivo.pt(ポルトガルのウェブアーカイブ)が2018-04-06に保存した版を、Chromiumで幅1280pxで撮影しました。"
+     },
+     "author": "The Bootstrap Authors",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+     "year": 2024,
+     "version": "v5.3.2",
+     "src": "oss/bootstrap/2024.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "Pastel gradient, a New in v5.3 pill, the purple B logo, a bold headline, an npm command with a copy icon and a Read the docs button",
+      "ja": "淡いグラデーションの背景、New in v5.3の小さな告知、紫のBのロゴ、太い見出し、コピーできるnpmコマンド、Read the docsのボタン"
+     },
+     "firstScreen": {
+      "en": "News pill, headline, npm command",
+      "ja": "小さな告知、見出し、npmコマンド"
+     },
+     "note": {
+      "en": "The download button has become a line of text you can copy: npm i bootstrap@5.3.2.",
+      "ja": "ダウンロードのボタンが、コピーできる1行「npm i bootstrap@5.3.2」に変わりました。"
+     },
+     "source": "https://arquivo.pt/noFrame/replay/20240124094311/https://getbootstrap.com/",
+     "method": {
+      "en": "Taken with Chromium at 1280px wide from the copy archived by Arquivo.pt on 2024-01-24.",
+      "ja": "Arquivo.pt(ポルトガルのウェブアーカイブ)が2024-01-24に保存した版を、Chromiumで幅1280pxで撮影しました。"
+     },
+     "author": "The Bootstrap Authors",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+     "year": 2026,
+     "version": "v6.0.0-alpha.2",
+     "src": "oss/bootstrap/2026.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "Pastel gradient, headline Bootstrap is the open source design system for everyone, an npm command, a black For Agents button and a purple Read the docs button",
+      "ja": "淡いグラデーションにBootstrap is the open source design system for everyoneの見出し、npmコマンド、黒いFor Agentsボタン、紫のRead the docsボタン"
+     },
+     "firstScreen": {
+      "en": "Headline, npm command, \"For Agents\"",
+      "ja": "見出し、npmコマンド、「For Agents」"
+     },
+     "note": {
+      "en": "The text names \"human or AI\" as the reader, and the pill on top points to security updates for versions 3 and 4.",
+      "ja": "説明文が読者を「human or AI」と呼んでいます。上の小さな告知は、バージョン3と4のセキュリティー更新の案内です。"
+     },
+     "source": "https://getbootstrap.com/",
+     "method": {
+      "en": "Taken from the live site with Chromium at 1280px wide on 24 December 2026. The ad network was blocked, so the ad slot below is empty.",
+      "ja": "2026年12月24日に、公開中のサイトをChromiumで幅1280pxで撮影しました。広告を読み込まない設定にしたため、下の広告枠は空です。"
+     },
+     "author": "The Bootstrap Authors",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    }
+   ]
+  },
+  {
+   "id": "oss-go",
+   "group": "oss-site",
+   "title": {
+    "en": "Go: from a language page to a page for companies",
+    "ja": "Go: 言語の紹介から企業向けのページへ"
+   },
+   "period": {
+    "start": 2010,
+    "end": null
+   },
+   "summary": {
+    "en": "In 2010 the page listed what Go is, with a small program. From September 2010 visitors could run code in the page. The 2019 go.dev site put a promise and company logos first, and that page later replaced golang.org.",
+    "ja": "2010年のページは、Goとは何かを小さなプログラムと一緒に並べていました。同年9月からは、ページの中でコードを実行できます。2019年にできたgo.devは約束の言葉と企業のロゴを先に置き、後にgolang.orgもここに統合されました。"
+   },
+   "why": {
+    "en": "Companies kept asking who else used Go. The team answered with a second site aimed at people evaluating the language, then merged the two because several sites were confusing.",
+    "ja": "企業から「ほかに誰が使っているのか」と何度も聞かれたためです。チームは検討中の人に向けた別サイトを作り、その後、サイトが分かれていて分かりにくいという理由で1つにまとめました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "In September 2010 the redesigned golang.org introduced the Playground.",
+      "ja": "2010年9月、新しくなったgolang.orgにPlaygroundが加わりました。"
+     },
+     "url": "https://go.dev/blog/playground-intro",
+     "sourceTitle": "Introducing the Go Playground",
+     "publisher": "The Go Blog",
+     "date": "2010-09-15",
+     "quote": "If you visit golang.org today you’ll see our new look.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Running code in the page was meant to let people try Go before installing it.",
+      "ja": "ページ内でコードを動かせるのは、導入する前に試してもらうためでした。"
+     },
+     "url": "https://go.dev/blog/playground-intro",
+     "sourceTitle": "Introducing the Go Playground",
+     "publisher": "The Go Blog",
+     "date": "2010-09-15",
+     "quote": "give curious programmers an opportunity to try the language before installing it",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "go.dev was built to answer three questions; the first was who else uses Go.",
+      "ja": "go.devは3つの質問に答えるために作られ、その1つ目が「ほかに誰が使っているのか」でした。"
+     },
+     "url": "https://go.dev/blog/go.dev",
+     "sourceTitle": "Go.dev: a new hub for Go developers",
+     "publisher": "The Go Blog",
+     "date": "2019-11-13",
+     "quote": "who else is using Go, what do they use it for, and how can I find useful Go packages?",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "In 2021 the team merged the golang.org sites into go.dev.",
+      "ja": "2021年に、golang.orgの各サイトをgo.devに統合すると発表しました。"
+     },
+     "url": "https://go.dev/blog/tidy-web",
+     "sourceTitle": "Tidying up the Go web experience",
+     "publisher": "The Go Blog",
+     "date": "2021-08-18",
+     "quote": "It’s all a bit fragmented and confusing.",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "The runnable editor is no longer in the first screen in 2026. Logos answer a manager's question, not a programmer's.",
+    "ja": "2026年の最初の画面に、実行できるエディターはありません。企業のロゴは管理職の疑問には答えますが、プログラマーの疑問には答えません。"
+   },
+   "visual": {
+    "en": "Flip through the shots in one frame, oldest first, with the firstScreen label above the picture.",
+    "ja": ""
+   },
+   "rule": {
+    "do": {
+     "en": "List the questions visitors really ask, and answer the most common one first.",
+     "ja": "訪問者が実際に尋ねる質問を書き出し、一番多いものに最初に答えます。"
+    },
+    "avoid": {
+     "en": "Splitting one project over several sites that visitors have to find on their own.",
+     "ja": "1つのプロジェクトを、訪問者が自分で探さなければならない複数のサイトに分けること。"
+    },
+    "check": {
+     "en": "Name the question the first screen answers in one sentence, with a source for it such as a survey or support log."
+    },
+    "level": "consider"
+   },
+   "shots": [
+    {
+     "year": 2010,
+     "version": "before Go 1",
+     "src": "oss/go/2010.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "Yellow link boxes on both sides, a Go wordmark with speed lines, a systems programming language, and a list: simple, fast, safe, concurrent, fun, open source",
+      "ja": "左右に黄色いリンクの枠、速度線の付いたGoの文字、a systems programming language、続けてsimple、fast、safe、concurrent、fun、open sourceの項目"
+     },
+     "firstScreen": {
+      "en": "Documentation links and a list of traits",
+      "ja": "ドキュメントへのリンクと特徴の一覧"
+     },
+     "note": {
+      "en": "Dense links on the left, and the word \"simple\" is proved with a six-line program.",
+      "ja": "左にリンクが詰まっていて、「simple」という言葉を短いプログラムで裏付けています。"
+     },
+     "source": "https://arquivo.pt/noFrame/replay/20100228041907/http://golang.org/",
+     "method": {
+      "en": "Taken with Chromium at 1280px wide from the copy archived by Arquivo.pt on 2010-02-28. A video thumbnail showing a person was hidden in the box on the right.",
+      "ja": "Arquivo.pt(ポルトガルのウェブアーカイブ)が2010-02-28に保存した版を、Chromiumで幅1280pxで撮影しました。右の枠にある、人物が写った動画の画像は非表示にしました。"
+     },
+     "author": "The Go Authors",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+     "year": 2014,
+     "version": "Go 1.3.1",
+     "src": "oss/go/2014.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "Pale yellow Try Go editor with Hello, world code and Run, Share and Tour buttons; on the right one sentence, the gopher and Download Go",
+      "ja": "薄い黄色のTry Goエディター。Run、Share、Tourのボタンがあり、右に1文の説明とGopherの絵、Download Go"
+     },
+     "firstScreen": {
+      "en": "A live code editor",
+      "ja": "その場で動くエディター"
+     },
+     "note": {
+      "en": "The biggest thing on the page is a box that says \"You can edit this code!\"",
+      "ja": "一番大きいのは「You can edit this code!」と書かれたコード欄です。"
+     },
+     "source": "https://arquivo.pt/noFrame/replay/20140906203452/http://golang.org/",
+     "method": {
+      "en": "Taken with Chromium at 1280px wide from the copy archived by Arquivo.pt on 2014-09-06. A video frame that the archive does not hold was hidden, and the list of blog posts is missing.",
+      "ja": "Arquivo.pt(ポルトガルのウェブアーカイブ)が2014-09-06に保存した版を、Chromiumで幅1280pxで撮影しました。アーカイブに残っていない動画の枠は非表示にしました。ブログ記事の一覧も欠けています。"
+     },
+     "author": "The Go Authors",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+     "year": 2019,
+     "version": "go.dev at launch",
+     "src": "oss/go/2019.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "Teal header, Build fast, reliable, and efficient software at scale, a yellow Get Started button, a gopher on a ladder, and Companies using Go with six logos",
+      "ja": "青緑の帯にBuild fast, reliable, and efficient software at scale、黄色いGet Startedボタン、はしごに登るGopher、Companies using Goの下に企業ロゴが6つ"
+     },
+     "firstScreen": {
+      "en": "Promise, start button, company logos",
+      "ja": "約束の言葉、開始ボタン、企業のロゴ"
+     },
+     "note": {
+      "en": "There is no code, and \"at scale\" plus the logos speak to teams choosing a language.",
+      "ja": "コードはなく、「at scale」という言葉と企業のロゴが、言語を選ぶ立場のチームに向けられています。"
+     },
+     "source": "https://arquivo.pt/noFrame/replay/20191222114017/https://go.dev/",
+     "method": {
+      "en": "Taken with Chromium at 1280px wide from the copy archived by Arquivo.pt on 2019-12-22.",
+      "ja": "Arquivo.pt(ポルトガルのウェブアーカイブ)が2019-12-22に保存した版を、Chromiumで幅1280pxで撮影しました。"
+     },
+     "author": "The Go Authors",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "year": 2026,
+     "version": "go.dev",
+     "src": "oss/go/2026.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "The same teal header with four check-marked reasons, Get Started and Download buttons, the gopher, and a row of company logos in cards",
+      "ja": "同じ青緑の帯にチェック印の付いた理由が4つ、Get StartedとDownloadのボタン、Gopher、カードに入った企業ロゴの列"
+     },
+     "firstScreen": {
+      "en": "Promise, four reasons, company logos",
+      "ja": "約束の言葉、4つの理由、企業のロゴ"
+     },
+     "note": {
+      "en": "The promise now says \"simple, secure, scalable\", and Download is a button again.",
+      "ja": "約束の言葉が「simple, secure, scalable」になり、Downloadがまたボタンに戻りました。"
+     },
+     "source": "https://go.dev/",
+     "method": {
+      "en": "Taken from the live site with Chromium at 1280px wide on 24 December 2026.",
+      "ja": "2026年12月24日に、公開中のサイトをChromiumで幅1280pxで撮影しました。"
+     },
+     "author": "The Go Authors",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "id": "oss-postgresql",
+   "group": "oss-site",
+   "title": {
+    "en": "PostgreSQL: twelve years of news, then two buttons",
+    "ja": "PostgreSQL: 12年続いたニュース欄から2つのボタンへ"
+   },
+   "period": {
+    "start": 2006,
+    "end": null
+   },
+   "summary": {
+    "en": "From at least 2006 to early 2018 the page was a dense board: the latest release, news, events and a featured user in small columns. In April 2018 a photograph, one sentence and two buttons took the first screen, and the news moved down.",
+    "ja": "少なくとも2006年から2018年の初めまで、トップは最新版、ニュース、イベント、利用者の声を小さな段組みに詰めた掲示板のような画面でした。2018年4月に、写真と1文と2つのボタンが最初の画面に入り、ニュースは下に移りました。"
+   },
+   "why": {
+    "en": "The old page served people who already used PostgreSQL. The new one was set up to guide newcomers as well, and to work on phones.",
+    "ja": "以前の画面は、すでにPostgreSQLを使っている人のためのものでした。新しい画面は、初めての人の案内と、スマートフォンでの表示も目的にしています。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "The commit that changed the page names both goals.",
+      "ja": "ページを変えたコミットに、その2つの目的が書かれています。"
+     },
+     "url": "https://github.com/postgres/pgweb/commit/e91630c42e9da3e02b058f0250f78b2730ecc9f5",
+     "sourceTitle": "Homepage redesign utilizing new CSS and base HTML",
+     "publisher": "GitHub, postgres/pgweb",
+     "date": "2018-04-16",
+     "quote": "optimized for both desktop and mobile views and is setup to help guide new and returning users to appropriate PostgreSQL content",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Eight days later two links that regular users needed were brought back to the home page.",
+      "ja": "8日後には、普段の利用者に必要な2つのリンクがトップページの目立つ場所に戻されました。"
+     },
+     "url": "https://github.com/postgres/pgweb/commit/f86bb5f3b2977389cc8bb81cee0b9f66b7b2cc35",
+     "sourceTitle": "Return \"Why Upgrade?\" and \"Security\" to prominence on homepage",
+     "publisher": "GitHub, postgres/pgweb",
+     "date": "2018-04-24",
+     "quote": "Return \"Why Upgrade?\" and \"Security\" to prominence on homepage.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The site asked its visitors about the redesign; 143 of 172 answers were yes.",
+      "ja": "サイトは訪問者に新デザインの感想を尋ねました。172件の回答のうち143件が「はい」でした。"
+     },
+     "url": "https://www.postgresql.org/community/survey/94-do-you-like-the-redesign-of-the-postgresqlorg-website/",
+     "sourceTitle": "Survey Results: Do you like the redesign of the PostgreSQL.org website?",
+     "publisher": "PostgreSQL",
+     "date": "2018-04-18",
+     "quote": "Do you like the redesign of the PostgreSQL.org website?",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "A poll on the site itself reaches people who already came back, so 83% is not a measure of newcomers.",
+    "ja": "サイト上のアンケートに答えるのは、すでに通っている人です。83%という数字は、初めての人の評価ではありません。"
+   },
+   "visual": {
+    "en": "Flip through the shots in one frame, oldest first, with the firstScreen label above the picture.",
+    "ja": ""
+   },
+   "rule": {
+    "do": {
+     "en": "After a redesign, ask regular users what they can no longer find, and put it back.",
+     "ja": "刷新の後に、いつもの利用者へ見つからなくなったものを尋ね、必要なら戻します。"
+    },
+    "avoid": {
+     "en": "Removing security and upgrade links from the first page to make it look calmer.",
+     "ja": "画面をすっきり見せるために、セキュリティーと更新のリンクをトップから外すこと。"
+    },
+    "check": {
+     "en": "The latest version, its date, and the security page are each reachable in one step from the home page."
+    },
+    "level": "should"
+   },
+   "shots": [
+    {
+     "year": 2006,
+     "version": "8.1",
+     "src": "oss/postgresql/2006.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "Narrow page with a blue PostgreSQL banner, PostgreSQL 8.1 Released, and small columns for news, events, support, releases and shortcuts",
+      "ja": "幅の狭いページに青いPostgreSQLの帯、PostgreSQL 8.1 Released、ニュースやイベント、寄付、リリース、近道の小さな段組み"
+     },
+     "firstScreen": {
+      "en": "Release news",
+      "ja": "新しい版のお知らせ"
+     },
+     "note": {
+      "en": "Everything is on one screen, with dates: the page works like a notice board for regulars.",
+      "ja": "日付付きの情報がすべて1画面に収まっています。常連のための掲示板のような画面です。"
+     },
+     "source": "https://arquivo.pt/noFrame/replay/20060505005814/http://www.postgresql.org/",
+     "method": {
+      "en": "Taken with Chromium at 1280px wide from the copy archived by Arquivo.pt on 2006-05-05. Some small images are missing.",
+      "ja": "Arquivo.pt(ポルトガルのウェブアーカイブ)が2006-05-05に保存した版を、Chromiumで幅1280pxで撮影しました。小さな画像がいくつか欠けています。"
+     },
+     "author": "PostgreSQL Global Development Group",
+     "license": "PostgreSQL Licence",
+     "licenseUrl": "https://www.postgresql.org/about/licence/"
+    },
+    {
+     "year": 2016,
+     "version": "9.5",
+     "src": "oss/postgresql/2016.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "The same blue banner and columns, now with PostgreSQL 9.5 Released, an elephant photo and a longer list of versions",
+      "ja": "同じ青い帯と段組み。PostgreSQL 9.5 Releasedの告知に象の写真が付き、版の一覧が長くなっています"
+     },
+     "firstScreen": {
+      "en": "Release news",
+      "ja": "新しい版のお知らせ"
+     },
+     "note": {
+      "en": "Ten years later the layout is nearly the same; only the content is new.",
+      "ja": "10年たっても配置はほとんど同じで、変わったのは中身だけです。"
+     },
+     "source": "https://arquivo.pt/noFrame/replay/20160109084115/http://www.postgresql.org/",
+     "method": {
+      "en": "Taken with Chromium at 1280px wide from the copy archived by Arquivo.pt on 2016-01-09.",
+      "ja": "Arquivo.pt(ポルトガルのウェブアーカイブ)が2016-01-09に保存した版を、Chromiumで幅1280pxで撮影しました。"
+     },
+     "author": "PostgreSQL Global Development Group",
+     "license": "PostgreSQL Licence",
+     "licenseUrl": "https://www.postgresql.org/about/licence/"
+    },
+    {
+     "year": 2018,
+     "version": "10 / 11 beta",
+     "src": "oss/postgresql/2018.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "Grey photo of elephants with the line PostgreSQL: the world's most advanced open source relational database, buttons Download and New to PostgreSQL?, and two columns below",
+      "ja": "象の群れの灰色の写真にPostgreSQL: the world's most advanced open source relational databaseの文字、DownloadとNew to PostgreSQL?のボタン、下に2段の説明"
+     },
+     "firstScreen": {
+      "en": "One sentence, two buttons",
+      "ja": "1文と2つのボタン"
+     },
+     "note": {
+      "en": "The two buttons split returning users from new ones, and a thin bar on top still carries the release news.",
+      "ja": "2つのボタンが、いつもの利用者と初めての人を分けています。上の細い帯には、いまも新しい版のお知らせが出ます。"
+     },
+     "source": "https://arquivo.pt/noFrame/replay/20180611140710/https://www.postgresql.org/",
+     "method": {
+      "en": "Taken with Chromium at 1280px wide from the copy archived by Arquivo.pt on 2018-06-11.",
+      "ja": "Arquivo.pt(ポルトガルのウェブアーカイブ)が2018-06-11に保存した版を、Chromiumで幅1280pxで撮影しました。"
+     },
+     "author": "PostgreSQL Global Development Group",
+     "license": "PostgreSQL Licence",
+     "licenseUrl": "https://www.postgresql.org/about/licence/"
+    },
+    {
+     "year": 2026,
+     "version": "19",
+     "src": "oss/postgresql/2026.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "The same photo header with the text in mixed case, a menu with a dark mode switch, and Latest Releases dated 2026-11-19",
+      "ja": "同じ写真の帯で、見出しは大文字だけの表記をやめています。メニューにダークモードの切り替えがあり、Latest Releasesの日付は2026-11-19です"
+     },
+     "firstScreen": {
+      "en": "One sentence, two buttons",
+      "ja": "1文と2つのボタン"
+     },
+     "note": {
+      "en": "Eight years on it is the same page: capitals became mixed case, and a dark mode button was added.",
+      "ja": "8年たっても同じ画面です。見出しの表記が変わり、ダークモードのボタンが増えました。"
+     },
+     "source": "https://www.postgresql.org/",
+     "method": {
+      "en": "Taken from the live site with Chromium at 1280px wide on 24 December 2026.",
+      "ja": "2026年12月24日に、公開中のサイトをChromiumで幅1280pxで撮影しました。"
+     },
+     "author": "PostgreSQL Global Development Group",
+     "license": "PostgreSQL Licence",
+     "licenseUrl": "https://www.postgresql.org/about/licence/"
+    }
+   ]
+  },
+  {
+   "id": "oss-git",
+   "group": "oss-site",
+   "title": {
+    "en": "Git: the page that kept its 2012 design",
+    "ja": "Git: 2012年のデザインを使い続けるページ"
+   },
+   "period": {
+    "start": 2012,
+    "end": null
+   },
+   "summary": {
+    "en": "One paragraph about Git, a drawing of branches, four links and the latest version: that first screen has stood since 2012. In 2025 volunteers changed words and links, and swapped a drawn computer monitor for a plain box.",
+    "ja": "Gitの説明が1段落、ブランチの絵、4つのリンク、最新版の番号。この最初の画面は2012年から続いています。2025年にボランティアが言葉とリンクを見直し、パソコンの画面の絵を普通の箱に置き換えました。"
+   },
+   "why": {
+    "en": "The 2012 site was made because kernel.org went down and took the online documentation with it. It has no owner with a budget, so later work went into upkeep: a static site, dark mode, clearer menus.",
+    "ja": "2012年のサイトは、kernel.orgが止まり、オンラインのドキュメントが読めなくなったのをきっかけに作られました。予算を持つ担当者がいないため、その後の作業は維持が中心です。静的サイト化、ダークモード、分かりやすいメニューなどが進みました。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "The outage of kernel.org prompted the 2012 site.",
+      "ja": "2012年のサイトのきっかけは、kernel.orgの停止でした。"
+     },
+     "url": "https://github.blog/2012-05-07-new-git-homepage",
+     "sourceTitle": "New Git Homepage",
+     "publisher": "The GitHub Blog",
+     "date": "2012-05-07",
+     "quote": "When kernel.org went down several months ago, taking all of the hosted Git documentation and wiki with it",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The download box that names your system came from a complaint about confusing installer lists.",
+      "ja": "使っているOSに合わせた入手ボタンは、一覧から選ぶのが分かりにくいという声から生まれました。"
+     },
+     "url": "https://github.blog/2012-05-07-new-git-homepage",
+     "sourceTitle": "New Git Homepage",
+     "publisher": "The GitHub Blog",
+     "date": "2012-05-07",
+     "quote": "people didn’t want to choose from a confusing list of binary installers",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "In 2025 the drawn monitor was replaced by a single box.",
+      "ja": "2025年に、パソコンの画面の絵が1つの箱に置き換わりました。"
+     },
+     "url": "https://github.com/git/git-scm.com/pull/2105",
+     "sourceTitle": "Replace computer monitor on homepage (#2105)",
+     "publisher": "GitHub, git/git-scm.com",
+     "date": "2025-12-04",
+     "quote": "This replaces the computer monitor on the homepage (and the links below it) with a single box.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "The same work renamed \"Downloads\" to \"Install\" and simplified that page.",
+      "ja": "同じ時期に「Downloads」は「Install」に改名され、中のページも簡素になりました。"
+     },
+     "url": "https://github.com/git/git-scm.com/pull/2096",
+     "sourceTitle": "Rename \"Downloads\" to \"Install\" and redesign (#2096)",
+     "publisher": "GitHub, git/git-scm.com",
+     "date": "2025-10-20",
+     "quote": "This renames \"Downloads\" to \"Install\" and redesigns the page to simplify it a lot.",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "Lasting is not proof of quality. An issue asking for a redesign was open from 2018 until it was closed for lack of someone to lead it.",
+    "ja": "長く続いたことは、良いデザインの証明にはなりません。2018年に作られた刷新の要望は、進める人がいないという理由で閉じられました。"
+   },
+   "visual": {
+    "en": "Flip through the shots in one frame, oldest first, with the firstScreen label above the picture.",
+    "ja": ""
+   },
+   "rule": {
+    "do": {
+     "en": "Improve labels, links and single parts of a working page before planning a full redesign.",
+     "ja": "全面刷新を計画する前に、使えているページの言葉、リンク、部品を1つずつ直します。"
+    },
+    "avoid": {
+     "en": "Drawing the device of the year into the page, because it ages first.",
+     "ja": "その年の機器の絵をページに描くこと。最初に古く見える部分になります。"
+    },
+    "check": {
+     "en": "Each change to the home page fits in one pull request with a before and after screenshot."
+    },
+    "level": "consider"
+   },
+   "shots": [
+    {
+     "year": 2013,
+     "version": "1.8.4.2",
+     "src": "oss/git/2013.webp",
+     "width": 1280,
+     "height": 650,
+     "alt": {
+      "en": "Beige page with the git logo, two paragraphs, a drawing of linked stacks of paper, four round icons and a computer monitor showing version 1.8.4.2",
+      "ja": "ベージュのページにgitのロゴ、2段落の説明、つながった紙の束の絵、丸いアイコンが4つ、1.8.4.2と書かれたパソコンの画面の絵"
+     },
+     "firstScreen": {
+      "en": "What it is, then four links and the latest version",
+      "ja": "説明、4つのリンク、最新版"
+     },
+     "note": {
+      "en": "The text names its rivals (Subversion, CVS, Perforce, ClearCase), and the button already says \"Download for Mac\".",
+      "ja": "説明文が競合のSubversion、CVS、Perforce、ClearCaseを名指ししています。ボタンはすでに「Download for Mac」です。"
+     },
+     "source": "https://arquivo.pt/noFrame/replay/20131106090756/http://git-scm.com/",
+     "method": {
+      "en": "Taken with Chromium at 1280px wide from the copy archived by Arquivo.pt on 2013-11-06. Cropped to 650px high to leave out a book cover.",
+      "ja": "Arquivo.pt(ポルトガルのウェブアーカイブ)が2013-11-06に保存した版を、Chromiumで幅1280pxで撮影しました。本の表紙を除くため、高さ650pxで切り取っています。"
+     },
+     "author": "Scott Chacon, Jason Long and git-scm.com contributors",
+     "license": "MIT",
+     "licenseUrl": "https://github.com/git/git-scm.com/blob/gh-pages/MIT-LICENSE.txt"
+    },
+    {
+     "year": 2019,
+     "version": "2.21.0",
+     "src": "oss/git/2019.webp",
+     "width": 1280,
+     "height": 650,
+     "alt": {
+      "en": "Almost the same beige page; the Try Git line is gone and the monitor shows 2.21.0",
+      "ja": "ほぼ同じベージュのページ。Try Gitの行がなくなり、画面の絵には2.21.0とあります"
+     },
+     "firstScreen": {
+      "en": "What it is, then four links and the latest version",
+      "ja": "説明、4つのリンク、最新版"
+     },
+     "note": {
+      "en": "Six years apart, one line has gone and the version number has moved on.",
+      "ja": "6年の間に変わったのは、1行の案内が消えたことと、版の番号だけです。"
+     },
+     "source": "https://arquivo.pt/noFrame/replay/20190225125753/https://git-scm.com/",
+     "method": {
+      "en": "Taken with Chromium at 1280px wide from the copy archived by Arquivo.pt on 2019-02-25. Cropped to 650px high to leave out a book cover.",
+      "ja": "Arquivo.pt(ポルトガルのウェブアーカイブ)が2019-02-25に保存した版を、Chromiumで幅1280pxで撮影しました。本の表紙を除くため、高さ650pxで切り取っています。"
+     },
+     "author": "Scott Chacon, Jason Long and git-scm.com contributors",
+     "license": "MIT",
+     "licenseUrl": "https://github.com/git/git-scm.com/blob/gh-pages/MIT-LICENSE.txt"
+    },
+    {
+     "year": 2026,
+     "version": "2.98.0",
+     "src": "oss/git/2026.webp",
+     "width": 1280,
+     "height": 735,
+     "alt": {
+      "en": "The same beige page with shorter text, six icons named About, Learn, Tools, Reference, Install and Community, and a plain box with version 2.98.0",
+      "ja": "同じベージュのページで説明が短くなり、About、Learn、Tools、Reference、Install、Communityの6つのアイコンと、2.98.0と書かれたシンプルな箱があります"
+     },
+     "firstScreen": {
+      "en": "What it is, then six links and the latest version",
+      "ja": "説明、6つのリンク、最新版"
+     },
+     "note": {
+      "en": "The list of rivals is gone, the monitor is a box with \"Install for Mac\", and the header has a dark mode button.",
+      "ja": "競合の名前が消え、画面の絵は「Install for Mac」の箱になりました。ヘッダーにはダークモードのボタンがあります。"
+     },
+     "source": "https://git-scm.com/",
+     "method": {
+      "en": "Taken from the live site with Chromium at 1280px wide on 24 December 2026. Cropped to 735px high to leave out a book cover.",
+      "ja": "2026年12月24日に、公開中のサイトをChromiumで幅1280pxで撮影しました。本の表紙を除くため、高さ735pxで切り取っています。"
+     },
+     "author": "Scott Chacon, Jason Long and git-scm.com contributors",
+     "license": "MIT",
+     "licenseUrl": "https://github.com/git/git-scm.com/blob/gh-pages/MIT-LICENSE.txt"
+    }
+   ]
+  },
+  {
+   "id": "oss-django",
+   "group": "oss-site",
+   "title": {
+    "en": "Django: a newspaper page, then one green button",
+    "ja": "Django: 新聞のような画面から、緑のボタン1つへ"
+   },
+   "period": {
+    "start": 2005,
+    "end": null
+   },
+   "summary": {
+    "en": "The first design, from 2005, put a description, features, sites that use Django and the blog on one dark green screen. The design launched in December 2014 shows one sentence and one button. It still stands in 2026, with a new redesign being planned.",
+    "ja": "2005年に作られた最初のデザインは、説明、機能、採用サイト、ブログを濃い緑の1画面に詰めていました。2014年12月のデザインは、1文と1つのボタンです。2026年のいまも使われていて、次の刷新が計画されています。"
+   },
+   "why": {
+    "en": "In 2005 a new framework had to be introduced. By 2014 it was established, and the site had to serve newcomers, experienced users and managers at once. Volunteers needed four years to get there.",
+    "ja": "2005年には、新しいフレームワークを紹介する必要がありました。2014年にはすでに定着していて、初心者、経験者、管理職のすべてに応える必要がありました。ボランティアの手で完成するまでに4年かかっています。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "The first design lasted from 2005 to 2014.",
+      "ja": "最初のデザインは2005年から2014年まで使われました。"
+     },
+     "url": "https://www.djangoproject.com/weblog/2014/dec/15/announcing-django-website-redesign/",
+     "sourceTitle": "Announcing a redesign of the Django websites",
+     "publisher": "Django",
+     "date": "2014-12-15",
+     "quote": "Django's website has been largely unchanged since the project was launched back in 2005",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "It came from a designer at the newspaper where Django was created.",
+      "ja": "作ったのは、Djangoが生まれた新聞社のデザイナーでした。"
+     },
+     "url": "https://www.djangoproject.com/weblog/2014/dec/15/announcing-django-website-redesign/",
+     "sourceTitle": "Announcing a redesign of the Django websites",
+     "publisher": "Django",
+     "date": "2014-12-15",
+     "quote": "The original design was created by Wilson Miner while he was working at the Lawrence Journal-World",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Work began in 2010; early individual attempts stopped.",
+      "ja": "作業は2010年に始まりましたが、個人による最初の試みは途中で止まりました。"
+     },
+     "url": "https://www.djangoproject.com/weblog/2014/dec/15/announcing-django-website-redesign/",
+     "sourceTitle": "Announcing a redesign of the Django websites",
+     "publisher": "Django",
+     "date": "2014-12-15",
+     "quote": "these efforts stalled due to a lack of momentum",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "In 2026 the project said the page no longer matches Django, and plans to change it section by section.",
+      "ja": "2026年、プロジェクトはいまのサイトがDjangoの現状を表していないと述べ、区画ごとに変える計画を示しました。"
+     },
+     "url": "https://www.djangoproject.com/weblog/2026/apr/27/its-time-to-redesign-djangoprojectcom/",
+     "sourceTitle": "It's time to redesign djangoproject.com",
+     "publisher": "Django",
+     "date": "2026-04-27",
+     "quote": "can support a section-by-section rollout rather than a big-bang launch",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "The 2009 shot stands for the 2005 design; we did not find a usable copy from 2005 itself.",
+    "ja": "2009年の画像は、2005年のデザインの例として載せています。2005年当時の使える画像は見つかりませんでした。"
+   },
+   "visual": {
+    "en": "Flip through the shots in one frame, oldest first, with the firstScreen label above the picture.",
+    "ja": ""
+   },
+   "rule": {
+    "do": {
+     "en": "Write down who the site is for now, and check the first screen against that list every few years.",
+     "ja": "いまの読者は誰かを書き出し、数年ごとに最初の画面と照らし合わせます。"
+    },
+    "avoid": {
+     "en": "Depending on one volunteer to carry a full redesign to the end.",
+     "ja": "全面刷新の完成を、1人のボランティアに頼ること。"
+    },
+    "check": {
+     "en": "A written brief lists the audiences, and each one has a visible path from the home page."
+    },
+    "level": "consider"
+   },
+   "shots": [
+    {
+     "year": 2009,
+     "version": "1.1",
+     "src": "oss/django/2009.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "Dark green page with a lime banner The Web framework for perfectionists with deadlines, a description, feature list, download box, sites that use Django and weblog posts",
+      "ja": "濃い緑のページに黄緑の帯でThe Web framework for perfectionists with deadlines、説明、機能の一覧、入手欄、採用サイト、ブログの記事"
+     },
+     "firstScreen": {
+      "en": "Slogan, description, features and news together",
+      "ja": "スローガン、説明、機能、ニュースを同時に"
+     },
+     "note": {
+      "en": "Three columns answer three questions at once: what it is, who uses it, and what is new.",
+      "ja": "3つの列が、何であるか、誰が使っているか、何が新しいかに同時に答えています。"
+     },
+     "source": "https://arquivo.pt/noFrame/replay/20090910093137/http://www.djangoproject.com/",
+     "method": {
+      "en": "Taken with Chromium at 1280px wide from the copy archived by Arquivo.pt on 2009-09-10.",
+      "ja": "Arquivo.pt(ポルトガルのウェブアーカイブ)が2009-09-10に保存した版を、Chromiumで幅1280pxで撮影しました。"
+     },
+     "author": "Django Software Foundation and contributors",
+     "license": "BSD 3-Clause",
+     "licenseUrl": "https://github.com/django/djangoproject.com/blob/main/LICENSE"
+    },
+    {
+     "year": 2016,
+     "version": "1.9.1",
+     "src": "oss/django/2016.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "White page with one large sentence and a green Get started with Django button; below, Meet Django and a download button for 1.9.1",
+      "ja": "白いページに大きな1文と緑のGet started with Djangoボタン。下にMeet Djangoと1.9.1の入手ボタン"
+     },
+     "firstScreen": {
+      "en": "One sentence, one button",
+      "ja": "1文と1つのボタン"
+     },
+     "note": {
+      "en": "The sentence is the old subtitle promoted to a headline, and a request for donations sits beside the text.",
+      "ja": "以前の副題だった1文が見出しになりました。説明の横には寄付の呼びかけがあります。"
+     },
+     "source": "https://arquivo.pt/noFrame/replay/20160109084215/https://www.djangoproject.com/",
+     "method": {
+      "en": "Taken with Chromium at 1280px wide from the copy archived by Arquivo.pt on 2016-01-09.",
+      "ja": "Arquivo.pt(ポルトガルのウェブアーカイブ)が2016-01-09に保存した版を、Chromiumで幅1280pxで撮影しました。"
+     },
+     "author": "Django Software Foundation and contributors",
+     "license": "BSD 3-Clause",
+     "licenseUrl": "https://github.com/django/djangoproject.com/blob/main/LICENSE"
+    },
+    {
+     "year": 2026,
+     "version": "6.1.4",
+     "src": "oss/django/2026.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "The same layout with a fuller menu that now has Sponsor, a dark mode switch and a search box; the download button reads 6.1.4",
+      "ja": "同じ配置で、メニューにSponsor、ダークモードの切り替え、検索が増えています。入手ボタンは6.1.4"
+     },
+     "firstScreen": {
+      "en": "One sentence, one button",
+      "ja": "1文と1つのボタン"
+     },
+     "note": {
+      "en": "Ten years later only the menu has grown: Sponsor stands next to Donate.",
+      "ja": "10年で増えたのはメニューだけです。Donateの隣にSponsorが並びました。"
+     },
+     "source": "https://www.djangoproject.com/",
+     "method": {
+      "en": "Taken from the live site with Chromium at 1280px wide on 24 December 2026.",
+      "ja": "2026年12月24日に、公開中のサイトをChromiumで幅1280pxで撮影しました。"
+     },
+     "author": "Django Software Foundation and contributors",
+     "license": "BSD 3-Clause",
+     "licenseUrl": "https://github.com/django/djangoproject.com/blob/main/LICENSE"
+    }
+   ]
+  },
+  {
+   "id": "oss-kubernetes",
+   "group": "oss-site",
+   "title": {
+    "en": "Kubernetes: the same page, with search on top",
+    "ja": "Kubernetes: 同じページに検索が加わる"
+   },
+   "period": {
+    "start": 2016,
+    "end": null
+   },
+   "summary": {
+    "en": "A headline, one button to a tutorial and a paragraph about containers: the structure of 2016 is still there in 2026. The headline changed from a benefit to a category, and a search box now stands above the button.",
+    "ja": "見出し、チュートリアルへのボタン、コンテナの説明。2016年の構成は2026年にも残っています。見出しは利点から製品の種類を示す言葉に変わり、いまはボタンの上に検索欄があります。"
+   },
+   "why": {
+    "en": "Most effort went into the documentation behind the page. The site generator was changed in 2018 to support translations, and the documentation theme in 2020 to make pages easier to navigate.",
+    "ja": "労力の多くは、その奥のドキュメントに向けられました。2018年には翻訳に対応するためサイト生成ツールを替え、2020年にはページの中を移動しやすくするためテーマを替えています。"
+   },
+   "claims": [
+    {
+     "text": {
+      "en": "The 2018 move to Hugo was about supporting several languages.",
+      "ja": "2018年のHugoへの移行は、多言語対応が目的でした。"
+     },
+     "url": "https://kubernetes.io/blog/2018/05/05/hugo-migration/",
+     "sourceTitle": "Docs are Migrating from Jekyll to Hugo",
+     "publisher": "Kubernetes",
+     "date": "2018-05-05",
+     "quote": "After nearly a year of investigating how to enable multilingual support for Kubernetes docs",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "In 2020 a documentation lead admitted that the experience had hardly improved in four years.",
+      "ja": "2020年、ドキュメントの責任者は、4年間使い勝手がほとんど良くなっていなかったと認めました。"
+     },
+     "url": "https://kubernetes.io/blog/2020/06/better-docs-ux-with-docsy/",
+     "sourceTitle": "A Better Docs UX With Docsy",
+     "publisher": "Kubernetes",
+     "date": "2020-06-15",
+     "quote": "After over 4 years with few meaningful UX improvements, Docsy implements some best practices for technical content.",
+     "strength": "primary"
+    },
+    {
+     "text": {
+      "en": "Site search was added to the home page in July 2023.",
+      "ja": "2023年7月に、トップページへサイト内検索が加わりました。"
+     },
+     "url": "https://github.com/kubernetes/website/commit/a226826c03404a3e2dc43f8fda0df21023e169af",
+     "sourceTitle": "Add site search to home page",
+     "publisher": "GitHub, kubernetes/website",
+     "date": "2023-07-31",
+     "quote": "Add site search to home page",
+     "strength": "primary"
+    }
+   ],
+   "caveat": {
+    "en": "The search box first is our reading of how people use the page; no published test was found that supports it.",
+    "ja": "検索欄を先に置いたのは再訪者が多いためと読めますが、本調査の推測です。効果を示す公開の試験は見つかりませんでした。"
+   },
+   "visual": {
+    "en": "Flip through the shots in one frame, oldest first, with the firstScreen label above the picture.",
+    "ja": ""
+   },
+   "rule": {
+    "do": {
+     "en": "Put search in the first screen when most visitors come for documentation.",
+     "ja": "訪問者の多くがドキュメントを目当てに来るなら、最初の画面に検索を置きます。"
+    },
+    "avoid": {
+     "en": "Rewriting the landing page while the documentation behind it stays hard to use.",
+     "ja": "奥のドキュメントが使いにくいまま、入口のページだけを作り直すこと。"
+    },
+    "check": {
+     "en": "Search is reachable from the home page with one click or one key, and it is labelled."
+    },
+    "level": "consider"
+   },
+   "shots": [
+    {
+     "year": 2016,
+     "version": "May 2016",
+     "src": "oss/kubernetes/2016.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "Dark header with Accelerate Your Delivery and a blue Try Our Hello World button; below, a paragraph beside a diagram of containers, the Kubernetes wheel and a node",
+      "ja": "暗い帯にAccelerate Your Deliveryと青いTry Our Hello Worldボタン。下に説明文と、コンテナからKubernetesの舵輪、ノードへと続く図"
+     },
+     "firstScreen": {
+      "en": "A benefit and a hello-world tutorial",
+      "ja": "利点と最初のチュートリアル"
+     },
+     "note": {
+      "en": "The headline \"Accelerate Your Delivery\" does not say what the product is; the paragraph below has to.",
+      "ja": "見出しの「Accelerate Your Delivery」だけでは何の製品か分からず、下の段落が説明を引き受けています。"
+     },
+     "source": "https://arquivo.pt/noFrame/replay/20160518045627/http://kubernetes.io/",
+     "method": {
+      "en": "Taken with Chromium at 1280px wide from the copy archived by Arquivo.pt on 2016-05-18.",
+      "ja": "Arquivo.pt(ポルトガルのウェブアーカイブ)が2016-05-18に保存した版を、Chromiumで幅1280pxで撮影しました。"
+     },
+     "author": "The Kubernetes Authors",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "year": 2018,
+     "version": "v1.10",
+     "src": "oss/kubernetes/2018.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "The same layout with the headline Production-Grade Container Orchestration and a Try Our Interactive Tutorials button",
+      "ja": "同じ配置で、見出しはProduction-Grade Container Orchestration、ボタンはTry Our Interactive Tutorials"
+     },
+     "firstScreen": {
+      "en": "What it is, then a tutorial",
+      "ja": "何の製品かと、チュートリアル"
+     },
+     "note": {
+      "en": "The headline now names the category, and the button leads to interactive tutorials.",
+      "ja": "見出しが製品の種類を名乗るようになり、ボタンは操作しながら学べるチュートリアルに変わりました。"
+     },
+     "source": "https://arquivo.pt/noFrame/replay/20180413161900/https://kubernetes.io/",
+     "method": {
+      "en": "Taken with Chromium at 1280px wide from the copy archived by Arquivo.pt on 2018-04-13.",
+      "ja": "Arquivo.pt(ポルトガルのウェブアーカイブ)が2018-04-13に保存した版を、Chromiumで幅1280pxで撮影しました。"
+     },
+     "author": "The Kubernetes Authors",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "year": 2023,
+     "version": "February 2023",
+     "src": "oss/kubernetes/2023.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "The same header with a Learn Kubernetes Basics button and a menu that now has a language selector",
+      "ja": "同じ帯にLearn Kubernetes Basicsのボタン。メニューには言語の選択が加わっています"
+     },
+     "firstScreen": {
+      "en": "What it is, then a tutorial",
+      "ja": "何の製品かと、チュートリアル"
+     },
+     "note": {
+      "en": "Look at the menu: \"English\" is new, the visible result of the move to Hugo.",
+      "ja": "メニューに「English」が加わりました。Hugoに移った成果がここに表れています。"
+     },
+     "source": "https://arquivo.pt/noFrame/replay/20230202011041/https://kubernetes.io/",
+     "method": {
+      "en": "Taken with Chromium at 1280px wide from the copy archived by Arquivo.pt on 2023-02-02.",
+      "ja": "Arquivo.pt(ポルトガルのウェブアーカイブ)が2023-02-02に保存した版を、Chromiumで幅1280pxで撮影しました。"
+     },
+     "author": "The Kubernetes Authors",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "year": 2026,
+     "version": "December 2026",
+     "src": "oss/kubernetes/2026.webp",
+     "width": 1280,
+     "height": 800,
+     "alt": {
+      "en": "Dark header with the headline only, then a wide search box, a Learn Kubernetes Basics button on grey, the diagram and small text",
+      "ja": "暗い帯には見出しだけがあり、その下に横長の検索欄、灰色の帯にLearn Kubernetes Basicsのボタン、図、小さめの説明文"
+     },
+     "firstScreen": {
+      "en": "What it is, then search",
+      "ja": "何の製品かと、検索"
+     },
+     "note": {
+      "en": "Search comes before the tutorial, and the description below the diagram has become small print.",
+      "ja": "チュートリアルより先に検索が来ます。図の下の説明文は、小さな文字になりました。"
+     },
+     "source": "https://kubernetes.io/",
+     "method": {
+      "en": "Taken from the live site with Chromium at 1280px wide on 24 December 2026.",
+      "ja": "2026年12月24日に、公開中のサイトをChromiumで幅1280pxで撮影しました。"
+     },
+     "author": "The Kubernetes Authors",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  }
+ ],
+ "openQuestions": [
+  "Sites without a clear free licence were left out: the Ruby on Rails, Astro and svelte.dev repositories carry no licence file, and Tailwind CSS, Bun and Deno were not checked in depth. In December 2026 the Rails home page opens with \"Accelerate your agents with convention over configuration\", which would fit this section if permission is given.",
+  "The Vite home page of December 2026 depends on a theme package whose npm licence field is \"UNLICENSED\", so Vite was dropped although older versions are MIT.",
+  "The Git home page from before May 2012 is not shown: web.archive.org was offline when tried.",
+  "No statement was found for why React removed its download button or why Node.js moved company quotes out of the first screen; both reasons are marked as inference or left out."
+ ]
+}

@@ -1,0 +1,26 @@
+---
+// Open source projects over the years: their websites (research/oss.json) and their apps (research/oss-apps.json).
+import Item from './Item.astro';
+import { load, topics } from '../lib/data.mjs';
+const { lang } = Astro.props as { lang: 'en' | 'ja' };
+const t = (en: string, j: string) => (lang === 'ja' ? j : en);
+const parts = [
+  { id: 'oss', h: t('How open source introduces itself', 'OSSの紹介サイトの移り変わり'), lead: t('The front pages of open source projects as they were. Watch what each year puts first: a download link, a sentence, a command to copy, or the product itself.', '実際のトップページを年ごとに並べました。ダウンロード、一文の紹介、コピーするコマンド、動く製品。最初に見せるものが変わっていきます。'), items: load('oss').items },
+  { id: 'oss-apps', h: t('How open source apps changed their screens', 'OSSのアプリ画面の移り変わり'), lead: t('Real screenshots of the same app, version by version.', '同じアプリの本物の画面を、版ごとに切り替えられます。'), items: topics.includes('oss-apps') ? load('oss-apps').items : [] },
+].filter((p) => p.items.length);
+const years = [...new Set(parts.flatMap((p) => p.items.flatMap((i: any) => (i.shots ?? []).map((s: any) => s.year))))];
+const css = '.shots figure{display:none}' + years.map((y) => `.shots[data-state="y${y}"] [data-year="y${y}"]`).join(',') + '{display:block}';
+---
+<style is:inline set:html={css}></style>
+{parts.map((p) => (
+  <section class="group" id={p.id}>
+    <h2>{p.h}</h2>
+    <p class="lead">{p.lead}</p>
+    <nav class="names" aria-label={p.h}>{p.items.map((i: any) => <a href={'#' + i.id}>{i.title[lang].split(/[:：]/)[0]}</a>)}</nav>
+    {p.items.map((i: any) => <Item item={i} lang={lang} />)}
+  </section>
+))}
+<style is:global>
+  .names { display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; margin: 1.2rem 0 1rem; font-weight: 700; } .names a { min-height: 28px; }
+  .shots figure { margin: 0; } .shots img { width: 100%; height: auto; max-height: 34rem; object-fit: contain; object-position: top left; display: block; background: #8882; } .shots figcaption { padding: .9rem 1rem .8rem; } .shots figcaption p { margin: 0 0 .4rem; } .shots .credit { font-size: .9rem; color: var(--quiet); }
+</style>

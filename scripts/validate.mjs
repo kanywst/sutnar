@@ -1,5 +1,5 @@
 // Structure checks on research/*.json, the demos and the skill. No network.
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { eras } from '../src/lib/eras.mjs';
 import principles from '../src/demos/principles.mjs';
 import patterns from '../src/demos/patterns.mjs';
@@ -29,6 +29,7 @@ for (const f of readdirSync(new URL('research/', root)).filter((f) => f.endsWith
 const ids = (t) => all[t].map((i) => i.id);
 for (const [t, m] of [['principles', principles], ['patterns', patterns]]) for (const i of ids(t)) say(m[i], `${t}: no demo for ${i}`);
 for (const [t, m] of [['principles', principles], ['patterns', patterns], ['now', now]]) for (const k of Object.keys(m)) say(ids(t).includes(k), `demo ${k} has no note in ${t}`);
+for (const t of ['oss', 'oss-apps']) for (const i of all[t] ?? []) for (const s of i.shots) { const w = `${i.id} ${s.year}`; say(existsSync(new URL('public/' + s.src, root)), w + ': picture missing'); both(s.alt, w + ' alt'); both(s.note, w + ' note'); say(s.author && s.license && /^https?:/.test(s.licenseUrl) && /^https?:/.test(s.source), w + ': credit incomplete'); }
 const t2 = (en) => en, screensOf = screens(t2), feats = features(t2), lays = layouts(t2);
 for (const i of ids('thinking')) say(screensOf[i], `thinking: no screen for ${i}`);
 for (const i of all.looks) { both(i.brief, i.id + ' brief'); say(/^--bg:#[0-9a-f]{6};/i.test(vars(i)), i.id + ': tokens'); }

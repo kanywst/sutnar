@@ -24,7 +24,7 @@ Photo: unknown photographer, *Světozor* 5/1934, public domain, via [Wikimedia C
 
 | Page | What you can do there |
 | --- | --- |
-| [History](https://kanywst.github.io/sutnar/) | Switch one inbox between 22 years of style, then ask one question by ten company rulebooks. The HTML never changes, only the CSS. |
+| [History](https://kanywst.github.io/sutnar/) | Switch one inbox between 22 years of style, where the HTML never changes, only the CSS. Ask one question by ten company rulebooks. Then watch the front pages of ten open source projects change, in real screenshots. |
 | [Principles](https://kanywst.github.io/sutnar/principles/) | See one order screen through 20 ways of thinking, from Bauhaus to calm technology. Then break 36 rules and fix them again. |
 | [Patterns](https://kanywst.github.io/sutnar/patterns/) | Compare 30 choices side by side: sidebar or top bar, dialog or page, skeleton or spinner. |
 | [2026](https://kanywst.github.io/sutnar/now/) | Pick from 22 looks, 14 layouts and 32 features of current products, see them on one app, and copy the brief. Trends, browser support and the law are below. |
@@ -52,7 +52,7 @@ Agents that read the web can start at [`llms.txt`](https://kanywst.github.io/sut
 
 ## How the notes are kept honest
 
-There are 258 notes with 928 claims in [`research/`](research). Every claim has a URL and a word-for-word quote, and every note is written in English and Japanese. Where the evidence is weak or disputed, the note says so. `npm run quotes` opens the cited pages and checks that the quotes are still there.
+There are 268 notes with 967 claims in [`research/`](research). Every claim has a URL and a word-for-word quote, and every note is written in English and Japanese. Where the evidence is weak or disputed, the note says so. `npm run quotes` opens the cited pages and checks that the quotes are still there.
 
 The site, the skill's reference files, the JSON and `llms.txt` are all built from those files, so fix a fact in `research/` and nowhere else. [`research/SCHEMA.md`](research/SCHEMA.md) describes the format.
 
@@ -74,4 +74,4 @@ npm run quotes     # cited pages, needs the network
 
 ## Licence
 
-[MIT](LICENSE) for the code and the notes. Quotes belong to their authors.
+[MIT](LICENSE) for the code and the notes. Quotes belong to their authors. Screenshots in `public/oss` belong to the projects shown and keep their own licences, named under each picture and in `research/oss.json`.

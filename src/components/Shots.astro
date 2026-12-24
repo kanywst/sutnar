@@ -14,7 +14,7 @@ const ja = lang === 'ja', shots = item.shots;
       <figcaption>
         {s.firstScreen && <p><b>{ja ? '最初に見せるもの: ' : 'Shown first: '}</b>{s.firstScreen[lang]}</p>}
         <p>{s.note[lang]}</p>
-        <p class="credit"><a href={s.source}>{s.version || s.year}</a>, {s.author}, <a href={s.licenseUrl}>{s.license}</a></p>
+        <p class="credit">{s.method?.[lang]} <a href={s.source}>{s.version || s.year}</a>, {s.author}, <a href={s.licenseUrl}>{s.license}</a></p>
       </figcaption>
     </figure>
   ))}
