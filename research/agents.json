@@ -570,20 +570,20 @@
           "url": "https://github.com/plugin87/ux-ui-agent-skills/blob/HEAD/README.md",
           "sourceTitle": "README",
           "publisher": "plugin87",
-          "date": "2026-11-18",
-          "quote": "that check what they build instead of taking their word for it",
+          "date": "2026-12-24",
+          "quote": "measure what it built, instead of taking its word for it.",
           "strength": "primary"
         },
         {
           "text": {
-            "en": "Most gates need Chrome.",
-            "ja": "検査の多くは Chrome を必要とします。"
+            "en": "34 of the 52 checks open a real browser; the other 18 read files.",
+            "ja": "52 の検査のうち 34 は実ブラウザを開き、残りの 18 はファイルを読みます。"
           },
           "url": "https://github.com/plugin87/ux-ui-agent-skills/blob/HEAD/README.md",
           "sourceTitle": "README",
           "publisher": "plugin87",
-          "date": "2026-11-18",
-          "quote": "Chrome, for 34 of the 52 gates.",
+          "date": "2026-12-24",
+          "quote": "Stated exactly: 34 of the 52 checks open a real browser",
           "strength": "primary"
         }
       ],
