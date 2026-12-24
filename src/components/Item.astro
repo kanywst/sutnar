@@ -25,6 +25,10 @@ const strip = (s: string) => s.replace(/(（拡大中）|（定着）|（後退�
       <dl class="rule">
         <dt>{L.do}</dt><dd>{item.rule.do[lang]}</dd>
         {item.rule.avoid?.[lang] && <><dt>{L.avoid}</dt><dd>{item.rule.avoid[lang]}</dd></>}
+        {item.fits && <><dt>{tr('Suits', '向く')}</dt><dd>{item.fits[lang]}</dd><dt>{tr('Not for', '向かない')}</dt><dd>{item.unfit[lang]}</dd></>}
+        {item.costNote && <><dt>{tr('Work', '手間')}</dt><dd>{item.costNote[lang]}</dd></>}
+        {item.examples && <><dt>{tr('Seen in', '実例')}</dt><dd>{item.examples.map((e: any) => <span class="ex"><a href={e.url}>{e.name}</a>{lang === 'ja' ? '。' : '. '}{e.what[lang]}</span>)}</dd></>}
+        {!item.examples && item.brief && <><dt>{tr('Tell an agent', '頼み方')}</dt><dd>{item.brief[lang]}</dd></>}
       </dl>
     )}
     <Sources claims={item.claims} lang={lang} />

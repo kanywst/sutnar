@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Item from '../components/Item.astro';
 import '../styles/agents.css';
 import { readFileSync } from 'node:fs';
-import { load, byGroup } from '../lib/data.mjs';
+import { load, byGroup, topics } from '../lib/data.mjs';
 const { lang } = Astro.props as { lang: 'en' | 'ja' };
 const ja = lang === 'ja', T = (en: string, j: string) => (ja ? j : en);
 const d = load('agents');
@@ -34,7 +34,7 @@ const gh = 'https://github.com/kanywst/sutnar/blob/main/skills/design-web-ui/';
         <tr><th scope="row"><a href={gh + 'SKILL.md'}>SKILL.md</a></th><td>{T('The workflow and a table saying which file to open. Small on purpose: long rule lists were followed less in tests.', '手順と、どのファイルを開くかの表。長いルール集ほど守られなくなるという調査結果があるので、短くしてあります。')}</td></tr>
         <tr><th scope="row"><a href="https://github.com/kanywst/sutnar/tree/main/skills/design-web-ui/references">references/</a></th><td>{T('One file per kind of work. Each rule has a source, a way to check it, and its limits.', '作業の種類ごとに1ファイル。どのルールにも出典、確かめ方、限界を付けています。')}</td></tr>
         <tr><th scope="row"><a href={gh + 'scripts/audit.js'}>scripts/audit.js</a></th><td>{T('Runs in any browser tool. Returns JSON with the measured value, the threshold and the element.', 'どのブラウザ操作ツールでも動きます。測った値、基準、該当する要素をJSONで返します。')}</td></tr>
-        <tr><th scope="row"><a href="https://github.com/kanywst/sutnar/tree/main/research">data/*.json</a></th><td>{T('All notes with quotes, in English and Japanese: ', '引用付きの全データ、英語と日本語: ')}{['history-early', 'history-late', 'principles', 'patterns', 'now', 'agents'].map((n, i) => <>{i > 0 && ', '}<a href={`/sutnar/data/${n}.json`}>{n}</a></>)}</td></tr>
+        <tr><th scope="row"><a href="https://github.com/kanywst/sutnar/tree/main/research">data/*.json</a></th><td>{T('All notes with quotes, in English and Japanese: ', '引用付きの全データ、英語と日本語: ')}{topics.map((n, i) => <>{i > 0 && ', '}<a href={`/sutnar/data/${n}.json`}>{n}</a></>)}</td></tr>
         <tr><th scope="row"><a href="/sutnar/llms.txt">llms.txt</a></th><td>{T('An index of the Markdown files for agents that read the web instead of installing a skill.', 'skillを入れずにWebから読むAgentのための、Markdownファイルの索引。')}</td></tr>
       </tbody>
     </table>

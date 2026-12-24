@@ -62,6 +62,8 @@ async function page(url) {
 
 // API answers that change by the hour (star counts): a mismatch means time passed, not a wrong quote
 const LIVE = /^https:\/\/api\.github\.com\/repos\/[^/]+\/[^/]+$/;
+// pages whose text only exists after their script runs: check these in a browser
+const SCRIPTED = /^https:\/\/m3\.material\.io\//;
 const byUrl = Map.groupBy(claims, (c) => c.url);
 const ARCHIVE = 'https://web.archive.org/';
 const queue = [...byUrl];
@@ -71,6 +73,7 @@ await Promise.all(Array.from({ length: 16 }, async () => {
     const [url, cs] = e;
     let text = null, err = null;
     try { text = norm(await page(url)); } catch (x) { err = x.message; }
+    if (text !== null && SCRIPTED.test(url) && !cs.every((c) => text.includes(norm(c.quote)))) { text = null; err = 'drawn by script, check by hand'; }
     for (const c of cs) out.push({ ...c, status: text === null ? (err === 'archive' ? 'skipped' : 'unreachable') : text.includes(norm(c.quote)) ? 'found' : LIVE.test(url) ? 'live' : 'missing', err });
   }
 }));

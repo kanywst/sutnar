@@ -4,6 +4,10 @@ import { eras } from '../src/lib/eras.mjs';
 import principles from '../src/demos/principles.mjs';
 import patterns from '../src/demos/patterns.mjs';
 import now from '../src/demos/now.mjs';
+import { screens } from '../src/lib/thinking.mjs';
+import { layouts } from '../src/lib/layouts.mjs';
+import { features } from '../src/lib/features.mjs';
+import { vars, LAYOUT, PLAN } from '../src/lib/looks.mjs';
 const root = new URL('../', import.meta.url), bad = [];
 const say = (c, m) => c || bad.push(m);
 const both = (o, w) => say(o?.en?.trim() && o?.ja?.trim(), `${w}: needs en and ja`);
@@ -25,6 +29,10 @@ for (const f of readdirSync(new URL('research/', root)).filter((f) => f.endsWith
 const ids = (t) => all[t].map((i) => i.id);
 for (const [t, m] of [['principles', principles], ['patterns', patterns]]) for (const i of ids(t)) say(m[i], `${t}: no demo for ${i}`);
 for (const [t, m] of [['principles', principles], ['patterns', patterns], ['now', now]]) for (const k of Object.keys(m)) say(ids(t).includes(k), `demo ${k} has no note in ${t}`);
+const t2 = (en) => en, screensOf = screens(t2), feats = features(t2), lays = layouts(t2);
+for (const i of ids('thinking')) say(screensOf[i], `thinking: no screen for ${i}`);
+for (const i of all.looks) { both(i.brief, i.id + ' brief'); say(/^--bg:#[0-9a-f]{6};/i.test(vars(i)), i.id + ': tokens'); }
+for (const i of all.anatomy) { const k = i.id.replace(/^(layout|feature)-/, ''); both(i.brief, i.id + ' brief'); say(i.group === 'layout' ? lays[LAYOUT[k] ?? k] && PLAN[k] : feats[k], i.id + ': not drawn'); for (const p of i.pairs) say(seen.has(p), `${i.id}: pairs with unknown ${p}`); }
 const css = readFileSync(new URL('src/styles/eras.css', root), 'utf8'), hist = [...ids('history-early'), ...ids('history-late')];
 for (const e of eras) { say(hist.includes(e.id), `era ${e.key}: no note ${e.id}`); say(css.includes(`.app[data-era="${e.key}"]`), `era ${e.key}: no styles`); }
 const skill = readFileSync(new URL('skills/design-web-ui/SKILL.md', root), 'utf8');

@@ -1,0 +1,3163 @@
+{
+  "topic": "looks",
+  "asOf": "2026-12-24",
+  "items": [
+    {
+      "id": "look-dense-dark-tool",
+      "group": "look",
+      "title": {
+        "en": "Dense dark tool",
+        "ja": "密度の高いダークなツール"
+      },
+      "aliases": [
+        "Linear look",
+        "dark SaaS",
+        "dark mode app",
+        "ダークUI"
+      ],
+      "summary": {
+        "en": "Near-black panels, small text, hairline borders and one quiet accent. The tool recedes and the work stands out.",
+        "ja": "黒に近いパネル、小さめの文字、細い境界線、控えめな差し色1つで組む画面です。道具は後ろに引き、作業の中身が前に出ます。"
+      },
+      "why": {
+        "en": "People keep these tools open all day and move by keyboard. A low, even background lets many rows, icons and states sit together without each one shouting.",
+        "ja": "一日中開いたまま、キーボードで操作するツールに向いた作りです。暗く均一な背景なら、行やアイコンや状態表示が多くても互いに邪魔をしません。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Linear dimmed its sidebar in 2026 so the working area takes precedence.",
+            "ja": "Linearは2026年に、作業領域が優先されるようサイドバーを暗くしました。"
+          },
+          "url": "https://linear.app/now/behind-the-latest-design-refresh",
+          "sourceTitle": "A calmer interface for a product in motion",
+          "publisher": "Linear",
+          "date": "2026-03-12",
+          "quote": "it’s a few notches dimmer, allowing the main content area—where users work—to take precedence",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The same refresh softened borders instead of adding more.",
+            "ja": "同じ刷新で、境界線は増やすのではなく弱められました。"
+          },
+          "url": "https://linear.app/now/behind-the-latest-design-refresh",
+          "sourceTitle": "A calmer interface for a product in motion",
+          "publisher": "Linear",
+          "date": "2026-03-12",
+          "quote": "By rounding out their edges and softening the contrast, the polished interface gives users structure",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "A scan of 591 SaaS homepages concluded that dark remains a choice, not a default.",
+            "ja": "591のSaaSトップページを調べた調査は、ダークは標準ではなく選択のままだと結論づけました。"
+          },
+          "url": "https://webyansh.com/post/saas-website-design-trends",
+          "sourceTitle": "SaaS Website Design Trends 2027: Data From 591 Sites",
+          "publisher": "Webyansh",
+          "date": "2026-11-25",
+          "quote": "Glass and dark stay brand choices, not defaults",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "Dark is not the default of web products: in one agency scan only about a quarter of SaaS homepages opened dark. Long reading is usually easier on light, so offer both. Most examples here are the product as shown on its public page, not a logged-in session.",
+        "ja": "ダークはWeb製品の標準ではありません。ある制作会社の調査では、暗い画面で始まるSaaSのトップページは約4分の1でした。長い文章は明るい画面のほうが読みやすいことが多いため、両方を用意します。ここでの例の多くは公開ページに載った製品画面で、ログイン後の画面ではありません。"
+      },
+      "visual": {
+        "en": "Page #08090a, panel #101112, text #f7f8f8, secondary text #8a8f98, borders 1px rgba(255,255,255,.08). Inter 13px for rows, 15px for body, headings weight 590 to 600 with -0.01em to -0.02em tracking. Rows 32px high, 6px corners on rows, 8px to 12px on panels. Primary button is light grey #e5e5e6 with #08090a text; accent #5e6ad2 only for selection and focus.",
+        "ja": "背景 #08090a、パネル #101112、文字 #f7f8f8、補助文字 #8a8f98、境界線は1pxの rgba(255,255,255,.08) です。行はInter 13px、本文は15px、見出しは太さ590〜600で字間 -0.01em〜-0.02em にします。行の高さは32px、角丸は行が6px、パネルが8〜12pxです。主ボタンは薄いグレー #e5e5e6 に #08090a の文字とし、差し色 #5e6ad2 は選択とフォーカスだけに使います。"
+      },
+      "rule": {
+        "level": "should",
+        "do": {
+          "en": "Separate layers with small steps of lightness and hairlines, and dim navigation below the content.",
+          "ja": "層の違いは明るさのわずかな段差と細い線で示し、ナビゲーションは中身より暗くします。"
+        },
+        "avoid": {
+          "en": "Using grey text below 4.5:1 on near-black, or giving every icon a colour.",
+          "ja": "黒に近い背景に4.5:1未満のグレー文字を置くこと、すべてのアイコンに色を付けること。"
+        },
+        "check": {
+          "en": "Contrast of muted text on the panel colour is at least 4.5:1; count of saturated colours in the shell is at most 2."
+        }
+      },
+      "tokens": {
+        "scheme": "dark",
+        "bg": "#08090a",
+        "surface": "#101112",
+        "ink": "#f7f8f8",
+        "muted": "#8a8f98",
+        "accent": "#5e6ad2",
+        "onAccent": "#ffffff",
+        "line": "rgba(255,255,255,0.08)",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", \"Noto Sans JP\", sans-serif",
+        "headingFont": "Inter, system-ui, -apple-system, \"Segoe UI\", \"Noto Sans JP\", sans-serif",
+        "radius": 8,
+        "shadow": "0 0 0 1px rgba(255,255,255,0.08), 0 1px 2px rgba(0,0,0,0.3)",
+        "density": "compact",
+        "border": "1px solid rgba(255,255,255,0.08)"
+      },
+      "examples": [
+        {
+          "name": "Linear",
+          "url": "https://linear.app/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Page #08090a with panels at #0f1011 and #101112. UI text is Inter 13px and 15px, borders are 1px white at 8%.",
+            "ja": "背景は #08090a、パネルは #0f1011 と #101112 です。文字はInterの13pxと15px、境界線は白8%の1pxです。"
+          }
+        },
+        {
+          "name": "Raycast",
+          "url": "https://www.raycast.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Page #07080a. Most small text is Inter 11px to 13px, cards have 12px corners and a 1px inset white line at 20%.",
+            "ja": "背景は #07080a です。小さな文字の多くはInterの11〜13px、カードは角丸12pxで内側に白20%の1px線が入ります。"
+          }
+        },
+        {
+          "name": "GitHub (dark)",
+          "url": "https://github.com/facebook/react",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "With a dark system setting the repository page uses #0d1117, 14px text, 6px corners and #3d444d borders.",
+            "ja": "OSがダーク設定のとき、リポジトリ画面は #0d1117、文字14px、角丸6px、境界線 #3d444d になります。"
+          }
+        }
+      ],
+      "fits": {
+        "en": "Issue trackers, developer tools, launchers, editors and monitoring screens used for hours by practised people.",
+        "ja": "課題管理、開発ツール、ランチャー、エディタ、監視画面など、慣れた人が長時間使うアプリに向いています。"
+      },
+      "unfit": {
+        "en": "Long-form reading, one-off forms for the public, or apps used outdoors.",
+        "ja": "長文を読むアプリ、一般の人が一度だけ使うフォーム、屋外で使うアプリには向きません。"
+      },
+      "brief": {
+        "en": "Build a dark interface: page #08090a, panels #101112, text #f7f8f8, secondary text #8a8f98, 1px borders of white at 8%. Use Inter at 13px for rows and 15px for body, 32px rows, 6 to 8px corners, and keep the sidebar dimmer than the content. Use #5e6ad2 only for selection and focus, and make the primary button light grey with near-black text. Keep transitions under 150ms and leave out glows and gradients.",
+        "ja": "ダークな画面にしてください。背景は #08090a、パネルは #101112、文字は #f7f8f8、補助文字は #8a8f98、境界線は白8%の1pxです。行の文字はInter 13px、本文は15px、行の高さは32px、角丸は6〜8pxにし、サイドバーは中身より暗くします。#5e6ad2 は選択とフォーカスだけに使い、主ボタンは薄いグレーに黒に近い文字とします。動きは150ms以内に収め、発光やグラデーションは入れないでください。"
+      },
+      "trend": "steady"
+    },
+    {
+      "id": "look-neutral-kit",
+      "group": "look",
+      "title": {
+        "en": "Quiet neutral component kit",
+        "ja": "静かな無彩色の部品キット"
+      },
+      "aliases": [
+        "shadcn look",
+        "Vercel look",
+        "Geist style",
+        "default SaaS",
+        "モノクロSaaS"
+      ],
+      "summary": {
+        "en": "White page, black button, thin grey borders, 8 to 10px corners. It is what most new web apps look like in 2026.",
+        "ja": "白い背景、黒いボタン、細いグレーの線、8〜10pxの角丸で作る画面です。2026年の新しいWebアプリの多くがこの姿をしています。"
+      },
+      "why": {
+        "en": "Copyable component source with good defaults became the common starting point, and coding agents know it well.",
+        "ja": "既定値の整った部品のソースをコピーして使うやり方が、出発点として広まりました。コーディングエージェントがよく知っている形でもあります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The author of shadcn/ui wrote that apps built on it had started to look the same.",
+            "ja": "shadcn/uiの作者は、これを使ったアプリが同じ見た目になってきたと書いています。"
+          },
+          "url": "https://ui.shadcn.com/docs/changelog/2025-12-shadcn-create",
+          "sourceTitle": "December 2025 - npx shadcn create",
+          "publisher": "shadcn/ui",
+          "date": "2025-12",
+          "quote": "But somewhere along the way, all apps started looking the same.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "His answer was to ship five starting styles instead of one.",
+            "ja": "対策として、出発点となるスタイルが5種類用意されました。"
+          },
+          "url": "https://ui.shadcn.com/docs/changelog/2025-12-shadcn-create",
+          "sourceTitle": "December 2025 - npx shadcn create",
+          "publisher": "shadcn/ui",
+          "date": "2025-12",
+          "quote": "We're starting with 5 new visual styles, designed to help your UI actually feel like your UI.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "One agency counted almost three times as many sites using it in October 2026 as a year earlier.",
+            "ja": "ある制作会社の集計では、2026年10月の利用サイト数は1年前のほぼ3倍でした。"
+          },
+          "url": "https://www.dixi.agency/blog/why-ai-websites-look-the-same",
+          "sourceTitle": "Why AI Websites All Look the Same: 2026 Data + Fix",
+          "publisher": "DIXI",
+          "date": "2026-11-17",
+          "quote": "shadcn/ui is on 123,921 sites in HTTP Archive’s October 2026 crawl, up 192% in a year",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "It works, and it is anonymous: its own author says apps started looking the same. Change at least the type, one colour and the radius. The usage count comes from an agency reading HTTP Archive data.",
+        "ja": "使いやすい一方で、個性はありません。作者自身が、どのアプリも同じに見えるようになったと書いています。少なくとも書体、色1つ、角丸は変えてください。利用数は、制作会社がHTTP Archiveのデータを読んだ値です。"
+      },
+      "visual": {
+        "en": "Page #ffffff or #fafafa, card #ffffff, text #171717, secondary #666666, border 1px #ebebeb. Geist or Inter 14px, weight 500 for labels, headings weight 600 with -0.04em tracking at 32px and up. Buttons 32 to 36px high, 6 to 10px corners, #171717 fill with white text. Shadow: 0 0 0 1px rgba(0,0,0,.08), 0 2px 1px rgba(0,0,0,.04).",
+        "ja": "背景は #ffffff か #fafafa、カードは #ffffff、文字 #171717、補助文字 #666666、境界線は1pxの #ebebeb です。GeistかInterの14pxを使い、ラベルは太さ500、32px以上の見出しは太さ600で字間 -0.04em にします。ボタンは高さ32〜36px、角丸6〜10px、#171717 の塗りに白文字です。影は 0 0 0 1px rgba(0,0,0,.08), 0 2px 1px rgba(0,0,0,.04) とします。"
+      },
+      "rule": {
+        "level": "should",
+        "do": {
+          "en": "Start from the kit, then replace the typeface, one accent colour and the radius with your own.",
+          "ja": "キットから始め、書体、差し色1つ、角丸を自分のものに置き換えます。"
+        },
+        "avoid": {
+          "en": "Shipping the untouched defaults with a pill badge over a centred headline.",
+          "ja": "既定値のまま、中央寄せの見出しの上に丸いバッジを載せて公開すること。"
+        },
+        "check": {
+          "en": "Diff the theme file against the kit defaults: font family, one colour and radius must differ."
+        }
+      },
+      "tokens": {
+        "scheme": "both",
+        "bg": "#fafafa",
+        "surface": "#ffffff",
+        "ink": "#171717",
+        "muted": "#666666",
+        "accent": "#171717",
+        "onAccent": "#ffffff",
+        "line": "#ebebeb",
+        "font": "Geist, Inter, system-ui, \"Noto Sans JP\", sans-serif",
+        "headingFont": "Geist, Inter, system-ui, \"Noto Sans JP\", sans-serif",
+        "radius": 8,
+        "shadow": "0 0 0 1px rgba(0,0,0,0.08), 0 2px 1px rgba(0,0,0,0.04)",
+        "density": "regular",
+        "border": "1px solid #ebebeb"
+      },
+      "examples": [
+        {
+          "name": "shadcn/ui dashboard",
+          "url": "https://ui.shadcn.com/examples/dashboard",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "White cards with 1px light grey borders, Geist 14px, 8px corners on most parts and a black Quick Create button.",
+            "ja": "白いカードに薄いグレーの1px線、文字はGeist 14px、多くの部品が角丸8pxで、Quick Createボタンは黒です。"
+          }
+        },
+        {
+          "name": "v0",
+          "url": "https://v0.app/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Page #fafafa, text #171717, 1px #ebebeb borders, buttons 32px high with 6px corners.",
+            "ja": "背景 #fafafa、文字 #171717、境界線は1pxの #ebebeb、ボタンは高さ32px、角丸6pxです。"
+          }
+        },
+        {
+          "name": "Attio",
+          "url": "https://attio.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "White page, Inter 14px weight 500, 36px buttons in #202124 with 10px corners.",
+            "ja": "白い背景にInter 14px・太さ500、ボタンは #202124、高さ36px、角丸10pxです。"
+          }
+        },
+        {
+          "name": "Plausible",
+          "url": "https://plausible.io/plausible.io",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A live dashboard on a near-white page: white panels, system font 14px, 4 to 6px corners, one violet line chart.",
+            "ja": "ほぼ白の背景に白いパネルを並べた実際の管理画面です。文字はシステム書体14px、角丸4〜6px、紫の折れ線が1本だけ入ります。"
+          }
+        }
+      ],
+      "fits": {
+        "en": "Business tools, admin screens and early products where the content is still changing.",
+        "ja": "業務ツール、管理画面、内容がまだ変わる初期の製品に向いています。"
+      },
+      "unfit": {
+        "en": "Consumer products that must be recognised at a glance.",
+        "ja": "ひと目で覚えてもらう必要がある一般向けの製品には向きません。"
+      },
+      "brief": {
+        "en": "Build a light, near-colourless interface: page #fafafa, white cards, text #171717, secondary text #666666, 1px #ebebeb borders. Use Geist or Inter at 14px, headings at weight 600 with tight tracking, 32 to 36px controls and 8px corners. The primary button is #171717 with white text; colour appears only in status and charts. Leave out icon tiles above card titles and pill badges above headlines.",
+        "ja": "明るく、ほぼ無彩色の画面にしてください。背景 #fafafa、カードは白、文字 #171717、補助文字 #666666、境界線は1pxの #ebebeb です。書体はGeistかInterの14px、見出しは太さ600で字間を詰め、操作部品は高さ32〜36px、角丸8pxにします。主ボタンは #171717 に白文字とし、色は状態表示とグラフだけに使います。カード見出しの上のアイコン枠と、見出しの上の丸いバッジは入れないでください。"
+      },
+      "trend": "rising"
+    },
+    {
+      "id": "look-warm-paper",
+      "group": "look",
+      "title": {
+        "en": "Warm paper and serif",
+        "ja": "温かい紙の色とセリフ体"
+      },
+      "aliases": [
+        "cream and serif",
+        "warm neutral",
+        "Claude look",
+        "クリーム色の背景"
+      ],
+      "summary": {
+        "en": "Ivory background, soft black ink, a serif for headings and a plain sans for controls. Calm, bookish, close to print.",
+        "ja": "アイボリーの背景に、柔らかい黒の文字を置きます。見出しはセリフ体、操作部品は素直なサンセリフ体で、印刷物に近い落ち着いた画面です。"
+      },
+      "why": {
+        "en": "AI products that ask for trust, and for long reading and writing, moved away from cold white and purple gradients.",
+        "ja": "信頼が必要で、長く読み書きするAI製品が、冷たい白や紫のグラデーションから離れたためです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Serif headlines are over three times as common on homepages of companies founded since 2024 as on those of established vendors.",
+            "ja": "2024年以降に設立された会社のトップページでは、セリフ体の見出しが既存の大手の3倍以上使われています。"
+          },
+          "url": "https://webyansh.com/post/saas-website-design-trends",
+          "sourceTitle": "SaaS Website Design Trends 2027: Data From 591 Sites",
+          "publisher": "Webyansh",
+          "date": "2026-11-25",
+          "quote": "22.5% of homepages from companies founded since 2024 set the main headline in a serif, against 6.6% of established vendors",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "The same report lists editorial type among the rising directions.",
+            "ja": "同じ調査は、編集物のような文字組みを伸びている方向に挙げています。"
+          },
+          "url": "https://webyansh.com/post/saas-website-design-trends",
+          "sourceTitle": "SaaS Website Design Trends 2027: Data From 591 Sites",
+          "publisher": "Webyansh",
+          "date": "2026-11-25",
+          "quote": "Editorial type, quiet motion and hard proof are rising.",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "It also records that cream, serif and terracotta became the new AI-made look.",
+            "ja": "クリーム色、セリフ体、テラコッタが新しい「AI製」の見た目になったことも記録しています。"
+          },
+          "url": "https://webyansh.com/post/saas-website-design-trends",
+          "sourceTitle": "SaaS Website Design Trends 2027: Data From 591 Sites",
+          "publisher": "Webyansh",
+          "date": "2026-11-25",
+          "quote": "the typical AI-generated look is no longer the purple gradient but cream, serif type, an italic word and terracotta",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Granola redesigned because it looked like any other SaaS company, and chose a slab serif for display.",
+            "ja": "Granolaは「ほかのSaaS企業と同じに見える」ことを理由に刷新し、見出しにスラブセリフ体を選びました。"
+          },
+          "url": "https://www.granola.ai/blog/a-new-look-for-granola",
+          "sourceTitle": "Meet the new look Granola",
+          "publisher": "Granola",
+          "date": "2026-02-02",
+          "quote": "The typography pairs Quadrant, a slightly mechanical slab serif for display, with Melange",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "By late 2026 cream, serif and terracotta is itself a recognised AI default. Pick your own tint, serif and accent. The figures compare company ages at one moment; they are not a time series.",
+        "ja": "2026年末には、クリーム色・セリフ体・テラコッタの組み合わせ自体が、AIの既定の見た目とみなされています。色味、書体、差し色は自分で選んでください。数字はある時点での会社の新旧を比べたもので、時系列ではありません。"
+      },
+      "visual": {
+        "en": "Page #faf9f5, raised surface #ffffff, inset #f0eee6, text #141413, secondary #5e5d59, border 1px #e8e6dc. Headings in a text serif at 40 to 72px, weight 400 to 500, line-height 1.1; body 17px sans at 1.55. Buttons 36px high, 8px corners, #141413 with #faf9f5 text. No shadow; use a 1px ring #d1cfc5.",
+        "ja": "背景 #faf9f5、浮いた面 #ffffff、くぼんだ面 #f0eee6、文字 #141413、補助文字 #5e5d59、境界線は1pxの #e8e6dc です。見出しは本文用セリフ体の40〜72px、太さ400〜500、行の高さ1.1、本文はサンセリフ体17pxで行の高さ1.55にします。ボタンは高さ36px、角丸8px、#141413 に #faf9f5 の文字です。影は使わず、#d1cfc5 の1pxの輪郭線で区切ります。"
+      },
+      "rule": {
+        "level": "consider",
+        "do": {
+          "en": "Use the serif for headings and long text, and a sans for buttons, tables and labels.",
+          "ja": "セリフ体は見出しと長文に使い、ボタン、表、ラベルはサンセリフ体にします。"
+        },
+        "avoid": {
+          "en": "Copying the exact cream, serif italic and terracotta trio.",
+          "ja": "クリーム色、セリフ体の斜体、テラコッタの3点をそのまままねること。"
+        },
+        "check": {
+          "en": "Text on the tinted page is at least 4.5:1, and no control label uses the serif."
+        }
+      },
+      "tokens": {
+        "scheme": "light",
+        "bg": "#faf9f5",
+        "surface": "#ffffff",
+        "ink": "#141413",
+        "muted": "#5e5d59",
+        "accent": "#141413",
+        "onAccent": "#faf9f5",
+        "line": "#e8e6dc",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", \"Noto Sans JP\", sans-serif",
+        "headingFont": "\"Source Serif 4\", Georgia, \"Noto Serif JP\", serif",
+        "radius": 8,
+        "shadow": "0 0 0 1px #e8e6dc",
+        "density": "roomy",
+        "border": "1px solid #e8e6dc"
+      },
+      "examples": [
+        {
+          "name": "Claude",
+          "url": "https://claude.com/product/overview",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Page #faf9f5, text #141413, a 72px serif headline at weight 500 and 36px buttons with 8px corners.",
+            "ja": "背景 #faf9f5、文字 #141413、見出しはセリフ体72px・太さ500、ボタンは高さ36px、角丸8pxです。"
+          }
+        },
+        {
+          "name": "Granola",
+          "url": "https://www.granola.ai/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "An 86px slab serif headline in #292929 on an off-white page, with an olive #5b6f00 pill button.",
+            "ja": "オフホワイトの背景に、#292929 のスラブセリフ体86pxの見出しと、オリーブ色 #5b6f00 の丸いボタンがあります。"
+          }
+        },
+        {
+          "name": "Zed",
+          "url": "https://zed.dev/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A warm grey page (#f7f7f4 areas) with a 45px serif headline in italics, 4px corners and thin rules.",
+            "ja": "温かいグレーの背景(#f7f7f4 の面)に、45pxのセリフ体の斜体見出し、角丸4px、細い罫線を合わせています。"
+          }
+        }
+      ],
+      "fits": {
+        "en": "Writing, note, research and AI assistant apps where people read long text.",
+        "ja": "文章、メモ、調査、AIアシスタントなど、長い文章を読むアプリに向いています。"
+      },
+      "unfit": {
+        "en": "Dense tables, monitoring, or brands that need strong colour.",
+        "ja": "密度の高い表、監視画面、強い色が必要なブランドには向きません。"
+      },
+      "brief": {
+        "en": "Use a warm off-white page (pick a tint near #faf9f5), white raised cards, ink #141413, secondary text #5e5d59 and 1px #e8e6dc borders. Set headings in a readable text serif at weight 400 to 500 and everything clickable in a plain sans at 15 to 17px, with generous line height. Corners 8px, no shadows, near-black buttons, slow fades only. Leave out terracotta accents and single italic words in headlines.",
+        "ja": "温かいオフホワイトの背景(#faf9f5 前後で色味を選ぶ)、白いカード、文字 #141413、補助文字 #5e5d59、1pxの #e8e6dc の境界線を使ってください。見出しは読みやすい本文用セリフ体の太さ400〜500、押せるものはすべて素直なサンセリフ体の15〜17pxとし、行間は広めにします。角丸8px、影なし、ボタンは黒に近い色、動きはゆっくりしたフェードだけです。テラコッタの差し色と、見出しの一語だけを斜体にする装飾は入れないでください。"
+      },
+      "trend": "rising"
+    },
+    {
+      "id": "look-terminal-mono",
+      "group": "look",
+      "title": {
+        "en": "Terminal: monospace, ASCII and pixels",
+        "ja": "ターミナル風: 等幅文字とドット絵"
+      },
+      "aliases": [
+        "monospace",
+        "TUI look",
+        "ASCII art",
+        "dither",
+        "pixel font",
+        "等幅フォント"
+      ],
+      "summary": {
+        "en": "Monospace text, square boxes and no decoration, with pictures made of characters, dots or pixels.",
+        "ja": "等幅の文字、四角い枠、装飾のない画面です。絵は文字や点やドットで作ります。"
+      },
+      "why": {
+        "en": "Coding agents brought the terminal back as a main interface, and developer companies borrowed its signs to say \"made for engineers\".",
+        "ja": "コーディングエージェントによってターミナルが再び主要な画面になり、開発者向けの会社がその記号を「エンジニア向け」の印として取り入れました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "In one gallery, ASCII, dither, pixel or monospace traits appear on 36% of engineering sites and 15% of the rest.",
+            "ja": "あるギャラリーでは、ASCII、ディザ、ドット絵、等幅文字のいずれかが、開発・インフラ系サイトの36%、それ以外の15%に見られました。"
+          },
+          "url": "https://bestsaaswebdesigns.com/blog/design-styles",
+          "sourceTitle": "50 Design Styles With Real Website Examples",
+          "publisher": "BestSaaSWebDesigns",
+          "date": "2026-10-28",
+          "quote": "51 of the 142 engineering and infrastructure sites we reviewed (36%) have ASCII art, dithering, pixel art or monospace type",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Vercel released a pixel typeface meant for real interfaces.",
+            "ja": "Vercelは、実際の画面での使用を想定したドット書体を公開しました。"
+          },
+          "url": "https://vercel.com/blog/introducing-geist-pixel",
+          "sourceTitle": "Introducing Geist Pixel",
+          "publisher": "Vercel",
+          "date": "2026-02-06",
+          "quote": "Geist Pixel isn't a novelty font. It's a system extension.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "It names banners and dashboards as intended uses.",
+            "ja": "用途としてバナーやダッシュボードを挙げています。"
+          },
+          "url": "https://vercel.com/blog/introducing-geist-pixel",
+          "sourceTitle": "Introducing Geist Pixel",
+          "publisher": "Vercel",
+          "date": "2026-02-06",
+          "quote": "It works in real UI contexts: banners, dashboards, experimental layouts, product moments",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Long prose in monospace is slow to read, and to other audiences it can look unfinished. The count comes from one gallery reviewing its own 422 sites, so it shows where the look sits, not whether it is growing.",
+        "ja": "等幅文字の長文は読むのに時間がかかり、開発者以外には作りかけに見えることがあります。数字は1つのギャラリーが自分の422サイトを調べたもので、分布は分かりますが、増えているかどうかは分かりません。"
+      },
+      "visual": {
+        "en": "Light: page #fafafa, text #414141, links #0b6ec5, action #f35815 as a 2px outline or fill. Dark: page #0f0f11, text #c3c3c4, accent #3551f3. JetBrains Mono 14 to 16px at 1.5, headings the same size in bold or one 54px mono headline. Corners 0, borders 1px #414141, no shadow. Fieldset-style titles that cut the top border; sliders and bars drawn as blocks.",
+        "ja": "明るい版は背景 #fafafa、文字 #414141、リンク #0b6ec5、操作色 #f35815(2pxの枠線か塗り)です。暗い版は背景 #0f0f11、文字 #c3c3c4、差し色 #3551f3 です。JetBrains Mono 14〜16px、行の高さ1.5とし、見出しは同じ大きさの太字か、54pxの等幅見出し1つにします。角丸0、境界線は1pxの #414141、影なしです。枠の上辺に題名を割り込ませ、スライダーや棒グラフはブロックで描きます。"
+      },
+      "rule": {
+        "level": "consider",
+        "do": {
+          "en": "Keep everything on one character grid and one or two type sizes.",
+          "ja": "すべてを1つの文字グリッドにそろえ、文字の大きさは1〜2種類に抑えます。"
+        },
+        "avoid": {
+          "en": "Setting paragraphs longer than about five lines in monospace.",
+          "ja": "5行を超える段落を等幅文字で組むこと。"
+        },
+        "check": {
+          "en": "Border radius is 0 everywhere, at most 2 font sizes in the app shell, prose line length 60 to 75 characters."
+        }
+      },
+      "tokens": {
+        "scheme": "both",
+        "bg": "#fafafa",
+        "surface": "#ffffff",
+        "ink": "#2b2b2b",
+        "muted": "#5f5f5f",
+        "accent": "#c2410c",
+        "onAccent": "#ffffff",
+        "line": "#414141",
+        "font": "\"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, \"Noto Sans JP\", monospace",
+        "headingFont": "\"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, \"Noto Sans JP\", monospace",
+        "radius": 0,
+        "shadow": "none",
+        "density": "compact",
+        "border": "1px solid #414141"
+      },
+      "examples": [
+        {
+          "name": "PlanetScale",
+          "url": "https://planetscale.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "The whole page is system monospace 16px in #414141 on #fafafa, with 1px boxes and no rounded corners.",
+            "ja": "ページ全体がシステムの等幅書体16px、#fafafa に #414141 の文字で、1pxの枠だけを使い角丸はありません。"
+          }
+        },
+        {
+          "name": "turbopuffer",
+          "url": "https://turbopuffer.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A cost calculator with 2px #0f172a boxes, titles set into the border and block-drawn sliders in 12 to 14px mono.",
+            "ja": "料金計算の枠は2pxの #0f172a で、題名が枠線に食い込みます。文字は12〜14pxの等幅、スライダーはブロックで描かれています。"
+          }
+        },
+        {
+          "name": "Ghostty",
+          "url": "https://ghostty.org/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "An ASCII-art ghost inside a window, JetBrains Mono 10px on #0f0f11 with #3551f3 as the only accent.",
+            "ja": "ウィンドウの中にASCIIアートのおばけがいます。JetBrains Mono 10px、背景 #0f0f11、差し色は #3551f3 だけです。"
+          }
+        },
+        {
+          "name": "OpenCode",
+          "url": "https://opencode.ai/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A 58px monospace headline in #161616 on #fbfbfb, numbered navigation like [1] Docs, square buttons 36px high.",
+            "ja": "#fbfbfb に #161616 の等幅58pxの見出し、[1] Docs のような番号付きナビ、高さ36pxの四角いボタンがあります。"
+          }
+        },
+        {
+          "name": "Plain Text Sports",
+          "url": "https://plaintextsports.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Sports scores as 13px Courier text with boxes drawn from characters.",
+            "ja": "スポーツの得点を13pxのCourierで並べ、枠も文字で描いています。"
+          }
+        }
+      ],
+      "fits": {
+        "en": "Developer tools, infrastructure, logs, status pages and command-driven apps.",
+        "ja": "開発ツール、インフラ、ログ、稼働状況、コマンドで動かすアプリに向いています。"
+      },
+      "unfit": {
+        "en": "Reading apps, shopping and services for the general public.",
+        "ja": "読み物、買い物、一般の人向けのサービスには向きません。"
+      },
+      "brief": {
+        "en": "Set the whole interface in one monospace face (JetBrains Mono or the system mono) at 14px with bold as the only heading style. Page #fafafa, text #2b2b2b, secondary #5f5f5f, 1px #414141 boxes, one orange #c2410c action colour, zero corner radius, no shadows. Put panel titles into the top border and draw progress and charts from block characters. No animation except a blinking cursor, and leave out icons where a word will do.",
+        "ja": "画面全体を1つの等幅書体(JetBrains Monoかシステムの等幅)14pxで組み、見出しは太字だけで区別してください。背景 #fafafa、文字 #2b2b2b、補助文字 #5f5f5f、枠は1pxの #414141、操作色はオレンジ #c2410c の1色、角丸0、影なしです。パネルの題名は枠の上辺に入れ、進捗やグラフはブロック文字で描きます。動きはカーソルの点滅だけにし、言葉で足りる場所にアイコンは入れないでください。"
+      },
+      "trend": "unknown"
+    },
+    {
+      "id": "look-blueprint-grid",
+      "group": "look",
+      "title": {
+        "en": "Blueprint grid lines",
+        "ja": "設計図のような罫線"
+      },
+      "aliases": [
+        "technical grid",
+        "tech spec",
+        "visible grid",
+        "drafting lines",
+        "グリッド線を見せるデザイン"
+      ],
+      "summary": {
+        "en": "The layout grid is left visible: hairlines run through the page, meet at small marks, and carry tiny figure labels.",
+        "ja": "レイアウトのグリッドをあえて見せます。細い線がページを貫き、交点に小さな印が付き、図番号のような小さなラベルが添えられます。"
+      },
+      "why": {
+        "en": "Drawn structure says someone measured this. It gives a plain page character without colour or pictures.",
+        "ja": "線で描かれた構造は「誰かが測って作った」ことを伝えます。色や写真がなくても、簡素なページに性格が出ます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "A 2026 article describes the shift from clean minimalism to blueprint marks and annotation type.",
+            "ja": "2026年の記事は、すっきりしたミニマリズムから設計図の印や注記の文字への移行を説明しています。"
+          },
+          "url": "https://studio2am.co/blogs/news/tech-spec-is-the-design-trend-replacing-clean-minimalism-in-2026",
+          "sourceTitle": "Tech Spec Design Trend: Replacing Minimalism in 2026",
+          "publisher": "Studio 2am",
+          "date": "2026-08-04",
+          "quote": "The tech spec design trend swaps clean minimalism for blueprint marks, dimension lines and annotation type.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "The same writer explains the appeal: the lines look measured.",
+            "ja": "同じ筆者は、線が「測られたもの」に見えることを魅力として挙げています。"
+          },
+          "url": "https://studio2am.co/blogs/news/tech-spec-is-the-design-trend-replacing-clean-minimalism-in-2026",
+          "sourceTitle": "Tech Spec Design Trend: Replacing Minimalism in 2026",
+          "publisher": "Studio 2am",
+          "date": "2026-08-04",
+          "quote": "A dimension line is a promise that somebody measured something.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "A gallery of live sites lists it as its own style, defined by thin rules, dashed boxes and small mono labels.",
+            "ja": "実在サイトのギャラリーは、細い線、破線の枠、小さな等幅ラベルを特徴とする独立した様式に数えています。"
+          },
+          "url": "https://bestsaaswebdesigns.com/blog/design-styles",
+          "sourceTitle": "50 Design Styles With Real Website Examples",
+          "publisher": "BestSaaSWebDesigns",
+          "date": "2026-10-28",
+          "quote": "thin rules, dashed boxes and small monospace labels make the layout look engineered",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "Labels and marks that point at nothing are costume. This was seen mostly on developer product sites, seldom inside the apps. The trend claim rests on one design shop's article.",
+        "ja": "何も指していないラベルや印は、ただの衣装です。見つかったのは主に開発者向け製品のサイトで、アプリの内部ではまれでした。流行しているという根拠は、デザイン素材店の記事1本です。"
+      },
+      "visual": {
+        "en": "Page #ffffff, text #262626, secondary #6b6b6b, lines 1px #e4e3de solid or dashed, accent #ff5e1f used on one button. Sections share borders instead of gaps; columns align to the lines. 6 to 9px squares or plus signs at crossings. Labels: 11 to 13px mono, uppercase or bracketed, \"[ fig. 2 ]\". Corners 0 to 4px, no shadow, sans headings at 56px, weight 500.",
+        "ja": "背景 #ffffff、文字 #262626、補助文字 #6b6b6b、線は1pxの #e4e3de(実線か破線)、差し色 #ff5e1f はボタン1つだけに使います。区画は余白ではなく境界線を共有し、列は線にそろえます。交点には6〜9pxの四角か十字を置きます。ラベルは11〜13pxの等幅で、大文字か「[ fig. 2 ]」のような括弧付きです。角丸0〜4px、影なし、見出しはサンセリフ体56px・太さ500です。"
+      },
+      "rule": {
+        "level": "consider",
+        "do": {
+          "en": "Make every line a real edge of the layout and every label name a real thing.",
+          "ja": "線はすべて実際の区切りとし、ラベルは実在するものの名前にします。"
+        },
+        "avoid": {
+          "en": "Adding dimension marks, coordinates or figure numbers that mean nothing.",
+          "ja": "意味のない寸法線、座標、図番号を足すこと。"
+        },
+        "check": {
+          "en": "Hide the lines: columns must still align. Every mono label must match an element a user can point to."
+        }
+      },
+      "tokens": {
+        "scheme": "light",
+        "bg": "#ffffff",
+        "surface": "#fdfdfc",
+        "ink": "#262626",
+        "muted": "#6b6b6b",
+        "accent": "#c2410c",
+        "onAccent": "#ffffff",
+        "line": "#e4e3de",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", \"Noto Sans JP\", sans-serif",
+        "headingFont": "Inter, system-ui, -apple-system, \"Segoe UI\", \"Noto Sans JP\", sans-serif",
+        "radius": 2,
+        "shadow": "none",
+        "density": "regular",
+        "border": "1px solid #e4e3de"
+      },
+      "examples": [
+        {
+          "name": "Cloudflare Workers",
+          "url": "https://workers.cloudflare.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "White page with 1px #f0f0f0 lines, dashed connectors, square handles on a selected box and 3 to 4px corners.",
+            "ja": "白い背景に1pxの #f0f0f0 の線、破線の接続線、選択枠の四角いハンドルがあり、角丸は3〜4pxです。"
+          }
+        },
+        {
+          "name": "Mistral AI",
+          "url": "https://mistral.ai/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "63 elements carry the same 1px #e4e3de border on #fbfbf8; small square dots mark the crossings.",
+            "ja": "#fbfbf8 の背景で、63の要素が同じ1pxの #e4e3de の線を持ち、交点に小さな四角い点が付きます。"
+          }
+        },
+        {
+          "name": "Tailwind CSS",
+          "url": "https://tailwindcss.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A 96px headline boxed by faint full-width lines, with the class names written above each block in 13px mono.",
+            "ja": "96pxの見出しを画面幅いっぱいの薄い線が囲み、各ブロックの上に13pxの等幅文字でクラス名が書かれています。"
+          }
+        },
+        {
+          "name": "Warp",
+          "url": "https://www.warp.dev/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A framed dot matrix captioned \"[ fig. t4 · the factory ]\" in 13px mono with 1px lines at 12% ink.",
+            "ja": "枠に入ったドットの図に、13pxの等幅文字で「[ fig. t4 · the factory ]」と添えられ、線は文字色12%の1pxです。"
+          }
+        }
+      ],
+      "fits": {
+        "en": "Infrastructure, API, data and hardware products, and their documentation.",
+        "ja": "インフラ、API、データ、ハードウェアの製品と、そのドキュメントに向いています。"
+      },
+      "unfit": {
+        "en": "Emotional or playful consumer apps, and phone screens with little room for margins.",
+        "ja": "感情に訴える一般向けアプリや、余白の少ないスマートフォン画面には向きません。"
+      },
+      "brief": {
+        "en": "Show the layout grid: draw 1px #e4e3de lines between all sections and columns so blocks share borders instead of floating as cards. White page, text #262626, secondary #6b6b6b, one orange #c2410c for the main action, corners 0 to 2px, no shadows. Put small square marks where lines cross and label sections in 11px uppercase monospace with real names. Leave out invented coordinates and figure numbers.",
+        "ja": "レイアウトのグリッドを見せてください。区画と列の間に1pxの #e4e3de の線を引き、カードを浮かせず境界線を共有させます。背景は白、文字 #262626、補助文字 #6b6b6b、主な操作はオレンジ #c2410c の1色、角丸0〜2px、影なしです。線の交点に小さな四角を置き、区画名は11pxの等幅・大文字で実際の名前を書きます。でっちあげの座標や図番号は入れないでください。"
+      },
+      "trend": "rising"
+    },
+    {
+      "id": "look-frosted-glass",
+      "group": "look",
+      "title": {
+        "en": "Translucent glass",
+        "ja": "半透明のガラス"
+      },
+      "aliases": [
+        "Liquid Glass",
+        "glassmorphism",
+        "frosted glass",
+        "backdrop blur",
+        "すりガラス"
+      ],
+      "summary": {
+        "en": "Controls float on see-through, blurred panels while the content scrolls underneath.",
+        "ja": "操作部品が、背景をぼかす半透明のパネルに載って浮きます。中身はその下を流れます。"
+      },
+      "why": {
+        "en": "Blur keeps a sense of place: you still see what is behind. Apple made it the material of all its systems in 2025.",
+        "ja": "ぼかしがあると、後ろに何があるかの感覚が残ります。Appleは2025年に、これを全システムの素材に採用しました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Apple tells designers to keep Liquid Glass out of the content layer.",
+            "ja": "Appleは、Liquid Glassを中身の層に使わないよう求めています。"
+          },
+          "url": "https://developer.apple.com/design/human-interface-guidelines/materials",
+          "sourceTitle": "Materials",
+          "publisher": "Apple",
+          "date": null,
+          "quote": "Don’t use Liquid Glass in the content layer.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "It also says to use the effect sparingly.",
+            "ja": "効果は控えめに使うようにとも書いています。"
+          },
+          "url": "https://developer.apple.com/design/human-interface-guidelines/materials",
+          "sourceTitle": "Materials",
+          "publisher": "Apple",
+          "date": null,
+          "quote": "Use Liquid Glass effects sparingly.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "A scan of 137 homepages called glass mainstream, contrast problem included.",
+            "ja": "137のトップページを調べた調査は、ガラス表現はコントラストの問題ごと主流になったと述べました。"
+          },
+          "url": "https://webyansh.com/post/top-web-design-trends",
+          "sourceTitle": "Top 19 Web Design Trends for 2027 (We Scanned 137 Sites)",
+          "publisher": "Webyansh",
+          "date": "2026-10-15",
+          "quote": "The trend has gone mainstream, and so has its contrast problem.",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "Text over moving content loses contrast; testers measured failures in the first Apple release. On the web you get blur and tint, not true refraction. Keep an opaque version for people who reduce transparency.",
+        "ja": "動く背景の上の文字は、コントラストが落ちます。Appleの初期版では基準を下回る値が測られました。Webで作れるのはぼかしと色付けまでで、本物の屈折ではありません。透明度を下げる設定の人向けに、不透明な版も用意します。"
+      },
+      "visual": {
+        "en": "Floating bar: rgba(255,255,255,.72), backdrop-filter: blur(20px) saturate(1.8), 1px inner line rgba(255,255,255,.6), shadow 0 8px 24px rgba(0,0,0,.12), fully round ends, 44 to 56px high. Content behind is opaque: page #f5f5f7, cards #ffffff at 18px radius, text #1d1d1f, secondary #6e6e73, accent #0066cc. System font 15 to 17px.",
+        "ja": "浮いたバーは rgba(255,255,255,.72)、backdrop-filter: blur(20px) saturate(1.8)、内側に rgba(255,255,255,.6) の1px線、影 0 8px 24px rgba(0,0,0,.12)、両端は完全な丸、高さ44〜56pxです。後ろの中身は不透明にし、背景 #f5f5f7、カードは #ffffff で角丸18px、文字 #1d1d1f、補助文字 #6e6e73、差し色 #0066cc とします。文字はシステム書体の15〜17pxです。"
+      },
+      "rule": {
+        "level": "should",
+        "do": {
+          "en": "Use glass only for the bar, menu or player that floats above content.",
+          "ja": "ガラスは、中身の上に浮くバー、メニュー、プレーヤーだけに使います。"
+        },
+        "avoid": {
+          "en": "Putting body text, cards or tables on glass.",
+          "ja": "本文、カード、表をガラスの上に載せること。"
+        },
+        "check": {
+          "en": "Scroll the brightest and darkest content under the glass: text stays at 4.5:1. With prefers-reduced-transparency the panel is opaque."
+        }
+      },
+      "tokens": {
+        "scheme": "both",
+        "bg": "#f5f5f7",
+        "surface": "rgba(255,255,255,0.72)",
+        "ink": "#1d1d1f",
+        "muted": "#66666b",
+        "accent": "#0066cc",
+        "onAccent": "#ffffff",
+        "line": "rgba(0,0,0,0.08)",
+        "font": "-apple-system, system-ui, \"Segoe UI\", Inter, \"Noto Sans JP\", sans-serif",
+        "headingFont": "-apple-system, system-ui, \"Segoe UI\", Inter, \"Noto Sans JP\", sans-serif",
+        "radius": 18,
+        "shadow": "0 8px 24px rgba(0,0,0,0.12), inset 0 0 0 1px rgba(255,255,255,0.6)",
+        "density": "regular",
+        "border": "1px solid rgba(255,255,255,0.6)"
+      },
+      "examples": [
+        {
+          "name": "Apple Music (web)",
+          "url": "https://music.apple.com/us/new",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "The player is a fully round floating bar with blur(60px) saturate(1.6); green artwork shows through it.",
+            "ja": "プレーヤーは両端が丸い浮いたバーで、blur(60px) saturate(1.6) がかかり、緑のジャケットが透けて見えます。"
+          }
+        },
+        {
+          "name": "Apple Maps (web)",
+          "url": "https://maps.apple.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "The sidebar is white at 80% over the map with 12px corners on the floating controls and blur(15px).",
+            "ja": "サイドバーは地図の上に白80%で重なり、浮いたボタンは角丸12px、ぼかしは blur(15px) です。"
+          }
+        },
+        {
+          "name": "Superhuman",
+          "url": "https://superhuman.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "App windows shown as translucent blue panels over a painted sky, with blur(12px) and 1px white lines at 20%.",
+            "ja": "アプリ画面が、空の絵の上の半透明な青いパネルとして描かれ、blur(12px) と白20%の1px線が付きます。"
+          }
+        }
+      ],
+      "fits": {
+        "en": "Media, maps, photo and phone-like apps with rich content behind the controls.",
+        "ja": "音楽、地図、写真など、操作部品の後ろに豊かな中身があるアプリに向いています。"
+      },
+      "unfit": {
+        "en": "Forms, tables and text-heavy work screens, or low-powered devices.",
+        "ja": "フォーム、表、文字の多い業務画面、性能の低い端末には向きません。"
+      },
+      "brief": {
+        "en": "Float the navigation and primary controls on glass: white at 72% opacity, backdrop blur 20px with 1.8 saturation, a 1px white inner line, a soft shadow and fully round ends. Keep everything beneath opaque: page #f5f5f7, white cards with 18px corners, text #1d1d1f, accent #0066cc, system font at 15 to 17px. Let content scroll under the bar and shrink the bar slightly on scroll. Leave glass off cards, tables and body text, and make it opaque when the user reduces transparency.",
+        "ja": "ナビゲーションと主な操作をガラスに載せて浮かせてください。白の不透明度72%、背景ぼかし20px、彩度1.8、内側に白の1px線、柔らかい影、両端は完全な丸です。下の中身は不透明にし、背景 #f5f5f7、白いカードは角丸18px、文字 #1d1d1f、差し色 #0066cc、システム書体15〜17pxとします。中身はバーの下を流れ、スクロール中はバーが少し縮みます。カード、表、本文にガラスは使わず、透明度を下げる設定では不透明にしてください。"
+      },
+      "trend": "steady"
+    },
+    {
+      "id": "look-tactile-3d",
+      "group": "look",
+      "title": {
+        "en": "Soft 3D, touchable objects",
+        "ja": "触れそうな立体"
+      },
+      "aliases": [
+        "new skeuomorphism",
+        "dimensional icons",
+        "clay 3D",
+        "diamorph",
+        "立体アイコン"
+      ],
+      "summary": {
+        "en": "A quiet flat layout with a few objects that look solid: rendered icons, moulded tiles, buttons with thickness.",
+        "ja": "静かで平らなレイアウトの中に、立体に見える物をいくつか置きます。レンダリングしたアイコン、成形したようなタイル、厚みのあるボタンなどです。"
+      },
+      "why": {
+        "en": "After a decade of flat screens, depth is a cheap way to be remembered, and image models made such icons quick to draw.",
+        "ja": "平らな画面が10年続いた後では、奥行きは手軽に覚えてもらう手段です。画像生成AIで、こうしたアイコンを早く作れるようにもなりました。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Airbnb described its 2025 design system as dimensional and animated.",
+            "ja": "Airbnbは2025年のデザインシステムを、立体的で動きのあるものと説明しました。"
+          },
+          "url": "https://news.airbnb.com/airbnb-2025-summer-release/",
+          "sourceTitle": "2025 Summer Release",
+          "publisher": "Airbnb",
+          "date": "2025-05-13",
+          "quote": "We also created a design system with a dimensional and beautifully animated interface",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Icon designer Michael Flarup read that release as a turning point.",
+            "ja": "アイコンデザイナーのマイケル・フラールプは、この発表を転換点と受け止めました。"
+          },
+          "url": "https://www.flarup.email/p/the-future-is-colourful-and-dimensional",
+          "sourceTitle": "The Future is Colourful and Dimensional",
+          "publisher": "Michael Flarup",
+          "date": "2025-05-27",
+          "quote": "A redesign full of whimsical, animated, 3D icons and warm, tactile surfaces.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "An eye-tracking study found that interfaces with weak click cues took more effort than strong ones.",
+            "ja": "視線計測の実験では、押せる手がかりの弱い画面のほうが、強い画面より労力がかかりました。"
+          },
+          "url": "https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/",
+          "sourceTitle": "Flat UI Elements Attract Less Attention and Cause Uncertainty",
+          "publisher": "Nielsen Norman Group",
+          "date": "2017-09-03",
+          "quote": "UIs with weak signifiers required more user effort than strong ones",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "Rendered pictures are heavy and hard to keep consistent. In CSS alone you can do lit edges and pressed buttons, not clay. \"Flat design is over\" is a slogan: the same products keep flat text, lists and forms.",
+        "ja": "レンダリング画像は重く、統一も大変です。CSSだけで作れるのは縁の光や押せるボタンまでで、粘土のような質感は出せません。「フラットデザインは終わった」は宣伝文句で、同じ製品でも文字、一覧、フォームは平らなままです。"
+      },
+      "visual": {
+        "en": "Page #f2f5f7, text #2c3138, secondary #5b6570, accent #2f6fe0. Tiles: linear-gradient(#ffffff,#e9edf1), radius 16px, shadow 0 1px 0 #fff inset, 0 2px 3px rgba(38,52,74,.12), 0 12px 24px rgba(38,52,74,.12). Button: gradient top #4b8bf5 to #2f6fe0, 0 3px 0 #1f50ab below; on press move 3px down and drop the lip. Icons 48 to 96px with one light source from above.",
+        "ja": "背景 #f2f5f7、文字 #2c3138、補助文字 #5b6570、差し色 #2f6fe0 です。タイルは linear-gradient(#ffffff,#e9edf1)、角丸16px、影 0 1px 0 #fff inset, 0 2px 3px rgba(38,52,74,.12), 0 12px 24px rgba(38,52,74,.12) とします。ボタンは #4b8bf5 から #2f6fe0 のグラデーションに 0 3px 0 #1f50ab の縁を付け、押すと3px下がって縁が消えます。アイコンは48〜96pxで、光は上からの1方向にそろえます。"
+      },
+      "rule": {
+        "level": "consider",
+        "do": {
+          "en": "Give depth to things you press or collect, with one light direction.",
+          "ja": "押すものや集めるものに奥行きを付け、光の向きを1つにそろえます。"
+        },
+        "avoid": {
+          "en": "Mixing light directions, or adding depth to text, lists and form fields.",
+          "ja": "光の向きを混ぜること、文字、一覧、入力欄まで立体にすること。"
+        },
+        "check": {
+          "en": "All shadows share one direction; every raised element is interactive or an illustration."
+        }
+      },
+      "tokens": {
+        "scheme": "light",
+        "bg": "#f2f5f7",
+        "surface": "#ffffff",
+        "ink": "#2c3138",
+        "muted": "#5b6570",
+        "accent": "#2f6fe0",
+        "onAccent": "#ffffff",
+        "line": "#dbe1e7",
+        "font": "ui-rounded, \"SF Pro Rounded\", Nunito, system-ui, \"M PLUS Rounded 1c\", sans-serif",
+        "headingFont": "ui-rounded, \"SF Pro Rounded\", Nunito, system-ui, \"M PLUS Rounded 1c\", sans-serif",
+        "radius": 16,
+        "shadow": "inset 0 1px 0 #ffffff, 0 2px 3px rgba(38,52,74,0.12), 0 12px 24px rgba(38,52,74,0.12)",
+        "density": "roomy",
+        "border": "none"
+      },
+      "examples": [
+        {
+          "name": "Things",
+          "url": "https://culturedcode.com/things/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A solid blue tray icon with a lit rim on a flat #f2f5f7 page; the rest is plain 20 to 24px text.",
+            "ja": "平らな #f2f5f7 の背景に、縁が光る青いトレイの立体アイコンがあります。ほかは20〜24pxの素直な文字だけです。"
+          }
+        },
+        {
+          "name": "Teenage Engineering",
+          "url": "https://teenage.engineering/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A calendar of moulded grey tiles on #d3d4d7 with about 9px corners; numbers and objects look pressed from plastic.",
+            "ja": "#d3d4d7 の上に、角丸約9pxの成形したようなグレーのタイルが並び、数字や物がプラスチックの型のように見えます。"
+          }
+        },
+        {
+          "name": "Airbnb",
+          "url": "https://www.airbnb.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Small rendered icons in the category bar and a detailed model house in a card with 32px corners; lists stay flat.",
+            "ja": "カテゴリーのバーに小さな立体アイコン、角丸32pxのカードに細かい家の模型があります。一覧は平らなままです。"
+          }
+        },
+        {
+          "name": "Clay",
+          "url": "https://www.clay.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A clay-like landscape of a funnel, pencil and pipes above flat 12px-corner buttons.",
+            "ja": "漏斗、鉛筆、パイプが並ぶ粘土のような風景の下に、角丸12pxの平らなボタンがあります。"
+          }
+        }
+      ],
+      "fits": {
+        "en": "Personal, travel, habit and collection apps with a small number of memorable objects.",
+        "ja": "個人向け、旅行、習慣づくり、収集など、印象に残る物が少数あるアプリに向いています。"
+      },
+      "unfit": {
+        "en": "Dense work tools and pages that must load fast on slow connections.",
+        "ja": "密度の高い業務ツールや、遅い回線でも速く開く必要があるページには向きません。"
+      },
+      "brief": {
+        "en": "Keep the layout flat and calm on #f2f5f7 with ink #2c3138, and give depth only to buttons, tiles and icons. Light comes from above: a 1px white top edge, a soft two-step shadow below, 16px corners. Buttons have a 3px darker lip that disappears as they move down on press, within 100ms. Use a rounded sans at 16px. Leave out textures such as leather, wood or paper.",
+        "ja": "レイアウトは #f2f5f7 の上で平らに静かに保ち、文字は #2c3138、奥行きはボタン、タイル、アイコンだけに付けてください。光は上からで、上端に白の1px線、下に2段の柔らかい影、角丸は16pxです。ボタンには3pxの濃い縁を付け、押すと100ms以内に沈んで縁が消えるようにします。文字は丸みのあるサンセリフ体16pxです。革、木目、紙などの質感は入れないでください。"
+      },
+      "trend": "rising"
+    },
+    {
+      "id": "look-flat-colour",
+      "group": "look",
+      "title": {
+        "en": "Big flat colour",
+        "ja": "大きなべた塗りの色"
+      },
+      "aliases": [
+        "colour blocking",
+        "bold brand colour",
+        "lime green fintech",
+        "カラーブロック"
+      ],
+      "summary": {
+        "en": "One loud colour fills whole areas, with very large heavy type on it and almost nothing else.",
+        "ja": "目立つ1色で広い面を塗り、その上に大きく太い文字を置き、ほかにはほとんど何も置きません。"
+      },
+      "why": {
+        "en": "Money and consumer apps all used blue. One owned colour is recognised before a word is read.",
+        "ja": "お金や暮らしのアプリは、どれも青でした。自分だけの1色があれば、文字を読む前に気づいてもらえます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Wise dropped blue for green in 2023 and built the brand on it.",
+            "ja": "Wiseは2023年に青をやめ、緑をブランドの中心にしました。"
+          },
+          "url": "https://wise.com/gb/blog/a-brand-for-everywhere-wise-unveils-bold-new-look",
+          "sourceTitle": "A brand for everywhere: Wise unveils bold new look",
+          "publisher": "Wise",
+          "date": "2023-03-01",
+          "quote": "We’ve gone all in on our account green, together with a set of punchy secondary colours",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Its stated aim was to be deliberately different.",
+            "ja": "狙いは、意図して違って見えることでした。"
+          },
+          "url": "https://wise.com/gb/blog/a-brand-for-everywhere-wise-unveils-bold-new-look",
+          "sourceTitle": "A brand for everywhere: Wise unveils bold new look",
+          "publisher": "Wise",
+          "date": "2023-03-01",
+          "quote": "Creating a brand that is deliberately different.",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Bright lime and green carry only dark text; white on them fails contrast. Inside the product the same brands fall back to white pages with the colour on buttons. Flat controls also need a clear button shape.",
+        "ja": "明るいライムや緑に載せられるのは濃い文字だけで、白文字ではコントラストが足りません。同じブランドでも、製品の内部では白い背景に戻り、色はボタンだけになります。平らな部品には、はっきりしたボタンの形も必要です。"
+      },
+      "visual": {
+        "en": "Field #9fe870, ink on it #163300, page #ffffff, body text #0e0f0c, secondary #454745, lines rgba(14,15,12,.12). Headline 58 to 96px, weight 800, line-height 0.95, sometimes uppercase; body Inter 16 to 18px. Buttons fully round, 48px high, colour fill with dark green text. Radius 24px on blocks, no shadow, no gradient.",
+        "ja": "面の色 #9fe870、その上の文字 #163300、背景 #ffffff、本文 #0e0f0c、補助文字 #454745、線は rgba(14,15,12,.12) です。見出しは58〜96px、太さ800、行の高さ0.95で、大文字だけにすることもあります。本文はInter 16〜18pxです。ボタンは完全な丸、高さ48px、色の塗りに濃い緑の文字とします。面の角丸は24px、影とグラデーションはなしです。"
+      },
+      "rule": {
+        "level": "should",
+        "do": {
+          "en": "Pick one colour, define the dark ink that goes on it, and use both everywhere.",
+          "ja": "色を1つ選び、その上に載せる濃い文字色を決め、どこでもその組で使います。"
+        },
+        "avoid": {
+          "en": "White text on lime or bright green, and a second loud colour on the same screen.",
+          "ja": "ライムや明るい緑に白文字を載せること、同じ画面に派手な色をもう1つ使うこと。"
+        },
+        "check": {
+          "en": "Text on the brand colour is at least 4.5:1; at most one saturated fill above 10% of the viewport."
+        }
+      },
+      "tokens": {
+        "scheme": "light",
+        "bg": "#ffffff",
+        "surface": "#9fe870",
+        "ink": "#0e0f0c",
+        "muted": "#454745",
+        "accent": "#163300",
+        "onAccent": "#9fe870",
+        "line": "rgba(14,15,12,0.12)",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", \"Noto Sans JP\", sans-serif",
+        "headingFont": "\"Archivo Black\", \"Inter Tight\", Inter, \"Noto Sans JP\", sans-serif",
+        "radius": 24,
+        "shadow": "none",
+        "density": "roomy",
+        "border": "none"
+      },
+      "examples": [
+        {
+          "name": "Cash App",
+          "url": "https://cash.app/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "The whole first screen is one flat green (#00e013 in the screenshot) with 56px black text and round black and white buttons.",
+            "ja": "最初の画面全体が緑1色のべた塗り(画面上で #00e013)で、黒の56pxの文字と、黒と白の丸いボタンが載っています。"
+          }
+        },
+        {
+          "name": "Wise",
+          "url": "https://wise.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "An uppercase 58px headline at weight 800, #9fe870 round buttons with #163300 text, 48px high.",
+            "ja": "大文字58px・太さ800の見出しと、#9fe870 に #163300 の文字の、高さ48pxの丸いボタンがあります。"
+          }
+        },
+        {
+          "name": "Robinhood",
+          "url": "https://robinhood.com/us/en/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "#ccff00 as banner and button colour on black, always with #110e08 text, 36px corners.",
+            "ja": "黒い背景に、バナーとボタンだけ #ccff00 を使い、文字は必ず #110e08、角丸は36pxです。"
+          }
+        }
+      ],
+      "fits": {
+        "en": "Consumer finance, tickets, food and other apps with few actions per screen.",
+        "ja": "一般向けの金融、チケット、飲食など、1画面の操作が少ないアプリに向いています。"
+      },
+      "unfit": {
+        "en": "Screens that already use colour for status or charts.",
+        "ja": "色を状態表示やグラフに使っている画面には向きません。"
+      },
+      "brief": {
+        "en": "Choose one loud brand colour (for example #9fe870) and one very dark ink for it (#163300), and use that pair for the header area, the main button and selected states. Everything else is white with text #0e0f0c. Headlines are 56px or larger at weight 800 with line height near 1; body is 16 to 18px. Buttons are fully round and 48px high, blocks have 24px corners. Leave out shadows, gradients and any second bright colour.",
+        "ja": "目立つブランド色を1つ(たとえば #9fe870)と、その上に載せるとても濃い文字色(#163300)を決め、上部の面、主ボタン、選択状態にこの組を使ってください。ほかは白い背景に文字 #0e0f0c です。見出しは56px以上、太さ800、行の高さはほぼ1、本文は16〜18pxとします。ボタンは完全な丸で高さ48px、面の角丸は24pxです。影、グラデーション、2つ目の派手な色は入れないでください。"
+      },
+      "trend": "unknown"
+    },
+    {
+      "id": "look-neobrutalist",
+      "group": "look",
+      "title": {
+        "en": "Thick outlines and hard shadows",
+        "ja": "太い枠線と硬い影"
+      },
+      "aliases": [
+        "neobrutalism",
+        "neubrutalism",
+        "brutalist UI",
+        "ネオブルータリズム"
+      ],
+      "summary": {
+        "en": "Black 2px outlines, bright flat fills and a solid black shadow shifted 4px. Loud, funny, easy to recognise.",
+        "ja": "2pxの黒い枠線、明るいべた塗り、4pxずらした真っ黒な影で作ります。にぎやかで、ひと目で分かる画面です。"
+      },
+      "why": {
+        "en": "It was a cheap answer to polished sameness: three CSS rules give a page a character.",
+        "ja": "きれいで似たような画面への、手軽な反発でした。CSSを3行書くだけで、ページに性格が付きます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "NN/g describes its solid offset shadow, typically 4px.",
+            "ja": "NN/gは、4pxほどずらした単色の影を特徴に挙げています。"
+          },
+          "url": "https://www.nngroup.com/articles/neobrutalism/",
+          "sourceTitle": "Neobrutalism: Definition and Best Practices",
+          "publisher": "Nielsen Norman Group",
+          "date": "2025-04-11",
+          "quote": "solid, single-color shadows (e.g., a black drop shadow offset by 4px)",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "It warns that the look has to be balanced against usability.",
+            "ja": "見た目と使いやすさの釣り合いが必要だとも注意しています。"
+          },
+          "url": "https://www.nngroup.com/articles/neobrutalism/",
+          "sourceTitle": "Neobrutalism: Definition and Best Practices",
+          "publisher": "Nielsen Norman Group",
+          "date": "2025-04-11",
+          "quote": "designers must carefully balance its distinctive look with usability",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "A review of trend pages found brutalism common in 2026 lists and rare in 2027 ones.",
+            "ja": "流行を扱うページの比較では、ブルータリズムは2026年版に多く、2027年版ではまれでした。"
+          },
+          "url": "https://webyansh.com/post/top-web-design-trends",
+          "sourceTitle": "Top 19 Web Design Trends for 2027 (We Scanned 137 Sites)",
+          "publisher": "Webyansh",
+          "date": "2026-10-15",
+          "quote": "Common in 2026 lists, rare in 2027 ones",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "Now leaving trend lists. Among the products viewed, the full style lives on in component libraries and one or two brand pages; others keep only the outline or the shadow. When every box shouts, nothing leads.",
+        "ja": "いまは流行の一覧から消えつつあります。見た製品の中で様式を丸ごと使っていたのは、部品ライブラリと一部のブランドページだけで、ほかは枠線か影だけを残していました。すべての箱が主張すると、主役がいなくなります。"
+      },
+      "visual": {
+        "en": "Page #dcebfe or #f4f4f0, card #ffffff, ink #000000, accents #5294ff, #facc00, #05e17a. Border 2px solid #000, radius 5px, shadow 4px 4px 0 0 #000. DM Sans 16px weight 500, headlines 60px weight 700. On hover translate(4px,4px) and remove the shadow, so the button lands on it.",
+        "ja": "背景 #dcebfe か #f4f4f0、カード #ffffff、文字 #000000、差し色 #5294ff、#facc00、#05e17a です。枠線2pxの黒、角丸5px、影 4px 4px 0 0 #000 とします。DM Sans 16px・太さ500、見出しは60px・太さ700です。ホバーで translate(4px,4px) とし、影を消して、ボタンが影の上に収まるように見せます。"
+      },
+      "rule": {
+        "level": "consider",
+        "do": {
+          "en": "Give the hard shadow only to things that can be pressed.",
+          "ja": "硬い影は、押せるものだけに付けます。"
+        },
+        "avoid": {
+          "en": "Outlining and shadowing every box on the screen.",
+          "ja": "画面のすべての箱に枠線と影を付けること。"
+        },
+        "check": {
+          "en": "Every element with the offset shadow is interactive; at most 3 fill colours per screen."
+        }
+      },
+      "tokens": {
+        "scheme": "light",
+        "bg": "#dcebfe",
+        "surface": "#ffffff",
+        "ink": "#000000",
+        "muted": "#333333",
+        "accent": "#5294ff",
+        "onAccent": "#000000",
+        "line": "#000000",
+        "font": "\"DM Sans\", system-ui, \"Noto Sans JP\", sans-serif",
+        "headingFont": "\"DM Sans\", system-ui, \"Noto Sans JP\", sans-serif",
+        "radius": 5,
+        "shadow": "4px 4px 0 0 #000000",
+        "density": "regular",
+        "border": "2px solid #000000"
+      },
+      "examples": [
+        {
+          "name": "Neobrutalism components",
+          "url": "https://www.neobrutalism.dev/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Nine parts measured with 5px corners, 2px black borders and a 4px 4px 0 black shadow on #dcebfe.",
+            "ja": "#dcebfe の背景に、角丸5px、2pxの黒枠、4px 4px 0 の黒い影を持つ部品が並びます。"
+          }
+        },
+        {
+          "name": "Sentry",
+          "url": "https://sentry.io/welcome/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A 187px display face, 4px black borders and one #000 4px 4px 0 shadow around a hot pink button.",
+            "ja": "187pxの飾り文字、4pxの黒枠、ピンクのボタンに #000 の 4px 4px 0 の影が付いています。"
+          }
+        },
+        {
+          "name": "Gumroad",
+          "url": "https://gumroad.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Page #f4f4f0, 1px black outlines and pink coins with thick black sides, but no offset shadows any more.",
+            "ja": "背景 #f4f4f0、1pxの黒い輪郭線、側面が黒いピンクのコインがありますが、ずらした影はもう使われていません。"
+          }
+        }
+      ],
+      "fits": {
+        "en": "Creator tools, events, games and small side projects with a sense of humour.",
+        "ja": "作り手向けツール、イベント、ゲーム、遊び心のある小さな個人開発に向いています。"
+      },
+      "unfit": {
+        "en": "Banking, health, and dense tables where outlines pile up.",
+        "ja": "銀行、医療、枠線が重なってしまう密度の高い表には向きません。"
+      },
+      "brief": {
+        "en": "Use pure black 2px borders, 5px corners and a hard 4px 4px 0 black shadow on buttons and other pressable cards only. Page #dcebfe, white cards, black text, and at most three flat fills such as #5294ff, #facc00 and #05e17a. Set type in DM Sans, 16px at weight 500, with 60px bold headlines. On press, move the element 4px right and down and drop the shadow. Leave out blurred shadows, gradients and grey text.",
+        "ja": "枠線は2pxの黒、角丸5px、ずらした黒い影(4px 4px 0)はボタンなど押せるものだけに付けてください。背景 #dcebfe、カードは白、文字は黒、べた塗りは #5294ff、#facc00、#05e17a など3色までとします。書体はDM Sansで、本文16px・太さ500、見出しは60pxの太字です。押したら右下に4px動かし、影を消します。ぼけた影、グラデーション、グレーの文字は入れないでください。"
+      },
+      "trend": "fading"
+    },
+    {
+      "id": "look-editorial",
+      "group": "look",
+      "title": {
+        "en": "Magazine front page",
+        "ja": "雑誌の表紙のような紙面"
+      },
+      "aliases": [
+        "editorial",
+        "typographic",
+        "newspaper layout",
+        "エディトリアル"
+      ],
+      "summary": {
+        "en": "Headlines, rules and pictures do the work, as in print. Sizes differ sharply, boxes are rare.",
+        "ja": "印刷物と同じく、見出し、罫線、写真で組み立てます。文字の大きさの差をはっきり付け、箱はほとんど使いません。"
+      },
+      "why": {
+        "en": "A strong order of stories tells the reader what matters today, which a grid of equal cards cannot.",
+        "ja": "記事の並びに強弱があると、今日何が大事かが伝わります。同じ大きさのカードを並べただけでは伝わりません。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The Verge's creative director described its April 2026 front page as two modes set side by side.",
+            "ja": "The Vergeのクリエイティブディレクターは、2026年4月の新しいトップページを、2つの性格を並べたものと説明しました。"
+          },
+          "url": "https://talkingbiznews.com/media-news/the-verge-has-a-new-homepage/",
+          "sourceTitle": "The Verge has a new homepage",
+          "publisher": "Talking Biz News (quoting William Joel)",
+          "date": "2026-04-21",
+          "quote": "part magazine, part firehose of news",
+          "strength": "secondary"
+        },
+        {
+          "text": {
+            "en": "The left side was given over to chosen stories with more room.",
+            "ja": "左側は、選んだ記事に余裕を持たせる場所になりました。"
+          },
+          "url": "https://talkingbiznews.com/media-news/the-verge-has-a-new-homepage/",
+          "sourceTitle": "The Verge has a new homepage",
+          "publisher": "Talking Biz News (quoting William Joel)",
+          "date": "2026-04-21",
+          "quote": "give important work more room to breathe and more time to be seen",
+          "strength": "secondary"
+        },
+        {
+          "text": {
+            "en": "A 2026 scan of SaaS homepages lists editorial type as rising.",
+            "ja": "2026年のSaaSトップページの調査は、編集物のような文字組みを伸びている方向に挙げています。"
+          },
+          "url": "https://webyansh.com/post/saas-website-design-trends",
+          "sourceTitle": "SaaS Website Design Trends 2027: Data From 591 Sites",
+          "publisher": "Webyansh",
+          "date": "2026-11-25",
+          "quote": "Editorial type, quiet motion and hard proof are rising.",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "It needs real headlines and an editor who ranks them; with generated or uneven content it collapses. The rising claim is about editorial type on SaaS homepages, not about apps. Several of these sites use private typefaces.",
+        "ja": "良い見出しと、それに順位を付ける編集者が必要です。自動生成の文や質のそろわない内容では崩れます。「伸びている」という根拠はSaaSのトップページの文字組みに関するもので、アプリの話ではありません。例のサイトの多くは専用書体を使っています。"
+      },
+      "visual": {
+        "en": "Page #ffffff, ink #131313, secondary #4a4a4a, rules 1px #131313 and #e5e5e5, one accent #5200ff for links and labels. Serif headlines 28, 40 and 72px, weight 400 to 700, line-height 1.0 to 1.1; serif body 17 to 21px at 1.5; kickers in 12px sans or mono capitals. Three columns: lead story at two thirds, dated list at one third. Corners 0 to 3px, no shadow.",
+        "ja": "背景 #ffffff、文字 #131313、補助文字 #4a4a4a、罫線は1pxの #131313 と #e5e5e5、差し色 #5200ff はリンクとラベルだけに使います。見出しはセリフ体の28、40、72px、太さ400〜700、行の高さ1.0〜1.1、本文もセリフ体で17〜21px、行の高さ1.5です。小見出しは12pxのサンセリフ体か等幅の大文字とします。3列のうち2列を主要記事、1列を時刻付きの一覧に使います。角丸0〜3px、影なしです。"
+      },
+      "rule": {
+        "level": "should",
+        "do": {
+          "en": "Rank the content first, then give the top item at least twice the headline size of the next.",
+          "ja": "先に内容の順位を決め、1番目の見出しは2番目の2倍以上の大きさにします。"
+        },
+        "avoid": {
+          "en": "Putting every story in an identical rounded card.",
+          "ja": "すべての記事を同じ角丸カードに入れること。"
+        },
+        "check": {
+          "en": "At least 3 distinct headline sizes on the page, body line length 45 to 75 characters, no card shadows."
+        }
+      },
+      "tokens": {
+        "scheme": "both",
+        "bg": "#ffffff",
+        "surface": "#ffffff",
+        "ink": "#131313",
+        "muted": "#4a4a4a",
+        "accent": "#5200ff",
+        "onAccent": "#ffffff",
+        "line": "#e5e5e5",
+        "font": "\"Source Serif 4\", Georgia, \"Noto Serif JP\", serif",
+        "headingFont": "\"Playfair Display\", \"Source Serif 4\", Georgia, \"Noto Serif JP\", serif",
+        "radius": 0,
+        "shadow": "none",
+        "density": "regular",
+        "border": "1px solid #131313"
+      },
+      "examples": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Lead art on the left, a timed list on the right; 16px serif summaries, #5200ff labels, 2 to 3px corners.",
+            "ja": "左に大きな主要記事、右に時刻付きの一覧があります。要約は16pxのセリフ体、ラベルは #5200ff、角丸は2〜3pxです。"
+          }
+        },
+        {
+          "name": "The New Yorker",
+          "url": "https://www.newyorker.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A split first screen with serif text at 17 to 22px, small 1px #e5e5e5 rules and square buttons.",
+            "ja": "最初の画面を左右に分け、セリフ体17〜22pxの文字、1pxの #e5e5e5 の罫線、角のないボタンで組んでいます。"
+          }
+        },
+        {
+          "name": "Every",
+          "url": "https://every.to/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A dark newspaper: black page, 20px and 32px serif text, a central masthead and three uneven columns.",
+            "ja": "黒い背景の新聞のような紙面です。20pxと32pxのセリフ体、中央の題字、幅の違う3列で組んでいます。"
+          }
+        },
+        {
+          "name": "Aeon",
+          "url": "https://aeon.co/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A 72px serif headline over one full-width picture, with dates and menus in 13.5px mono.",
+            "ja": "画面幅いっぱいの写真に72pxのセリフ体の見出しが載り、メニューなどは13.5pxの等幅文字です。"
+          }
+        }
+      ],
+      "fits": {
+        "en": "News, newsletters, knowledge bases, reading lists and catalogues with an editor.",
+        "ja": "ニュース、ニュースレター、ナレッジベース、読書リスト、編集者のいるカタログに向いています。"
+      },
+      "unfit": {
+        "en": "Tools made of forms and settings, or feeds with no ranking.",
+        "ja": "フォームや設定が中心のツール、順位のない一覧には向きません。"
+      },
+      "brief": {
+        "en": "Lay the page out like a front page: one lead item across two thirds of the width, a dated list in the last third, thin rules between columns instead of cards. White page, ink #131313, secondary #4a4a4a, one accent #5200ff for links only. Headlines in a display serif at three clearly different sizes (28, 40, 72px), body serif at 18px with 1.5 line height, small sans capitals for category labels. Square corners, no shadows, no hover lifts. Leave out icons beside headlines.",
+        "ja": "新聞や雑誌の1面のように組んでください。幅の3分の2を主要な項目1つに、残りを日時付きの一覧に使い、カードではなく細い罫線で列を区切ります。背景は白、文字 #131313、補助文字 #4a4a4a、差し色 #5200ff はリンクだけに使います。見出しは飾り気のあるセリフ体で28、40、72pxとはっきり差を付け、本文はセリフ体18px・行の高さ1.5、分類名は小さなサンセリフ体にします。角は四角、影なし、ホバーで浮かせる動きもなしです。見出しの横にアイコンは入れないでください。"
+      },
+      "trend": "rising"
+    },
+    {
+      "id": "look-playful-illustrated",
+      "group": "look",
+      "title": {
+        "en": "Cartoon characters and round shapes",
+        "ja": "キャラクターと丸い形"
+      },
+      "aliases": [
+        "playful",
+        "mascot UI",
+        "gamified",
+        "かわいいUI",
+        "ゆるキャラ"
+      ],
+      "summary": {
+        "en": "Flat characters, bright solid colours, round heavy type and big buttons with a thick lower edge.",
+        "ja": "平らなキャラクター、明るい単色、丸くて太い文字、下側に厚みのある大きなボタンで作ります。"
+      },
+      "why": {
+        "en": "For habits people drop easily, a friendly character and quick praise make a small step feel worth doing.",
+        "ja": "続けるのが難しい習慣では、親しみやすいキャラクターとすぐ返ってくるほめ言葉が、小さな一歩に意味を感じさせます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Duolingo's brighter, rounder style began in an app for children.",
+            "ja": "Duolingoの明るく丸い画風は、子ども向けアプリから始まりました。"
+          },
+          "url": "https://blog.duolingo.com/shape-language-duolingos-art-style/",
+          "sourceTitle": "Shape language: Duolingo's art style",
+          "publisher": "Duolingo",
+          "date": "2020-07-02",
+          "quote": "the art team began experimenting with brighter, rounder, friendlier illustrations appropriate for a younger audience",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Its artists aim for the fewest details that still read clearly.",
+            "ja": "絵は、伝わる範囲で細部をできるだけ減らす方針です。"
+          },
+          "url": "https://blog.duolingo.com/shape-language-duolingos-art-style/",
+          "sourceTitle": "Shape language: Duolingo's art style",
+          "publisher": "Duolingo",
+          "date": "2020-07-02",
+          "quote": "by using the fewest details needed to get the point across",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "It lives on drawing skill: without an owned character it turns into stock art, as the bendy-arm office figures did. Praise and streaks can also become pressure. No count shows whether the look is growing.",
+        "ja": "成り立つかどうかは絵の力次第です。自前のキャラクターがなければ、腕の曲がった会社員の絵と同じく、ありふれた素材に見えます。ほめ言葉や連続記録は、圧力にもなります。増えているかどうかを示す数字はありません。"
+      },
+      "visual": {
+        "en": "Page #ffffff, soft panels #ddf4ff, ink #4b4b4b, secondary #6b6b6b, main #58cc02, second #1cb0f6. Nunito or another round sans, body 17px, headings 32px weight 700, button labels 15px bold capitals. Buttons 48px high, 12px corners, box-shadow 0 4px 0 #46a302; pressed state moves 4px down. Cards have a 2px #e5e5e5 border and a 4px lower edge. Characters from circles, rounded rectangles and rounded triangles, no gradients.",
+        "ja": "背景 #ffffff、柔らかい面 #ddf4ff、文字 #4b4b4b、補助文字 #6b6b6b、主な色 #58cc02、2番目の色 #1cb0f6 です。Nunitoなど丸いサンセリフ体を使い、本文17px、見出し32px・太さ700、ボタンは15pxの太字とします。ボタンは高さ48px、角丸12px、box-shadow 0 4px 0 #46a302 で、押すと4px下がります。カードは2pxの #e5e5e5 の枠で、下だけ4pxにします。キャラクターは円、角丸の四角、角丸の三角で描き、グラデーションは使いません。"
+      },
+      "rule": {
+        "level": "consider",
+        "do": {
+          "en": "Give characters a job: teach, react or fill an empty state.",
+          "ja": "キャラクターには、教える、反応する、空の画面を埋めるといった役目を与えます。"
+        },
+        "avoid": {
+          "en": "Guilt messages from a mascot, and white text on bright green below 4.5:1 for anything small.",
+          "ja": "マスコットに罪悪感をあおる文を言わせること、明るい緑に4.5:1未満の小さな白文字を載せること。"
+        },
+        "check": {
+          "en": "Every illustration sits next to a state or an action; motion stops under prefers-reduced-motion."
+        }
+      },
+      "tokens": {
+        "scheme": "light",
+        "bg": "#ffffff",
+        "surface": "#ddf4ff",
+        "ink": "#4b4b4b",
+        "muted": "#6b6b6b",
+        "accent": "#58cc02",
+        "onAccent": "#1f3d00",
+        "line": "#e5e5e5",
+        "font": "Nunito, \"M PLUS Rounded 1c\", system-ui, sans-serif",
+        "headingFont": "Nunito, \"M PLUS Rounded 1c\", system-ui, sans-serif",
+        "radius": 12,
+        "shadow": "0 4px 0 #46a302",
+        "density": "roomy",
+        "border": "2px solid #e5e5e5"
+      },
+      "examples": [
+        {
+          "name": "Duolingo",
+          "url": "https://www.duolingo.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A #58cc02 button about 48px high with a darker green lower edge, 15px bold capitals and flat characters beside it.",
+            "ja": "高さ約48pxの #58cc02 のボタンに濃い緑の下縁があり、文字は15pxの太字、横に平らなキャラクターがいます。"
+          }
+        },
+        {
+          "name": "Finch",
+          "url": "https://finchcare.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A cartoon bird in a flat meadow, Rubik 52px weight 700 with an outline, buttons with 0 4px 0 #168035.",
+            "ja": "平らな草原に鳥のキャラクターがいます。輪郭付きのRubik 52px・太さ700の見出しと、0 4px 0 #168035 の縁を持つボタンがあります。"
+          }
+        },
+        {
+          "name": "Family",
+          "url": "https://family.co/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Flower and coin characters around a 68px headline on warm white, with fully round black buttons.",
+            "ja": "温かい白の背景で、花やコインのキャラクターが68pxの見出しを囲み、ボタンは黒の丸い形です。"
+          }
+        },
+        {
+          "name": "Headspace",
+          "url": "https://www.headspace.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Round faces, #ffa1cc and #3b197f blocks, 32px corners and 48px buttons in weight 700.",
+            "ja": "丸い顔の絵、#ffa1cc や #3b197f の面、角丸32px、太さ700の文字の48pxのボタンがあります。"
+          }
+        }
+      ],
+      "fits": {
+        "en": "Learning, habits, wellbeing and apps for children or beginners.",
+        "ja": "学習、習慣づくり、心の健康、子どもや初心者向けのアプリに向いています。"
+      },
+      "unfit": {
+        "en": "Tools for experts under time pressure, and serious news such as medical results.",
+        "ja": "時間に追われる専門家のツールや、検査結果のような重い知らせを伝える画面には向きません。"
+      },
+      "brief": {
+        "en": "Use a white page with pale blue panels #ddf4ff, ink #4b4b4b, one bright green #58cc02 for the main action and blue #1cb0f6 for secondary ones. Type is a round sans such as Nunito: 17px body, 32px bold headings. Buttons are 48px high with 12px corners and a solid 4px darker lower edge that disappears on press; cards have 2px grey outlines. Draw one simple character from circles and rounded boxes and use it for empty, success and error states with a short bounce. Leave out gradients, stock figures and guilt-based reminders.",
+        "ja": "白い背景に薄い青の面 #ddf4ff、文字 #4b4b4b、主な操作は明るい緑 #58cc02、補助の操作は青 #1cb0f6 を使ってください。書体はNunitoのような丸いサンセリフ体で、本文17px、見出しは32pxの太字です。ボタンは高さ48px、角丸12px、下に4pxの濃い縁を付け、押すと縁が消えます。カードは2pxのグレーの枠です。円と角丸の四角で単純なキャラクターを1体描き、空、成功、エラーの画面で短く弾ませます。グラデーション、素材集の人物、罪悪感をあおる通知は入れないでください。"
+      },
+      "trend": "unknown"
+    },
+    {
+      "id": "look-material-expressive",
+      "group": "look",
+      "title": {
+        "en": "Expressive Material",
+        "ja": "表情のあるマテリアル"
+      },
+      "aliases": [
+        "Material 3 Expressive",
+        "Material You",
+        "Google style",
+        "マテリアルデザイン"
+      ],
+      "summary": {
+        "en": "Tinted surfaces, very round shapes of different sizes, big buttons and springy motion.",
+        "ja": "うっすら色の付いた面、大きさの違う丸い形、大きなボタン、ばねのような動きで作ります。"
+      },
+      "why": {
+        "en": "Google wanted the main action found faster and a system that feels personal. Colour, size and shape do both.",
+        "ja": "Googleは、主な操作を早く見つけられ、自分のものと感じられる仕組みを目指しました。色、大きさ、形がその両方を担います。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The shape system mixes original shapes, a corner scale and morphing.",
+            "ja": "形の仕組みは、独自の形、角丸の段階、形の変化を組み合わせたものです。"
+          },
+          "url": "https://m3.material.io/styles/shape/overview-principles",
+          "sourceTitle": "Shape",
+          "publisher": "Material Design (Google)",
+          "date": null,
+          "quote": "The M3 shape system includes original shapes, a corner radius scale, and built-in shape morphing",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Google calls it the most researched update of the system since 2014.",
+            "ja": "Googleは、2014年以来もっとも多くの調査をした更新だとしています。"
+          },
+          "url": "https://m3.material.io/blog/building-with-m3-expressive",
+          "sourceTitle": "Start building with Material 3 Expressive",
+          "publisher": "Material Design (Google)",
+          "date": null,
+          "quote": "M3 Expressive is our most researched update to the design system since its launch in 2014.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Google also reports a playlist test where a livelier layout lowered usability.",
+            "ja": "Googleは、にぎやかなレイアウトで使いやすさが下がった試験も報告しています。"
+          },
+          "url": "https://design.google/library/expressive-material-design-google-research",
+          "sourceTitle": "Expressive Design: Google's UX Research",
+          "publisher": "Google Design",
+          "date": null,
+          "quote": "While users reported the interface looked modern and exciting, usability scores suffered.",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Seen on Google's own pages; no other well-known web app viewed here uses the full look, so its spread on the web is unknown. The research was done by the maker, which also reports a case where a more exciting screen was harder to use.",
+        "ja": "見つかったのはGoogle自身のページだけです。今回見た他社の有名なWebアプリに、全面的に使っているものはなく、Webでの広がりは分かりません。調査は作り手自身によるもので、わくわくする画面のほうが使いにくかった例も報告されています。"
+      },
+      "visual": {
+        "en": "Page #fefbff, container #f5eff7, stronger container #dcdaf5, ink #1c1b1d, secondary #4d4256, primary #6442d6, soft button #f1d3f9. Google Sans Flex, Roboto Flex or Outfit; display 57 to 96px weight 475, body 16px. Radii 4, 16, 24, 48px mixed on one screen; main button 56 to 80px high and fully round. No borders; depth from tint. Press morphs the corner from round to 16px with a spring of about 300ms.",
+        "ja": "背景 #fefbff、面 #f5eff7、強い面 #dcdaf5、文字 #1c1b1d、補助文字 #4d4256、主な色 #6442d6、柔らかいボタン #f1d3f9 です。書体はGoogle Sans Flex、Roboto Flex、Outfitのいずれかで、大見出し57〜96px・太さ475、本文16pxとします。角丸は4、16、24、48pxを1画面に混ぜ、主ボタンは高さ56〜80pxの完全な丸です。境界線は使わず、色の濃さで層を分けます。押すと約300msのばねの動きで、丸い角が16pxに変わります。"
+      },
+      "rule": {
+        "level": "consider",
+        "do": {
+          "en": "Make one action clearly larger, rounder and stronger in colour than the rest.",
+          "ja": "操作を1つだけ、ほかより明らかに大きく、丸く、濃い色にします。"
+        },
+        "avoid": {
+          "en": "Morphing shapes on every element, or dropping text labels for style.",
+          "ja": "すべての部品の形を変化させること、見た目のために文字ラベルを省くこと。"
+        },
+        "check": {
+          "en": "One dominant action per screen; all icon-only buttons have visible labels or tooltips; motion respects reduced-motion."
+        }
+      },
+      "tokens": {
+        "scheme": "both",
+        "bg": "#fefbff",
+        "surface": "#f5eff7",
+        "ink": "#1c1b1d",
+        "muted": "#4d4256",
+        "accent": "#6442d6",
+        "onAccent": "#ffffff",
+        "line": "#e0d8e4",
+        "font": "\"Google Sans Flex\", \"Roboto Flex\", Roboto, \"Noto Sans JP\", sans-serif",
+        "headingFont": "\"Google Sans Flex\", \"Roboto Flex\", Outfit, \"Noto Sans JP\", sans-serif",
+        "radius": 24,
+        "shadow": "none",
+        "density": "roomy",
+        "border": "none"
+      },
+      "examples": [
+        {
+          "name": "Material Design site",
+          "url": "https://m3.material.io/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A 96px headline at weight 475, an 80px-high round #6442d6 button and 24px corners on tinted cards.",
+            "ja": "太さ475・96pxの見出し、高さ80pxの丸い #6442d6 のボタン、色の付いた角丸24pxのカードがあります。"
+          }
+        },
+        {
+          "name": "Gemini",
+          "url": "https://gemini.google.com/app",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Page #faf9f9, a 36px greeting at weight 320, 43 fully round controls and a #9dd2ff sign-in button.",
+            "ja": "背景 #faf9f9、太さ320・36pxのあいさつ、43個の完全に丸い部品、#9dd2ff のログインボタンがあります。"
+          }
+        },
+        {
+          "name": "Google Store",
+          "url": "https://store.google.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Google Sans Flex 16 to 48px, 28px corners on tiles and 40px fully round buttons.",
+            "ja": "Google Sans Flexの16〜48px、角丸28pxのタイル、高さ40pxの丸いボタンを使っています。"
+          }
+        }
+      ],
+      "fits": {
+        "en": "Phone-first personal apps with one clear main action per screen.",
+        "ja": "スマートフォン中心で、1画面に主な操作が1つある個人向けアプリに向いています。"
+      },
+      "unfit": {
+        "en": "Dense desktop tools and brands that must not look like Google.",
+        "ja": "密度の高いデスクトップ用ツールや、Googleのように見えては困るブランドには向きません。"
+      },
+      "brief": {
+        "en": "Use tinted surfaces instead of borders and shadows: page #fefbff, containers #f5eff7, strong containers #dcdaf5, ink #1c1b1d, primary #6442d6. Mix corner sizes on purpose (4, 16, 24px and fully round) and make the main action the largest round element, 56px or taller. Type is a flexible-width sans, 16px body and 57px display at medium weight. Animate presses with a short spring that changes the corner radius. Leave out hairlines, and keep text labels on navigation.",
+        "ja": "境界線や影ではなく、色の付いた面で分けてください。背景 #fefbff、面 #f5eff7、強い面 #dcdaf5、文字 #1c1b1d、主な色 #6442d6 です。角丸は4、16、24px、完全な丸を意図して混ぜ、主な操作を高さ56px以上の、いちばん大きな丸い部品にします。書体は幅を変えられるサンセリフ体で、本文16px、大見出しは57px・中くらいの太さです。押したときは、角丸が変わる短いばねの動きを付けます。細い線は使わず、ナビゲーションの文字ラベルは残してください。"
+      },
+      "trend": "unknown"
+    },
+    {
+      "id": "look-retro-desktop",
+      "group": "look",
+      "title": {
+        "en": "Retro desktop windows",
+        "ja": "昔のパソコンのデスクトップ"
+      },
+      "aliases": [
+        "retro OS",
+        "Y2K desktop",
+        "System 7",
+        "Windows 95 style",
+        "レトロOS"
+      ],
+      "summary": {
+        "en": "The page behaves like an old computer: desktop icons, title bars and windows you can drag and stack.",
+        "ja": "ページが昔のパソコンのように動きます。デスクトップのアイコン、タイトルバー、動かして重ねられるウィンドウがあります。"
+      },
+      "why": {
+        "en": "It is a joke with a use: windows let people keep several pages open, and the shapes are instantly known.",
+        "ja": "冗談のようで、役にも立ちます。ウィンドウなら複数のページを開いておけますし、形は誰でも知っています。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "PostHog rebuilt its site as a desktop so readers can keep several pages open.",
+            "ja": "PostHogは、複数のページを開いておけるように、サイトをデスクトップとして作り直しました。"
+          },
+          "url": "https://posthog.com/blog/why-os",
+          "sourceTitle": "Why our website looks like an operating system",
+          "publisher": "PostHog",
+          "date": "2025-09-10",
+          "quote": "You can multitask, open a few articles simultaneously, and move them around as you please.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Its maker admits the first impression is odd.",
+            "ja": "作者は、最初は違和感があることを認めています。"
+          },
+          "url": "https://posthog.com/blog/why-os",
+          "sourceTitle": "Why our website looks like an operating system",
+          "publisher": "PostHog",
+          "date": "2025-09-10",
+          "quote": "an OS interface for a “website” is initially a jarring experience",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Expect confusion: the maker of the best-known example calls it jarring at first. Windows do not fit phones, so plan a normal mode. Very few products do this, and most are sites, not apps.",
+        "ja": "戸惑う人が出ます。いちばん有名な例の作者も、最初は違和感があると認めています。スマートフォンにウィンドウは合わないので、通常の表示も用意します。採用例はごく少なく、多くはアプリではなくサイトです。"
+      },
+      "visual": {
+        "en": "Desktop #f6d5d5 or #d3dac6, window #f9f0e9, ink #000000, secondary #4a4a4a, accent #afe2e5. Window: 1px solid #000, radius 4 to 6px, inner highlight inset 1px 1px 0 #fff, flat shadow 0 1px 0 #000. Title bar 24px with striped lines and a square close box. Pixel type (Pixelify Sans, Silkscreen) for titles at 16px; Geneva or system sans 12 to 14px for text. Icons 32px, drawn on a pixel grid.",
+        "ja": "デスクトップ #f6d5d5 か #d3dac6、ウィンドウ #f9f0e9、文字 #000000、補助文字 #4a4a4a、差し色 #afe2e5 です。ウィンドウは1pxの黒枠、角丸4〜6px、内側に inset 1px 1px 0 #fff の光、平らな影 0 1px 0 #000 とします。タイトルバーは24pxで、横縞と四角い閉じるボタンを付けます。題名はドット書体(Pixelify Sans、Silkscreen)16px、本文はGenevaかシステム書体の12〜14pxです。アイコンは32pxで、ドットの格子に合わせて描きます。"
+      },
+      "rule": {
+        "level": "consider",
+        "do": {
+          "en": "Keep the old look on the frame and use today's sizes and behaviour for the content.",
+          "ja": "古い見た目は枠だけにとどめ、中身の大きさや動作はいまの基準に合わせます。"
+        },
+        "avoid": {
+          "en": "Pixel type for body text, and tiny close boxes as the only way out.",
+          "ja": "本文にドット書体を使うこと、小さな閉じるボタンだけを出口にすること。"
+        },
+        "check": {
+          "en": "Close, move and resize work by keyboard; targets are at least 24 by 24 px; below 768px windows become normal pages."
+        }
+      },
+      "tokens": {
+        "scheme": "light",
+        "bg": "#f6d5d5",
+        "surface": "#f9f0e9",
+        "ink": "#000000",
+        "muted": "#4a4a4a",
+        "accent": "#afe2e5",
+        "onAccent": "#000000",
+        "line": "#000000",
+        "font": "Geneva, Verdana, system-ui, \"Noto Sans JP\", sans-serif",
+        "headingFont": "\"Pixelify Sans\", Silkscreen, \"DotGothic16\", monospace",
+        "radius": 4,
+        "shadow": "inset 1px 1px 0 #ffffff, 0 1px 0 #000000",
+        "density": "compact",
+        "border": "1px solid #000000"
+      },
+      "examples": [
+        {
+          "name": "Poolsuite",
+          "url": "https://poolsuite.net/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A pink #f6d5d5 desktop with a music player window, 1px black frames, 10 to 16px pixel type and a dock of icons.",
+            "ja": "ピンク #f6d5d5 のデスクトップに音楽プレーヤーのウィンドウがあり、1pxの黒枠、10〜16pxのドット書体、アイコンの並ぶドックが付きます。"
+          }
+        },
+        {
+          "name": "PostHog",
+          "url": "https://posthog.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A green wallpaper with desktop icons, a menu bar and a draggable window; 4px corners and 1px #bfc1b7 lines.",
+            "ja": "緑の壁紙にデスクトップのアイコン、メニューバー、動かせるウィンドウがあります。角丸4px、線は1pxの #bfc1b7 です。"
+          }
+        },
+        {
+          "name": "Infinite Mac",
+          "url": "https://infinitemac.org/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Each old system is shown as a small beige computer with a white screen, a serif title and a square Run button.",
+            "ja": "昔のOSが、白い画面とセリフ体の題名、四角いRunボタンを持つ小さなベージュのパソコンとして並びます。"
+          }
+        }
+      ],
+      "fits": {
+        "en": "Portfolios, music, communities and playful product sites used on desktop.",
+        "ja": "作品集、音楽、コミュニティ、パソコンで見る遊びのある製品サイトに向いています。"
+      },
+      "unfit": {
+        "en": "Phone-first apps and tasks people want to finish quickly.",
+        "ja": "スマートフォン中心のアプリや、早く終わらせたい作業には向きません。"
+      },
+      "brief": {
+        "en": "Make the page a small desktop: a flat #f6d5d5 background, a thin menu bar on top, 32px pixel icons, and content in windows that can be dragged, stacked and closed. Windows are #f9f0e9 with 1px black borders, 4px corners, a 24px striped title bar and a white inner highlight. Use a pixel typeface for titles only and a 14px system sans for text. Actions happen instantly, without easing. Below 768px show plain pages, and leave out fake boot screens.",
+        "ja": "ページを小さなデスクトップにしてください。背景は #f6d5d5 の1色、上に細いメニューバー、32pxのドット絵アイコン、中身は動かす・重ねる・閉じることができるウィンドウに入れます。ウィンドウは #f9f0e9、1pxの黒枠、角丸4px、24pxの縞模様のタイトルバー、内側に白い光の線です。ドット書体は題名だけに使い、本文はシステム書体14pxにします。動作は滑らかにせず一瞬で切り替えます。768px未満では普通のページとして表示し、偽の起動画面は入れないでください。"
+      },
+      "trend": "unknown"
+    },
+    {
+      "id": "look-trading-screen",
+      "group": "look",
+      "title": {
+        "en": "Trading screen",
+        "ja": "株や暗号資産の取引画面"
+      },
+      "aliases": [
+        "trading terminal",
+        "exchange UI",
+        "Bloomberg style",
+        "order book",
+        "トレーディング画面"
+      ],
+      "summary": {
+        "en": "Many small panels tiled edge to edge, 12px numbers in straight columns, green and red only for up and down.",
+        "ja": "小さなパネルを隙間なく並べ、12pxの数字を縦にそろえます。緑と赤は上げ下げだけに使います。"
+      },
+      "why": {
+        "en": "Experts scan rather than read and want everything on one screen, so padding is lost information.",
+        "ja": "熟練者は読むのではなく見渡し、すべてを1画面に収めたがります。余白は、そのまま表示できる情報の損失になります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "A trading component maker explains why general spacing advice fails here.",
+            "ja": "取引画面の部品を作る会社は、一般的な余白の助言が合わない理由を説明しています。"
+          },
+          "url": "https://www.hedgeui.com/blog/trading-platform-ui-design-density-typography-colour",
+          "sourceTitle": "Trading Platform UI Design: Density, Typography, Colour",
+          "publisher": "Hedge UI",
+          "date": "2026-11-26",
+          "quote": "Every pixel given to padding is a pixel not showing a price level.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "It sets 12px as the smallest usable size.",
+            "ja": "文字の下限は12pxとしています。"
+          },
+          "url": "https://www.hedgeui.com/blog/trading-platform-ui-design-density-typography-colour",
+          "sourceTitle": "Trading Platform UI Design: Density, Typography, Colour",
+          "publisher": "Hedge UI",
+          "date": "2026-11-26",
+          "quote": "12px is a floor. Below it, legibility drops quickly",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Colour is kept for meaning.",
+            "ja": "色は意味のためだけに取っておきます。"
+          },
+          "url": "https://www.hedgeui.com/blog/trading-platform-ui-design-density-typography-colour",
+          "sourceTitle": "Trading Platform UI Design: Density, Typography, Colour",
+          "publisher": "Hedge UI",
+          "date": "2026-11-26",
+          "quote": "Colour in a trading UI carries meaning, so it has to be rationed.",
+          "strength": "expert"
+        }
+      ],
+      "caveat": {
+        "en": "Unfriendly to newcomers, and red and green alone exclude colour-blind users. 12px is a floor, not a target. The design advice quoted is from one component vendor. Light versions are just as common a default: one chart tool opens white.",
+        "ja": "初心者には厳しく、赤と緑だけでは色覚の異なる人に伝わりません。12pxは下限で、目標ではありません。引用した助言は、部品を売る1社のものです。明るい画面が標準の製品もあり、あるチャートツールは白で開きます。"
+      },
+      "visual": {
+        "en": "Page #0b0e11, panel #181a20, raised #202630, ink #eaecef, secondary #848e9c, line #2b3139, up #2ebd85, down #f6465d, action #fcd535 with #202630 text. Sans 12px with font-variant-numeric: tabular-nums, right-aligned; one 20px number for the last price. Rows 20 to 24px, gaps 1 to 4px, corners 4 to 8px. Depth bars: the up or down colour at 10 to 16% behind each row. Changed cells flash for 200ms.",
+        "ja": "背景 #0b0e11、パネル #181a20、浮いた面 #202630、文字 #eaecef、補助文字 #848e9c、線 #2b3139、上げ #2ebd85、下げ #f6465d、操作色 #fcd535(文字は #202630)です。数字は12pxのサンセリフ体に font-variant-numeric: tabular-nums を指定し、右にそろえます。現在値だけ20pxにします。行の高さ20〜24px、隙間1〜4px、角丸4〜8pxです。各行の後ろに、上げ下げの色を10〜16%の濃さで量の棒として敷きます。変わった数字は200msだけ光らせます。"
+      },
+      "rule": {
+        "level": "should",
+        "do": {
+          "en": "Right-align numbers with fixed decimals and tabular figures.",
+          "ja": "数字は小数の桁を固定し、等幅数字で右にそろえます。"
+        },
+        "avoid": {
+          "en": "Using green or red for anything except direction, or colour alone for direction.",
+          "ja": "上げ下げ以外に緑や赤を使うこと、上げ下げを色だけで示すこと。"
+        },
+        "check": {
+          "en": "All numeric cells compute to tabular-nums and text-align right; up and down also carry a sign or arrow; no text under 12px."
+        }
+      },
+      "tokens": {
+        "scheme": "both",
+        "bg": "#0b0e11",
+        "surface": "#181a20",
+        "ink": "#eaecef",
+        "muted": "#848e9c",
+        "accent": "#fcd535",
+        "onAccent": "#202630",
+        "line": "#2b3139",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", \"Noto Sans JP\", sans-serif",
+        "headingFont": "Inter, system-ui, -apple-system, \"Segoe UI\", \"Noto Sans JP\", sans-serif",
+        "radius": 4,
+        "shadow": "none",
+        "density": "compact",
+        "border": "1px solid #2b3139"
+      },
+      "examples": [
+        {
+          "name": "Hyperliquid",
+          "url": "https://app.hyperliquid.xyz/trade",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Chart, order book and ticket on #0d171c with 12px text, 8px corners and pale red depth bars behind each price.",
+            "ja": "#0d171c の背景にチャート、板、注文欄が並びます。文字は12px、角丸8pxで、各価格の後ろに薄い赤の棒が敷かれています。"
+          }
+        },
+        {
+          "name": "Binance",
+          "url": "https://www.binance.com/en/trade/BTC_USDT",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Panels #181a20 on #0b0e11; 12px text dominates, with #2ebd85 for up and yellow #fcd535 for sign-up.",
+            "ja": "#0b0e11 の上に #181a20 のパネルが並び、文字の大半は12px、上げは #2ebd85、登録ボタンは黄色 #fcd535 です。"
+          }
+        },
+        {
+          "name": "TradingView",
+          "url": "https://www.tradingview.com/chart/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "The same density on white: 12 to 14px system text, thin #f2f2f2 lines and an icon rail on both sides.",
+            "ja": "白い背景でも同じ密度です。12〜14pxのシステム書体、細い #f2f2f2 の線、両側のアイコン列があります。"
+          }
+        }
+      ],
+      "fits": {
+        "en": "Trading, sports odds, logistics boards and live operations used by trained people.",
+        "ja": "取引、スポーツのオッズ、配送の管制、訓練を受けた人が使う運用画面に向いています。"
+      },
+      "unfit": {
+        "en": "First-time savers, phones, or numbers that change once a day.",
+        "ja": "初めて投資する人、スマートフォン、1日に1回しか変わらない数字には向きません。"
+      },
+      "brief": {
+        "en": "Tile the screen with resizable panels and 4px gaps: page #0b0e11, panels #181a20, lines #2b3139, text #eaecef, labels #848e9c. All data text is 12px with tabular figures, fixed decimals and right alignment, in 24px rows; only the key number is 20px. Green #2ebd85 and red #f6465d mean up and down, always with a sign; the one action colour is yellow #fcd535 with dark text. Flash changed cells for 200ms and animate nothing else. Leave out cards with large padding and decorative icons.",
+        "ja": "大きさを変えられるパネルを4pxの隙間で敷き詰めてください。背景 #0b0e11、パネル #181a20、線 #2b3139、文字 #eaecef、ラベル #848e9c です。データの文字はすべて12pxの等幅数字で、小数の桁を固定して右にそろえ、行の高さは24px、大事な数字だけ20pxにします。緑 #2ebd85 と赤 #f6465d は上げ下げだけに使い、必ず符号を付けます。操作色は黄色 #fcd535 に濃い文字の1つだけです。変わったセルを200ms光らせ、ほかは動かしません。余白の大きいカードと飾りのアイコンは入れないでください。"
+      },
+      "trend": "unknown"
+    },
+    {
+      "id": "look-spreadsheet",
+      "group": "look",
+      "title": {
+        "en": "Spreadsheet grid",
+        "ja": "表計算ソフトのようなマス目"
+      },
+      "aliases": [
+        "grid view",
+        "database table",
+        "Airtable style",
+        "Excel style",
+        "表形式"
+      ],
+      "summary": {
+        "en": "The data grid is the app: cells you edit in place, row numbers, letters or names on top, sheets as tabs.",
+        "ja": "マス目がそのままアプリです。セルに直接入力し、行番号、列の名前、シートのタブが付きます。"
+      },
+      "why": {
+        "en": "Office workers already know it. Nothing needs explaining, and many records fit on a screen.",
+        "ja": "会社で働く人なら使い方を知っています。説明がいらず、1画面に多くの記録が収まります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Airtable opens at its shortest row height on purpose.",
+            "ja": "Airtableは、意図して最も低い行の高さを初期値にしています。"
+          },
+          "url": "https://support.airtable.com/docs/airtable-grid-view",
+          "sourceTitle": "Airtable grid view",
+          "publisher": "Airtable",
+          "date": null,
+          "quote": "a grid view displays its records at a short row height, designed for maximum density of records",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Grist recommends its grid for seeing many records at once.",
+            "ja": "Gristは、多くの記録を一度に見る用途にマス目の表示を勧めています。"
+          },
+          "url": "https://support.getgrist.com/page-widgets/",
+          "sourceTitle": "Pages & widgets",
+          "publisher": "Grist",
+          "date": null,
+          "quote": "similar to the spreadsheet grid and a good way to see many records at once",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Hard on phones and for screen readers unless the grid is built with care. It also shows everything at once, so people without a goal get lost. No source says whether it is growing.",
+        "ja": "スマートフォンでは扱いにくく、丁寧に作らないと読み上げソフトでも使えません。すべてが一度に見えるため、目的のない人は迷います。増えているかどうかを示す出典はありません。"
+      },
+      "visual": {
+        "en": "Page #f8fafd, grid #ffffff, lines 1px #d9d9d9, ink #1f1f1f, secondary #5f6368, selected cell 2px outline #16b378 with row tint #e6f5ee, header cells #f3f3f3 and centred. Arial, Roboto or Liberation Sans 13px; numbers right, text left. Rows 21 to 32px, cell padding 0 6px, corners 0 in the grid and 4px on buttons. Toolbar 40px, tabs at the bottom, frozen first row and column.",
+        "ja": "背景 #f8fafd、マス目 #ffffff、線は1pxの #d9d9d9、文字 #1f1f1f、補助文字 #5f6368 です。選んだセルは2pxの #16b378 の枠、その行は #e6f5ee、見出しのセルは #f3f3f3 の中央ぞろえにします。Arial、Roboto、Liberation Sansの13pxで、数字は右、文字は左にそろえます。行の高さ21〜32px、セルの余白 0 6px、角丸はマス目が0、ボタンが4pxです。ツールバー40px、下にタブを置き、先頭の行と列を固定します。"
+      },
+      "rule": {
+        "level": "should",
+        "do": {
+          "en": "Support arrow keys, Enter to edit, Escape to cancel, and paste from other spreadsheets.",
+          "ja": "矢印キーの移動、Enterで編集、Escで取り消し、ほかの表計算ソフトからの貼り付けに対応します。"
+        },
+        "avoid": {
+          "en": "Opening a dialog to change one value.",
+          "ja": "値を1つ変えるだけでダイアログを開くこと。"
+        },
+        "check": {
+          "en": "Edit a cell with the keyboard only; the grid exposes role=\"grid\" and keeps the header row visible on scroll."
+        }
+      },
+      "tokens": {
+        "scheme": "light",
+        "bg": "#f8fafd",
+        "surface": "#ffffff",
+        "ink": "#1f1f1f",
+        "muted": "#5f6368",
+        "accent": "#0f7b51",
+        "onAccent": "#ffffff",
+        "line": "#d9d9d9",
+        "font": "Arial, Roboto, \"Liberation Sans\", \"Noto Sans JP\", sans-serif",
+        "headingFont": "Arial, Roboto, \"Liberation Sans\", \"Noto Sans JP\", sans-serif",
+        "radius": 0,
+        "shadow": "none",
+        "density": "compact",
+        "border": "1px solid #d9d9d9"
+      },
+      "examples": [
+        {
+          "name": "Google Sheets",
+          "url": "https://docs.google.com/spreadsheets/d/1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms/edit",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A public sheet: white grid on #f8fafd, a blue selected cell, frozen header row and a sheet tab at the bottom.",
+            "ja": "公開シートです。#f8fafd の上の白いマス目、青い選択セル、固定された見出し行、下のシートのタブがあります。"
+          }
+        },
+        {
+          "name": "Grist",
+          "url": "https://templates.getgrist.com/doc/afterschool-program",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Two grids and card views on one page, 13px text, #d9d9d9 lines, a #16b378 outline on the selected cell.",
+            "ja": "1ページに2つの表とカード表示が並びます。文字13px、線 #d9d9d9、選んだセルは #16b378 の枠です。"
+          }
+        },
+        {
+          "name": "Rows",
+          "url": "https://rows.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "The product picture is a spreadsheet with a chart and an assistant panel beside the cells, on a warm #fbf9f0 page.",
+            "ja": "温かい #fbf9f0 の背景に、マス目の横にグラフとアシスタントのパネルを並べた製品画面が載っています。"
+          }
+        }
+      ],
+      "fits": {
+        "en": "Inventory, planning, budgets, lists and any tool replacing a shared spreadsheet.",
+        "ja": "在庫、計画、予算、名簿など、共有の表計算ファイルを置き換えるツールに向いています。"
+      },
+      "unfit": {
+        "en": "Phone apps, reading, or records with long text.",
+        "ja": "スマートフォンのアプリ、読み物、長文を含む記録には向きません。"
+      },
+      "brief": {
+        "en": "Make an editable grid the whole screen: white cells with 1px #d9d9d9 lines, 13px Arial or Roboto, 28px rows, 6px side padding, grey #f3f3f3 header cells and row numbers. The selected cell gets a 2px green #16b378 outline and its row a pale green tint; edit in place on Enter or double click. Freeze the header and first column, put views in tabs at the bottom and filters in one 40px toolbar. Numbers align right, text left. Leave out cards, shadows, zebra stripes and edit dialogs.",
+        "ja": "編集できるマス目を画面全体に使ってください。白いセルに1pxの #d9d9d9 の線、ArialかRobotoの13px、行の高さ28px、左右の余白6px、見出しと行番号は #f3f3f3 です。選んだセルは2pxの緑 #16b378 の枠、その行は薄い緑にし、Enterかダブルクリックでその場で編集します。見出し行と先頭列を固定し、表示の切り替えは下のタブ、絞り込みは40pxのツールバー1本にまとめます。数字は右、文字は左にそろえます。カード、影、しま模様、編集用のダイアログは入れないでください。"
+      },
+      "trend": "unknown"
+    },
+    {
+      "id": "look-gradient-colour",
+      "group": "look",
+      "title": {
+        "en": "Glowing gradients",
+        "ja": "光るようなグラデーション"
+      },
+      "aliases": [
+        "mesh gradient",
+        "aurora",
+        "fluid gradient",
+        "Stripe look",
+        "メッシュグラデーション"
+      ],
+      "summary": {
+        "en": "Bands or clouds of several strong colours blend behind plain white or dark content.",
+        "ja": "何色もの鮮やかな色が帯や雲のように混ざり、その手前に無地の中身を置きます。"
+      },
+      "why": {
+        "en": "Motion and light suggest energy without a picture of anything, useful when the product is invisible.",
+        "ja": "何かの写真を使わなくても、動きや光で勢いを伝えられます。製品が目に見えない場合に便利です。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "A 2026 scan of SaaS homepages counts look-alike gradients among the things on the way out.",
+            "ja": "2026年のSaaSトップページの調査は、似たようなグラデーションを廃れつつあるものに数えています。"
+          },
+          "url": "https://webyansh.com/post/saas-website-design-trends",
+          "sourceTitle": "SaaS Website Design Trends 2027: Data From 591 Sites",
+          "publisher": "Webyansh",
+          "date": "2026-11-25",
+          "quote": "Heavy widgets, logo walls and look-alike gradients are fading.",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Google's Gemini team uses gradients to point attention, not only to decorate.",
+            "ja": "GoogleのGeminiチームは、飾りだけでなく視線を導くためにグラデーションを使っています。"
+          },
+          "url": "https://design.google/library/gemini-ai-visual-design",
+          "sourceTitle": "Gemini AI Visual Design",
+          "publisher": "Google Design",
+          "date": null,
+          "quote": "acting as clear visual pointers to direct user attention toward what’s most important",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "The generic version is fading: purple gradients became the mark of machine-made pages. What survives is one owned, carefully drawn ribbon. Text over it needs checking at every frame.",
+        "ja": "ありふれた使い方は下火です。紫のグラデーションは、機械が作ったページの目印になりました。残っているのは、自分だけの形に作り込んだ1本の帯のような使い方です。上に載る文字は、動きのどの瞬間でも読めるか確認が必要です。"
+      },
+      "visual": {
+        "en": "Page #ffffff, ink #061b31, secondary #50617a, line #e5edf5, accent #533afd. One area only, top right: overlapping radial-gradients in #fd7049, #fe9121, #fd89e4 and #ac57d5, blurred 60px, with light grain. Headline 44 to 48px, weight 300 to 500, tracking -0.02em. Buttons 40 to 48px high, 4px corners, solid accent. Drift the gradient over 20s or keep it still.",
+        "ja": "背景 #ffffff、文字 #061b31、補助文字 #50617a、線 #e5edf5、差し色 #533afd です。使う場所は右上の1か所だけにし、#fd7049、#fe9121、#fd89e4、#ac57d5 の放射状グラデーションを重ね、60pxぼかして薄い粒子を足します。見出しは44〜48px、太さ300〜500、字間 -0.02em です。ボタンは高さ40〜48px、角丸4px、差し色の単色とします。グラデーションは20秒ほどかけてゆっくり動かすか、止めておきます。"
+      },
+      "rule": {
+        "level": "consider",
+        "do": {
+          "en": "Use one gradient in one place, and build its colours from your own palette.",
+          "ja": "グラデーションは1か所に1つだけ使い、色は自分の配色から作ります。"
+        },
+        "avoid": {
+          "en": "Purple-to-blue fills on buttons, headings and card backgrounds.",
+          "ja": "ボタン、見出し、カードの背景を紫から青のグラデーションで塗ること。"
+        },
+        "check": {
+          "en": "One gradient per view; text over it is at least 4.5:1 at its lightest and darkest point; static under reduced-motion."
+        }
+      },
+      "tokens": {
+        "scheme": "both",
+        "bg": "#ffffff",
+        "surface": "#ffffff",
+        "ink": "#061b31",
+        "muted": "#50617a",
+        "accent": "#533afd",
+        "onAccent": "#ffffff",
+        "line": "#e5edf5",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", \"Noto Sans JP\", sans-serif",
+        "headingFont": "Inter, system-ui, -apple-system, \"Segoe UI\", \"Noto Sans JP\", sans-serif",
+        "radius": 4,
+        "shadow": "0 16px 32px rgba(50,50,93,0.12)",
+        "density": "roomy",
+        "border": "1px solid #e5edf5"
+      },
+      "examples": [
+        {
+          "name": "Stripe",
+          "url": "https://stripe.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A ribbon of orange, pink and violet folds across the top right corner; text #061b31, #533afd buttons with 4px corners.",
+            "ja": "右上を、オレンジ、ピンク、紫の帯が折り重なるように横切ります。文字 #061b31、ボタンは #533afd で角丸4pxです。"
+          }
+        },
+        {
+          "name": "HEY",
+          "url": "https://www.hey.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A violet to coral gradient fills the 83px headline, the round button and the product frame.",
+            "ja": "紫からコーラル色へのグラデーションが、83pxの見出し、丸いボタン、製品画面の枠を塗っています。"
+          }
+        },
+        {
+          "name": "Charm",
+          "url": "https://charm.land/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A painted violet and pink sky (#6b50ff areas) behind cream #fffdf5 text and #ff6dff buttons.",
+            "ja": "紫とピンクの空の絵(#6b50ff の面)に、クリーム色 #fffdf5 の文字と #ff6dff のボタンが載ります。"
+          }
+        }
+      ],
+      "fits": {
+        "en": "Launch pages, payments, audio and AI products with nothing physical to show.",
+        "ja": "発表ページ、決済、音声、AIなど、見せる実物がない製品に向いています。"
+      },
+      "unfit": {
+        "en": "Inner work screens, long reading and low-powered devices.",
+        "ja": "内側の作業画面、長文、性能の低い端末には向きません。"
+      },
+      "brief": {
+        "en": "Keep the interface plain white with ink #061b31, secondary #50617a, 1px #e5edf5 lines and solid #533afd buttons with 4px corners. Add exactly one gradient, a soft ribbon in the top right of the first screen mixing #fd7049, #fe9121, #fd89e4 and #ac57d5 with a 60px blur and slight grain. Headlines are 44px in a light to medium weight with tight tracking. Let the ribbon drift over about 20 seconds and stop it for reduced motion. Leave gradients off text, buttons and cards.",
+        "ja": "画面は無地の白にし、文字 #061b31、補助文字 #50617a、線は1pxの #e5edf5、ボタンは #533afd の単色で角丸4pxとしてください。グラデーションは最初の画面の右上に1つだけ、#fd7049、#fe9121、#fd89e4、#ac57d5 を混ぜた柔らかい帯を、60pxのぼかしと薄い粒子を付けて置きます。見出しは44px、細め〜中くらいの太さで字間を詰めます。帯は約20秒かけてゆっくり動かし、動きを減らす設定では止めます。文字、ボタン、カードにはグラデーションを使わないでください。"
+      },
+      "trend": "fading"
+    },
+    {
+      "id": "look-hand-drawn",
+      "group": "look",
+      "title": {
+        "en": "Hand-drawn sketch",
+        "ja": "手描きのスケッチ"
+      },
+      "aliases": [
+        "sketchy",
+        "doodle",
+        "whiteboard",
+        "rough",
+        "落書き風"
+      ],
+      "summary": {
+        "en": "Wobbly lines, handwriting and hatching on a plain surface. Things look unfinished on purpose.",
+        "ja": "無地の面に、ゆらいだ線、手書き文字、斜線の塗りを置きます。わざと描きかけに見せます。"
+      },
+      "why": {
+        "en": "A rough drawing says \"this can still change\", so people comment on the idea and not the polish.",
+        "ja": "粗い絵は「まだ変えられる」と伝えます。そのため、仕上がりではなく考えのほうに意見が集まります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "In user tests, clearly sketchy charts may raise engagement and willingness to annotate.",
+            "ja": "利用者を使った試験では、はっきり手描き風のグラフで、関心や書き込みへの意欲が高まる可能性が示されました。"
+          },
+          "url": "https://petra.isenberg.cc/publications/papers/Wood_2012_SRI.pdf",
+          "sourceTitle": "Sketchy Rendering for Information Visualization",
+          "publisher": "IEEE TVCG (Wood et al.)",
+          "date": "2012-12",
+          "quote": "where a visualization is clearly sketchy, engagement may be increased",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "The same paper found that people judge relative area less accurately.",
+            "ja": "同じ論文は、面積の比較が不正確になることも示しました。"
+          },
+          "url": "https://petra.isenberg.cc/publications/papers/Wood_2012_SRI.pdf",
+          "sourceTitle": "Sketchy Rendering for Information Visualization",
+          "publisher": "IEEE TVCG (Wood et al.)",
+          "date": "2012-12",
+          "quote": "Results suggest relative area judgment is compromised by sketchy rendering",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "Excalidraw credits one small library for its look.",
+            "ja": "Excalidrawは、独特の見た目を小さなライブラリ1つのおかげだとしています。"
+          },
+          "url": "https://plus.excalidraw.com/blog/one-year-of-excalidraw",
+          "sourceTitle": "One Year of Excalidraw",
+          "publisher": "Excalidraw",
+          "date": "2021-01",
+          "quote": "Rough.js, the library that gives Excalidraw its unique look",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "The study behind the friendliness claim is explicitly exploratory, and it found that sizes are judged less accurately in sketchy charts. Even the best-known sketch tool sets its own buttons in a normal sans.",
+        "ja": "親しみやすさの根拠になる研究は、探索的なものだと明記されています。また、手描き風のグラフでは大きさの判断が不正確になりました。いちばん有名なスケッチツールも、自分のボタンには普通のサンセリフ体を使っています。"
+      },
+      "visual": {
+        "en": "Page #ffffff, ink #1b1b1f, secondary #6b6b76, accent #6965db, note fills #ffec99, #b2f2bb, #a5d8ff. Drawn elements: Rough.js or an SVG path with 1 to 2px jitter, 2px stroke, hachure fill at 45 degrees. Labels in Excalifont, Caveat or Klee One at 18 to 20px; controls in a normal sans 14px with 8px corners and a soft shadow. Uneven corners in CSS: border-radius 255px 15px 225px 15px / 15px 225px 15px 255px.",
+        "ja": "背景 #ffffff、文字 #1b1b1f、補助文字 #6b6b76、差し色 #6965db、付箋の色 #ffec99、#b2f2bb、#a5d8ff です。描く要素はRough.jsか、1〜2pxのゆらぎを付けたSVGの線で、太さ2px、塗りは45度の斜線にします。ラベルはExcalifont、Caveat、Klee Oneの18〜20px、操作部品は普通のサンセリフ体14pxで角丸8px、柔らかい影を付けます。CSSだけなら border-radius 255px 15px 225px 15px / 15px 225px 15px 255px で不ぞろいな角を作れます。"
+      },
+      "rule": {
+        "level": "consider",
+        "do": {
+          "en": "Draw the content by hand and keep the controls plain.",
+          "ja": "中身は手描き風にし、操作部品は普通の形のままにします。"
+        },
+        "avoid": {
+          "en": "Handwriting for form fields, tables or anything people must read exactly.",
+          "ja": "入力欄、表、正確に読む必要のある文字を手書き書体にすること。"
+        },
+        "check": {
+          "en": "Buttons, inputs and numbers use the plain sans; no handwriting below 16px; charts with exact values are not sketchy."
+        }
+      },
+      "tokens": {
+        "scheme": "light",
+        "bg": "#ffffff",
+        "surface": "#ffffff",
+        "ink": "#1b1b1f",
+        "muted": "#6b6b76",
+        "accent": "#6965db",
+        "onAccent": "#ffffff",
+        "line": "#1b1b1f",
+        "font": "\"Assistant\", system-ui, \"Noto Sans JP\", sans-serif",
+        "headingFont": "Excalifont, Caveat, \"Klee One\", cursive",
+        "radius": 8,
+        "shadow": "0 0 1px rgba(0,0,0,0.17), 0 7px 14px rgba(0,0,0,0.05)",
+        "density": "roomy",
+        "border": "2px solid #1b1b1f"
+      },
+      "examples": [
+        {
+          "name": "Excalidraw",
+          "url": "https://excalidraw.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Hints in handwritten 16 to 18px type with drawn arrows; the toolbar uses 12px sans, 8px corners and #6965db.",
+            "ja": "手書き文字16〜18pxの説明に、描いた矢印が付きます。ツールバーは12pxのサンセリフ体、角丸8px、#6965db です。"
+          }
+        },
+        {
+          "name": "Val Town",
+          "url": "https://www.val.town/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Ink drawings of shops and a hanging sign with uneven lines beside plain 36px sans text.",
+            "ja": "線の不ぞろいな店や看板のペン画の横に、素直な36pxのサンセリフ体の文字があります。"
+          }
+        },
+        {
+          "name": "Basecamp",
+          "url": "https://basecamp.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A handwritten note and arrow, \"This is what Basecamp projects look like\", next to square screenshots.",
+            "ja": "四角い製品画面の横に、「This is what Basecamp projects look like」という手書きのメモと矢印が添えられています。"
+          }
+        },
+        {
+          "name": "Rough.js",
+          "url": "https://roughjs.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Shapes with double wobbly outlines and diagonal hatching, all drawn by code.",
+            "ja": "二重にゆらいだ輪郭と斜線の塗りを、すべてコードで描いています。"
+          }
+        }
+      ],
+      "fits": {
+        "en": "Whiteboards, planning, brainstorming, teaching and early drafts.",
+        "ja": "ホワイトボード、計画づくり、アイデア出し、授業、初期の下書きに向いています。"
+      },
+      "unfit": {
+        "en": "Contracts, payments, exact charts and anything that must look final.",
+        "ja": "契約、支払い、正確なグラフなど、確定した印象が必要なものには向きません。"
+      },
+      "brief": {
+        "en": "Make the content look sketched and the controls look normal. On a white page draw boxes, arrows and dividers as 2px #1b1b1f strokes with a slight wobble and 45-degree hatching, filled with pale yellow, green or blue notes. Use a handwriting face at 18px or larger for labels and titles, and a plain 14px sans for buttons, inputs and numbers, with accent #6965db. New shapes draw themselves in over 300ms. Leave the sketch effect off tables, forms and exact charts.",
+        "ja": "中身は手描き風に、操作部品は普通に見せてください。白い背景に、箱、矢印、区切り線を2pxの #1b1b1f で少しゆらがせて描き、塗りは45度の斜線か、薄い黄、緑、青の付箋にします。ラベルと題名は18px以上の手書き書体、ボタン、入力欄、数字は14pxの素直なサンセリフ体で、差し色は #6965db です。新しい図形は300msで描かれるように現れます。表、フォーム、正確なグラフには手描きの効果を使わないでください。"
+      },
+      "trend": "unknown"
+    },
+    {
+      "id": "look-plain-document",
+      "group": "look",
+      "title": {
+        "en": "Plain document",
+        "ja": "飾りのない文書"
+      },
+      "aliases": [
+        "text-only",
+        "default HTML",
+        "old web",
+        "minimal web",
+        "素のHTML"
+      ],
+      "summary": {
+        "en": "Text, blue links and little else. No cards, no hero, no custom font.",
+        "ja": "文字と青いリンクだけの画面です。カードも大きな見出し画像も、専用の書体もありません。"
+      },
+      "why": {
+        "en": "It loads at once, works everywhere and shows more per screen. Its users come daily and need no welcome.",
+        "ja": "すぐに開き、どこでも動き、1画面に多く載ります。毎日来る人に、歓迎の画面は必要ありません。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "A widely cited guide puts content before decoration.",
+            "ja": "よく引用される指針は、装飾より中身を優先しています。"
+          },
+          "url": "https://brutalist-web.design/",
+          "sourceTitle": "Brutalist Web Design",
+          "publisher": "David Bryant Copeland",
+          "date": "2025-06-01",
+          "quote": "Decoration when needed and no unrelated content.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "It asks for links and buttons that look like what they are.",
+            "ja": "リンクとボタンは、それと分かる見た目にするよう求めています。"
+          },
+          "url": "https://brutalist-web.design/",
+          "sourceTitle": "Brutalist Web Design",
+          "publisher": "David Bryant Copeland",
+          "date": "2025-06-01",
+          "quote": "Hyperlinks are underlined and buttons look like buttons.",
+          "strength": "expert"
+        },
+        {
+          "text": {
+            "en": "Wikipedia limited its text width to get closer to recommended line lengths.",
+            "ja": "Wikipediaは、推奨される行の長さに近づけるため、本文の幅を制限しました。"
+          },
+          "url": "https://www.mediawiki.org/wiki/Reading/Web/Desktop_Improvements/Features/Limiting_content_width",
+          "sourceTitle": "Desktop Improvements: Limiting content width",
+          "publisher": "MediaWiki (Wikimedia Foundation)",
+          "date": null,
+          "quote": "we will be limiting the width of the content using a max-width",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "It works because the content is strong and the audience is loyal. Old examples also have real faults: 9 to 13px text, tiny targets, no phone layout. Copy the restraint, not the sizes.",
+        "ja": "成り立つのは、中身が強く、通う人がいるからです。古い例には、9〜13pxの文字、小さすぎる押す場所、スマートフォン非対応という欠点もあります。まねるのは控えめさで、大きさではありません。"
+      },
+      "visual": {
+        "en": "Page #ffffff or #f6f6ef, ink #202122, secondary #54595d, link #3366cc, visited #6a51a3, line 1px #c8ccd1. System sans or Verdana 16px at 1.6, headings 28px serif with a rule under them, max width 60em. Links underlined. List rows are title then one grey line of facts at 13px. Corners 0 to 2px, no shadow, native buttons and selects.",
+        "ja": "背景 #ffffff か #f6f6ef、文字 #202122、補助文字 #54595d、リンク #3366cc、訪問済み #6a51a3、線は1pxの #c8ccd1 です。システムのサンセリフ体かVerdanaの16px、行の高さ1.6、見出しは28pxのセリフ体で下に線を引き、最大幅は60emとします。リンクには下線を付けます。一覧の行は、題名と13pxのグレーの情報1行です。角丸0〜2px、影なし、ボタンや選択欄はブラウザ標準のものを使います。"
+      },
+      "rule": {
+        "level": "should",
+        "do": {
+          "en": "Use native elements, underlined links and a limited line length.",
+          "ja": "ブラウザ標準の部品、下線付きのリンク、長すぎない行を使います。"
+        },
+        "avoid": {
+          "en": "Shrinking text below 16px for body copy in the name of density.",
+          "ja": "密度を理由に、本文を16px未満にすること。"
+        },
+        "check": {
+          "en": "Page works with CSS and scripts off; links have text-decoration underline; under 100 KB transferred."
+        }
+      },
+      "tokens": {
+        "scheme": "both",
+        "bg": "#ffffff",
+        "surface": "#f8f9fa",
+        "ink": "#202122",
+        "muted": "#54595d",
+        "accent": "#3366cc",
+        "onAccent": "#ffffff",
+        "line": "#c8ccd1",
+        "font": "system-ui, Verdana, \"Hiragino Sans\", \"Noto Sans JP\", sans-serif",
+        "headingFont": "Georgia, \"Linux Libertine\", \"Noto Serif JP\", serif",
+        "radius": 0,
+        "shadow": "none",
+        "density": "regular",
+        "border": "1px solid #c8ccd1"
+      },
+      "examples": [
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Typography",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "16px sans text in #202122, #3366cc links, 2px corners, 1px #c8ccd1 lines and a serif article title.",
+            "ja": "16pxのサンセリフ体 #202122 の本文、#3366cc のリンク、角丸2px、1pxの #c8ccd1 の線、セリフ体の記事名で組まれています。"
+          }
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "30 stories on #f6f6ef, Verdana 13.3px titles over 9.3px grey facts, one #ff6600 bar, no corners or shadows.",
+            "ja": "#f6f6ef の背景に30件の記事が並びます。題名はVerdana 13.3px、情報は9.3pxのグレー、#ff6600 の帯が1本あり、角丸も影もありません。"
+          }
+        },
+        {
+          "name": "SQLite",
+          "url": "https://www.sqlite.org/index.html",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Verdana 16px, #044a64 links and menu bar, native grey buttons with 2px borders.",
+            "ja": "Verdana 16px、#044a64 のリンクとメニュー、2pxの枠が付いた標準のグレーのボタンです。"
+          }
+        },
+        {
+          "name": "Pinboard",
+          "url": "https://pinboard.in/popular/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Blue #1111aa links in Helvetica 14.3px on white, with a small grey count after each.",
+            "ja": "白い背景にHelvetica 14.3pxの青いリンク #1111aa が並び、後ろに小さなグレーの件数が付きます。"
+          }
+        }
+      ],
+      "fits": {
+        "en": "Forums, documentation, link lists, wikis and tools for a loyal niche.",
+        "ja": "掲示板、ドキュメント、リンク集、Wiki、固定の利用者がいるツールに向いています。"
+      },
+      "unfit": {
+        "en": "Products that must persuade a first-time visitor or show pictures.",
+        "ja": "初めて来た人を引きつける必要がある製品や、写真を見せる製品には向きません。"
+      },
+      "brief": {
+        "en": "Build it as a document: white page, text #202122 at 16px in the system font with 1.6 line height, maximum width 60em, underlined #3366cc links and a visible visited colour. Headings are serif with a 1px #c8ccd1 rule beneath. Lists are a linked title followed by one grey line of facts. Use native buttons, selects and tables with zero corner radius. No web fonts, no animation, and leave out hero sections, cards and icons.",
+        "ja": "文書として作ってください。背景は白、文字は #202122 のシステム書体16px、行の高さ1.6、最大幅60em、リンクは下線付きの #3366cc で、訪問済みの色も分けます。見出しはセリフ体で、下に1pxの #c8ccd1 の線を引きます。一覧は、リンクになった題名と、グレーの情報1行です。ボタン、選択欄、表はブラウザ標準のものを角丸0で使います。Webフォントとアニメーションは使わず、大きな見出し画像、カード、アイコンも入れないでください。"
+      },
+      "trend": "unknown"
+    },
+    {
+      "id": "look-public-service",
+      "group": "look",
+      "title": {
+        "en": "Public service plain",
+        "ja": "役所の手続きのような分かりやすさ"
+      },
+      "aliases": [
+        "GOV.UK style",
+        "government design",
+        "accessible first",
+        "行政サイト",
+        "デジタル庁風"
+      ],
+      "summary": {
+        "en": "Large text, one column, one question at a time, strong contrast and square, obvious buttons.",
+        "ja": "大きな文字、1列、1画面に1つの質問、強いコントラスト、はっきりしたボタンで作ります。"
+      },
+      "why": {
+        "en": "Everyone has to be able to use it, including people in a hurry, on old phones or with poor sight.",
+        "ja": "急いでいる人、古い端末の人、目の見えにくい人も含めて、誰もが使えなければならないためです。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The UK government puts legibility ahead of elegance.",
+            "ja": "英国政府は、優雅さより読みやすさを優先しています。"
+          },
+          "url": "https://www.gov.uk/guidance/government-design-principles",
+          "sourceTitle": "Government Design Principles",
+          "publisher": "GOV.UK",
+          "date": "2025-04-02",
+          "quote": "If we have to sacrifice elegance - so be it.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "It asks teams to make the whole thing inclusive, legible and readable.",
+            "ja": "誰もが使え、見やすく、読みやすいことを求めています。"
+          },
+          "url": "https://www.gov.uk/guidance/government-design-principles",
+          "sourceTitle": "Government Design Principles",
+          "publisher": "GOV.UK",
+          "date": "2025-04-02",
+          "quote": "Everything we build should be as inclusive, legible and readable as possible.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Japan's Digital Agency sets 16px as the base and does not normally allow text under 14px.",
+            "ja": "デジタル庁は16pxを基準とし、14px未満は原則として認めていません。"
+          },
+          "url": "https://design.digital.go.jp/dads/foundations/typography/",
+          "sourceTitle": "タイポグラフィ（概要）",
+          "publisher": "デジタル庁デザインシステム",
+          "date": null,
+          "quote": "14 CSS px未満の大きさの使用は原則として許容されません",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "It feels slow to experts who fill the same form daily. Copy the method, not the badge: the crown, the official typefaces and a lookalike layout must not suggest you are a government.",
+        "ja": "同じフォームを毎日使う人には、回りくどく感じられます。まねるのは方法で、看板ではありません。紋章や公式書体、そっくりの配置で、政府のサイトと思わせてはいけません。"
+      },
+      "visual": {
+        "en": "Page #ffffff, ink #0b0c0c, secondary #484949, link and brand #1a65a6, main button #0f7a52 with white text and 0 2px 0 #083d29, focus #ffdd00 with a black bar, line #cecece. Arial, Public Sans or Noto Sans JP; body 19px (Japanese 17px at 1.7), headings 36 to 48px bold. Column 66 characters wide. Inputs 40px high with 2px black borders, corners 0. Labels above fields, errors in #ca3535 with a left bar.",
+        "ja": "背景 #ffffff、文字 #0b0c0c、補助文字 #484949、リンクと基調色 #1a65a6、主ボタン #0f7a52(白文字、影 0 2px 0 #083d29)、フォーカス #ffdd00 と黒い線、区切り線 #cecece です。書体はArial、Public Sans、Noto Sans JPで、本文19px(日本語は17px・行の高さ1.7)、見出し36〜48pxの太字とします。1列の幅は英文66文字ほどです。入力欄は高さ40px、2pxの黒枠、角丸0です。ラベルは欄の上に置き、エラーは #ca3535 で左に線を引きます。"
+      },
+      "rule": {
+        "level": "should",
+        "do": {
+          "en": "Ask one thing per page, in plain words, with the label above the field.",
+          "ja": "1ページに1つだけ、やさしい言葉で尋ね、ラベルは入力欄の上に置きます。"
+        },
+        "avoid": {
+          "en": "Placeholder text as the only label, and grey text for important notes.",
+          "ja": "プレースホルダーだけをラベル代わりにすること、大事な注意書きをグレーにすること。"
+        },
+        "check": {
+          "en": "Body text at least 16px; contrast at least 4.5:1; every field has a visible label; the flow works at 400% zoom."
+        }
+      },
+      "tokens": {
+        "scheme": "light",
+        "bg": "#ffffff",
+        "surface": "#f4f8fb",
+        "ink": "#0b0c0c",
+        "muted": "#484949",
+        "accent": "#0f7a52",
+        "onAccent": "#ffffff",
+        "line": "#cecece",
+        "font": "\"Public Sans\", Arial, \"Noto Sans JP\", sans-serif",
+        "headingFont": "\"Public Sans\", Arial, \"Noto Sans JP\", sans-serif",
+        "radius": 0,
+        "shadow": "0 2px 0 #083d29",
+        "density": "roomy",
+        "border": "2px solid #0b0c0c"
+      },
+      "examples": [
+        {
+          "name": "GOV.UK",
+          "url": "https://www.gov.uk/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Body text 19px in #0b0c0c, a flat #1d70b8 header, green #0f7a52 buttons with a 2px darker lower edge, no rounded corners.",
+            "ja": "本文は19pxの #0b0c0c、上部は #1d70b8 のべた塗り、緑 #0f7a52 のボタンに2pxの濃い下縁があり、角丸はありません。"
+          }
+        },
+        {
+          "name": "Digital Agency Design System",
+          "url": "https://design.digital.go.jp/dads/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Noto Sans JP 17 and 20px in #333333, #0017c1 for action, a 48px search button with 8px corners.",
+            "ja": "Noto Sans JPの17pxと20px、文字 #333333、操作色 #0017c1、高さ48px・角丸8pxの検索ボタンがあります。"
+          }
+        },
+        {
+          "name": "U.S. Web Design System",
+          "url": "https://designsystem.digital.gov/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Public Sans 16px, #005ea2 links, 38px buttons with 4px corners and a dark identity banner on top.",
+            "ja": "Public Sans 16px、#005ea2 のリンク、高さ38px・角丸4pxのボタン、上部に公式サイトを示す暗い帯があります。"
+          }
+        }
+      ],
+      "fits": {
+        "en": "Applications, bookings, insurance, health and anything a stranger fills in once.",
+        "ja": "申請、予約、保険、医療など、初めての人が一度だけ入力するものに向いています。"
+      },
+      "unfit": {
+        "en": "Tools used all day, and brands that sell mood.",
+        "ja": "一日中使うツールや、雰囲気を売るブランドには向きません。"
+      },
+      "brief": {
+        "en": "Design for someone stressed and in a hurry: a single column about 66 characters wide on white, text #0b0c0c at 19px (17px for Japanese), bold 36 to 48px headings. Ask one question per page with the label above a 40px input that has a 2px black border, and put one green #0f7a52 button below it. Links are underlined blue #1a65a6, focus is a yellow #ffdd00 block with a black edge, corners are square. Write short sentences and say what happens next. Leave out icons, carousels, side columns and all animation.",
+        "ja": "急いでいて余裕のない人のために作ってください。白い背景に英文66文字ほどの幅の1列、文字は #0b0c0c の19px(日本語は17px)、見出しは36〜48pxの太字です。1ページに質問は1つ、ラベルは欄の上に置き、入力欄は高さ40pxで2pxの黒枠、その下に緑 #0f7a52 のボタンを1つ置きます。リンクは下線付きの青 #1a65a6、フォーカスは黄色 #ffdd00 の面に黒い縁、角は四角とします。文は短くし、次に何が起きるかを書きます。アイコン、カルーセル、横の列、アニメーションは入れないでください。"
+      },
+      "trend": "unknown"
+    },
+    {
+      "id": "look-enterprise-console",
+      "group": "look",
+      "title": {
+        "en": "Enterprise admin console",
+        "ja": "企業向けの管理画面"
+      },
+      "aliases": [
+        "admin panel",
+        "B2B dashboard",
+        "AWS style",
+        "cloud console",
+        "業務システム"
+      ],
+      "summary": {
+        "en": "Dark top bar, side menu tree, tables and property lists, blue for links and actions. Built to hold anything.",
+        "ja": "濃い色の上部バー、階層のある横メニュー、表と項目一覧で組み、リンクと操作は青です。何でも載せられる作りです。"
+      },
+      "why": {
+        "en": "Hundreds of teams add screens to one product. Strict, unsurprising parts keep them consistent for years.",
+        "ja": "何百ものチームが1つの製品に画面を足していきます。厳密で意外性のない部品が、何年も統一を保ちます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "AWS's design system has a compact mode for data-heavy views.",
+            "ja": "AWSのデザインシステムには、データの多い画面向けの詰めた表示があります。"
+          },
+          "url": "https://cloudscape.design/foundation/visual-foundation/content-density/",
+          "sourceTitle": "Content density",
+          "publisher": "Cloudscape Design System (AWS)",
+          "date": null,
+          "quote": "Compact is an additional density level for data intensive views.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "The choice belongs to the user.",
+            "ja": "どちらにするかは利用者が決めます。"
+          },
+          "url": "https://cloudscape.design/foundation/visual-foundation/content-density/",
+          "sourceTitle": "Content density",
+          "publisher": "Cloudscape Design System (AWS)",
+          "date": null,
+          "quote": "Users are in control of choosing their preferred level of density within an application.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Shadows are kept for things that overlap.",
+            "ja": "影は、重なるものだけに使います。"
+          },
+          "url": "https://cloudscape.design/foundation/visual-foundation/visual-style/",
+          "sourceTitle": "Visual style",
+          "publisher": "Cloudscape Design System (AWS)",
+          "date": null,
+          "quote": "Shadows in our system are reserved for elements that overlap or are designed to overlap others.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "IBM's table comes in five row heights.",
+            "ja": "IBMの表には、5種類の行の高さがあります。"
+          },
+          "url": "https://carbondesignsystem.com/components/data-table/usage/",
+          "sourceTitle": "Data table",
+          "publisher": "Carbon Design System (IBM)",
+          "date": null,
+          "quote": "It is available in five row sizes.",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Easy to make dull and easy to overfill. A public demo and design-system sites were viewed, not customer accounts. It overlaps with the neutral kit; the difference is density, blue, and visible navigation depth.",
+        "ja": "退屈にも、詰め込みすぎにもなりやすい様式です。見たのは公開デモとデザインシステムのサイトで、顧客の画面ではありません。無彩色のキットと重なる部分がありますが、密度、青、階層の見えるナビゲーションが違います。"
+      },
+      "visual": {
+        "en": "Top bar #161d26, page #ffffff, container #ffffff with 1px #c6c6cd border and 16px corners (or 0 to 6px for a stricter version), ink #0f141a, secondary #424650, action #006ce0. Open Sans, IBM Plex Sans or system 14px, headings 18 to 24px bold. Buttons 32px, tables 32 to 40px rows, 20px container padding. Side menu 240 to 280px with nested levels, breadcrumbs above the title, split panel for details.",
+        "ja": "上部バー #161d26、背景 #ffffff、囲みは #ffffff に1pxの #c6c6cd の線と角丸16px(堅めにするなら0〜6px)、文字 #0f141a、補助文字 #424650、操作色 #006ce0 です。Open Sans、IBM Plex Sans、システム書体の14px、見出し18〜24pxの太字とします。ボタンは32px、表の行は32〜40px、囲みの余白は20pxです。横メニューは240〜280pxで階層を持たせ、題名の上にパンくず、詳細は分割パネルに出します。"
+      },
+      "rule": {
+        "level": "should",
+        "do": {
+          "en": "Offer a comfortable and a compact density, and let the user choose.",
+          "ja": "ゆったりと詰めた表示の2種類を用意し、利用者が選べるようにします。"
+        },
+        "avoid": {
+          "en": "Shrinking forms, help text and error messages along with the tables.",
+          "ja": "表に合わせて、フォーム、説明、エラー文まで詰めること。"
+        },
+        "check": {
+          "en": "A density switch exists and is remembered; at 1440px a list page shows at least 15 rows; breadcrumbs match the side menu."
+        }
+      },
+      "tokens": {
+        "scheme": "both",
+        "bg": "#ffffff",
+        "surface": "#ffffff",
+        "ink": "#0f141a",
+        "muted": "#424650",
+        "accent": "#006ce0",
+        "onAccent": "#ffffff",
+        "line": "#c6c6cd",
+        "font": "\"Open Sans\", \"IBM Plex Sans\", system-ui, \"Noto Sans JP\", sans-serif",
+        "headingFont": "\"Open Sans\", \"IBM Plex Sans\", system-ui, \"Noto Sans JP\", sans-serif",
+        "radius": 8,
+        "shadow": "none",
+        "density": "compact",
+        "border": "1px solid #c6c6cd"
+      },
+      "examples": [
+        {
+          "name": "Cloudscape demo (AWS)",
+          "url": "https://cloudscape.design/examples/react/dashboard.html",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Open Sans 14px, #161d26 top bar, #006ce0 actions, 32px round buttons and 16px-corner containers full of charts.",
+            "ja": "Open Sans 14px、上部バー #161d26、操作色 #006ce0、高さ32pxの丸いボタン、グラフの入った角丸16pxの囲みがあります。"
+          }
+        },
+        {
+          "name": "GitHub",
+          "url": "https://github.com/facebook/react",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "14px text dominates, 1px #d1d9e0 borders, 6px corners, 28px secondary buttons and count badges on tabs.",
+            "ja": "文字の大半は14px、境界線は1pxの #d1d9e0、角丸6px、補助ボタンは高さ28px、タブに件数が付きます。"
+          }
+        },
+        {
+          "name": "Carbon (IBM)",
+          "url": "https://carbondesignsystem.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Square panels on #f4f4f4, IBM Plex Sans, #0f62fe text on #bae6ff blocks, 1px #002d9c dividers.",
+            "ja": "#f4f4f4 の上の四角いパネル、IBM Plex Sans、#bae6ff の面に #0f62fe の文字、1pxの #002d9c の区切り線があります。"
+          }
+        },
+        {
+          "name": "SmartHR Design System",
+          "url": "https://smarthr.design/products/components/button/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "The kit of a Japanese HR product: warm black #23221e, 1px #d6d3d0 borders, 32px buttons with 6px corners.",
+            "ja": "日本の人事労務製品の部品集です。温かみのある黒 #23221e、1pxの #d6d3d0 の線、高さ32px・角丸6pxのボタンを使っています。"
+          }
+        }
+      ],
+      "fits": {
+        "en": "Cloud, HR, billing, security and other systems with many object types and roles.",
+        "ja": "クラウド、人事、請求、セキュリティなど、扱う対象や役割が多いシステムに向いています。"
+      },
+      "unfit": {
+        "en": "Small apps with one job; the frame would outweigh the content.",
+        "ja": "役割が1つの小さなアプリには向きません。枠のほうが中身より大きくなります。"
+      },
+      "brief": {
+        "en": "Build a console: dark top bar #161d26, a 260px side menu with nested levels, breadcrumbs, then white containers with 1px #c6c6cd borders and 8px corners. Text is 14px Open Sans or IBM Plex Sans in #0f141a, secondary #424650, and blue #006ce0 is the only action colour. Lists are tables with 36px rows, filters on top, bulk actions and a split panel for details; add a compact density switch. Shadows only on menus and dialogs, no decorative motion. Leave out hero numbers without context and coloured icon tiles.",
+        "ja": "管理画面を作ってください。上部に濃いバー #161d26、階層のある幅260pxの横メニュー、パンくずを置き、その下に1pxの #c6c6cd の線と角丸8pxの白い囲みを並べます。文字はOpen SansかIBM Plex Sansの14pxで #0f141a、補助文字 #424650、操作色は青 #006ce0 だけです。一覧は行の高さ36pxの表とし、上に絞り込み、一括操作、詳細用の分割パネルを付け、詰めた表示への切り替えも用意します。影はメニューとダイアログだけ、飾りの動きはなしです。説明のない大きな数字と、色付きのアイコン枠は入れないでください。"
+      },
+      "trend": "unknown"
+    },
+    {
+      "id": "look-media-wall",
+      "group": "look",
+      "title": {
+        "en": "Wall of covers",
+        "ja": "作品の画像を敷き詰める画面"
+      },
+      "aliases": [
+        "streaming UI",
+        "content-first",
+        "cover art grid",
+        "Netflix style",
+        "動画配信風"
+      ],
+      "summary": {
+        "en": "The pictures are the interface: rows of covers or thumbnails on a neutral page, with controls kept grey.",
+        "ja": "画像そのものが画面を作ります。無彩色の背景にジャケットやサムネイルの列を並べ、操作部品はグレーに抑えます。"
+      },
+      "why": {
+        "en": "Covers already compete in colour and lettering. A neutral frame lets people choose by looking.",
+        "ja": "ジャケットは、色も文字もすでに主張しています。枠を無彩色にすれば、見て選べます。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Spotify forbids putting anything on top of artwork.",
+            "ja": "Spotifyは、アートワークの上に何かを重ねることを禁じています。"
+          },
+          "url": "https://developer.spotify.com/documentation/design",
+          "sourceTitle": "Design & Branding Guidelines",
+          "publisher": "Spotify for Developers",
+          "date": null,
+          "quote": "Don’t overlay images or text on top of the artwork. Don’t cover the artwork with playback controls.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "It gives exact corner sizes so covers blend with the interface.",
+            "ja": "画面になじむよう、角丸の大きさも決めています。"
+          },
+          "url": "https://developer.spotify.com/documentation/design",
+          "sourceTitle": "Design & Branding Guidelines",
+          "publisher": "Spotify for Developers",
+          "date": null,
+          "quote": "Small & medium devices should use a 4px corner radius, whereas large devices should use a 8px corner radius.",
+          "strength": "primary"
+        },
+        {
+          "text": {
+            "en": "Netflix moved its shortcuts to the top of the TV home page in 2025.",
+            "ja": "Netflixは2025年に、テレビ版のショートカットを画面の上に移しました。"
+          },
+          "url": "https://about.netflix.com/en/news/unveiling-our-innovative-new-tv-experience",
+          "sourceTitle": "Unveiling Our Innovative New TV Experience",
+          "publisher": "Netflix",
+          "date": "2025-05-07",
+          "quote": "We’re moving them to the top of the page where they’re more noticeable and easier to access.",
+          "strength": "primary"
+        }
+      ],
+      "caveat": {
+        "en": "Only as good as the images, and heavy: size and lazy-load them. Dark suits evening viewing but is not required; shopping and video sites do the same on white. Lists of unknown names still need text.",
+        "ja": "画像の質がすべてで、重くもなります。大きさを合わせ、遅延読み込みを使います。暗い背景は夜の視聴に合いますが、必須ではありません。買い物や動画のサイトは、白い背景で同じことをしています。知らない作品には文字の説明も必要です。"
+      },
+      "visual": {
+        "en": "Dark: page #121212, side panel #000000, hover #282828, ink #ffffff, secondary #b3b3b3, accent #1ed760 with black text on the play button only. Light: page #ffffff, tile #f2f2f2, ink #0f0f0f, secondary #606060. Sans 14px, titles 14 to 16px weight 600, row titles 22px bold. Covers square 160 to 200px or 16:9 at 320px, corners 4 to 12px, gap 16px. Rows scroll sideways with snap; on hover a 48px round play button rises with shadow 0 8px 8px rgba(0,0,0,.3).",
+        "ja": "暗い版は背景 #121212、横の面 #000000、ホバー #282828、文字 #ffffff、補助文字 #b3b3b3 で、差し色 #1ed760(文字は黒)は再生ボタンだけに使います。明るい版は背景 #ffffff、タイル #f2f2f2、文字 #0f0f0f、補助文字 #606060 です。サンセリフ体14px、作品名14〜16px・太さ600、列の題名22pxの太字とします。画像は160〜200pxの正方形か幅320pxの16:9、角丸4〜12px、間隔16pxです。列は横に流れて区切りで止まり、ホバーで48pxの丸い再生ボタンが影 0 8px 8px rgba(0,0,0,.3) を付けて浮き上がります。"
+      },
+      "rule": {
+        "level": "should",
+        "do": {
+          "en": "Show artwork whole, in one aspect ratio per row, with the title below it.",
+          "ja": "画像は切らずに見せ、1つの列では縦横比をそろえ、題名は下に置きます。"
+        },
+        "avoid": {
+          "en": "Text or buttons over the artwork, and coloured interface panels beside it.",
+          "ja": "画像の上に文字やボタンを重ねること、画像の横に色付きのパネルを置くこと。"
+        },
+        "check": {
+          "en": "One aspect ratio per row; title and creator are real text; images below the fold are lazy-loaded; cover alt text is set."
+        }
+      },
+      "tokens": {
+        "scheme": "both",
+        "bg": "#121212",
+        "surface": "#1f1f1f",
+        "ink": "#ffffff",
+        "muted": "#b3b3b3",
+        "accent": "#1ed760",
+        "onAccent": "#000000",
+        "line": "#2a2a2a",
+        "font": "Figtree, system-ui, -apple-system, \"Noto Sans JP\", sans-serif",
+        "headingFont": "Figtree, system-ui, -apple-system, \"Noto Sans JP\", sans-serif",
+        "radius": 8,
+        "shadow": "0 8px 24px rgba(0,0,0,0.5)",
+        "density": "regular",
+        "border": "none"
+      },
+      "examples": [
+        {
+          "name": "Spotify",
+          "url": "https://open.spotify.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Page #121212, secondary text #b3b3b3 at 14px, square covers and round artist pictures, 6px corners on tiles.",
+            "ja": "背景 #121212、補助文字は14pxの #b3b3b3、正方形のジャケットと丸いアーティスト写真が並び、タイルは角丸6pxです。"
+          }
+        },
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/browse/genre/839338",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Tilted rows of posters on near-black, 12px corners on 264 elements and one #e50914 button.",
+            "ja": "黒に近い背景にポスターの列が斜めに並びます。264の要素が角丸12pxで、赤いボタン #e50914 が目を引きます。"
+          }
+        },
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/@Google",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "The light version: white page, #0f0f0f and #606060 text in Roboto 14px, 8px corners on thumbnails.",
+            "ja": "明るい版です。白い背景、Roboto 14pxの #0f0f0f と #606060 の文字、サムネイルは角丸8pxです。"
+          }
+        },
+        {
+          "name": "Mercari",
+          "url": "https://jp.mercari.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A white shopping version with photos in circles and tiles, 8px corners, text #333333 and red #ff333f for the sell button and the open tab.",
+            "ja": "買い物での明るい例です。円やタイルに写真を並べ、角丸8px、文字 #333333、赤 #ff333f は出品ボタンと選択中のタブに使います。"
+          }
+        }
+      ],
+      "fits": {
+        "en": "Music, video, books, games, recipes and shops with good pictures.",
+        "ja": "音楽、動画、本、ゲーム、レシピ、良い写真のある店に向いています。"
+      },
+      "unfit": {
+        "en": "Text records, settings, or catalogues with missing or poor images.",
+        "ja": "文字中心の記録、設定画面、画像がない・質が低いカタログには向きません。"
+      },
+      "brief": {
+        "en": "Let images carry the screen: page #121212, side panel black, text white, secondary #b3b3b3, controls in greys, and one green #1ed760 for the play or main button only. Arrange covers in horizontal rows, one aspect ratio per row, 180px wide with 8px corners and 16px gaps, title and creator in 14px text underneath. On hover lighten the tile to #282828 and raise one round 48px button. Load images lazily with a dominant-colour placeholder. Leave text, badges and gradients off the artwork.",
+        "ja": "画像を主役にしてください。背景 #121212、横の面は黒、文字は白、補助文字 #b3b3b3、操作部品はグレーとし、緑 #1ed760 は再生など主ボタンだけに使います。画像は横に流れる列に並べ、列ごとに縦横比をそろえ、幅180px、角丸8px、間隔16pxとし、下に14pxで題名と作者を書きます。ホバーではタイルを #282828 に明るくし、48pxの丸いボタンを1つ浮かせます。画像は遅延読み込みとし、読み込み中は代表色で埋めます。画像の上に文字、バッジ、グラデーションは載せないでください。"
+      },
+      "trend": "unknown"
+    },
+    {
+      "id": "look-japanese-portal",
+      "group": "look",
+      "title": {
+        "en": "Japanese portal density",
+        "ja": "日本のポータルサイトの密度"
+      },
+      "aliases": [
+        "Yahoo! JAPAN style",
+        "Rakuten style",
+        "dense portal",
+        "情報量の多いサイト"
+      ],
+      "summary": {
+        "en": "Three narrow columns of small text links, thin boxed sections, small icons and many campaign banners.",
+        "ja": "細い3列に小さな文字リンクを並べ、細線で囲んだ区画、小さなアイコン、多くのキャンペーンバナーで埋めます。"
+      },
+      "why": {
+        "en": "One page serves as the entrance to dozens of services, and short Japanese words fit tight columns well.",
+        "ja": "1ページが何十ものサービスの入口を兼ねるためです。日本語は短い語で済むので、狭い列にも収まります。"
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Japanese participants were much slower than US participants on complex pages.",
+            "ja": "複雑なページでは、日本の参加者は米国の参加者よりずっと時間がかかりました。"
+          },
+          "url": "https://naomi-yamashita.net/wp-content/uploads/2021/06/2021jp-02.pdf",
+          "sourceTitle": "Do Cross-Cultural Differences in Visual Attention Patterns Affect Search Efficiency on Websites?",
+          "publisher": "CHI 2021 (Baughan et al.)",
+          "date": "2021-05",
+          "quote": "with Japanese taking three times as long to find information on highly complex websites than US Americans",
+          "strength": "study"
+        },
+        {
+          "text": {
+            "en": "The authors recommend low complexity for both groups.",
+            "ja": "著者は、どちらの集団にも複雑さを抑えた設計を勧めています。"
+          },
+          "url": "https://naomi-yamashita.net/wp-content/uploads/2021/06/2021jp-02.pdf",
+          "sourceTitle": "Do Cross-Cultural Differences in Visual Attention Patterns Affect Search Efficiency on Websites?",
+          "publisher": "CHI 2021 (Baughan et al.)",
+          "date": "2021-05",
+          "quote": "work towards an overall low complexity design for both participant groups",
+          "strength": "study"
+        }
+      ],
+      "caveat": {
+        "en": "Do not assume Japanese users prefer or read it faster: a study found they took about three times as long as US users on very complex pages. Newer Japanese products are not like this; freee, SmartHR and the Digital Agency use 16px text and open layouts. The columns explanation is our inference.",
+        "ja": "日本の利用者がこの密度を好む、速く読める、と考えてはいけません。ある研究では、とても複雑なページで情報を探す時間が、日本の参加者は米国の約3倍でした。新しい日本の製品は違います。freeeやSmartHR、デジタル庁は16px以上の文字と余裕のある配置を使っています。列幅についての説明は本調査の推測です。"
+      },
+      "visual": {
+        "en": "Page #ffffff, header tint #e6ecfe, box lines 1px #9eb4db, link #1d3994, secondary #666666, sale red #bf0000, search button #4070ff. Hiragino Kaku Gothic ProN or Meiryo; links 14px at 1.5, notes 11 to 12px, never below 11px. Fixed width 950 to 1000px in columns of about 160, 440 and 340px, 8px gaps, corners 0 to 4px. Section titles in a tinted 28px bar; each list line starts with a dot and ends with a small NEW label.",
+        "ja": "背景 #ffffff、上部の色 #e6ecfe、囲みの線は1pxの #9eb4db、リンク #1d3994、補助文字 #666666、セールの赤 #bf0000、検索ボタン #4070ff です。書体はヒラギノ角ゴ ProNかメイリオで、リンク14px・行の高さ1.5、注記11〜12pxとし、11px未満は使いません。幅は950〜1000px固定で、約160、440、340pxの3列、間隔8px、角丸0〜4pxです。区画の題名は薄い色の28pxの帯に置き、一覧の各行は点で始まり、終わりに小さなNEWが付きます。"
+      },
+      "rule": {
+        "level": "consider",
+        "do": {
+          "en": "Keep fixed places for each section and mark the main content area clearly.",
+          "ja": "区画の位置を固定し、主な内容の場所をはっきり示します。"
+        },
+        "avoid": {
+          "en": "Choosing density just because the audience is Japanese, and text baked into banner images.",
+          "ja": "利用者が日本人だからという理由だけで密度を上げること、文字を画像に埋め込んだバナーを使うこと。"
+        },
+        "check": {
+          "en": "Smallest text is 11px and body links at least 14px; the search box is reachable within one Tab; sections keep their order between visits."
+        }
+      },
+      "tokens": {
+        "scheme": "light",
+        "bg": "#ffffff",
+        "surface": "#f1f5ff",
+        "ink": "#333333",
+        "muted": "#666666",
+        "accent": "#1d3994",
+        "onAccent": "#ffffff",
+        "line": "#9eb4db",
+        "font": "\"Hiragino Kaku Gothic ProN\", \"Hiragino Sans\", Meiryo, \"Noto Sans JP\", sans-serif",
+        "headingFont": "\"Hiragino Kaku Gothic ProN\", \"Hiragino Sans\", Meiryo, \"Noto Sans JP\", sans-serif",
+        "radius": 0,
+        "shadow": "none",
+        "density": "compact",
+        "border": "1px solid #9eb4db"
+      },
+      "examples": [
+        {
+          "name": "Yahoo! JAPAN",
+          "url": "https://www.yahoo.co.jp/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Three columns with 14px #1d3994 links, 11 to 13px notes, 1px #9eb4db boxes and an #e6ecfe header.",
+            "ja": "3列の配置で、リンクは14pxの #1d3994、注記は11〜13px、囲みは1pxの #9eb4db、上部は #e6ecfe です。"
+          }
+        },
+        {
+          "name": "Kakaku.com",
+          "url": "https://kakaku.com/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "A two-column category index with a 14px link and a 10px list of subcategories under each, icons beside.",
+            "ja": "2列の分類一覧に、14pxのリンクと、その下に10pxの下位分類が並び、横に小さな絵が付きます。"
+          }
+        },
+        {
+          "name": "Rakuten Ichiba",
+          "url": "https://www.rakuten.co.jp/",
+          "seen": "2026-12-24",
+          "what": {
+            "en": "Meiryo 12px for most text, #bf0000 as the brand red, and stacked campaign banners across the width.",
+            "ja": "文字の大半はメイリオの12px、基調は赤 #bf0000 で、幅いっぱいのキャンペーンバナーが重なります。"
+          }
+        }
+      ],
+      "fits": {
+        "en": "Portals, price comparison, coupon and timetable sites with daily visitors.",
+        "ja": "ポータル、価格比較、クーポン、時刻表など、毎日見る人がいるサイトに向いています。"
+      },
+      "unfit": {
+        "en": "New products with few features, and phone-first services.",
+        "ja": "機能の少ない新しい製品や、スマートフォン中心のサービスには向きません。"
+      },
+      "brief": {
+        "en": "Build a dense portal page 980px wide with three fixed columns (160, 440, 340px) and 8px gaps. Each section is a box with a 1px #9eb4db line and a pale blue #e6ecfe title bar; inside, 14px links in #1d3994 with 11 to 12px grey notes and small NEW labels. Use Hiragino Kaku Gothic ProN or Meiryo, square corners, no shadows. A wide search box sits at the top and sections never change place. Leave out carousels and images that contain text.",
+        "ja": "幅980px、固定の3列(160、440、340px)、間隔8pxの、密度の高いポータルページを作ってください。区画は1pxの #9eb4db の線で囲み、薄い青 #e6ecfe の題名の帯を付け、中には #1d3994 の14pxのリンク、11〜12pxのグレーの注記、小さなNEWを置きます。書体はヒラギノ角ゴ ProNかメイリオ、角は四角、影なしです。上に幅の広い検索欄を置き、区画の位置は動かしません。カルーセルと、文字の入った画像は使わないでください。"
+      },
+      "trend": "unknown"
+    }
+  ],
+  "openQuestions": [
+    "Trend directions are weak. They lean on two scans by one agency (Webyansh) and on makers' own posts; no public source repeats one measurement of visual style over several years. Where no claim shows a direction the trend is \"unknown\".",
+    "Bento marketing was rejected as a look: the tiles appeared inside the neutral, dark and warm looks, so it is a layout. A 2026 scan says bento grids are close to their peak (see the note \"bento\" in now.json).",
+    "Japanese business SaaS sites (kintone, freee, SmartHR, Money Forward, Chatwork) share a sales-page style: one strong brand colour, photos of people, \"No.1\" laurel badges and paired download and trial buttons. It is a marketing pattern; the product interfaces behind it need a login and were not seen, so it is not listed as an app look.",
+    "Painted or rendered scenery behind a floating window was seen on Railway, Clay, Craft, PostHog, Superhuman and Finch. No first-party source explaining it was found, so it is recorded here and not as a look.",
+    "Prompt-first home screens (v0, Gemini, Base44) are a layout, and use the neutral or Material look.",
+    "Blocked by bot checks and therefore not viewed: ChatGPT, OpenAI, Perplexity, Coinbase, Lovable, Replit, xAI, Finviz, NYTimes, Letterboxd, MUBI, Suica. ZOZOTOWN failed to load.",
+    "Most logged-in application screens were not seen. Values come from public pages, public demos and app screens open without an account.",
+    "Values under examples were read from the live pages. The visual, tokens and brief fields start from them, but some values (secondary greys, hover and pressed states, note colours, row heights) were chosen or darkened by us so the look can be built and text reaches 4.5:1. tokens also has an extra field, onAccent: the text colour to put on the accent."
+  ]
+}

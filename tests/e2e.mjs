@@ -49,11 +49,30 @@ const demos = ['principles/', 'patterns/', 'now/'].map(async (p) => {
   ok(`${p} ${r.n} demo buttons switch their demo`, r.n > 30 && !r.wrong.length, r);
   ok(`${p} no errors after the clicks`, !page.errors.length, page.errors);
 });
+const thinking = async () => {
+  const p = await open('principles/'), seen = new Set(); const n = await p.locator('#thinking .co-row button').count();
+  for (let i = 0; i < n; i++) { await p.locator('#thinking .co-row button').nth(i).click(); seen.add((await p.locator('#thinking .co-stage').screenshot()).toString('base64')); }
+  ok(`${n} ways of thinking, each screen looks different`, n === 21 && seen.size === n, seen.size);
+  const small = await open('ja/principles/', 390);
+  ok('the screen starts at its left edge on a phone', await small.evaluate(() => { const s = document.querySelector('#thinking .co-stage'), t = s.querySelector('.th:not([hidden])'); return Math.abs(t.getBoundingClientRect().left - s.getBoundingClientRect().left) < 1; }));
+};
+const make = async () => {
+  const p = await open('now/'), view = p.locator('.mk-view');
+  for (const kind of ['look', 'layout', 'feature']) {
+    const v = await p.evaluate((k) => [...document.querySelectorAll(`.mk-pick [name=${k}]`)].map((i) => i.value), kind), seen = new Set();
+    for (const id of v) { await p.locator(`.mk-pick [value="${id}"]`).check(); seen.add((await view.screenshot()).toString('base64')); }
+    ok(`${v.length} ${kind}s, each changes the preview`, v.length > 10 && seen.size === v.length, seen.size);
+  }
+  const q = await open('ja/now/#make=look-terminal-mono,layout-board,feature-undo');
+  const r = await q.evaluate(() => ({ on: [...document.querySelectorAll('.mk-pick :checked')].map((i) => i.value).join(), brief: document.querySelector('.mk-brief pre').textContent, note: [...document.querySelectorAll('[data-note]')].filter((e) => !e.hidden).map((e) => e.dataset.note).join() }));
+  ok('a shared link restores the choice and writes the brief', r.on === 'look-terminal-mono,layout-board,feature-undo' && r.note === 'feature-undo' && r.brief.includes('feature-undo') && r.brief.length > 400, r);
+  await q.fill('#mk-what', '読書記録アプリ'); ok('what you type is in the brief', (await q.locator('.mk-brief pre').innerText()).includes('読書記録アプリ'));
+};
 const audit = async () => {
   const page = await open('agents/'); await page.click('#run');
   const t = await page.locator('#out').innerText(); ok('the audit button reports counts', /^fail 0, warn \d+, look \d+/.test(t), t.slice(0, 120));
 };
-const results = await Promise.allSettled([...pages, eras(), ...demos, audit()]);
+const results = await Promise.allSettled([...pages, eras(), ...demos, thinking(), make(), audit()]);
 results.filter((r) => r.status === 'rejected').forEach((r) => ok('run', false, r.reason.message));
 const ids = {}; 
 const dead = (await Promise.all([...new Set([...links].map((l) => l.split('#')[0]))].map(async (u) => { const r = await fetch(u); ids[u] = await r.text(); return r.ok ? null : u; }))).filter(Boolean);

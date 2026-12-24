@@ -5,13 +5,14 @@ import '../styles/demos.css';
 import { load, byGroup } from '../lib/data.mjs';
 import copy from '../lib/sections.mjs';
 const { lang, section, demos } = Astro.props as { lang: 'en' | 'ja'; section: string; demos: any };
-const extra = section === 'principles' ? { id: 'thinking', en: 'Ways of thinking', ja: '考え方' } : null;
+const extra = ({ principles: { id: 'thinking', en: 'Ways of thinking', ja: '考え方' }, now: { id: 'make', en: 'Make it like this', ja: 'こういう感じで' } } as Record<string, any>)[section];
 const c = copy[section], d = load(section);
+const month = new Date(d.asOf).toLocaleDateString(lang === 'ja' ? 'ja-JP' : 'en-GB', { year: 'numeric', month: 'long', timeZone: 'UTC' });
 const groups = byGroup(d.items).sort((a, b) => Object.keys(c.groups).indexOf(a[0]) - Object.keys(c.groups).indexOf(b[0]));
 ---
 <Base lang={lang} section={section} title={c.title[lang]} description={c.intro[lang]}>
   <header class="band">
-    <h1>{c.h1[lang]}</h1>
+    <h1>{c.h1[lang].replace('{month}', month)}</h1>
     <p>{c.intro[lang]}</p>
     <nav class="jump" aria-label={lang === 'ja' ? 'このページの区分' : 'On this page'}>{extra && <a href={'#' + extra.id}>{extra[lang]}</a>}{groups.map(([g]) => <a href={'#' + g}>{c.groups[g][lang]}</a>)}</nav>
   </header>

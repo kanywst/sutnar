@@ -1,0 +1,92 @@
+---
+import '@fontsource-variable/jetbrains-mono';
+import '@fontsource-variable/source-serif-4';
+import '@fontsource-variable/nunito';
+import '@fontsource-variable/dm-sans';
+import '@fontsource-variable/inter';
+import '@fontsource-variable/caveat';
+import '@fontsource/pixelify-sans/latin-400.css';
+import '../styles/catalog.css';
+import '../styles/make.css';
+import Item from './Item.astro';
+import { load } from '../lib/data.mjs';
+import { layouts } from '../lib/layouts.mjs';
+import { features } from '../lib/features.mjs';
+import { vars, LAYOUT, PLAN } from '../lib/looks.mjs';
+const { lang } = Astro.props as { lang: 'en' | 'ja' };
+const ja = lang === 'ja', t = (en: string, j: string) => (ja ? j : en);
+const looks = load('looks'), an = load('anatomy');
+const lay = an.items.filter((i) => i.group === 'layout'), feat = an.items.filter((i) => i.group === 'feature');
+const L = layouts(t) as Record<string, string>, F = features(t) as Record<string, string>;
+const key = (id: string) => id.replace(/^(layout|feature)-/, ''), lk = (id: string) => (LAYOUT as Record<string, string>)[key(id)] ?? key(id);
+const KINDS: [string, string, string[]][] = [
+  ['Getting around', '移動', ['command-menu', 'keyboard-shortcuts', 'instant-search', 'natural-filter', 'saved-views', 'peek', 'view-transition']],
+  ['Editing', '編集', ['inline-edit', 'slash-menu', 'drag-reorder', 'bulk-actions', 'undo', 'version-history', 'link-embeds']],
+  ['With other people', 'ほかの人と', ['live-presence', 'comments', 'share-link']],
+  ['Speed and settings', '速さと設定', ['optimistic', 'offline-sync', 'try-first', 'passkey', 'theme-switch', 'usage-meter']],
+  ['With AI', 'AIと', ['ai-inline', 'ai-side-chat', 'ai-plan', 'ai-activity-log', 'ai-sources', 'ai-generated-ui', 'model-picker', 'voice-input', 'connectors']],
+];
+const TREND: Record<string, string> = { rising: t('rising', '増えている'), fading: t('fading', '減っている') };
+const all = [...looks.items, ...an.items];
+const data = Object.fromEntries(all.map((i) => [i.id, { n: i.title[lang], b: i.brief[lang], s: i.summary[lang] }]));
+const first = { look: 'look-warm-paper', layout: 'layout-list-detail' };
+const words = { what: t('Build this web app: ', '作るWebアプリ: '), blank: t('(say what it is for, and who uses it)', '（何のために、誰が使うか）'), look: t('Look', '見た目'), layout: t('Layout', '画面の組み方'), feature: t('Feature', '機能'), end: t('Before you finish, run the “Check” lines of {ids}. They are in https://kanywst.github.io/sutnar/md/looks.md and https://kanywst.github.io/sutnar/md/layouts-and-features.md', '仕上げに {ids} の Check を順に確かめてください。https://kanywst.github.io/sutnar/md/looks.md と https://kanywst.github.io/sutnar/md/layouts-and-features.md にあります。'), copied: t('Copied', 'コピーしました'), copy: t('Copy the brief', '指示文をコピー') };
+---
+<section class="group make" id="make" data-first={JSON.stringify(first)}>
+  <h2>{t('Say “make it like this”', '「こういう感じで」を選ぶ')}</h2>
+  <p class="lead">{t(`${looks.items.length} looks, ${lay.length} layouts and ${feat.length} features found in current products. Pick some, see them on one app, then copy the brief for your agent.`, `いまの製品から集めた見た目${looks.items.length}種、画面の組み方${lay.length}種、機能${feat.length}種です。選ぶと同じアプリに反映され、エージェントに渡す指示文ができます。`)}</p>
+  <div class="mk-grid">
+    <div class="mk-stage">
+      <div class="mk-view" data-audit-ignore><div class="px" role="img" aria-label={t('Preview of the sample app', '見本アプリの表示')}>{lay.map((i) => <div class="lay" data-lay={i.id} hidden={i.id !== first.layout} set:html={L[lk(i.id)]} />)}{feat.map((i) => <div data-feat={i.id} hidden set:html={F[key(i.id)]} />)}</div></div>
+      <p class="mk-now" aria-live="polite"></p>
+      <p class="mk-sum"></p>
+      <div class="mk-what"><label for="mk-what">{t('What are you making?', '何を作りますか')}</label><input id="mk-what" type="text" autocomplete="off" placeholder={t('An order board for a small roastery', '小さな焙煎所の注文管理')} /></div>
+      <div class="mk-act"><button type="button" class="mk-copy">{words.copy}</button><button type="button" class="mk-dice">{t('Surprise me', 'おまかせ')}</button></div>
+    </div>
+    <div class="mk-pick">
+      <fieldset class="looks"><legend>{t('Look', '見た目')}</legend>
+        {looks.items.map((i) => <label style={vars(i)} data-id={i.id}><input type="radio" name="look" value={i.id} checked={i.id === first.look} /><span class="tile" data-audit-ignore><b>{i.title[lang]}</b><i></i>{TREND[i.trend] && <small>{TREND[i.trend]}</small>}</span></label>)}
+      </fieldset>
+      <fieldset class="lays"><legend>{t('Layout', '画面の組み方')}</legend>
+        {lay.map((i) => <label data-id={i.id}><input type="radio" name="layout" value={i.id} checked={i.id === first.layout} /><span><svg viewBox="0 0 40 26" aria-hidden="true">{(PLAN as Record<string, string>)[key(i.id)].split(' ').map((b) => { const [x, y, w, h] = b.replace('!', '').split(','); return <rect x={x} y={y} width={w} height={h} class={b[0] === '!' ? 'w' : ''} />; })}</svg>{i.title[lang]}</span></label>)}
+      </fieldset>
+      <fieldset class="feats"><legend>{t('Features', '機能')}</legend>
+        {KINDS.map(([en, j, ids]) => <div role="group" aria-label={t(en, j)}><b>{t(en, j)}</b>{ids.map((k) => { const i = feat.find((f) => key(f.id) === k)!; return <label data-id={i.id}><input type="checkbox" name="feature" value={i.id} /><span>{i.title[lang]}</span></label>; })}</div>)}
+      </fieldset>
+    </div>
+  </div>
+  <div class="mk-brief">
+    <pre tabindex="0" aria-label={t('Brief', '指示文')}></pre>
+  </div>
+  <div class="mk-notes">{all.map((i) => <div data-note={i.id} hidden><Item item={i} lang={lang} /></div>)}</div>
+  <script type="application/json" class="mk-data" set:html={JSON.stringify({ d: data, v: Object.fromEntries(looks.items.map((i) => [i.id, vars(i)])), w: words }).replaceAll('<', '\\u003c')} />
+</section>
+<script>
+  const root = document.querySelector<HTMLElement>('.make')!, q = <T extends HTMLElement>(s: string) => root.querySelector<T>(s)!, qa = <T extends HTMLElement>(s: string) => [...root.querySelectorAll<T>(s)];
+  const { d, v, w } = JSON.parse(q('.mk-data').textContent!), first = JSON.parse(root.dataset.first!);
+  const px = q('.px'), view = q('.mk-view'), inputs = qa<HTMLInputElement>('.mk-pick input'), what = q<HTMLInputElement>('#mk-what'), pre = q('.mk-brief pre'), copy = q<HTMLButtonElement>('.mk-copy');
+  let shown = '', last = first.look;
+  const fit = () => px.style.setProperty('zoom', String(view.clientWidth / 960)); new ResizeObserver(fit).observe(view); fit();
+  const get = (n: string) => inputs.filter((i) => i.name === n && i.checked).map((i) => i.value);
+  const draw = (save = true) => {
+    const look = get('look')[0], lay = get('layout')[0], fs = get('feature');
+    if (!fs.includes(shown)) shown = fs.at(-1) ?? '';
+    px.style.cssText = v[look]; fit(); px.dataset.look = look;
+    qa('.lay').forEach((e) => { e.hidden = e.dataset.lay !== lay; }); qa('[data-feat]').forEach((e) => { e.hidden = e.dataset.feat !== shown; });
+    const ids = [look, lay, ...fs];
+    if (!ids.includes(last)) last = shown || look;
+    qa('[data-note]').forEach((e) => { e.hidden = e.dataset.note !== last; });
+    q('.mk-now').textContent = ids.map((i) => d[i].n).join(document.documentElement.lang === 'ja' ? '、' : ', ');
+    q('.mk-sum').textContent = d[last].n + (document.documentElement.lang === 'ja' ? '：' : ': ') + d[last].s;
+    pre.textContent = [w.what + (what.value.trim() || w.blank), ...ids.map((i) => `${w[i.split('-')[0]]}: ${d[i].n}\n${d[i].b}`), w.end.replace('{ids}', ids.join(', '))].join('\n\n');
+    copy.textContent = w.copy;
+    if (save) history.replaceState(null, '', '#make=' + ids.join(','));
+  };
+  const set = (ids: string[]) => { ids = ids.filter((i) => d[i]); const g = (p: string, f: string) => ids.find((i) => i.startsWith(p)) ?? f; const on = [g('look-', get('look')[0]), g('layout-', get('layout')[0]), ...ids.filter((i) => i.startsWith('feature-'))]; inputs.forEach((i) => { i.checked = on.includes(i.value); }); };
+  inputs.forEach((i) => i.addEventListener('change', () => { if (i.checked) last = i.value; if (i.name === 'feature' && i.checked) shown = i.value; if (i.name === 'layout') shown = ''; draw(); if (i.name === 'layout') qa('[data-feat]').forEach((e) => { e.hidden = true; }); }));
+  what.addEventListener('input', () => draw());
+  copy.addEventListener('click', async () => { try { await navigator.clipboard.writeText(pre.textContent!); copy.textContent = w.copied; } catch { getSelection()!.selectAllChildren(pre); } });
+  q('.mk-dice').addEventListener('click', () => { const r = (n: string) => { const a = inputs.filter((i) => i.name === n); return a[Math.floor(Math.random() * a.length)].value; }; const f = r('feature'); set([r('look'), r('layout'), f]); shown = last = f; draw(); });
+  const at = () => { const h = location.hash.slice(1); if (h.startsWith('make=')) { const ids = h.slice(5).split(','); set(ids); last = ids.at(-1)!; shown = ''; draw(false); root.scrollIntoView(); } else if (d[h]) { set([h, ...get('feature')]); last = h; if (h.startsWith('feature-')) shown = h; draw(false); q(`[data-note="${h}"]`).scrollIntoView(); } };
+  addEventListener('hashchange', at); draw(false); at();
+</script>

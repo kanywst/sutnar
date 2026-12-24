@@ -1,6 +1,6 @@
 ---
 name: design-web-ui
-description: Design, build, restyle or review a web interface (app screen, dashboard, form, table, site page) from sourced rules, then measure the rendered page. Use before writing markup or CSS for a new screen, when asked to make a UI look better, less generic or less AI-generated, when choosing between UI patterns (sidebar or top bar, dialog or page, skeleton or spinner, inline validation timing), when the UI is in Japanese, or when asked to recreate the look of a past era of the web.
+description: Design, build, restyle or review a web interface (app screen, dashboard, form, table, site page) from sourced rules, then measure the rendered page. Use before writing markup or CSS for a new screen, when asked to make a UI look better, less generic or less AI-generated, when choosing between UI patterns (sidebar or top bar, dialog or page, skeleton or spinner, inline validation timing), when the UI is in Japanese, when someone picks a look, layout or feature ("make it like this", ids such as look-warm-paper), or when asked to recreate the look of a past era of the web.
 license: MIT
 compatibility: The audit script needs a browser the agent can run JavaScript in (Playwright, Chrome DevTools or similar). Everything else is plain text.
 ---
@@ -19,6 +19,8 @@ Every rule in `references/` carries its source and its limits. "But" lines say w
 6. **Fix one finding at a time,** worst first, and measure again. If a round makes the numbers worse, go back to the version before it. Stop after three rounds. If the audit finds nothing, the screenshots are your list: check alignment, crowding, odd line breaks and what the eye meets first. Then re-run the project's functional tests, because visual fixes can break behaviour.
 7. **Report what you measured:** the counts before and after, what you left and why, and what the script cannot see.
 
+A brief copied from the picker at <https://kanywst.github.io/sutnar/now/#make> already contains the look, layout and features. Take it as step 2, fill in the user and the task, and finish with its check lines.
+
 ## Which file to open
 
 | Working on | Open |
@@ -34,6 +36,10 @@ Every rule in `references/` carries its source and its limits. "But" lines say w
 | Accessibility law and standards, 2026 trends | `references/standards-and-trends.md` |
 | The page looks generic, or you are reviewing generated UI | `references/generated-ui-faults.md` |
 | Someone cites 7±2, the golden ratio, three clicks | `references/myths.md` |
+| Someone wants a certain look, or names a product to resemble | `references/looks.md` (long: search it for the `look-` id, the product or the style name) |
+| Choosing the shape of an app screen, or a feature such as peek, undo or an AI side chat | `references/layouts-and-features.md` (long: search it for the `layout-` or `feature-` id) |
+| The design feels arbitrary, or you need a second opinion on a draft | `references/ways-of-thinking.md` |
+| Confirming a delete, button order, how platforms differ | `references/platform-rulebooks.md` |
 | "Make it look like 1996 / Windows 8 / iOS 7" | `references/eras.md` (long: search it for the year and read that section) |
 
 ## The floor

@@ -1,9 +1,9 @@
 /** @type {Record<string, any>} */
 export default {
   now: {
-    title: { en: 'Web design in 2026: trends, numbers, browser support | sutnar', ja: '2026年のWebデザイン: 流行、数字、ブラウザ対応 | sutnar' },
-    h1: { en: 'What is true in December 2026', ja: '2026年12月時点の事実' },
-    intro: { en: 'Trends with the adoption numbers behind them, or a note that there are none. Then what browsers support, and what the standards ask for.', ja: '流行には普及率の数字を付け、数字がないものはそう書きました。続けて、ブラウザの対応状況と標準の要求をまとめています。' },
+    title: { en: 'Web app looks, layouts and features in 2026 | sutnar', ja: '2026年のWebアプリ: 見た目、画面の組み方、機能 | sutnar' },
+    h1: { en: 'Web apps in {month}', ja: '{month}のWebアプリ' },
+    intro: { en: 'Pick a look, a layout and features to build with. Below them: trends with the numbers behind them, what browsers support, and what the standards ask for.', ja: '見た目、画面の組み方、機能を選んで、作るものの指示にできます。その下に、流行とその数字、ブラウザの対応状況、標準の要求をまとめました。' },
     groups: {
       trend: { en: 'Trends', ja: '流行' }, measured: { en: 'Measured', ja: '実測値' }, platform: { en: 'Browser support', ja: 'ブラウザで使えるもの' }, standard: { en: 'Standards and law', ja: '標準と法律' },
     },

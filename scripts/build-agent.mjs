@@ -6,7 +6,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync } from 'node
 import { eras } from '../src/lib/eras.mjs';
 const root = new URL('../', import.meta.url);
 const load = (t) => JSON.parse(readFileSync(new URL(`research/${t}.json`, root), 'utf8'));
-const topics = ['history-early', 'history-late', 'principles', 'patterns', 'now', 'agents'];
+const topics = ['history-early', 'history-late', 'companies', 'principles', 'thinking', 'patterns', 'now', 'looks', 'anatomy', 'agents'];
 const d = Object.fromEntries(topics.map((t) => [t, load(t)]));
 const pick = (t, ...g) => d[t].items.filter((i) => g.includes(i.group));
 const links = (i) => [...new Map(i.claims.map((c) => [c.url, c])).values()].map((c) => `[${(c.publisher || c.sourceTitle || new URL(c.url).hostname).replace(/[[\]]/g, '')}](${c.url})`).join(', ');
@@ -18,6 +18,16 @@ const rule = (i) => [
   ...(i.rule ? [`- ${{ must: 'Must', should: 'Should', consider: 'Consider' }[i.rule.level]}: ${i.rule.do.en}`, ...(i.rule.avoid?.en ? [`- Avoid: ${i.rule.avoid.en}`] : []), ...(i.rule.check?.en ? [`- Check: ${i.rule.check.en}`] : [])] : []),
   ...(i.caveat?.en ? [`- But: ${i.caveat.en}`] : []),
   `- Sources: ${links(i)}`, '',
+].join('\n');
+// catalogue entries: picked by id, so the id comes first
+const entry = (i) => [
+  `## ${i.title.en} (${i.id})`, '', i.summary.en, '', ...(i.question ? [`- Ask: ${i.question.en}`] : []), `- Brief: ${i.brief.en}`,
+  ...(i.tokens ? [`- Tokens: \`${JSON.stringify(i.tokens).replaceAll('`', '')}\``] : []),
+  ...(i.fits ? [`- Suits: ${i.fits.en}`, `- Not for: ${i.unfit.en}`] : []),
+  `- Do: ${i.rule.do.en}`, ...(i.rule.avoid?.en ? [`- Avoid: ${i.rule.avoid.en}`] : []), ...(i.rule.check?.en ? [`- Check: ${i.rule.check.en}`] : []),
+  ...(i.costNote ? [`- Work: ${i.cost}. ${i.costNote.en}`] : []), ...(i.pairs?.length ? [`- Goes with: ${i.pairs.join(', ')}`] : []),
+  ...(i.trend && i.trend !== 'unknown' ? [`- Trend: ${i.trend}`] : []), ...(i.caveat?.en ? [`- But: ${i.caveat.en}`] : []),
+  ...(i.aliases?.length ? [`- Also called: ${i.aliases.join(', ')}`] : []), ...(i.examples ? [`- Seen in: ${i.examples.map((e) => `[${e.name}](${e.url})`).join(', ')}`] : []), `- Sources: ${links(i)}`, '',
 ].join('\n');
 const doc = (title, intro, items, f = rule) => `<!-- Generated from research/*.json by scripts/build-agent.mjs. Edit the data, not this file. -->\n\n# ${title}\n\n${intro}\n\n${tags(items.map(f).join('\n'))}`.trimEnd() + '\n';
 const asOf = d.now.asOf;
@@ -35,6 +45,10 @@ const files = {
   'browser-support': doc(`Browser support as of ${asOf}`, `CSS and HTML features that change how a UI is built, checked on ${asOf}. If today is more than three months later, check <https://webstatus.dev> before relying on it.`, pick('now', 'platform')),
   'standards-and-trends': doc(`Standards, measurements and trends as of ${asOf}`, 'What accessibility law and standards ask for, what the web measures like, and which trends have numbers behind them.', pick('now', 'standard', 'measured', 'trend')),
   'generated-ui-faults': doc('Faults common in generated UI', 'What goes wrong when a model designs, and how to detect each one.', pick('agents', 'failure', 'evidence')),
+  looks: doc(`Looks of current web apps as of ${d.looks.asOf}`, 'Pick one look. Its brief and tokens are enough to build with; the check line says how to test the result.', d.looks.items, entry),
+  'layouts-and-features': doc(`Layouts and features of current web apps as of ${d.anatomy.asOf}`, 'Pick one layout, then only the features the task needs. "Goes with" lists ids that work together.', d.anatomy.items, entry),
+  'ways-of-thinking': doc('Ways of thinking about a design', 'Each one asks its own question of a screen. Use one or two when a design feels arbitrary, or to argue with a first draft.', d.thinking.items, entry),
+  'platform-rulebooks': doc('Platform rulebooks compared', 'How ten published rulebooks from companies word, order and colour the same delete dialog.', d.companies.items),
   eras: doc('How each era looked', 'Values for rebuilding a period look. Each entry says which values are documented and which are approximate.', eras, era),
 };
 const skill = new URL('skills/design-web-ui/references/', root);
