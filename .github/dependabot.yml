@@ -7,6 +7,7 @@ updates:
     groups:
       npm:
         patterns: ["*"]
+        update-types: [minor, patch]
     ignore:
       # @astrojs/check 0.9 accepts TypeScript up to 6.
       - dependency-name: typescript
