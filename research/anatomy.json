@@ -5394,14 +5394,14 @@
     },
     {
      "text": {
-      "en": "Devin logs commands, edits and browser activity in one view.",
-      "ja": "Devinは、コマンド、編集、ブラウザの動きを1か所に記録します。"
+      "en": "Devin's Progress tab brings its shell, editor and browser together in one view.",
+      "ja": "Devinの進行タブは、シェル、エディタ、ブラウザを1つの画面にまとめます。"
      },
      "url": "https://docs.devin.ai/work-with-devin/devin-session-tools",
      "sourceTitle": "Devin Session Tools - Devin Docs",
      "publisher": "Devin (Cognition)",
-     "date": "2026-12-13",
-     "quote": "All shell commands, code edits, and browser activity will be logged in one unified view",
+     "date": "2026-12-29",
+     "quote": "The Progress tab brings these tools together in one unified view",
      "strength": "primary"
     },
     {
