@@ -1,6 +1,6 @@
 # Keeping the notes current
 
-Design trends and browser support go out of date in weeks, history in years. A workflow looks for drift every Monday and keeps one issue, "Keep the notes current", up to date. It never edits a note. Someone, or an agent, has to read the source first.
+A workflow looks for drift every Monday and keeps one issue, "Keep the notes current", up to date. It never edits a note. Someone, or an agent, has to read the source first.
 
 ## What the workflow looks at
 
